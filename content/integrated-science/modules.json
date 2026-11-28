@@ -808,7 +808,7 @@
       },
       {
         "id": "is-l5-3",
-        "title": "Heat Transfer and Temperature Control",
+        "title": "Heat Transfer Methods and Temperature Control",
         "content": "Heat is energy transferred because of a temperature difference, and it always moves from hot to cold until both are at the same temperature. There are three mechanisms. Conduction passes energy through a material by particle vibration and free electrons, which is why metals are good conductors and air, wood and plastic are poor ones. Convection moves energy in fluids as warmed liquid or gas expands, becomes less dense and rises, then cools and sinks. Radiation transfers energy by electromagnetic waves and needs no medium at all, which is why the Sun's heat reaches us through space.\n\nTemperature is measured with a thermometer in degrees Celsius; heat and temperature are not the same thing, since a large body of warm water contains far more energy than a small cup at the same temperature. Materials differ in specific heat capacity - water takes a lot of energy to warm up - which is why coastal areas have steadier temperatures than inland ones and why water is used in car radiators.\n\nControlling heat transfer is a practical problem. Insulation reduces conduction, convection and radiation through materials such as fibreglass, foam and double glazing. Cooking pots have metal bodies to conduct and wooden handles to insulate; a thermos flask combines a vacuum, silvered surfaces and a stopper to block all three mechanisms. In the Caribbean, roof insulation, shading, ventilation and light-coloured surfaces all reduce the heat load and the cost of cooling buildings.",
         "objectives": [
           "Explain conduction, convection and radiation with examples",
@@ -835,6 +835,125 @@
             "caption": "A thermos flask combines a vacuum, silvered surfaces and a stopper to block all three mechanisms at once."
           }
         ]
+      },
+      {
+        "id": "is-l14-1",
+        "title": "Thermostatic Control",
+        "content": "A thermostat is a device that keeps a temperature at or near a chosen value by switching a heater or a cooler on and off. It has three parts: a sensor that responds to temperature, a switch, and a setting that the user chooses. The commonest sensor in the home is a bimetallic strip - two different metals, such as brass and steel, riveted together. The two metals expand by different amounts when they warm, so the strip bends towards the metal that expands less. That bending makes or breaks an electrical contact, and the contact is the switch. Other sensors are a wax pellet that melts and expands, a sealed bellows filled with gas or liquid, and a thermistor whose resistance falls as it gets hotter.\n\nA thermostat works by feedback. When the temperature falls below the setting the sensor closes the circuit and the heater runs; when the temperature rises past the setting the sensor opens the circuit and the heater stops. Because the switching point for heating is slightly different from the switching point for cooling, the temperature does not flicker at one value but stays inside a narrow band. This is negative feedback: a rise in temperature produces an action that lowers it, and a fall produces an action that raises it. The gap between the two switching points is called the differential, and a large differential means the temperature swings more widely but the device switches less often.\n\nYou meet thermostatic control everywhere in the home and the workplace. An electric iron switches its element on and off to hold the sole plate at the heat setting for the fabric; a kettle switches off at boiling; an immersion heater, a water tank, a refrigerator, a freezer, an air conditioner, an oven, an incubator and a poultry brooder all hold a chosen temperature the same way. A car engine has a thermostat with a wax pellet that opens the valve to the radiator only once the coolant is hot, so the engine warms quickly and then stays steady. Setting a thermostat lower saves energy, because the device stops heating at a lower temperature; a thermostat does not cool a room or chill food by itself, it only decides when the cooling machine runs. If the switch contacts weld shut, a heater can run without stopping, which is why appliances carry a thermal fuse that melts once and cuts the power for good.",
+        "objectives": [
+          "Describe how a bimetallic strip and other sensors respond to temperature",
+          "Explain how negative feedback keeps a temperature inside a narrow band",
+          "Identify thermostats in the home, the vehicle and the workplace and say what each controls",
+          "Explain why a lower setting saves energy and how a thermal fuse protects a faulty heater"
+        ],
+        "concepts": [
+          "Thermostat",
+          "Bimetallic strip",
+          "Sensor",
+          "Switch",
+          "Negative feedback",
+          "Set point",
+          "Differential",
+          "Thermistor",
+          "Wax pellet",
+          "Immersion heater",
+          "Thermal fuse",
+          "Expansion"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Thermostat Parts: Match each part or idea of a thermostat to the job it does."
+        }
+      },
+      {
+        "id": "is-l14-2",
+        "title": "Thermometers and Temperature Measurement",
+        "content": "Temperature tells you how hot or cold something is, and it is measured with a thermometer. Every thermometer depends on a property that changes steadily with temperature - its thermometric property. In a liquid-in-glass thermometer the property is the expansion of a liquid up a narrow tube; in a resistance thermometer it is the way the resistance of a metal or a thermistor changes; in a thermocouple it is a small voltage produced where two different metals meet; in an infrared thermometer it is the radiation the object gives out. The commonest liquid is alcohol coloured with a dye, because it is cheap, expands a lot for a small rise in temperature and does not freeze until about -115 degrees Celsius. Mercury was used for years because it does not wet the glass, but it freezes at -39 degrees Celsius and is poisonous, so it has largely gone from schools and clinics.\n\nA thermometer is calibrated at two fixed points. The lower fixed point is the temperature of pure melting ice, and the upper fixed point is the temperature of steam above boiling water at standard atmospheric pressure. On the Celsius scale those two points are marked 0 and 100, and the distance between them is divided into 100 equal degrees. A clinical thermometer is made for the narrow range of body temperature, about 35 to 42 degrees Celsius, with a constriction just above the bulb: the liquid is forced past it when the thermometer is in use and breaks there when it is taken out, so the reading holds until it is shaken down. A narrow bore makes a thermometer more sensitive, because a small expansion moves the liquid a long way; a short range with finely divided degrees makes it easier to read.\n\nTo use a thermometer well, put the bulb fully into the substance, wait for the reading to stop changing, and read it with your eye level with the top of the liquid column so that parallax does not shift the number. A digital thermometer does the same job with a thermistor and a display, and an infrared ear or forehead thermometer reads the radiation from the eardrum or the skin without touching it. A maximum-minimum thermometer records the highest and lowest temperatures since it was last reset, which is how a weather station reports the day. A thermocouple measures the inside of a furnace that would destroy glass. Readings go wrong through parallax, through a lag before the bulb reaches the temperature of the sample, through a broken or dirty bulb, and through a scale that has never been checked at the fixed points. Scientists also use the Kelvin scale, where 0 K is absolute zero and a temperature in kelvin is the Celsius reading plus 273.",
+        "objectives": [
+          "Explain what a thermometric property is and name four kinds of thermometer",
+          "Describe how a thermometer is calibrated at the lower and upper fixed points",
+          "Explain the construction of a clinical thermometer and why it holds its reading",
+          "Use a thermometer correctly and name the errors that spoil a reading"
+        ],
+        "concepts": [
+          "Temperature",
+          "Thermometric property",
+          "Liquid-in-glass",
+          "Alcohol thermometer",
+          "Lower fixed point",
+          "Upper fixed point",
+          "Calibration",
+          "Capillary tube",
+          "Constriction",
+          "Clinical thermometer",
+          "Thermistor",
+          "Thermocouple",
+          "Parallax",
+          "Kelvin scale",
+          "Maximum-minimum thermometer"
+        ],
+        "experiment": {
+          "type": "drag-drop",
+          "description": "Thermometer Sense: Drag each kind of thermometer to what it is used for."
+        }
+      },
+      {
+        "id": "is-l14-3",
+        "title": "Evaporative Cooling Effects",
+        "content": "Evaporation is the change of a liquid into a vapour from its surface, and it happens at any temperature, not only at the boiling point. The molecules in a liquid are moving at different speeds; the fastest ones near the surface can escape into the air. When they go, they take their energy with them, so the average energy of the molecules left behind is lower and the liquid is cooler. That is evaporative cooling, and it explains why a wet hand feels cold in a breeze and why a sweating body cools itself. Four things speed evaporation up: a higher temperature, a larger surface area, moving air over the surface, and dry air. Each one either gives more molecules enough energy to escape or carries the vapour away so that it does not build up above the liquid.\n\nThe effect is used deliberately in the home. Sweating is the body's own cooling system: water on the skin evaporates and removes heat, and moving air or a fan makes it work faster. A wet cloth on the forehead, a damp sheet over a window, and a breeze through an open door all cool by the same route. An earthenware water pot - the goa or chatty used across the Caribbean - is porous, so a little water seeps through and evaporates from the outside, and the water inside stays several degrees cooler than the air. A canvas water bag on a vehicle works the same way. An evaporative cooler, used in hot dry climates, blows air through a wet pad so that the air arrives cooler and more humid. In a refrigerator the cooling comes from a liquid refrigerant evaporating inside the pipes of the freezer compartment, taking heat from the food as it turns to gas.\n\nThe effect has limits that matter in a humid country. Air that already holds a lot of water vapour cannot take much more, so sweat evaporates slowly, the body cannot lose heat quickly, and a hot humid day feels far worse than the same temperature in dry air. A wet-bulb thermometer measures this: its bulb is wrapped in wet cloth, and the difference between the wet-bulb and dry-bulb readings shows how fast water can evaporate, which is why the two readings are used together to report relative humidity. Evaporative coolers that work well in a desert do very little in humid coastal air, and a closed, steamy bathroom dries nothing. Cooling by evaporation also costs the body water and salt, so heavy sweating without drinking leads to dehydration and heat exhaustion. Evaporation is not the same as freezing: it cools a liquid and a wet surface, but it does not turn a warm room cold the way a refrigeration unit does.",
+        "objectives": [
+          "Explain evaporative cooling in terms of the escape of the fastest molecules",
+          "Name the four factors that speed evaporation and apply them to everyday cooling",
+          "Describe how sweating, earthenware pots, evaporative coolers and refrigerators cool",
+          "Explain why humid air reduces cooling and how wet-bulb and dry-bulb readings show it"
+        ],
+        "concepts": [
+          "Evaporation",
+          "Evaporative cooling",
+          "Latent heat of vaporisation",
+          "Surface area",
+          "Humidity",
+          "Relative humidity",
+          "Wet-bulb thermometer",
+          "Sweating",
+          "Earthenware water pot",
+          "Evaporative cooler",
+          "Refrigerant",
+          "Dehydration"
+        ],
+        "experiment": {
+          "type": "heat-sim",
+          "description": "Cooling by Evaporation: Match each example of evaporative cooling to the reason it works."
+        }
+      },
+      {
+        "id": "is-l14-4",
+        "title": "Ventilation Principles",
+        "content": "Ventilation is the replacement of stale air in a room or a building with fresh air from outside. It is not a luxury. People breathe out carbon dioxide and water vapour, cooking adds steam, smoke and smells, cleaning products add fumes, and furniture and paint give off gases; without fresh air the room becomes humid, stuffy and unhealthy, condensation forms on cool walls, mould grows, and the air feels harder to breathe. Ventilation also carries away heat, which is why a ventilated building is cooler than a closed one even when the air outside is warm. It can be natural, driven by the weather and by warm air rising, or mechanical, driven by fans.\n\nNatural ventilation uses two effects. The stack effect works because warm air is less dense than cool air: warm air rises and escapes through high openings such as ridge vents, eaves, louvres or high windows, while cooler air is drawn in through low openings, so the building behaves like a chimney. Wind-driven ventilation works because moving air pushes against a wall and creates higher pressure on the windward side and lower pressure on the leeward side, so air flows in on one side and out on the other - cross ventilation. The design of a Caribbean house is built around both: high ceilings that let warm air collect above head height, jalousie windows with adjustable glass slats, wide eaves, louvred gables and doors lined up so that the breeze passes straight through. A courtyard or a shaded veranda adds cool air at the openings. Blocking every opening to keep out rain or mosquitoes defeats the design, which is why screens, not sealed glass, are the right answer.\n\nMechanical ventilation is used where natural air movement is not enough or not clean. An extractor fan over a cooker removes steam, smells and grease; a bathroom fan removes the moisture that would otherwise condense; a ceiling or pedestal fan does not change the air but moves it over the skin, which speeds evaporative cooling; a ducted air handling system in a school, hospital or factory filters, heats or cools and distributes the air. Ventilation is measured as the number of air changes per hour - how many times the whole volume of air in the room is replaced - and kitchens, laboratories and crowded rooms need many more changes than a bedroom. Two safety rules follow from the physics: any appliance that burns gas, kerosene or wood needs a permanent vent and a flue, because an unvented flame in a closed room produces carbon monoxide, which is odourless and deadly; and a room sealed to keep the air conditioner's cool air in will build up carbon dioxide and moisture unless fresh air is deliberately admitted. Good ventilation is a balance between letting air through and keeping out rain, sun, dust, noise and insects.",
+        "objectives": [
+          "Explain why ventilation is needed and what stale air contains",
+          "Describe the stack effect and wind-driven cross ventilation with examples",
+          "Explain how a Caribbean house is designed to ventilate itself",
+          "Compare natural and mechanical ventilation and name the safety rules for each"
+        ],
+        "concepts": [
+          "Ventilation",
+          "Stale air",
+          "Carbon dioxide",
+          "Water vapour",
+          "Stack effect",
+          "Cross ventilation",
+          "Louvre",
+          "Eaves",
+          "Ridge vent",
+          "Extractor fan",
+          "Air changes per hour",
+          "Carbon monoxide"
+        ],
+        "experiment": {
+          "type": "interactive-summary",
+          "description": "Air Through a House: Match each ventilation feature to the way it moves air."
+        }
       }
     ]
   },
@@ -844,7 +963,7 @@
     "lessons": [
       {
         "id": "is-l4-1",
-        "title": "Energy Forms, Transfer and Conservation",
+        "title": "The Concept and Unit of Energy, and Energy Inter-conversion and Conservation",
         "content": "Energy is the ability to do work, and it exists in several forms: kinetic (movement), gravitational potential (position), elastic potential (stretched or compressed), thermal, chemical, electrical, light, sound and nuclear. Energy is measured in joules. One form can change into another - in a falling object gravitational potential becomes kinetic; in a battery chemical energy becomes electrical energy; in a motor electrical energy becomes kinetic and thermal energy.\n\nThe law of conservation of energy states that energy cannot be created or destroyed, only transferred and transformed. In every real change some energy is dissipated into the surroundings, usually as heat and sound, so the useful energy output is always less than the input. Efficiency compares them: efficiency = (useful energy output / total energy input) x 100 per cent. An incandescent bulb is inefficient because most of its input becomes heat, which is why it has been replaced by LEDs.\n\nEnergy sources are renewable or non-renewable. Fossil fuels are finite and add carbon dioxide to the atmosphere; solar, wind, hydro, geothermal and biomass are replenished but vary in availability and cost. Caribbean countries have strong solar and wind resources, which is why small island states are investing in them to cut fuel imports and emissions. Reducing demand - insulation, efficient appliances, public transport - is the cheapest energy resource of all.",
         "objectives": [
           "Identify energy forms and describe transfers and transformations",
@@ -864,6 +983,64 @@
           "type": "energy-meter",
           "description": "Energy Forms Match: Match each form of energy, and the law of conservation of energy, to its meaning."
         }
+      },
+      {
+        "id": "is-l15-1",
+        "title": "Energy Transport and Transfer",
+        "content": "Energy can be moved from one place to another in a small number of ways, and it is worth being able to say which one is at work. It travels by heating, when a temperature difference drives it through a solid, a fluid or empty space. It travels by mechanical work, when a force moves something over a distance - a hammer driving a nail, a shaft turning a wheel, a wave pushing a boat. It travels by electrical transmission, when a current carries energy through wires from a power station to a socket. It travels by radiation, when light, microwaves or radio waves carry it across a gap. It travels in chemical form, locked in a fuel or a food and released where it is burned or digested. Sound is another carrier, though the energy in sound is small.\n\nMost useful energy reaches you through a chain of transfers rather than one step. In a Caribbean island the chain for grid electricity runs from imported fuel oil, through a generating station where chemical energy becomes thermal energy, then kinetic energy in a turbine, then electrical energy, then through transmission lines and transformers to a socket, and finally into light, movement or heat in a home. The chain for food runs from sunlight, through photosynthesis in a plant, into chemical energy in the food, into the body, and out as movement and heat. A battery torch runs chemical, electrical, light and thermal. At every link some energy leaves the chain into the surroundings as heat or sound, which is called dissipation, so the useful energy at the end is always less than the energy that started. The fraction that arrives usefully is the efficiency of the chain, and a chain of efficient steps loses far less than a chain of poor ones.\n\nUnderstanding the routes explains practical decisions. Electricity is such a convenient carrier that it is used to move energy from where it is generated to where it is used, but a transmission line wastes energy as heat, and the waste grows with the square of the current, so the grid steps the voltage up with transformers and keeps the current low for the long run, then steps it down near the homes. Insulating a roof, closing a draught and shading a window do not make energy, they slow its escape, and they are usually the cheapest way to cut a bill. Fuels are energy carried in a form that can be stored and moved - a cylinder of LPG, a tank of petrol, a bag of charcoal - and each of them has to be transported, which costs energy too. In the home the main transfers to watch are the ones that are unwanted: heat leaking out through a ceiling, heat leaking in through a sunlit wall, and appliances left on standby, quietly turning electricity into heat nobody asked for.",
+        "objectives": [
+          "Name the routes by which energy is transferred and give an example of each",
+          "Trace a chain of energy transfers from fuel or sunlight to a useful output",
+          "Explain dissipation and efficiency at each link of a chain",
+          "Apply the idea to transmission losses, insulation and the cost of moving fuel"
+        ],
+        "concepts": [
+          "Energy transfer",
+          "Heating",
+          "Mechanical work",
+          "Electrical transmission",
+          "Radiation",
+          "Chemical energy",
+          "Energy chain",
+          "Dissipation",
+          "Efficiency",
+          "Transformer",
+          "Transmission line",
+          "Standby power"
+        ],
+        "experiment": {
+          "type": "drag-drop",
+          "description": "Follow the Energy: Drag each energy chain to the output it ends in."
+        }
+      },
+      {
+        "id": "is-l15-2",
+        "title": "Momentum Conservation",
+        "content": "Momentum is a measure of how hard it is to stop a moving object, and it is calculated as mass multiplied by velocity: momentum = mass x velocity, measured in kilogram metres per second. Momentum is a vector, so its direction matters: a ball moving north and a ball moving south at the same speed have momenta in opposite directions. Newton's second law can be written in terms of momentum: force is the rate of change of momentum. Written the other way round, the change of momentum equals force multiplied by the time the force acts, which is called impulse. This is why a long, gentle force and a short, violent force can produce the same change in momentum, and why safety equipment is designed to stretch the time: an airbag, a seat belt, a crumple zone, a padded floor, a goalkeeper's gloves and a bent knee when you land all make the stopping time longer, so the force on the body is smaller.\n\nThe law of conservation of momentum says that, if no outside force acts on a system, the total momentum of the system does not change. In a collision between two trolleys, the momentum lost by one is exactly the momentum gained by the other. A collision is elastic if the kinetic energy is also conserved, which happens between hard, springy bodies such as steel ball bearings or gas molecules; it is inelastic if kinetic energy is turned into heat, sound and permanent damage, which is what happens in most real crashes. If the bodies stick together the collision is completely inelastic, and the two move off as one mass. The same law explains recoil: a rifle pushes a bullet forward and the rifle backward with equal momentum, a rocket throws gas backward and is driven forward, and a person jumping from a small boat pushes the boat away from the shore as they go the other way. All of it is Newton's third law seen in terms of momentum rather than force.\n\nMomentum problems are solved by writing the total momentum before an event and setting it equal to the total momentum after it. A 2 kg trolley moving at 3 m/s has momentum 6 kg m/s; if it strikes a stationary 1 kg trolley and they stick together, the total mass afterwards is 3 kg and the shared velocity is 6 divided by 3, which is 2 m/s. A 60 kg girl and a 20 kg trolley at rest: if she steps off so that she moves forward at 1 m/s, the trolley must move backward with momentum 60 kg m/s, so a 20 kg trolley moves backward at 3 m/s. In every case the vector directions must be given signs, or the answer will be wrong. The law also explains why road safety campaigns talk about speed: the momentum to be removed in a crash grows with speed, so a small increase in speed means a large increase in the force the vehicle and the people in it must survive.",
+        "objectives": [
+          "Define momentum as mass times velocity and calculate it with its direction",
+          "Relate impulse to force and time and explain how safety equipment reduces force",
+          "Apply conservation of momentum to collisions, sticking together and recoil",
+          "Solve simple numerical momentum problems in one direction"
+        ],
+        "concepts": [
+          "Momentum",
+          "Impulse",
+          "Vector",
+          "Newton's second law",
+          "Conservation of momentum",
+          "Elastic collision",
+          "Inelastic collision",
+          "Recoil",
+          "Crumple zone",
+          "Seat belt",
+          "Airbag",
+          "Newton's third law"
+        ],
+        "experiment": {
+          "type": "simulation",
+          "description": "Trolley Collisions: Match each momentum term to what it means in a collision."
+        }
       }
     ]
   },
@@ -873,7 +1050,7 @@
     "lessons": [
       {
         "id": "is-l5-1",
-        "title": "Circuits and Household Electricity",
+        "title": "Ohm's Law and Circuit Components in the Home",
         "content": "An electric current is a flow of charge, measured in amperes, driven by a potential difference (voltage) measured in volts, through a circuit of conductors. A simple circuit needs a source, connecting wires, a component and a switch. In a series circuit the current is the same at every point, the voltage is shared between components, and one failure breaks the whole circuit. In a parallel circuit components sit on separate branches, each receives the full voltage, the currents add up, and one branch can fail without stopping the others - which is why household wiring is parallel.\n\nResistance opposes current and is measured in ohms. For many conductors the current is proportional to the voltage (Ohm's law), and resistance rises with length and temperature and falls with greater thickness. Electric power is voltage x current, and the energy used in the home is measured in kilowatt-hours; the cost of running an appliance comes from its power rating and the time it is used.\n\nElectricity is dangerous because current through the body causes burns, muscle contraction and heart failure. Safety devices and habits matter: insulation, fuses and circuit breakers, earth wires, correct plugs and sockets, dry hands, no water near sockets, and never overloading an outlet. In the Caribbean, lightning, surges and illegal connections are added risks, and solar panels with batteries are increasingly used to keep supply stable and bills lower.",
         "objectives": [
           "Describe series and parallel circuits and why homes use parallel",
@@ -924,6 +1101,152 @@
           "type": "matching-game",
           "description": "Magnetism Match: Match each magnetism term to the meaning that matches it."
         }
+      },
+      {
+        "id": "is-l16-1",
+        "title": "Electrical Conductors and Insulators",
+        "content": "A conductor is a material that lets electric charge move through it easily, and an insulator is a material that does not. Metals conduct because each atom gives up one or more electrons that are free to move through the whole piece of metal: copper, aluminium, silver and gold are excellent conductors, and steel and iron are good enough for many uses. Graphite, the carbon in a pencil lead, also conducts because its electrons are free to move along its layers. Salt water and dilute acids conduct because they contain ions that can move, which is why an electrolyte in a battery works, and why a wet floor and a sweaty hand are dangerous around electricity. Human tissue conducts for the same reason. Rubber, dry plastic, glass, dry wood, ceramics, air and pure water are insulators, because their electrons are held tightly in place.\n\nThe two kinds of material are used together, and each is chosen for the job its property suits. Copper is the standard for household wiring because it conducts very well and bends without cracking, so it can be pulled through a conduit and around corners. Aluminium is used for long overhead power lines because it is much lighter than copper for the same current, so the pylons have less to carry, and it is cheaper. Gold is used on plug-in contacts and on satellite parts because it does not corrode. The insulation around the wire, the body of a plug, the handle of a screwdriver, the sheathing of a cable and the ceramic discs that hold an overhead line away from a metal pylon are all insulators chosen so that the current stays on the path that was intended. A pylon looks like metal, but the live cables hang from insulators and the current does not go into the steel.\n\nThe difference is not absolute, and that is where the danger lies. Water with dissolved salts makes an insulator into a conductor, so a plastic switch that is wet can carry current to your hand; dirt and grease on a cable can do the same; a crack in the insulation of a heater lead exposes bare metal; and a length of damp wood can conduct enough to hurt. The resistance of a metal also rises when it is hot, which is why a filament lamp glows. A few materials sit between the two groups: a semiconductor such as silicon conducts only under certain conditions and is the basis of every chip and solar cell, and a superconductor loses all resistance when cooled to a very low temperature. In the laboratory you test a material by putting it in a simple circuit with a cell and a lamp, or by using a continuity tester: a conductor lights the lamp or sounds the buzzer, an insulator does not. That test is also how you check a fuse, a plug lead and an earth wire before you trust them.",
+        "objectives": [
+          "Explain why metals conduct and why plastics, glass and dry wood do not",
+          "Classify given materials as conductors or insulators and give a use for each",
+          "Explain why water and dampness turn an insulator into a hazard",
+          "Test a material for conduction with a simple circuit and read the result"
+        ],
+        "concepts": [
+          "Conductor",
+          "Insulator",
+          "Free electron",
+          "Copper",
+          "Aluminium",
+          "Graphite",
+          "Electrolyte",
+          "Semiconductor",
+          "Superconductor",
+          "Insulation",
+          "Continuity tester",
+          "Resistance"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Conductor or Insulator: Sort each material by whether it carries a current."
+        }
+      },
+      {
+        "id": "is-l16-2",
+        "title": "Fuses and Electrical Safety",
+        "content": "A fuse is a deliberate weak link in a circuit. It is a short piece of thin wire, sealed in a glass or ceramic cartridge or held in a plug, that melts when the current through it rises above its rating. Because the wire is thin it has more resistance than the rest of the circuit, so it heats faster; when the current is too large the heat melts the wire and the circuit is broken before the wiring behind it can overheat and start a fire. Fuses are rated in amperes, and the common sizes in a plug are 3 A for a lamp or a small appliance, 5 A for a medium appliance and 13 A for a heater, a kettle or an iron. A miniature circuit breaker, or MCB, does the same job in a distribution board with a switch that trips and can be reset, so it replaces a fuse without a replacement part. A residual current device, or RCD, goes further: it compares the current going out on the live wire with the current coming back on the neutral, and if a few milliamperes are leaking to earth - through a person, perhaps - it cuts the supply in a fraction of a second.\n\nEarthing is the other half of the protection. The earth wire is connected to the metal case of an appliance and to a metal rod driven into the ground, so the case is held at the same potential as the ground. If a live wire comes loose inside the appliance and touches the case, the current flows straight to earth through the earth wire, the large current blows the fuse or trips the breaker, and the case never stays live. An appliance with a plastic case that is double insulated needs no earth connection because there is no exposed metal to become live. In a three-pin plug the wires have fixed colours: live is brown, neutral is blue, and earth is green and yellow, and older installations use red, black and green. The live wire carries the current to the appliance, the neutral completes the circuit, and the earth is the safety route. A correctly wired plug has the cable grip clamping the outer sheath, not the inner wires, and the correct fuse for the appliance.\n\nMost electrical accidents at home come from breaking one of these rules. Overloading a socket with adaptors draws more current than the circuit is rated for and heats the wiring; a fuse replaced with foil, wire or a nail removes the protection completely; wet hands, water near a socket, and trailing leads across a wet floor let current reach a person; a damaged flex exposes live metal; and a plug with the earth wire cut or pulled out leaves the case able to become live. The safe habits are simple: switch off at the socket and pull the plug by the body, never the cable; check leads for damage before use; keep water away; do not run appliances from an extension lead that is coiled and hot; have a qualified electrician do any fixed wiring; and teach children not to poke anything into a socket. In the Caribbean, lightning strikes and voltage surges are common, so surge protectors are worth using on televisions and computers, and a house supplied from a generator or an inverter needs the same fuses, earthing and breakers as the mains supply.",
+        "objectives": [
+          "Explain how a fuse, an MCB and an RCD each break a faulty circuit",
+          "Explain earthing and why a metal case must be connected to earth",
+          "Choose the correct fuse for an appliance and identify the three wires of a plug",
+          "Name the common causes of electrical accidents and the habits that prevent them"
+        ],
+        "concepts": [
+          "Fuse",
+          "Fuse rating",
+          "Cartridge fuse",
+          "Miniature circuit breaker",
+          "Residual current device",
+          "Earthing",
+          "Live wire",
+          "Neutral wire",
+          "Earth wire",
+          "Double insulation",
+          "Overload",
+          "Short circuit",
+          "Surge protector"
+        ],
+        "experiment": {
+          "type": "circuit-builder",
+          "description": "Safety Devices: Match each safety device or wire to the job it does."
+        }
+      },
+      {
+        "id": "is-l16-3",
+        "title": "Appliance Power and Wiring Calculations",
+        "content": "Every appliance carries a power rating in watts, and that rating together with the supply voltage tells you the current it will draw. Electrical power is voltage multiplied by current, so current is power divided by voltage. On a 230 V supply a 2000 W heater draws 2000 divided by 230, which is about 8.7 A, and a 100 W lamp draws about 0.43 A. That calculation decides everything else: the fuse must be rated above the normal current but not so far above that it ignores a fault, so the heater takes a 13 A fuse and the lamp a 3 A fuse. The same arithmetic sizes the cable, because a cable has resistance and heats up in proportion to the square of the current, so a thick cable is needed for a big current and a thin one will do for a lamp. Adding up the currents of the appliances likely to run at the same time on one circuit tells you whether the circuit is being overloaded.\n\nFixed wiring in a building is arranged in circuits that leave a distribution board, or consumer unit, where each circuit has its own MCB and often its own RCD. A lighting circuit is usually a radial circuit, running out to the lamps and stopping, protected by a 6 A breaker and wired in 1.0 or 1.5 square millimetre cable. A socket circuit is often a ring circuit, a loop that leaves the board, visits every socket and returns, so that current can reach a socket from two directions and a smaller cable can carry a larger total; a radial socket circuit runs out and stops and needs a thicker cable for the same load. A dedicated circuit is given to a big appliance such as a water heater, an air conditioner, an electric cooker or a shower, with its own breaker and its own cable, because those loads are large and continuous. Every circuit must be earthed where it feeds a metal appliance, and every joint must be made inside a proper box, never taped and buried in a wall.\n\nThe calculations are the same ones an electrician uses on site and the same ones an exam asks for. A house with a 2 kW water heater, a 1.5 kW iron, a 1 kW air conditioner and ten 10 W lamps on at once is drawing about 8.7 plus 6.5 plus 4.3 plus 0.4, which is about 20 A, and that load must be shared over more than one circuit rather than stacked onto one. A 3 kW kettle on a 230 V supply draws 13 A, which is exactly at the limit of a 13 A fuse, so it needs its own circuit. A 60 W fan and a 300 W television on a 5 A fuse draw 1.6 A together, which is safe. The practical rules that follow are: never replace a fuse with a higher rating to stop it blowing, because the fuse is reporting a real overload; never run a heater from a long coiled extension lead, because the coil traps heat; keep high-power appliances on their own socket; and leave fixed wiring, new circuits and anything inside the consumer unit to a qualified electrician, because the calculations are only the start of the job.",
+        "objectives": [
+          "Calculate the current an appliance draws from its power rating and the supply voltage",
+          "Choose a fuse rating and a cable size from the current calculated",
+          "Describe radial, ring and dedicated circuits and the protection each needs",
+          "Work out the total load on a circuit and recognise an overload"
+        ],
+        "concepts": [
+          "Power rating",
+          "Watt",
+          "Current drawn",
+          "Fuse rating",
+          "Distribution board",
+          "Consumer unit",
+          "Ring circuit",
+          "Radial circuit",
+          "Dedicated circuit",
+          "Cable cross-section",
+          "Overload",
+          "Load"
+        ],
+        "experiment": {
+          "type": "data-explorer",
+          "description": "Appliance Currents: Match each appliance to the fuse that protects it."
+        }
+      },
+      {
+        "id": "is-l16-4",
+        "title": "Electricity Costs and Consumption",
+        "content": "Electricity is sold by the unit of energy, not by the appliance. The unit on a bill is the kilowatt-hour: one kilowatt-hour is the energy used by a 1 kW appliance running for one hour, which is 3.6 million joules. To work out the energy an appliance uses, multiply its power in kilowatts by the time it runs in hours. A 2 kW heater running for 3 hours a day uses 6 kWh a day, and over a 30-day month that is 180 kWh. If the tariff is 40 cents per kilowatt-hour, the month costs 180 x 0.40, which is 72 dollars. A 10 W lamp left on for 5 hours uses 0.05 kWh, which costs 2 cents - small on its own, but twenty of them every day for a month add up to 30 kWh and 12 dollars.\n\nA bill is built from more than the energy charge. There is a charge for each unit used, a fuel or adjustment charge that follows the price of the oil the island imports, a standing or fixed charge for being connected, and in some places a prepaid meter arrangement where you buy credit in advance and the meter counts it down. Reading the meter yourself is worth doing: the meter records the total units used since it was installed, so the units for a month are the second reading minus the first. Comparing that number with last month tells you whether something has changed - a new air conditioner, a failing refrigerator that runs all the time, or a water heater left on. Prepaid meters make the link direct, because the display shows the credit falling as appliances run.\n\nCutting a bill is mostly about finding the appliances that use the most and the ones that run for the longest, because the two multiply. A water heater, an air conditioner, an iron, a clothes dryer, an electric kettle and a refrigerator are the big loads; a television on standby, a charger left in the socket and a lamp in an empty room are small loads that run for thousands of hours. The measures that pay back fastest are switching off at the socket instead of leaving appliances on standby, replacing filament lamps with LEDs, setting the air conditioner a degree or two higher and closing the room, shading windows, using a solar water heater, keeping the refrigerator away from the cooker and its coils clean, and running heavy appliances in the cooler part of the day. A solar photovoltaic system with a battery can carry part of the load and cut the units bought from the grid. The environmental point follows the money: every kilowatt-hour not used is a kilowatt-hour that did not have to be generated by burning imported fuel, so efficiency at home is the cheapest source of extra electricity an island has.",
+        "objectives": [
+          "Calculate energy used in kilowatt-hours from power and time",
+          "Calculate the cost of running an appliance from the tariff",
+          "Read a meter and identify the parts of an electricity bill",
+          "Find the appliances that cost most and choose measures that reduce consumption"
+        ],
+        "concepts": [
+          "Kilowatt-hour",
+          "Unit of electricity",
+          "Tariff",
+          "Meter reading",
+          "Fuel charge",
+          "Standing charge",
+          "Prepaid meter",
+          "Standby power",
+          "Solar water heater",
+          "Load",
+          "Consumption",
+          "Efficiency"
+        ],
+        "experiment": {
+          "type": "data-explorer",
+          "description": "Cost of Running: Match each appliance to its running cost for a month."
+        }
+      },
+      {
+        "id": "is-l16-5",
+        "title": "Energy Efficient Lighting",
+        "content": "An incandescent lamp makes light by passing a current through a thin tungsten filament, which becomes white hot. The filament reaches about 2500 degrees Celsius, and at that temperature most of the energy leaves as heat rather than light: only about one twentieth of the electrical energy becomes visible light and the rest warms the room. A halogen lamp is a better incandescent lamp, with a small amount of halogen gas that returns evaporated tungsten to the filament so that it can run hotter and last longer, but it is still a heater that happens to glow. An incandescent lamp lasts about a thousand hours, so a lamp used for five hours every evening is replaced roughly twice a year.\n\nThe two efficient alternatives work in completely different ways. A compact fluorescent lamp, or CFL, is a glass tube with a little mercury vapour inside: the current makes ultraviolet light, and a phosphor coating on the glass turns that into visible light. It produces about four or five times as much light per watt as an incandescent lamp and lasts about eight thousand hours, but it contains mercury, so it must be disposed of properly and not thrown in the household bin, and it takes a minute to reach full brightness in a cool room. A light-emitting diode, or LED, is a semiconductor that gives out light when current flows through it. It produces five to ten times as much light per watt as an incandescent lamp, lasts twenty-five thousand hours or more, stays cool, switches on instantly, and can be made in any colour temperature from warm white to daylight. Both are compared with the older lamp by their efficacy in lumens per watt - the light output in lumens for each watt of power - and by their life in hours, and both are marked on the box along with the wattage and the colour.\n\nThe saving is easy to calculate and easy to feel. Replacing a 100 W incandescent lamp with a 12 W LED that gives the same light, used for five hours a day, cuts the energy for that lamp from 0.5 kWh a day to 0.06 kWh: over a year the old lamp used about 182 kWh and the new one about 22 kWh, a saving of about 160 kWh, which at 40 cents a unit is about 64 dollars for one lamp. In a hot country there is a second saving, because every watt of heat from a filament lamp is a watt the air conditioner must remove, so the true saving is larger than the arithmetic on the lamp alone. The same reasoning explains why the switch to LEDs is one of the first things a household, a school or a business should do, and why the older lamps are being phased out in many countries. The remaining care is to buy a lamp of the right colour temperature and the right lumen output rather than the right wattage, to use dimmable lamps on dimmer circuits, to keep the fittings clean, and to recycle CFLs and LEDs rather than binning them.",
+        "objectives": [
+          "Explain how an incandescent lamp produces light and why it wastes energy",
+          "Describe how CFLs and LEDs produce light and compare them with incandescent lamps",
+          "Compare lamps by efficacy in lumens per watt and by life in hours",
+          "Calculate the energy and money saved by replacing filament lamps with LEDs"
+        ],
+        "concepts": [
+          "Incandescent lamp",
+          "Filament",
+          "Tungsten",
+          "Halogen lamp",
+          "Compact fluorescent lamp",
+          "LED",
+          "Lumen",
+          "Efficacy",
+          "Colour temperature",
+          "Lifespan",
+          "Heat load",
+          "Mercury"
+        ],
+        "experiment": {
+          "type": "data-explorer",
+          "description": "Which Lamp: Match each kind of lamp to the fact that describes it."
+        }
       }
     ]
   },
@@ -953,6 +1276,124 @@
           "type": "matching-game",
           "description": "Apparatus Match: Match each piece of apparatus to the job it is designed to do."
         }
+      },
+      {
+        "id": "is-l17-1",
+        "title": "First Aid for Accidents",
+        "content": "First aid is the help given to an injured or suddenly ill person before professional care arrives, and its first rule is not to become a second casualty. Before touching anyone, check for danger: a live wire, a fire, spilled acid, broken glass or traffic. Then check the response by speaking and gently shaking the shoulders, check that the airway is open, check that the person is breathing, and only then treat bleeding or other injuries. A person who is breathing but unconscious should be rolled into the recovery position on their side with the head tilted back, so that the airway stays open and vomit can drain. Someone must call the emergency services immediately - in Jamaica the ambulance number is 110 and police and fire are 119 - and someone else should fetch the first aid kit and keep other people back. Every minute spent on a careful check is a minute well spent; the commonest first aid mistake is to rush to the visible injury before checking that the person is breathing.\n\nThe accidents that happen in a laboratory, a kitchen or a workshop have standard responses. For a burn or a scald, hold the area under cool running water for at least twenty minutes, remove watches and rings before swelling starts, cover it with a clean non-fluffy dressing, and never put butter, oil, toothpaste or ice on it, and never burst a blister. For a cut, put on gloves, press a clean pad firmly on the wound, raise the limb, and keep pressing until the bleeding stops. For a chemical in the eye, hold the eye open and wash it with clean water from the eyewash for at least fifteen minutes, washing from the nose outward, and get medical help. For acid or alkali on the skin, brush off any powder, then flood with water and remove contaminated clothing. For a chemical swallowed, do not make the person vomit, because the chemical burns on the way back up; rinse the mouth and give small sips of water or milk and get medical advice at once. For an electric shock, switch off the supply before touching the person, because otherwise the current will pass through you as well. For a suspected broken bone, do not move the limb; support it as it lies. For fainting, lie the person down and raise the legs. For a sting or a bite, keep the person still and watch for a severe reaction.\n\nA first aid kit is only useful if it is complete, in date and in a place everyone knows. A school or laboratory kit should hold disposable gloves, sterile gauze pads, bandages, adhesive plasters, a triangular bandage, antiseptic, scissors, safety pins, an eye wash, a burns dressing, a foil blanket and a card with the emergency numbers. The kit must be checked each term and anything used replaced. Alongside the kit there must be a written record: every accident, however small, is entered in the accident book with what happened, what was done and who was told, because a pattern of small accidents is the warning that a rule or a piece of equipment needs to change. First aid is the last line of defence, and the first line is prevention: knowing the hazards, following the rules, keeping the work area tidy, and never working alone with a dangerous chemical or a machine.",
+        "objectives": [
+          "Carry out the danger, response, airway and breathing checks in the right order",
+          "Describe the first aid for burns, cuts, chemical splashes, electric shock and suspected fractures",
+          "Explain what a first aid kit should contain and how it is kept ready",
+          "Explain why accidents must be recorded and how prevention comes before treatment"
+        ],
+        "concepts": [
+          "First aid",
+          "Danger check",
+          "Recovery position",
+          "Burn",
+          "Scald",
+          "Chemical splash",
+          "Eyewash",
+          "Pressure bandage",
+          "Electric shock",
+          "Fracture",
+          "Antiseptic",
+          "First aid kit",
+          "Accident book"
+        ],
+        "experiment": {
+          "type": "interactive-pathway",
+          "description": "First Aid in Order: Arrange the steps of first aid for a chemical splash in the order you take them."
+        }
+      },
+      {
+        "id": "is-l17-2",
+        "title": "Fire Extinguishing Methods",
+        "content": "Fire is a chemical reaction that needs three things at once: a fuel to burn, oxygen from the air, and enough heat to keep the reaction going. Those three make the fire triangle, and every method of putting out a fire works by taking one of them away. Water takes away heat by turning to steam and absorbing energy; a blanket or a lid takes away oxygen; closing the valve on a gas cylinder takes away the fuel. Fires are also sorted by what is burning, because the wrong method is worse than none. Class A fires are solid materials such as wood, paper, cloth and rubbish. Class B fires are flammable liquids such as petrol, kerosene, paint and cooking oil. Class C fires are flammable gases such as LPG. Electrical fires involve live equipment. Class F fires are cooking oils and fats in a deep fryer, which burn far hotter than other liquids.\n\nEach class has an extinguisher that suits it, and the label states which classes it covers. Water extinguishers are for class A only; they must never be used on burning oil, because the water turns instantly to steam and throws burning oil out of the pan, and never on electrical equipment, because water conducts and the user can be electrocuted. Foam extinguishers smother class A and class B fires with a blanket that seals out air. Dry powder extinguishers work on classes A, B and C and on electrical fires by interrupting the reaction and smothering the flame. Carbon dioxide extinguishers are the choice for electrical equipment and for flammable liquids, because the gas leaves no residue to damage wiring or machinery. A fire blanket is the right answer for a chip pan or a small pan fire: switch off the heat and lay the blanket over the pan, and never move a burning pan. Sand and a bucket of dry powder are the traditional workshop answer for a spill fire. In every case the technique is the same four steps: pull the pin, aim at the base of the fire rather than the flames, squeeze the handle, and sweep from side to side.\n\nIn a home or a school the priorities are people first and property second. Raise the alarm, get everyone out by the nearest exit, close doors behind you to slow the spread, and call the fire service; never go back for belongings. If clothing catches fire, stop, drop and roll, and smother the flames with a blanket. If a room is full of smoke, stay low, because hot smoke rises and the clean air is near the floor. Extinguishers should be mounted near the exit, not next to the hazard, so that you never have to reach past a fire to pick one up, and they must be serviced every year and replaced after any use, even a small one. Smoke alarms are the cheapest life-saving device there is, and they should be tested monthly. In the Caribbean, two hazards deserve special care: an LPG cylinder that leaks can fill a kitchen with gas and ignite at a spark, so the cylinder should be outside, the hose checked and the valve closed when the cooker is not in use; and a hurricane lamp or a candle left near a curtain has started many house fires.",
+        "objectives": [
+          "Explain the fire triangle and how each method of extinguishing removes one side",
+          "Classify fires into the common classes and choose the right extinguisher for each",
+          "Describe the safe response to a pan fire, an electrical fire and burning clothing",
+          "Explain where extinguishers and alarms should be placed and how they are maintained"
+        ],
+        "concepts": [
+          "Fire triangle",
+          "Fuel",
+          "Oxygen",
+          "Heat",
+          "Class A fire",
+          "Class B fire",
+          "Water extinguisher",
+          "Foam extinguisher",
+          "Dry powder extinguisher",
+          "Carbon dioxide extinguisher",
+          "Fire blanket",
+          "Stop, drop and roll",
+          "Smoke alarm"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Which Extinguisher: Match each kind of fire to the extinguisher that is safe for it."
+        }
+      },
+      {
+        "id": "is-l17-3",
+        "title": "Appliance and Equipment Hazards",
+        "content": "An appliance is only as safe as its condition and its use. The electrical hazards are the most common: a damaged flex with the inner wires showing, a plug with a cracked case, a socket overloaded with adaptors, a lead run under a carpet or across a wet floor, and a hand that is wet when it reaches for a switch. Water and electricity together are lethal because water with dissolved salts conducts, so a kettle filled at the sink and carried back to a wet socket is a real risk. Heat is the second hazard: the sole plate of an iron, the element of a kettle, an oven door, a hotplate, a soldering iron left on the bench and a chip pan all cause serious burns. A less obvious one is a cup of water heated alone in a microwave: it can be hotter than boiling without bubbling, and it can erupt over a hand that moves it.\n\nMechanical and chemical hazards come with the equipment that does work. A blender, a food processor, a sewing machine, a drill, a circular saw and a lawn mower all have blades or moving parts that do not stop the moment the power is switched off, and they all need guards kept in place, the power isolated before cleaning or unjamming, and loose clothing, hair and jewellery kept away. Gas appliances add the risk of a leak and of carbon monoxide from incomplete burning, which has no smell and causes headache, dizziness and death in a closed room; a gas appliance needs a flame-failure device, a flue and a vent, and the smell of gas means turning off the valve, opening windows and touching no switch. Equipment that is faulty announces itself: a burning smell, a scorch mark, sparks, a plug that is hot to the touch, a breaker that keeps tripping, a fridge that runs without stopping, a washing machine that shakes and walks. The correct response is always to switch off and isolate at the socket or the mains, label the item as faulty, and report it rather than trying it again.\n\nPrevention is a routine rather than a talent. Check the plug and lead before every use, make sure the fuse is the right rating, keep water away from sockets, dry your hands, unplug before cleaning or adjusting, use the guard, let a hot appliance cool before putting it away, and have gas appliances and fixed wiring checked by a qualified person. In a school or a workplace the same checks are formalised: portable appliance testing, a register of equipment, a lock-out and tag-out procedure so that a machine cannot be started while someone is working on it, and signs marking the hazards. In the Caribbean, voltage surges, brownouts and lightning are frequent, so a surge protector on electronic equipment and a decision not to run a fridge or a computer through a generator changeover without a proper changeover switch are practical precautions. None of this requires expensive equipment; it requires the habit of looking at the appliance before using it and stopping when something looks wrong.",
+        "objectives": [
+          "Identify the electrical, heat, mechanical and gas hazards of common appliances",
+          "Describe the warning signs of a faulty appliance and the correct response",
+          "Explain the guards and procedures that prevent injury from equipment",
+          "Apply safe habits to the kitchen, the workshop and the laboratory"
+        ],
+        "concepts": [
+          "Damaged flex",
+          "Overloaded socket",
+          "Burn hazard",
+          "Guard",
+          "Isolation",
+          "Lock-out and tag-out",
+          "Gas leak",
+          "Carbon monoxide",
+          "Flame-failure device",
+          "Portable appliance test",
+          "Surge",
+          "Microwave superheating"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Spot the Hazard: Sort each situation by the kind of hazard it is."
+        }
+      },
+      {
+        "id": "is-l17-4",
+        "title": "Protective Gear",
+        "content": "Personal protective equipment, or PPE, is the clothing and equipment worn to put a barrier between the body and a hazard. It is always the last line of defence, because it protects only the person wearing it and only while it is worn correctly; the first line is to remove the hazard by using a safer chemical, a guard or a fume cupboard. The common items are safety goggles that seal around the eyes, a face shield for a splash or a spark, a laboratory coat or apron, gloves chosen for the hazard, closed shoes that cover the foot, a dust mask or a respirator, ear defenders, a hard hat, a safety harness for work at height, a welding helmet with a darkened visor, and a hair tie for long hair. Each one is designed for a particular hazard and is no use against another: a dust mask stops particles but not vapour, a cotton lab coat absorbs a spill and holds it against the skin, and ordinary reading glasses do not seal at the sides.\n\nThe choice follows the hazard. For a chemical splash, goggles plus a face shield, nitrile gloves, an apron and closed shoes; for a corrosive that gives off vapour, a fume cupboard instead of a mask; for hot apparatus, heat-resistant gloves and tongs rather than cloth; for a dusty material such as cement or flour, a fitted dust mask; for noise loud enough that you must shout to be heard, ear defenders; for work on live or recently isolated electrical equipment, insulating gloves and a mat; for biological material, disposable gloves and a mask; for welding, a helmet with the right shade and a leather apron; for work at height, a harness clipped to an anchor point. PPE is marked with the standard it meets and with the protection level, and the marking is what you check before you trust it. A mask with no marking, a pair of sunglasses in place of goggles, and a glove with a pinhole are all worse than useless because they give false confidence.\n\nWearing it properly matters as much as choosing it. Put PPE on before entering the hazardous area, not after the spill; make sure goggles fit the face and the mask seals around the nose and mouth; tie back long hair and remove dangling jewellery and loose sleeves before working near a moving part; never touch your face or a door handle with a contaminated glove; remove gloves by peeling them from the cuff without touching the outside; wash hands after removing any PPE; and dispose of single-use gloves and masks in the correct bin rather than reusing them. Keep reusable PPE clean, store it where it is not crushed or contaminated, and replace anything cracked, torn, stretched or past its date. In a school or workplace the wearing of PPE is supported by signs at the door of the laboratory or workshop, by supervision, and by the rule that nobody starts work until everyone in the area is equipped. A visitor, a cleaner and a teacher all need the same protection as the student doing the practical.",
+        "objectives": [
+          "Name the common items of personal protective equipment and the hazard each is for",
+          "Choose the right PPE for a given hazard and explain why the wrong item fails",
+          "Describe how to put on, remove, clean and store PPE correctly",
+          "Explain why PPE is the last line of defence and how signs and supervision support it"
+        ],
+        "concepts": [
+          "Personal protective equipment",
+          "Safety goggles",
+          "Face shield",
+          "Laboratory coat",
+          "Nitrile gloves",
+          "Heat-resistant gloves",
+          "Respirator",
+          "Ear defenders",
+          "Hard hat",
+          "Safety harness",
+          "Welding helmet",
+          "Mandatory sign"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Gear for the Job: Match each hazard to the protective equipment that controls it."
+        }
       }
     ]
   },
@@ -962,7 +1403,7 @@
     "lessons": [
       {
         "id": "is-l4-3",
-        "title": "Work, Machines and Efficiency",
+        "title": "Functions of Simple Machines, Work and Efficiency",
         "content": "Work is done when a force moves an object over a distance: work = force x distance, measured in joules. Lifting a load and pushing a box both involve work, while holding a heavy weight still does no work on it because there is no movement. Power is the rate of doing work, in watts - one joule per second - and it explains why two people lifting the same load take different times to do the same amount of work.\n\nMachines make work easier by changing the size or direction of a force, not by reducing the total work needed. A lever exploits the turning effect of a force about a pivot, so a small effort far from the pivot balances a large load close to it. Pulleys change the direction of an effort and can reduce the force needed, at the cost of pulling a longer rope. Inclined planes, screws, wedges and gears do the same job in other forms. The load-to-effort ratio is the mechanical advantage, and it is always bought by moving the effort a greater distance.\n\nReal machines lose energy to friction and heat, so efficiency is less than 100 per cent; oiling, aligning and replacing worn parts improve it. The same principle applies to the human body: a wheelbarrow, a mop, a screwdriver and the joints of the arm are all lever systems, and learning to use a machine well reduces the force a worker must supply and the risk of injury.",
         "objectives": [
           "Calculate work and power and use the correct units",
@@ -983,18 +1424,283 @@
           "type": "simulation",
           "description": "Work and Machines Match: Match each work and machines term to the meaning that matches it."
         }
+      },
+      {
+        "id": "is-l18-1",
+        "title": "Types of Levers",
+        "content": "A lever is a rigid bar that turns about a fixed point called the fulcrum or pivot. An effort is applied at one place on the bar and a load is overcome at another. What makes a lever useful is the turning effect, or moment, of a force about the pivot: the moment is the force multiplied by the perpendicular distance from the pivot to the line of the force. A small effort far from the pivot can therefore balance a large load close to it, which is why a long crowbar opens a heavy lid and a long spanner loosens a stiff nut. There are only three arrangements of the three parts - fulcrum, load and effort - and they are called the three orders or classes of lever.\n\nIn a first class lever the fulcrum is between the effort and the load. A see-saw, a crowbar, a pair of scissors, pliers, a beam balance and a pair of bolt cutters are all first class. The effort and the load are on opposite sides, so the lever can either multiply the force, when the effort is further from the pivot than the load is, or multiply the movement, when it is nearer; a see-saw can do both, depending on where the children sit. In a second class lever the load is between the fulcrum and the effort, and both are on the same side. A wheelbarrow is the standard example, with the wheel as the fulcrum, the load in the tray between the wheel and the handles, and the effort at the handles. A nutcracker, a bottle opener, a door, a stapler and a lemon squeezer are second class too. In a second class lever the effort is always further from the pivot than the load, so the effort is always smaller than the load. In a third class lever the effort is between the fulcrum and the load. Tweezers, tongs, a fishing rod, a broom, a mop, a cricket bat held in two hands, a pair of sugar tongs and the human forearm, where the biceps pulls close to the elbow while the load is in the hand, are all third class. Here the effort is always nearer the pivot than the load, so the effort is always larger than the load.\n\nThe third class lever looks like a bad bargain, and it is worth understanding why people still use one. The forearm, the tweezers and the fishing rod move the load much faster and much further than the effort moves, because the load is far from the pivot; a small movement of the muscle whips the hand through a long arc. The price is a large effort for a small load, which is why holding a heavy bag with an outstretched arm is far harder than holding it close to the body. The second class lever trades the other way: a large movement of the effort lifts a heavy load a short way, which is exactly what a wheelbarrow does. To identify the class of any lever, find the pivot first, then ask which of the other two - the effort you supply or the load you move - is in the middle. Almost every tool in a kitchen, a workshop or a toolbox is one of the three, and naming the class tells you immediately whether the tool multiplies force or speed.",
+        "objectives": [
+          "Define a lever, its fulcrum, effort and load, and explain the moment of a force",
+          "Describe the three classes of lever and the order of the three parts in each",
+          "Classify given tools and body parts as first, second or third class levers",
+          "Explain the trade between multiplying force and multiplying movement"
+        ],
+        "concepts": [
+          "Lever",
+          "Fulcrum",
+          "Effort",
+          "Load",
+          "Moment",
+          "First class lever",
+          "Second class lever",
+          "Third class lever",
+          "Wheelbarrow",
+          "Tweezers",
+          "Crowbar",
+          "Forearm"
+        ],
+        "experiment": {
+          "type": "drag-drop",
+          "description": "Name the Class: Drag each lever to the class it belongs to."
+        }
+      },
+      {
+        "id": "is-l18-2",
+        "title": "Mechanical Advantage and Energy Conversion",
+        "content": "Mechanical advantage is the number that says how much a machine multiplies your effort, and it is calculated as the load divided by the effort. If a wheelbarrow carrying a load of 300 N needs an effort of 100 N, its mechanical advantage is 3. Mechanical advantage has no unit, because it is a ratio of two forces. The velocity ratio is a property of the machine's shape rather than of the forces: it is the distance moved by the effort divided by the distance moved by the load in the same time. For a lever it is the effort arm divided by the load arm; for a pulley system it is the number of rope sections supporting the movable block; for an inclined plane it is the length of the slope divided by the height of the slope. A lever with an effort arm of 1.2 m and a load arm of 0.3 m has a velocity ratio of 4, because the effort must move four times as far as the load.\n\nIn a perfect machine the work put in equals the work taken out, and because work is force times distance, the effort multiplied by its distance equals the load multiplied by its distance. Dividing one by the other shows that the mechanical advantage of an ideal machine equals its velocity ratio. A real machine does worse, because some of the work put in is used to overcome friction, to lift the machine's own parts and to deform them, so the mechanical advantage is smaller than the velocity ratio. The efficiency of the machine is the useful work output divided by the total work input, multiplied by 100, and it is also the mechanical advantage divided by the velocity ratio multiplied by 100. A lever with a velocity ratio of 4 and a mechanical advantage of 3 is 75 per cent efficient, and the missing quarter of the input has gone into heat and sound at the pivot.\n\nA machine never creates energy; it converts it and redistributes force. When you lift a load with a lever, chemical energy stored in your muscles becomes kinetic energy in the moving bar and then gravitational potential energy in the raised load, with some thermal energy left in the pivot and in your body. A pulley system, a block and tackle, an inclined plane, a screw jack, a wedge and a gear train all do the same thing: they take energy at one force and distance and deliver it at another force and distance. A single fixed pulley has a velocity ratio of 1 and only changes the direction of the effort, which is a real benefit because pulling down is easier than lifting up. A movable pulley halves the effort and doubles the rope pulled, so its velocity ratio is 2, and a block and tackle of two movable pulleys gives 4. An inclined plane 6 m long and 1.5 m high has a velocity ratio of 4, so a 400 N load can be pushed up with about 100 N of effort if friction is small. A screw is an inclined plane wrapped round a cylinder, and a screw jack turns a small effort through a long circular path to lift a car a few centimetres. Every one of these is a trade: less force for more distance.",
+        "objectives": [
+          "Calculate mechanical advantage as load divided by effort",
+          "Calculate velocity ratio for a lever, a pulley system and an inclined plane",
+          "Calculate the efficiency of a machine and explain the missing energy",
+          "Explain how machines convert energy and trade force for distance"
+        ],
+        "concepts": [
+          "Mechanical advantage",
+          "Velocity ratio",
+          "Efficiency",
+          "Ideal machine",
+          "Work input",
+          "Work output",
+          "Fixed pulley",
+          "Movable pulley",
+          "Block and tackle",
+          "Inclined plane",
+          "Screw jack",
+          "Gear ratio"
+        ],
+        "experiment": {
+          "type": "simulation",
+          "description": "Machine Numbers: Match each machine to the mechanical advantage it gives."
+        }
+      },
+      {
+        "id": "is-l18-3",
+        "title": "Machine Inefficiencies",
+        "content": "No real machine is perfectly efficient. Some of the energy put into a machine is always turned into heat and sound instead of useful work, and the reasons are always the same few. Friction between moving surfaces - a pivot, a bearing, a rope over a pulley, a saw through wood - converts work into heat. The machine has to lift or move its own parts as well as the load, so effort is spent on the tool itself. Parts bend and stretch under load, which stores energy and loses some of it. Air resistance and the noise the machine makes carry energy away. And a badly adjusted machine, with a blunt blade, a slack belt or a misaligned pulley, wastes far more than a well-kept one. The efficiency of a machine is the useful work output divided by the total energy input, multiplied by 100, and it is always below 100 per cent.\n\nThe size of the loss is easy to measure and worth measuring, because it shows where maintenance pays. If 500 J of work is put into a pulley system and 350 J is used in lifting the load, the efficiency is 350 divided by 500, which is 70 per cent, and 150 J has gone into heat in the rope, the pulleys and the air. The same machine will show a higher efficiency at a heavier load, because the fixed losses are then a smaller fraction of the input, and a lower efficiency at a very light load. In a lever, the loss appears as a mechanical advantage smaller than the velocity ratio; in a pulley system, as an effort larger than the load divided by the number of rope sections. Measuring both the effort and the load, and both distances, is what makes the loss visible rather than a guess.\n\nReducing inefficiency is mostly routine maintenance and good design. Oil or grease the moving parts, use ball or roller bearings instead of a plain hole, keep pulleys aligned and belts at the right tension, keep blades and drill bits sharp, use light but strong materials for the moving parts, and clean out dust, salt and grit. In a coastal Caribbean environment, salt spray and sand are the enemies of bearings and hinges, so a maintenance schedule matters more than in a dry climate. The body is a machine with the same problems: friction in the joints, the weight of the limb itself, and the effort needed to move it all mean that the muscles do more work than the load alone would need, and an injury or arthritis raises the internal friction so that the same task costs more energy. The economic and environmental case follows: an inefficient machine wastes the fuel or the electricity that drove it, so maintenance is not only a matter of keeping equipment working, it is one of the cheapest ways to save energy.",
+        "objectives": [
+          "Name the causes of energy loss in a machine and explain what each one does",
+          "Calculate the efficiency of a machine from its input and output work",
+          "Explain why efficiency changes with the load on a machine",
+          "Describe how lubrication, bearings and maintenance reduce losses"
+        ],
+        "concepts": [
+          "Friction",
+          "Lubricant",
+          "Bearing",
+          "Wear",
+          "Efficiency",
+          "Energy loss",
+          "Maintenance",
+          "Tension",
+          "Deformation",
+          "Air resistance",
+          "Idle load",
+          "Mechanical advantage"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Where the Energy Goes: Match each cause of loss to what it does to a machine."
+        }
       }
     ]
   },
   {
     "id": "is-b6",
     "title": "Material Properties and Applications",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "is-l19-1",
+        "title": "Properties of Materials",
+        "content": "Choosing a material means matching its properties to the job. Strength is how much force a material can take before it breaks; hardness is how well it resists being scratched; toughness is how much energy it absorbs before it fractures, which is why a hammer head is tough as well as hard. Elasticity is the ability to return to the original shape after being stretched or squeezed, and plasticity is the opposite, a permanent change of shape, which is what allows a metal to be beaten into a bowl. Ductility is the ability to be drawn into a wire, malleability the ability to be hammered into a sheet, and brittleness the tendency to shatter instead of bending - glass and cast iron are brittle. Density tells you how much mass a given volume has, which decides whether a material is light enough for a roof or a bicycle. Conductivity decides whether a material carries heat or electricity or holds them back. Melting point decides whether it survives a flame, transparency decides whether it lets light through, absorbency decides whether it can be worn next to the skin, and corrosion resistance decides whether it survives weather and salt.\n\nMost real choices are a compromise between several properties at once. A cooking pot needs a good thermal conductor, a high melting point, no reaction with food and enough strength to survive a knock, which is why aluminium, stainless steel and cast iron are used and plastic is not. Its handle needs the opposite: a poor conductor, so that the hand is not burned, and enough strength to lift the pot. A roof needs to be waterproof, strong enough to take wind and rain, light enough for the frame to carry, and resistant to corrosion, which is why galvanised steel sheet and concrete are common in the Caribbean and thatch was used before them. Clothing needs to be absorbent and breathable in the heat, which is why cotton is preferred to polyester for a school shirt. An electric cable needs a conductor inside and an insulator outside, so two materials are combined in one product. A window needs transparency and strength, and a windscreen needs the extra property that it does not shatter into sharp pieces.\n\nMaterials are grouped into families that behave in recognisably different ways. Metals are strong, ductile, and conduct heat and electricity. Ceramics - clay, brick, glass, porcelain - are hard, brittle, heat resistant and electrical insulators. Polymers, or plastics, are light, easily shaped, usually poor conductors and often flexible. Composites combine two materials to get the best of both, such as fibreglass, reinforced concrete and plywood. Natural materials such as wood, bamboo, cotton, leather, mahogany and thatch come from plants and animals and carry the properties of their structure: wood is strong along the grain and weak across it, which is why a plank bends one way more easily than the other. Availability, cost, workability and environmental impact decide the final choice as much as the physical properties do, which is why a Caribbean builder may choose local mahogany, imported pine, bamboo or concrete for the same job on different budgets.",
+        "objectives": [
+          "Define the main physical properties of materials and give an example of each",
+          "Choose a material for a stated job and justify the choice from its properties",
+          "Describe the families of materials and how their properties differ",
+          "Explain why most material choices are a compromise between properties"
+        ],
+        "concepts": [
+          "Strength",
+          "Hardness",
+          "Toughness",
+          "Elasticity",
+          "Plasticity",
+          "Ductility",
+          "Malleability",
+          "Brittleness",
+          "Density",
+          "Thermal conductivity",
+          "Corrosion resistance",
+          "Composite",
+          "Polymer",
+          "Ceramic"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Which Property: Sort each use by the property that makes the material suit it."
+        }
+      },
+      {
+        "id": "is-l19-2",
+        "title": "Plastics: Pros and Cons",
+        "content": "A plastic is a polymer: a very long molecule made by joining many small units called monomers into a chain. Ethene molecules join to make polythene, the plastic of shopping bags and bottles; vinyl chloride joins to make PVC, used for pipes and cable insulation; styrene makes polystyrene, used for cups and packaging. How the chains are arranged decides how the plastic behaves. A thermoplastic has chains that can slide past each other when it is heated, so it softens, can be moulded or recycled, and hardens again on cooling: polythene, PVC, PET drinks bottles, polypropylene and polystyrene are all thermoplastic. A thermosetting plastic sets permanently when it is first heated or mixed, because the chains become cross-linked into one rigid network; it cannot be softened again, so it will not melt in a hot place and cannot be recycled by melting: bakelite for old electrical fittings, melamine for plates, epoxy for glue and the resin in fibreglass are thermosetting.\n\nThe advantages are why plastic is everywhere. It is light, which cuts the fuel used to carry it; cheap, because it is made from petroleum by-products; easily moulded into any shape, so a bottle, a bucket and a chair come out of a mould in seconds; waterproof and resistant to most chemicals, so it does not rot, rust or stain; an excellent electrical and thermal insulator, which is why cables are sheathed in it and cups are made of it; and durable, which is exactly what a water tank needs. It can be made transparent, coloured, flexible or rigid, and it can be foamed for insulation. For a school bag, a water pipe, a helmet or a cable, plastic often outperforms the material it replaced.\n\nThe disadvantages all come from the same properties that make it useful. It is made from a finite resource, petroleum. It does not rot, so a discarded bag or bottle lasts for centuries: plastic litter blocks drains, causes flooding in a Caribbean rainy season, kills seabirds and turtles that swallow it, and breaks down into microplastics that enter the food chain. Burning it is not a safe answer, because PVC gives off hydrogen chloride and other plastics give off toxic fumes, and burning mixed plastic in the open releases pollutants into the air. Recycling is limited because each type must be sorted, and mixed or dirty plastic has little value; the recycling number inside the triangle on the base of a container tells you which polymer it is. The responses that work are to reduce what is used, reuse what is made, recycle what can be sorted, choose biodegradable alternatives for single-use items where they are genuinely suitable, and support the bans on single-use bags and polystyrene food containers that several Caribbean countries have introduced. Plastic is not the enemy; single-use plastic thrown away is.",
+        "objectives": [
+          "Explain what a polymer is and how monomers join to make one",
+          "Distinguish thermosetting from thermoplastic materials and give examples of each",
+          "State the advantages of plastics and the properties that give them",
+          "Explain the environmental disadvantages and the responses that reduce them"
+        ],
+        "concepts": [
+          "Polymer",
+          "Monomer",
+          "Thermoplastic",
+          "Thermosetting",
+          "Polythene",
+          "PVC",
+          "PET",
+          "Bakelite",
+          "Melamine",
+          "Microplastic",
+          "Biodegradable",
+          "Recycling code"
+        ],
+        "experiment": {
+          "type": "interactive-summary",
+          "description": "Plastic Pros and Cons: Match each property of plastic to whether it is an advantage or a problem."
+        }
+      }
+    ]
   },
   {
     "id": "is-b7",
     "title": "Metals and Corrosion",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "is-l20-1",
+        "title": "Metal Reactivity",
+        "content": "Metals differ enormously in how eagerly they react, and chemists arrange them in a reactivity series from the most to the least reactive: potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, then hydrogen as a reference point, then copper, silver and gold. The series is built from what the metals actually do. A metal above hydrogen will displace hydrogen from a dilute acid, and the higher it is, the faster the reaction. A metal will displace a less reactive metal from a solution of its salt, which is why an iron nail dipped in copper sulphate solution comes out coated with pink copper while the blue colour of the solution fades: iron is above copper, so iron takes the copper's place and copper is deposited. The reverse never happens, because copper cannot displace iron.\n\nEach metal's place in the series predicts its reactions with oxygen, water and acid. With oxygen, potassium and sodium tarnish in seconds and must be stored under oil; magnesium burns with a brilliant white flame to give a white powder; aluminium reacts at once but the oxide layer that forms is thin, tough and sticks, so it protects the metal underneath; iron rusts slowly; copper slowly turns green in damp air; and gold does not react at all. With water, potassium and sodium fizz and move across the surface and give hydrogen and a hydroxide, calcium reacts steadily, magnesium reacts very slowly with cold water but vigorously with steam, zinc and iron react only with steam, and copper does not react. With dilute acid, magnesium fizzes vigorously, zinc steadily, iron slowly, lead hardly at all and copper not at all, and in each case the products are a salt and hydrogen, which is identified by the squeaky pop when a lighted splint is put into a test tube of it.\n\nThe series also explains how metals are extracted and how they are used. The more reactive a metal is, the more tightly its atoms are held in its ore, so the harder and more expensive it is to extract: potassium, sodium, calcium, magnesium and aluminium are won by electrolysis of a molten compound, which needs a great deal of electricity; zinc and iron are won by heating the ore with carbon, because carbon is above them in the series and can take the oxygen away; and copper, silver and gold occur native, or are easily reduced, because they are unreactive. The same ordering explains why some metals need protection: an iron gate rusts, and the cure is either a barrier such as paint or a more reactive metal such as zinc placed in contact with it, so that the zinc corrodes instead - sacrificial protection. And it explains why an aluminium pot does not dissolve in the food, while a steel one may stain: the unreactive oxide layer on aluminium is doing the protecting.",
+        "objectives": [
+          "State the order of the reactivity series and how it is established",
+          "Predict the reaction of a metal with oxygen, water and dilute acid from its position",
+          "Explain displacement reactions between metals and salt solutions",
+          "Relate reactivity to the method used to extract a metal and to its protection"
+        ],
+        "concepts": [
+          "Reactivity series",
+          "Displacement",
+          "Oxide layer",
+          "Electrolysis",
+          "Carbon reduction",
+          "Native metal",
+          "Hydrogen test",
+          "Sacrificial protection",
+          "Galvanising",
+          "Ore",
+          "Corrosion",
+          "Reactivity"
+        ],
+        "experiment": {
+          "type": "interactive-pathway",
+          "description": "Reactivity Order: Arrange the metals from most to least reactive."
+        }
+      },
+      {
+        "id": "is-l20-2",
+        "title": "Aluminum Utensils",
+        "content": "Aluminium is the most abundant metal in the earth's crust, and it makes cooking pots, pans, kettles, baking trays, foil and drinks cans. It has properties that suit a kitchen: it is light, so a large pot can be lifted with one hand; it is an excellent conductor of heat, so it heats quickly and evenly; it is ductile and malleable, so it can be rolled into thin foil or pressed into a pan; it does not rust; and it is cheap. The reason it does not corrode away is that it reacts with oxygen the moment it is exposed, forming a thin layer of aluminium oxide that clings tightly to the surface and seals the metal underneath. That layer can be made thicker on purpose by anodising, which is an electrolytic treatment that gives a harder, more resistant surface and also takes dye, which is why anodised pans come in colours.\n\nThe same reactivity that creates the protective layer also creates the drawbacks. Aluminium is an amphoteric metal: it reacts with acids and with alkalis, so a tomato stew, a lime juice marinade, vinegar, or a strong cleaning soda left in an aluminium pot will attack the oxide layer, pit the surface and give the food a metallic taste. Salty food stored in aluminium foil for a long time can do the same. The metal is soft, so it dents and scratches easily, and a scratched pan sticks to food; a scouring pad takes the oxide layer off faster than the air can rebuild it. Aluminium is a good conductor, which is why a plain aluminium handle becomes too hot to hold, so handles are made of plastic, wood or a different metal. It also discolours when it is used to boil hard water, because the calcium in the water leaves a film.\n\nCaring for aluminium is mostly a matter of respecting the oxide layer. Use a wooden or plastic spoon rather than a metal one, avoid scouring powder and steel wool, wash by hand with a mild detergent, do not store acidic or salty food in the pan, and do not use it for strong alkalis. Anodised and non-stick coated aluminium avoids most of these problems, at the cost of the coating wearing away. For comparison, stainless steel is heavier and a poorer conductor but resists acid, cast iron is heavy and slow to heat but holds heat superbly and adds iron to food, and a clay pot - the yabba used in Caribbean cooking - heats slowly and evenly and holds no metal taste at all. Aluminium is fully recyclable, and recycling it takes about one twentieth of the energy needed to make it from ore, which is why cans and scrap pans are worth collecting.",
+        "objectives": [
+          "State the properties of aluminium that make it useful for cooking utensils",
+          "Explain how the oxide layer protects aluminium and how anodising thickens it",
+          "Explain why acids, alkalis and salt attack aluminium and how to care for it",
+          "Compare aluminium with stainless steel, cast iron and clay for cooking"
+        ],
+        "concepts": [
+          "Aluminium",
+          "Oxide layer",
+          "Anodising",
+          "Density",
+          "Ductile",
+          "Malleable",
+          "Amphoteric",
+          "Pitting",
+          "Stainless steel",
+          "Cast iron",
+          "Non-stick coating",
+          "Recycling"
+        ],
+        "experiment": {
+          "type": "interactive-summary",
+          "description": "Aluminium in the Kitchen: Match each property of aluminium to what it means for a cooking pot."
+        }
+      },
+      {
+        "id": "is-l20-3",
+        "title": "Benefits of Alloys",
+        "content": "An alloy is a mixture of a metal with one or more other elements, added to change its properties. The added element may be another metal or a non-metal, and the mixture keeps the metallic bonding that makes the material conduct and shine, but the atoms of different sizes get in the way of each other, so the layers cannot slide as easily. That is why an alloy is usually harder and stronger than the pure metal it is made from. Brass is copper with zinc, and it is harder than copper, casts well and resists corrosion, so it is used for taps, fittings, instruments and ornaments. Bronze is copper with tin, hard enough for bells, statues and bearings, and it was the first alloy people made. Steel is iron with a small, carefully controlled amount of carbon: too little and it is soft, a little and it is strong and can be hardened, too much and it becomes brittle cast iron. Stainless steel adds chromium, and often nickel, to steel, and the chromium forms an invisible oxide layer that makes the steel resist rust and stains, which is why it is used for cutlery, sinks, hospital instruments and food equipment.\n\nDifferent additions buy different properties. Solder is an alloy of tin and lead, or a lead-free mixture of tin, silver and copper, chosen because it melts at a temperature low enough for a soldering iron to melt it while joining metals that melt much higher. Duralumin, aluminium with copper, magnesium and manganese, is light and strong enough for aircraft and bicycle frames. Tungsten carbide, used for cutting tools and drill bits, keeps an edge at temperatures that would soften steel. Spring steel is alloyed so that it returns to shape after bending. Pewter, mostly tin with antimony and copper, is soft enough to be cast into decorative shapes. In each case the alloy is not a compound: the elements are not joined in a fixed ratio by chemical bonds, so an alloy can have any composition the maker chooses, and the properties change gradually with the proportions rather than jumping to a new substance.\n\nThe benefits reach every part of the workshop and the home. Galvanised steel sheet is steel coated with zinc, and the zinc - being more reactive than the iron - corrodes first and protects the steel even where the coating is scratched, which is why it is used for roofing, buckets, nails and fence wire in the Caribbean. Alloy wheels are lighter and stronger than steel ones. Brass padlocks and hinges do not seize in salt air. Stainless steel kitchen sinks and hospital trolleys can be cleaned and disinfected without rusting. Solder holds every joint on a circuit board. The trade-offs are real too: alloys cost more than the pure metal, some are harder to recycle because they have to be sorted, and a very hard alloy can be brittle, which is why a hammer head is tough as well as hard. Choosing an alloy is choosing which property to buy with the extra cost.",
+        "objectives": [
+          "Define an alloy and explain why alloying changes a metal's properties",
+          "Name the composition and a use of the common alloys",
+          "Explain how the properties of steel and stainless steel are controlled",
+          "Explain why an alloy is a mixture and not a compound"
+        ],
+        "concepts": [
+          "Alloy",
+          "Brass",
+          "Bronze",
+          "Steel",
+          "Stainless steel",
+          "Solder",
+          "Duralumin",
+          "Galvanising",
+          "Melting point",
+          "Metallic bonding",
+          "Hardness",
+          "Chromium"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Alloys and Their Jobs: Match each alloy to what it is used for and why."
+        }
+      },
+      {
+        "id": "is-l20-4",
+        "title": "Rusting: Causes, Factors, Prevention",
+        "content": "Rust is the flaky orange-brown coating that forms on iron and steel when both oxygen and water are present. Chemically it is hydrated iron(III) oxide, formed in a reaction that can be summarised as iron plus oxygen plus water gives hydrated iron(III) oxide. It is not a protective layer like the oxide on aluminium: rust is soft, porous and flaky, so it falls away and exposes fresh iron, and the metal slowly disappears. Rusting is a form of corrosion, and it is an oxidation reaction, because the iron loses electrons to the oxygen. Only iron and steel rust; copper turns green, silver tarnishes black and aluminium forms a protective oxide, but the word rust belongs to iron.\n\nThe factors that control the rate are easy to demonstrate in three test tubes. A nail in boiled water covered with a layer of oil, so that no air can reach it, does not rust. A nail in dry air, with a drying agent such as calcium chloride in the tube, does not rust. A nail in ordinary water with air above it rusts. Both oxygen and water are needed, and removing either one stops the reaction. Salt speeds rusting up dramatically, because the salt solution is a better electrolyte and lets the electrochemical reaction proceed faster; that is why cars, gates, tools and roofs near the sea rust so much faster, and why a car in a coastal Caribbean town has a shorter life than the same car inland. Acids and acid rain speed it up, warmth speeds it up, and physical damage to a protective coating gives rust a place to start. Rust also forms faster where the iron is under stress, at a weld, or where it touches a less reactive metal.\n\nPrevention follows directly from the causes, and every method does one of two things: it keeps water and oxygen away from the iron, or it gives the iron a chemical protector. A barrier is the simplest: paint, varnish, grease, oil, plastic coating, bitumen or a film of another metal. Galvanising dips the steel in molten zinc, which forms a coating that is both a barrier and, where it is scratched, a sacrificial protector, because zinc is more reactive than iron and corrodes instead of it. Electroplating with chromium, nickel or zinc gives a hard, shiny barrier, which is how taps and car bumpers are finished. Making the iron into stainless steel changes the metal itself so that it resists corrosion. Sacrificial protection fixes a block of zinc or magnesium to the steel and lets that block corrode instead: it is used on ship hulls, on buried pipelines and on the steel tank of a water heater, and the block is replaced when it is used up. Keeping tools dry, wiping them with an oily rag, storing them off the floor and painting gates and railings before the rust starts are the habits that make any of this last.",
+        "objectives": [
+          "State the chemical nature of rust and the two substances needed for it to form",
+          "Describe the test-tube evidence that both air and water are needed",
+          "Explain the factors that speed up rusting, including salt and acid",
+          "Describe barrier, galvanising, alloying and sacrificial methods of prevention"
+        ],
+        "concepts": [
+          "Rust",
+          "Hydrated iron(III) oxide",
+          "Oxidation",
+          "Corrosion",
+          "Electrolyte",
+          "Barrier method",
+          "Galvanising",
+          "Electroplating",
+          "Sacrificial protection",
+          "Stainless steel",
+          "Anode",
+          "Salt spray"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Stop the Rust: Match each method of prevention to the way it works."
+        }
+      }
+    ]
   },
   {
     "id": "is-b8",
@@ -1002,7 +1708,7 @@
     "lessons": [
       {
         "id": "is-l3-2",
-        "title": "Mixtures, Solutions and Separation",
+        "title": "Mixtures and Chemical Separation Techniques",
         "content": "Most materials we meet are mixtures rather than pure substances. A mixture contains two or more substances that are not chemically joined, so each keeps its own properties and the mixture can usually be separated by physical means. Sea water, air, soil, milk and brass are all mixtures. A solution is a special mixture in which a solute is dissolved in a solvent; water is the most common solvent, and the amount that will dissolve depends on temperature and on the substance.\n\nChoosing a separation method depends on the difference in properties between the parts. Filtration separates an insoluble solid from a liquid. Evaporation or crystallisation recovers a dissolved solid from solution. Distillation separates liquids with different boiling points and can also produce pure water from sea water. Chromatography separates dissolved substances by how far they travel up paper or another medium, which is how inks and dyes are analysed. A separating funnel, a magnet and sieving are used in the same property-driven way.\n\nIn the home and workplace these techniques have direct uses: filtering drinking water, distilling water for a car battery or an iron, decanting oil from water, and testing food colourings. Understanding them also explains environmental problems, since treating sewage and purifying drinking water are industrial-scale separations.",
         "objectives": [
           "Distinguish mixtures from pure substances and compounds",
@@ -1026,7 +1732,7 @@
       },
       {
         "id": "is-l3-3",
-        "title": "Acids, Bases and Household Chemicals",
+        "title": "Common Household Chemicals: Acids, Bases, and Salts",
         "content": "Acids and bases are part of daily life. Acids taste sour - lemon juice, vinegar, car battery acid - and turn blue litmus red; bases feel soapy and turn red litmus blue. The pH scale runs from 0 to 14: below 7 is acidic, 7 is neutral, and above 7 is alkaline. Universal indicator gives a colour that shows the approximate pH, while a pH meter gives a reading. Strong acids and alkalis are corrosive and must be handled with care, using goggles and diluting acid by adding it to water, never the reverse.\n\nWhen an acid reacts with a base the products are a salt and water, in a reaction called neutralisation. This is the chemistry behind treating indigestion with an antacid, adding lime to acidic soil, treating insect stings and cleaning with baking soda. Acids also react with metals to give hydrogen and with carbonates to give carbon dioxide, which is the fizz when acid meets limestone or vinegar meets baking soda - and the test for the gas is that it turns limewater milky.\n\nHousehold products work because of these reactions: bleach and drain cleaners are strongly alkaline, vinegar and lemon juice are acids, soap is made by reacting a fat with an alkali, and toothpaste is mildly alkaline to neutralise the acid produced by bacteria on teeth. Reading labels and understanding the chemistry is a practical safety skill as well as an exam topic.",
         "objectives": [
           "Classify substances as acidic, alkaline or neutral using indicators and pH",
@@ -1047,13 +1753,159 @@
           "type": "interactive-summary",
           "description": "Acids and Bases Match: Match each acid, alkali and neutralisation term to its description."
         }
+      },
+      {
+        "id": "is-l21-1",
+        "title": "Solutions, Suspensions, and Colloids",
+        "content": "Mixtures can be sorted by the size of the particles in them, and that one property decides how they look, how they behave on standing and how they can be separated. A solution has the smallest particles, less than about a nanometre across, spread evenly among the particles of the solvent. The particles are single molecules or ions, so they never settle, they cannot be filtered out by filter paper, and light passes straight through, which is why a salt solution or a sugar solution is clear. A suspension has the largest particles, more than about a thousand nanometres across, and they are big enough to be seen, to settle out on standing and to be trapped by filter paper. Muddy water, chalk stirred into water, sand in water and orange squash that has not been shaken are suspensions. A colloid sits between the two: its particles are from about one nanometre to a thousand nanometres across, dispersed evenly through another substance, too small to settle and too small for filter paper, but large enough to scatter light. Milk, fog, smoke, jelly, mayonnaise, paint, foam and whipped cream are colloids.\n\nThe behaviour that tells a colloid apart from a solution is the Tyndall effect. Shine a beam of light through a true solution and the beam is invisible from the side, because the particles are too small to scatter it; shine the same beam through a colloid and the path of the beam is visible as a bright line, because the dispersed particles are big enough to scatter the light towards your eye. A suspension also scatters light but settles in the end, so time tells the difference. Concentration describes how much solute is dissolved in a given amount of solution, and a solution that can dissolve no more solute at that temperature is saturated; warming a solid solute usually lets more dissolve, while warming a gas makes it less soluble, which is why a warm fizzy drink goes flat and why a warm sea holds less oxygen than a cold one.\n\nThe three kinds of mixture are separated and used in different ways. A suspension is separated by filtration, or simply by letting it stand and pouring off the liquid. A solution is separated by evaporation, crystallisation or distillation, because the particles are too small to filter. A colloid cannot be separated by either, so it is broken by coagulation - adding an electrolyte such as alum or a little acid, or heating it - which makes the dispersed particles clump together into a size that can settle or be filtered. This is exactly what happens when alum is added to muddy water at a treatment plant, when milk curdles, and when muddy river water clears after it has stood with a pinch of salt. In the kitchen and in industry, colloids are made on purpose: mayonnaise is an emulsion of oil in water held together by egg yolk, paint is a pigment dispersed in a liquid, and foam is a gas dispersed in a liquid. Knowing which kind of mixture you have tells you at once how to separate it, how to keep it stable, and what it will look like when it stands.",
+        "objectives": [
+          "Distinguish solutions, suspensions and colloids by particle size and behaviour",
+          "Use the Tyndall effect and settling to identify a colloid or a suspension",
+          "Explain saturated solutions and how temperature affects solubility",
+          "Choose the separation method that suits each kind of mixture, including coagulation"
+        ],
+        "concepts": [
+          "Solution",
+          "Suspension",
+          "Colloid",
+          "Tyndall effect",
+          "Particle size",
+          "Solute",
+          "Solvent",
+          "Solubility",
+          "Saturated solution",
+          "Coagulation",
+          "Emulsion",
+          "Concentration"
+        ],
+        "experiment": {
+          "type": "drag-drop",
+          "description": "Sort the Mixture: Drag each mixture to Solution, Suspension or Colloid."
+        }
       }
     ]
   },
   {
     "id": "is-b9",
     "title": "Cleaning Agents and Water Chemistry",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "is-l22-1",
+        "title": "Safe Use of Cleaning Chemicals",
+        "content": "Cleaning chemicals are sold to do damage - to grease, scale, stains and germs - and they will do the same damage to skin, eyes and lungs if they are handled carelessly. They are grouped by hazard. Corrosive products such as bleach, drain cleaner, oven cleaner and strong acids burn skin and eyes on contact. Irritants such as most washing-up liquids and spray cleaners make skin red and sore with repeated use. Toxic products such as some disinfectants and pesticides poison if swallowed or absorbed. Flammable products such as methylated spirit, thinners, aerosol polish and some adhesives catch fire easily. Oxidising products such as bleach and hydrogen peroxide give off oxygen and can make a fire worse or react violently with other chemicals. The label and the hazard diamond on the container tell you which of these you are holding, and reading it is not optional.\n\nThe most dangerous mistakes are made by mixing products. Bleach with ammonia, found in some glass cleaners and in urine, gives off chloramine vapour that damages the lungs. Bleach with an acid - vinegar, a descaler, a toilet cleaner - gives off chlorine gas, which was used as a weapon and will damage the eyes and lungs of anyone in the room. Bleach with hydrogen peroxide releases oxygen rapidly and can spray. Two different drain cleaners can react violently. The rule is simple: use one product at a time, rinse between products, and never mix anything to make it stronger. Dilution is the other rule: most cleaning chemicals work at the strength on the label, and a stronger solution is not a better cleaner, it is a bigger hazard. When you dilute an acid or a concentrated alkali, always add the chemical to the water, never the water to the chemical, because the heat of mixing can make the first drops boil and splash back.\n\nSafe practice is a set of habits that cost nothing. Wear gloves, and goggles for anything corrosive or sprayed; open a window or a door and keep the room ventilated, especially in a bathroom; never spray towards your face or near food; never taste or sniff a product to identify it; keep products in their original labelled containers, because a chemical in a drink bottle has poisoned children who thought it was water; store them locked away and out of reach, away from food, and never above eye level where a spill can fall on you; wash hands after use and rinse surfaces that food will touch. Dispose of them as the label directs, and never pour a large quantity of a strong chemical down a drain or onto the ground, where it reaches rivers and the sea. Some people react to cleaning chemicals with asthma, a rash or a headache, and a school or workplace should record those reactions. The safest cleaning is often the simplest: soap or detergent, water and mechanical effort will do most of the work that a shelf of aggressive chemicals promises to do.",
+        "objectives": [
+          "Classify household cleaning chemicals by the hazard they present",
+          "Explain why bleach must never be mixed with ammonia or with an acid",
+          "Describe the safe practice for diluting, using, storing and disposing of cleaning chemicals",
+          "Recognise the warning signs on a label and know what to do when a product is spilled"
+        ],
+        "concepts": [
+          "Corrosive",
+          "Irritant",
+          "Toxic",
+          "Flammable",
+          "Oxidising",
+          "Hazard symbol",
+          "Chlorine gas",
+          "Chloramine",
+          "Dilution",
+          "Ventilation",
+          "Storage",
+          "First aid"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Hazard or Not: Match each cleaning product to the hazard it carries."
+        }
+      },
+      {
+        "id": "is-l22-2",
+        "title": "Cleaning Action of Detergents",
+        "content": "Water alone does not remove grease. Water molecules are polar, so they attract each other strongly and hold together in droplets, while grease and oil are made of long non-polar hydrocarbon chains that water cannot dissolve. A drop of cooking oil on a plate sits on the surface and water runs over it. A detergent solves the problem because each of its molecules has two ends with opposite habits: a hydrophilic head that is attracted to water, and a hydrophobic tail that is attracted to grease and repelled by water. When detergent is added, the tails push into the grease and the heads stay in the water, so the molecules stand in a row around each droplet of grease. The droplet is lifted off the plate and held in the water as a micelle, a tiny ball of grease with a bristle of heads on the outside. Because the outside of the micelle is water-loving, the grease stays suspended in the wash water instead of settling back on the plate, and it is rinsed away.\n\nThree further effects make the wash work. A surfactant lowers the surface tension of water, so the water spreads over a surface and wets it instead of standing in beads, which lets it reach into the fibres of cloth and the scratches of a plate. Emulsification breaks a layer of oil into tiny droplets that stay mixed with the water. Agitation - the movement of a washing machine, the rubbing of a cloth, the swirl of a mop - supplies the mechanical energy that lifts the grease and dirt away, and warm water speeds the whole process up by making the grease softer and the molecules move faster. That is why the instructions on a detergent give a dose, a temperature and a wash time: all three matter, and using too little detergent or too cold water leaves the grease where it was.\n\nA detergent is not the same as soap, and the difference shows in hard water. Soap is made from natural fats and alkalis; detergents are made from petroleum-derived chemicals such as sodium alkylbenzene sulfonate. In hard water, the calcium and magnesium ions in the water combine with soap to form an insoluble scum, so a lot of soap is wasted before any lather appears, and the scum leaves a grey film on cloth and a ring around the bath. Detergents do not form scum with hard water, so they work in any water, which is why they have largely replaced soap for washing machines and washing-up. Detergents also carry additives that do a specific job: builders such as sodium carbonate soften the water, enzymes break down protein and starch stains, bleach lifts coloured stains, and optical brighteners make white cloth look whiter. The environmental cost is that the first detergents had branched molecules that bacteria could not break down, so they foamed in rivers for years; modern detergents use straight-chain molecules that are biodegradable, and phosphates, which caused algal blooms, have been removed in most countries.",
+        "objectives": [
+          "Explain why water alone cannot remove grease",
+          "Describe the two ends of a detergent molecule and how they form a micelle",
+          "Explain the effects of surface tension, emulsification, agitation and temperature",
+          "Compare detergents with soap in hard water and explain the role of additives"
+        ],
+        "concepts": [
+          "Surfactant",
+          "Hydrophilic head",
+          "Hydrophobic tail",
+          "Micelle",
+          "Emulsification",
+          "Surface tension",
+          "Detergent",
+          "Builder",
+          "Enzyme",
+          "Biodegradable",
+          "Scum",
+          "Agitation"
+        ],
+        "experiment": {
+          "type": "interactive-pathway",
+          "description": "How a Detergent Works: Arrange the steps by which a detergent lifts grease from a plate."
+        }
+      },
+      {
+        "id": "is-l22-3",
+        "title": "Hard and Soft Water",
+        "content": "Hard water is water that contains dissolved calcium and magnesium ions, picked up as rain water seeps through limestone, chalk or gypsum rock. Soft water contains very little of them. The difference is easy to feel: soft water lathers easily with soap, while hard water needs much more soap before any lather appears, because the calcium and magnesium ions react with the soap to form an insoluble grey scum. Hardness comes in two kinds. Temporary hardness is caused by calcium and magnesium hydrogencarbonates, and it is removed by boiling, because heating breaks the hydrogencarbonate down into an insoluble carbonate that settles out as limescale. Permanent hardness is caused by calcium and magnesium sulphates and chlorides, which are not affected by boiling, so the water stays hard however long it is boiled. Most hard water is a mixture of both.\n\nHard water causes practical problems at home. Limescale builds up inside kettles, water heaters, washing machines and pipes, and because scale is a poor conductor of heat, a scaled element takes longer and uses more electricity to heat the same water; a thick layer can block a pipe or destroy a heater. Scale spots mark glasses and taps, and hard water makes soap and shampoo lather poorly, so more is used. Against that, hard water is not harmful to drink; the calcium it carries is a source of the mineral, and there is evidence that drinking hard water is associated with stronger teeth and bones. Soft water feels slippery because it lathers so easily, and water that is artificially softened by ion exchange can contain more sodium, which matters to people on a low-salt diet.\n\nThere are several ways to soften water. Boiling removes temporary hardness only. Adding washing soda, sodium carbonate, precipitates the calcium as calcium carbonate so that it cannot form scum, which is why it is added to a wash. An ion exchange water softener passes the water through a resin that swaps calcium and magnesium ions for sodium ions, and it is regenerated with brine; this is what a plumbed-in household softener does. Distillation and reverse osmosis remove the ions altogether and produce very soft water, which is why distilled water is used in irons, batteries and car cooling systems. In the Caribbean the source decides the hardness: rain water collected in a tank is naturally soft, while ground water drawn from limestone aquifers can be very hard, and some islands are known for water that scales a kettle within weeks. Knowing which water you have tells you how much soap to use, how often to descale, and which softening method will work.",
+        "objectives": [
+          "Explain what makes water hard and distinguish temporary from permanent hardness",
+          "Describe the effects of hard water on soap, kettles, heaters and pipes",
+          "Explain the methods of softening water and which hardness each one removes",
+          "Relate water hardness to the rock the water has passed through"
+        ],
+        "concepts": [
+          "Hard water",
+          "Soft water",
+          "Calcium ions",
+          "Magnesium ions",
+          "Temporary hardness",
+          "Permanent hardness",
+          "Limescale",
+          "Scum",
+          "Ion exchange",
+          "Washing soda",
+          "Reverse osmosis",
+          "Distillation"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Hard or Soft: Match each fact or method to what it tells you about water hardness."
+        }
+      },
+      {
+        "id": "is-l22-4",
+        "title": "Soaps and Detergents",
+        "content": "Soap is one of the oldest chemicals people made, and it is still made the same way. A fat or an oil - animal fat, coconut oil, palm oil, olive oil - is boiled with a strong alkali, usually sodium hydroxide for a hard soap or potassium hydroxide for a soft one. The alkali breaks each fat molecule into glycerol and a salt of a fatty acid, and that salt is the soap. The reaction is called saponification, and the glycerol that comes off is used in creams and as a moisturiser. The soap molecule has the two-ended structure that makes all cleaning work: a long hydrocarbon tail that dissolves in grease and a charged head that dissolves in water. In soft water soap lathers well and cleans; in hard water the calcium ions in the water combine with the soap to form an insoluble calcium salt, which is the scum that rings a bath and greys a shirt.\n\nSoap and detergent do the same job by the same mechanism, but they are different chemicals with different strengths. Soap is made from natural fats and is readily broken down by bacteria, so it is environmentally friendly; it is gentle on the skin; and it is cheap. Its weakness is hard water, where much of it is wasted as scum, and it is less effective in the cool water of a washing machine. A detergent is made from petroleum chemicals, works in hard, soft, hot or cold water without forming scum, and can be built into a powder or liquid with enzymes, bleach, builders and brighteners for a particular job. Against that, detergents are made from a finite resource, some people find them harsher on the skin, and their additives can cause problems: phosphates fed algal growth in rivers and lakes until they were banned, and non-biodegradable foaming agents once made rivers froth. Modern detergents are formulated to biodegrade, and the choice between soap and detergent now depends on the water, the wash and the environmental cost.\n\nThe comparison is a good example of how a chemical choice is never only about cleaning. A bar of coconut-oil soap made locally uses a crop that grows in the Caribbean, supports a small industry, and returns to the soil when it is used up. A bottle of washing liquid does a better job in a machine with hard water and costs less per wash. The sensible answer is to use soap where it suits - hands, face, a bath in soft rain water - and detergent where its advantages matter, and in both cases to use the amount the instructions give, because more soap does not clean better, it only rinses away. Whatever is used, the waste water carries it into the soil, the drains and eventually the sea, so biodegradability and the amount used are part of the choice.",
+        "objectives": [
+          "Describe how soap is made by saponification and name the raw materials",
+          "Explain the structure of a soap molecule and why it cleans",
+          "Compare soap and detergents in hard water, in a machine and in the environment",
+          "Justify a choice between soap and detergent for a stated use"
+        ],
+        "concepts": [
+          "Soap",
+          "Saponification",
+          "Fatty acid",
+          "Glycerol",
+          "Sodium hydroxide",
+          "Potassium hydroxide",
+          "Scum",
+          "Lather",
+          "Detergent",
+          "Eutrophication",
+          "Biodegradable",
+          "Micelle"
+        ],
+        "experiment": {
+          "type": "interactive-summary",
+          "description": "Soap or Detergent: Match each statement to the product it describes."
+        }
+      }
+    ]
   },
   {
     "id": "is-c1",

@@ -152,6 +152,15 @@ export const NEW_LESSONS = {
   "is-a5": ["is-l11-1", "is-l11-2", "is-l11-3", "is-l11-4"],
   "is-a6": ["is-l12-1", "is-l12-2", "is-l12-3"],
   "is-a7": ["is-l13-1", "is-l13-2", "is-l13-3"],
+  "is-b1": ["is-l14-1", "is-l14-2", "is-l14-3", "is-l14-4"],
+  "is-b2": ["is-l15-1", "is-l15-2"],
+  "is-b3": ["is-l16-1", "is-l16-2", "is-l16-3", "is-l16-4", "is-l16-5"],
+  "is-b4": ["is-l17-1", "is-l17-2", "is-l17-3", "is-l17-4"],
+  "is-b5": ["is-l18-1", "is-l18-2", "is-l18-3"],
+  "is-b6": ["is-l19-1", "is-l19-2"],
+  "is-b7": ["is-l20-1", "is-l20-2", "is-l20-3", "is-l20-4"],
+  "is-b8": ["is-l21-1"],
+  "is-b9": ["is-l22-1", "is-l22-2", "is-l22-3", "is-l22-4"],
 };
 export const NEW_LESSON_IDS = Object.values(NEW_LESSONS).flat();
 
@@ -166,6 +175,18 @@ export const SHARPENED_TITLES = {
   "is-l2-1": "Cell Structure and Function, and Cell Transport",
   "is-l3-1": "Properties of States of Matter",
   "is-l2-2": "Photosynthesis, the Importance of Food and Diet, and Transport in Plants and Animals",
+  // The Section B slice sharpened six more, each one only where the lesson already teaches the chapter it
+  // now names. is-l5-3 teaches conduction, convection and radiation; is-l4-1 teaches the concept and unit
+  // of energy AND inter-conversion and conservation, so it names both; is-l5-1 teaches Ohm's law and
+  // circuit components; is-l4-3 teaches the functions of the simple machines; is-l3-2 teaches the
+  // separation techniques; is-l3-3 teaches household chemicals AND acids, bases and salts, so it names
+  // both. Every other field of each of these lessons is still byte-unchanged.
+  "is-l5-3": "Heat Transfer Methods and Temperature Control",
+  "is-l4-1": "The Concept and Unit of Energy, and Energy Inter-conversion and Conservation",
+  "is-l5-1": "Ohm's Law and Circuit Components in the Home",
+  "is-l4-3": "Functions of Simple Machines, Work and Efficiency",
+  "is-l3-2": "Mixtures and Chemical Separation Techniques",
+  "is-l3-3": "Common Household Chemicals: Acids, Bases, and Salts",
 };
 
 /** Read a file as it stands on origin/main. Never a copy: a hardcoded baseline proves nothing. */
@@ -445,6 +466,13 @@ export const RED_CONTROLS = {
     from.lessons = from.lessons.filter((x) => x.id !== "is-l13-3");
     st.modules.find((x) => x.id === "is-a6").lessons.push(clone(l));
   },
+  // and in the last module of Section B: is-l22-4 is dragged out of is-b9 into is-b8
+  "new-lesson-moved-from-b9": (st) => {
+    const from = moduleOf(st, "is-l22-4");
+    const l = from.lessons.find((x) => x.id === "is-l22-4");
+    from.lessons = from.lessons.filter((x) => x.id !== "is-l22-4");
+    st.modules.find((x) => x.id === "is-b8").lessons.push(clone(l));
+  },
   // a lesson appears that no slice ever declared
   "undeclared-lesson": (st) => {
     st.modules.find((x) => x.id === "is-b6").lessons.push({ id: "is-zz-1", title: "A lesson nobody declared" });
@@ -482,6 +510,10 @@ export const RED_EXPECT = {
   "new-lesson-moved-from-a7": [
     "module is-a7 holds the lessons this build declares for it (is-l13-1, is-l13-2, is-l13-3; found is-l13-1, is-l13-2)",
     "module is-a6 holds no chapter-build lesson that another module declares (found: is-l13-3)",
+  ],
+  "new-lesson-moved-from-b9": [
+    "module is-b9 holds the lessons this build declares for it (is-l22-1, is-l22-2, is-l22-3, is-l22-4; found is-l22-1, is-l22-2, is-l22-3)",
+    "module is-b8 holds no chapter-build lesson that another module declares (found: is-l22-4)",
   ],
   "undeclared-lesson": ["no lesson appears that this harness has never heard of (unexpected: is-zz-1)"],
 };
