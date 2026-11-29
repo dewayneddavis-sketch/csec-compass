@@ -1,17 +1,16 @@
 #!/usr/bin/env node
-// Harness: Integrated Science, SECTIONS A AND B — every chapter of the owner's list that belongs to
-// modules is-a1..is-a7 and is-b1..is-b9 is TAUGHT, and FINDABLE BY NAME, by a lesson inside its own
-// module.
+// Harness: Integrated Science, ALL THREE SECTIONS — every one of the owner's 96 chapters, across the 24
+// modules is-a1..is-a7, is-b1..is-b9 and is-c1..is-c8, is TAUGHT, and FINDABLE BY NAME, by a lesson
+// inside its own module.
 //
 // The owner's chapter list (in chat, 2026-11-17) is recorded verbatim in
 // /home/team/shared/integrated-science-chapters.md and restated in the repo by
 // tools/check-integrated-science-modules.mjs (MODULE_TARGET, which also carries the per-module chapter
-// COUNT). This file restates the 28 chapter NAMES for Section A and the 37 for Section B — 65 in all —
-// and asserts:
+// COUNT). This file restates all 96 chapter NAMES — 28 for Section A, 37 for Section B and 31 for
+// Section C — and asserts:
 //
-//   1. the chapter table is 65 chapters over is-a1..is-a7 and is-b1..is-b9, and its per-module counts
-//      equal the counts MODULE_TARGET declares — the two tables are cross-checked, so neither can drift
-//      alone;
+//   1. the chapter table is 96 chapters over the 24 modules, and its per-module counts equal the counts
+//      MODULE_TARGET declares — the two tables are cross-checked, so neither can drift alone;
 //   2. every chapter is named in the TITLE of exactly one lesson, and that lesson sits in the module the
 //      chapter belongs to. The title is the surface a student scans in the lesson list, so "findable by
 //      name" means the chapter's own words are in it — a mention buried in another lesson's prose is not
@@ -21,12 +20,14 @@
 //      is-a5, when this harness widened from part 1's four modules to the whole section: the lesson does
 //      teach cellular respiration, but a chapter of is-a5 cannot be owned from inside is-a3, so its title
 //      was changed to name what it teaches and no more (pinned in check-integrated-science-modules.mjs);
-//   4. every lesson in those sixteen modules either names a chapter of its module in its title, or is
+//   4. every lesson in those 24 modules either names a chapter of its module in its title, or is
 //      declared chapterless in NO_CHAPTER with a written reason (is-l1-3, whose id is identity and whose
 //      chapter does not exist in the owner's 96 — the owner ruled on 2026-11-27 that it stays in is-a1
 //      as a foundation call and is not counted as a chapter; and, declared the same way by the Section B
 //      slice, is-l1-2 and is-l1-1, which teach general measurement and laboratory safety, and is-l5-2,
-//      which teaches magnetism — none of the three has a chapter among the 37 of Section B);
+//      which teaches magnetism — none of the three has a chapter among the 37 of Section B; and,
+//      declared by the Section C slice, is-l2-3 and is-l6-2, whose own subjects are ecology and
+//      populations, and weather and climate — neither is a chapter of the module that holds it);
 //   5. each of those lessons is a real lesson, not filler: content, at least three objectives, at least
 //      six concepts, an experiment with a type and a description, and content long enough to teach;
 //   6. each has its OWN Play-tab lab set in src/components/lessonSets.js — a set with a title, a subtitle
@@ -60,11 +61,13 @@ const SUBJECT = "integrated-science";
 const MODULES = `content/${SUBJECT}/modules.json`;
 const MIRROR = `public/${MODULES}`;
 
-// The sixteen modules of Sections A and B, and the owner's chapters for each, verbatim from the chapter
-// list. Section A was built in two slices (is-a1..is-a4, then is-a5..is-a7); Section B in one.
+// The 24 modules of Sections A, B and C, and the owner's chapters for each, verbatim from the chapter
+// list. Section A was built in two slices (is-a1..is-a4, then is-a5..is-a7); Section B in one; Section C
+// in one, which also filled the last three empty modules.
 export const SECTION_MODULES = [
   "is-a1", "is-a2", "is-a3", "is-a4", "is-a5", "is-a6", "is-a7",
   "is-b1", "is-b2", "is-b3", "is-b4", "is-b5", "is-b6", "is-b7", "is-b8", "is-b9",
+  "is-c1", "is-c2", "is-c3", "is-c4", "is-c5", "is-c6", "is-c7", "is-c8",
 ];
 export const CHAPTERS = {
   "is-a1": [
@@ -164,18 +167,67 @@ export const CHAPTERS = {
     "Hard and Soft Water",
     "Soaps and Detergents",
   ],
+  "is-c1": [
+    "Earth's Location in the Universe",
+    "Orbital Mechanics",
+    "The Solar System",
+    "Earth's Interactions with Celestial Bodies",
+    "Human Exploration of the Universe",
+  ],
+  "is-c2": [
+    "Soil Formation",
+    "Soil Types and Functions",
+    "Soil Fertility",
+    "Soil Erosion and Prevention",
+  ],
+  "is-c3": [
+    "Biogeochemical Cycles",
+  ],
+  "is-c4": [
+    "Air Masses and Pollution Spread",
+    "Local Fronts and Weather",
+    "Cyclonic Storms",
+    "Tidal Waves",
+    "Volcanic Eruptions",
+    "Earthquakes and Volcanoes",
+    "Tidal Formation",
+  ],
+  "is-c5": [
+    "Uses of Water",
+    "Water Purification",
+    "Water Properties",
+    "Flotation Principles",
+    "Water Pollution and Aquatic Life",
+  ],
+  "is-c6": [
+    "Fishing Methods",
+    "Navigational Devices",
+    "Water Safety Devices",
+    "Scuba Diving Hazards",
+  ],
+  "is-c7": [
+    "Fossil Fuels",
+    "Alternative Energy Sources",
+  ],
+  "is-c8": [
+    "Principles of Forces",
+    "Gravity and Stability",
+    "Centre of Gravity and Equilibrium",
+  ],
 };
 
 // A lesson that teaches no chapter of the owner's list. Declared, with the reason, so the rule still
-// binds every other lesson in these sixteen modules.
+// binds every other lesson in these 24 modules.
 export const NO_CHAPTER = {
   "is-l1-3": "The Scientific Method and Data has no chapter in the owner's 96. OWNER RULING 2026-11-27: it stays in is-a1 as a foundation call — not retired, not moved, and not counted as a chapter by this harness",
   "is-l1-2": "Measurement, Units and Accuracy teaches SI units, uncertainty, accuracy and precision — general measurement, which is no chapter of Section B. Thermometers and Temperature Measurement, the nearest, is taught by is-l14-2; this lesson never mentions a thermometer, so it cannot claim it. Id is identity: not retired, not moved",
   "is-l1-1": "Laboratory Safety and Apparatus teaches laboratory hazards, rules and apparatus. None of the four chapters of is-b4 — first aid, fire extinguishing, appliance and equipment hazards, protective gear — is laboratory apparatus, and this lesson teaches none of them, so it is not retitled to claim one. Id is identity: not retired, not moved",
   "is-l5-2": "Magnetism and Its Applications sits in is-b3 and names no chapter of the owner's 37. It is not a chapter in the owner's list, so it is declared chapterless by id and left where it is, for the owner to rule on magnetism. Not retired, not moved",
+  "is-l2-3": "Ecology, Populations and Human Impact sits in is-c3, whose only chapter is Biogeochemical Cycles. The lesson's subject is ecology, populations and human impact: it says in one sentence that matter is recycled, but it teaches no carbon, nitrogen or water cycle, so it does not own the chapter and is not retitled to claim it. The chapter is taught by is-l23-7. Id is identity: not retired, not moved",
+  "is-l6-2": "Weather, Climate and the Water Cycle sits in is-c4 and teaches weather and climate, the water cycle, hurricanes and climate change. None of the module's seven chapters — air masses and pollution spread, local fronts and weather, cyclonic storms, tidal waves, volcanic eruptions, earthquakes and volcanoes, tidal formation — is weather and climate in general, and the lesson mentions hurricanes only as a feature of the region's cycle, so it cannot claim Cyclonic Storms. Not retired, not moved",
 };
 
-// Lessons in the sixteen modules that the chapter build added (the coverage harness checks the whole
+// Lessons in the 24 modules that the chapter build added (the coverage harness checks the whole
 // module, so a lesson added later is checked too — this list only records which ones are new).
 export const NEW_LESSON_IDS = [
   "is-l7-1",
@@ -194,6 +246,14 @@ export const NEW_LESSON_IDS = [
   "is-l20-1", "is-l20-2", "is-l20-3", "is-l20-4",
   "is-l21-1",
   "is-l22-1", "is-l22-2", "is-l22-3", "is-l22-4",
+  "is-l23-1", "is-l23-2", "is-l23-3", "is-l23-4", "is-l23-5",
+  "is-l23-6",
+  "is-l23-7",
+  "is-l23-8", "is-l23-9", "is-l23-10", "is-l23-11", "is-l23-12", "is-l23-13", "is-l23-14",
+  "is-l23-15", "is-l23-16", "is-l23-17", "is-l23-18",
+  "is-l23-19", "is-l23-20", "is-l23-21", "is-l23-22",
+  "is-l23-23", "is-l23-24",
+  "is-l23-25", "is-l23-26",
 ];
 
 const norm = (s) => String(s).toLowerCase().replace(/\s+/g, " ").trim();
@@ -253,9 +313,9 @@ export function runChecks(st) {
   const allChapters = Object.values(st.chapters).flat();
 
   // ---------------------------------------------------------------- 1. the table itself
-  section("1. the chapter table is 65 chapters over the sixteen Section A and Section B modules, and agrees with MODULE_TARGET");
+  section("1. the chapter table is 96 chapters over all 24 modules, and agrees with MODULE_TARGET");
   check(Object.keys(st.chapters).join(",") === st.section.join(","),
-    `the chapter table names the sixteen Section A and Section B modules (${st.section.join(", ")})`);
+    `the chapter table names all 24 modules (${st.section.join(", ")})`);
   check(Object.keys(st.target).length === 24,
     `the other harness's module table was found and parsed (${Object.keys(st.target).length} modules read)`);
   for (const mid of st.section) {
@@ -263,7 +323,7 @@ export function runChecks(st) {
     const got = (st.chapters[mid] || []).length;
     check(got === want, `${mid} declares ${want} chapters (the table says ${got})`);
   }
-  check(allChapters.length === 65, `Sections A and B declare 65 chapters (the table says ${allChapters.length})`);
+  check(allChapters.length === 96, `all three sections declare 96 chapters (the table says ${allChapters.length})`);
   check(new Set(allChapters.map(norm)).size === allChapters.length, "no chapter name is listed twice in the table");
   for (const mid of st.section) check(lessonsOf(st, mid).length > 0, `${mid} ships at least one lesson`);
 
@@ -288,7 +348,7 @@ export function runChecks(st) {
   }
 
   // ---------------------------------------------------------------- 4. every lesson earns its place
-  section("4. every lesson in the sixteen modules names a chapter, or is declared chapterless with a reason");
+  section("4. every lesson in the 24 modules names a chapter, or is declared chapterless with a reason");
   for (const mid of st.section) {
     for (const l of lessonsOf(st, mid)) {
       const named = (st.chapters[mid] || []).filter((c) => norm(l.title).includes(norm(c)));
@@ -305,7 +365,7 @@ export function runChecks(st) {
   }
 
   // ---------------------------------------------------------------- 5. real content, not filler
-  section("5. every lesson in the sixteen modules is a real lesson: content, objectives, concepts, a lab");
+  section("5. every lesson in the 24 modules is a real lesson: content, objectives, concepts, a lab");
   for (const mid of st.section) {
     for (const l of lessonsOf(st, mid)) {
       check(typeof l.content === "string" && l.content.length >= 900, `${l.id}'s content teaches (${typeof l.content === "string" ? l.content.length : 0} characters, need 900)`);
@@ -320,7 +380,7 @@ export function runChecks(st) {
   }
 
   // ---------------------------------------------------------------- 6. a lab of its own
-  section("6. every lesson in the sixteen modules has its own Play-tab lab set");
+  section("6. every lesson in the 24 modules has its own Play-tab lab set");
   for (const mid of st.section) {
     for (const l of lessonsOf(st, mid)) {
       const set = st.sets[l.id];
@@ -396,7 +456,7 @@ export const RED_CONTROLS = {
   "b-module-chapter-unnamed": (st) => {
     lessonOf(st, "is-l14-4").lesson.title = "Ventilation in Buildings";
   },
-  // a Section B chapter is dropped from the table, so is-b7's count and the 65 both stop adding up
+  // a Section B chapter is dropped from the table, so is-b7's count and the 96 both stop adding up
   "b-chapter-dropped": (st) => {
     st.chapters["is-b7"] = st.chapters["is-b7"].slice(1);
   },
@@ -439,6 +499,28 @@ export const RED_CONTROLS = {
   },
   // one byte of the public mirror moves
   "mirror-perturbed": (st) => { st.mirrorText = st.mirrorText.replace("{", "{ "); },
+  // a chapter of a SECTION C module stops being named - the widened table must reach is-c4 as well
+  "c-module-chapter-unnamed": (st) => {
+    lessonOf(st, "is-l23-14").lesson.title = "How Tides Are Produced";
+  },
+  // a Section C chapter is dropped from the table, so is-c7's count and the 96 both stop adding up
+  "c-chapter-dropped": (st) => {
+    st.chapters["is-c7"] = st.chapters["is-c7"].slice(1);
+  },
+  // a Section C chapter is named only by a lesson in a different Section C module
+  "c-chapter-in-wrong-module": (st) => {
+    const { mod, lesson } = lessonOf(st, "is-l23-20");
+    mod.lessons = mod.lessons.filter((l) => l.id !== lesson.id);
+    st.modules.find((m) => m.id === "is-c5").lessons.push(lesson);
+  },
+  // a Section C lesson is retitled away from the three chapters its retitle was pinned to name
+  "c-retitle-lost": (st) => {
+    lessonOf(st, "is-l6-1").lesson.title = "Rocks and Soil";
+  },
+  // the declared chapterless Section C lesson is retitled to claim a chapter of its own module
+  "c-chapterless-lesson-claims-a-chapter": (st) => {
+    lessonOf(st, "is-l6-2").lesson.title = "Weather, Climate and Cyclonic Storms";
+  },
 };
 
 // What each control must be caught BY. A missing pin, or a pin no failure contains, reds the run.
@@ -449,12 +531,12 @@ export const RED_EXPECT = {
     "Need for Transport Systems is named by no lesson title in is-a4",
     "Need for Transport Systems is named by a lesson outside is-a4 (found: is-a3/is-l10-1)",
   ],
-  "chapter-dropped": ["is-a2 declares 5 chapters (the table says 4)", "Sections A and B declare 65 chapters (the table says 64)"],
+  "chapter-dropped": ["is-a2 declares 5 chapters (the table says 4)", "all three sections declare 96 chapters (the table says 95)"],
   "new-module-chapter-unnamed": ["Sense Organs and Sight is named by no lesson title in is-a6"],
   "b-module-chapter-unnamed": ["Ventilation Principles is named by no lesson title in is-b1"],
   "b-chapter-dropped": [
     "is-b7 declares 4 chapters (the table says 3)",
-    "Sections A and B declare 65 chapters (the table says 64)",
+    "all three sections declare 96 chapters (the table says 95)",
   ],
   "b-chapter-in-wrong-module": [
     "Hard and Soft Water is named by no lesson title in is-b9",
@@ -473,6 +555,19 @@ export const RED_EXPECT = {
   "filler-lesson": ["is-l8-5's content teaches"],
   "chapterless-lesson-removed": ["declared chapterless lesson is-l1-3 is still in the tree"],
   "mirror-perturbed": ["public/content/integrated-science/modules.json is byte-identical to content/integrated-science/modules.json"],
+  "c-module-chapter-unnamed": ["Tidal Formation is named by no lesson title in is-c4"],
+  "c-chapter-dropped": [
+    "is-c7 declares 2 chapters (the table says 1)",
+    "all three sections declare 96 chapters (the table says 95)",
+  ],
+  "c-chapter-in-wrong-module": [
+    "Navigational Devices is named by no lesson title in is-c6",
+    "Navigational Devices is named by a lesson outside is-c6 (found: is-c5/is-l23-20)",
+  ],
+  "c-retitle-lost": ["Soil Formation is named by no lesson title in is-c2"],
+  "c-chapterless-lesson-claims-a-chapter": [
+    "declared chapterless lesson is-l6-2 names no chapter of is-c4 (found Cyclonic Storms)",
+  ],
 };
 
 function runControl(name) {
@@ -508,7 +603,7 @@ for (const f of failures) console.log(f.startsWith("\u0000") ? `\n${f.slice(1)}`
 const realFailures = failures.filter((f) => !f.startsWith("\u0000")).length;
 const perModule = SECTION_MODULES.map((m) => `${m} ${(CHAPTERS[m] || []).length}`).join(" · ");
 const sectionChapters = (k) => SECTION_MODULES.filter((m) => m.startsWith(`is-${k}`)).reduce((n, m) => n + (CHAPTERS[m] || []).length, 0);
-console.log(`\ncheck-integrated-science-coverage: ${pass} checks passed, ${realFailures} failed · ${chapters} chapters (Section A ${sectionChapters("a")} · Section B ${sectionChapters("b")}) · ${lessons} lessons in ${modules} modules`);
+console.log(`\ncheck-integrated-science-coverage: ${pass} checks passed, ${realFailures} failed · ${chapters} chapters (Section A ${sectionChapters("a")} · Section B ${sectionChapters("b")} · Section C ${sectionChapters("c")}) · ${lessons} lessons in ${modules} modules`);
 console.log(`  per module: ${perModule}`);
 
 if (argv.includes("--no-red-control")) process.exit(realFailures ? 1 : 0);

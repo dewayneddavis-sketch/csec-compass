@@ -161,6 +161,14 @@ export const NEW_LESSONS = {
   "is-b7": ["is-l20-1", "is-l20-2", "is-l20-3", "is-l20-4"],
   "is-b8": ["is-l21-1"],
   "is-b9": ["is-l22-1", "is-l22-2", "is-l22-3", "is-l22-4"],
+  "is-c1": ["is-l23-1", "is-l23-2", "is-l23-3", "is-l23-4", "is-l23-5"],
+  "is-c2": ["is-l23-6"],
+  "is-c3": ["is-l23-7"],
+  "is-c4": ["is-l23-8", "is-l23-9", "is-l23-10", "is-l23-11", "is-l23-12", "is-l23-13", "is-l23-14"],
+  "is-c5": ["is-l23-15", "is-l23-16", "is-l23-17", "is-l23-18"],
+  "is-c6": ["is-l23-19", "is-l23-20", "is-l23-21", "is-l23-22"],
+  "is-c7": ["is-l23-23", "is-l23-24"],
+  "is-c8": ["is-l23-25", "is-l23-26"],
 };
 export const NEW_LESSON_IDS = Object.values(NEW_LESSONS).flat();
 
@@ -187,6 +195,14 @@ export const SHARPENED_TITLES = {
   "is-l4-3": "Functions of Simple Machines, Work and Efficiency",
   "is-l3-2": "Mixtures and Chemical Separation Techniques",
   "is-l3-3": "Common Household Chemicals: Acids, Bases, and Salts",
+  // The Section C slice sharpened three more, each only where the lesson already teaches the chapter it
+  // now names. is-l6-1 already taught soil formation, soil fertility and erosion control, so it names
+  // those three; is-l6-3 already taught water treatment by screening, settling, filtration and
+  // disinfection, so it names water purification; is-l4-2 already taught the principles of forces, so it
+  // names them. Every other field of each of these lessons is still byte-unchanged.
+  "is-l6-1": "Earth Structure, Rocks, Soil Formation, Soil Fertility and Soil Erosion and Prevention",
+  "is-l6-3": "Water Purification, Waste and Sustainable Living",
+  "is-l4-2": "Principles of Forces, Motion and Pressure",
 };
 
 /** Read a file as it stands on origin/main. Never a copy: a hardcoded baseline proves nothing. */
@@ -448,10 +464,17 @@ export const RED_CONTROLS = {
     const l = moduleOf(st, "is-l3-1").lessons.find((x) => x.id === "is-l3-1");
     l.title = "States of Matter and Changes";
   },
-  // a lesson this build did NOT touch is retitled
+  // a lesson this build did NOT touch is retitled. The victim is is-l6-2: it was is-l6-1 until the
+  // Section C slice sharpened that lesson's title, and the control now aims at the lesson whose title
+  // this build has no pin for, so it still proves the "unchanged unless pinned" rule bites.
   "untouched-title-changed": (st) => {
-    const l = moduleOf(st, "is-l6-1").lessons.find((x) => x.id === "is-l6-1");
-    l.title = "Rocks and Soil";
+    const l = moduleOf(st, "is-l6-2").lessons.find((x) => x.id === "is-l6-2");
+    l.title = "Weather and Climate";
+  },
+  // a Section C sharpened title drifts away from the chapter it names
+  "c-sharpened-title-drifted": (st) => {
+    const l = moduleOf(st, "is-l6-3").lessons.find((x) => x.id === "is-l6-3");
+    l.title = "Water, Waste and Sustainable Living";
   },
   // a chapter-build lesson is moved out of the module that declares it
   "new-lesson-moved": (st) => {
@@ -472,6 +495,13 @@ export const RED_CONTROLS = {
     const l = from.lessons.find((x) => x.id === "is-l22-4");
     from.lessons = from.lessons.filter((x) => x.id !== "is-l22-4");
     st.modules.find((x) => x.id === "is-b8").lessons.push(clone(l));
+  },
+  // and in the last module of Section C: is-l23-26 is dragged out of is-c8 into is-c7
+  "new-lesson-moved-from-c8": (st) => {
+    const from = moduleOf(st, "is-l23-26");
+    const l = from.lessons.find((x) => x.id === "is-l23-26");
+    from.lessons = from.lessons.filter((x) => x.id !== "is-l23-26");
+    st.modules.find((x) => x.id === "is-c7").lessons.push(clone(l));
   },
   // a lesson appears that no slice ever declared
   "undeclared-lesson": (st) => {
@@ -502,7 +532,8 @@ export const RED_EXPECT = {
   "bank-drift": ["content/integrated-science/practice.json is byte-unchanged against origin/main"],
   "figure-src-moved": ["is-l2-1's figures[].src array is byte-unchanged against origin/main"],
   "sharpened-title-drifted": ['is-l3-1\'s title is the pinned chapter name "Properties of States of Matter" (found "States of Matter and Changes")'],
-  "untouched-title-changed": ['is-l6-1\'s title is unchanged (found "Rocks and Soil", was "Earth Structure, Rocks and Soil")'],
+  "untouched-title-changed": ['is-l6-2\'s title is unchanged (found "Weather and Climate", was "Weather, Climate and the Water Cycle")'],
+  "c-sharpened-title-drifted": ['is-l6-3\'s title is the pinned chapter name "Water Purification, Waste and Sustainable Living" (found "Water, Waste and Sustainable Living")'],
   "new-lesson-moved": [
     "module is-a2 holds the lessons this build declares for it (is-l8-1, is-l8-2, is-l8-3, is-l8-4, is-l8-5; found is-l8-2, is-l8-3, is-l8-4, is-l8-5)",
     "module is-a1 holds no chapter-build lesson that another module declares (found: is-l8-1)",
@@ -514,6 +545,10 @@ export const RED_EXPECT = {
   "new-lesson-moved-from-b9": [
     "module is-b9 holds the lessons this build declares for it (is-l22-1, is-l22-2, is-l22-3, is-l22-4; found is-l22-1, is-l22-2, is-l22-3)",
     "module is-b8 holds no chapter-build lesson that another module declares (found: is-l22-4)",
+  ],
+  "new-lesson-moved-from-c8": [
+    "module is-c8 holds the lessons this build declares for it (is-l23-25, is-l23-26; found is-l23-25)",
+    "module is-c7 holds no chapter-build lesson that another module declares (found: is-l23-26)",
   ],
   "undeclared-lesson": ["no lesson appears that this harness has never heard of (unexpected: is-zz-1)"],
 };

@@ -1910,7 +1910,128 @@
   {
     "id": "is-c1",
     "title": "Earth and the Universe",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "is-l23-1",
+        "title": "Earth's Location in the Universe",
+        "content": "The universe is everything that exists: all matter, energy, space and time. Within it, matter is gathered into galaxies - huge collections of stars, gas and dust held together by gravity. Our galaxy, the Milky Way, is a spiral about 100,000 light years across and holds several hundred billion stars, and the Sun sits about 26,000 light years from its centre, orbiting once in roughly 230 million years. The Sun is an ordinary star, one of that enormous number, which makes Earth a very small place in a very large universe.\n\nDistances in space are too large for kilometres, so astronomers use two units. One astronomical unit (AU) is the average distance from the Earth to the Sun, about 150 million kilometres, and it measures distances inside the Solar System. One light year is the distance light travels in a year, about 9.5 million million kilometres, and it measures distances between stars. Light takes about 8 minutes to reach us from the Sun, 4.3 years from Proxima Centauri, the nearest star after the Sun, and about 2.5 million years from the Andromeda galaxy, the nearest large galaxy to ours.\n\nBecause light takes time to travel, looking out into space means looking back in time: the light arriving tonight from Andromeda left before humans existed. The Milky Way and Andromeda are both members of a small cluster of galaxies called the Local Group, and the Local Group is one group among many in the observable universe. Earth's place is not special or central - the Sun is one star among billions, in one galaxy among billions - and knowing where we are is the first step in understanding the scale of everything else in this module.",
+        "objectives": [
+          "Describe the position of the Earth within the Solar System, the Milky Way and the wider universe",
+          "Use the astronomical unit and the light year to compare distances in space",
+          "Explain why looking into space is also looking back in time"
+        ],
+        "concepts": [
+          "Universe",
+          "Galaxy",
+          "Milky Way",
+          "Astronomical unit",
+          "Light year",
+          "Star",
+          "Solar System",
+          "Local Group"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Space Scale Match: Match each term of scale to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-2",
+        "title": "Orbital Mechanics",
+        "content": "An orbit is the curved path one body follows around another, and it exists because of gravity. Gravity pulls the smaller body towards the larger one, and the smaller body is moving sideways fast enough that, as it falls, the surface of the larger body curves away beneath it. Too slow and it falls in; too fast and it escapes. The speed needed depends on the mass of the body being orbited and on the distance from it, so a satellite close to the Earth must travel at about 7.8 kilometres per second to stay in orbit, while one much further away travels more slowly.\n\nKepler described the shapes of orbits three hundred years ago, and his three laws still hold. First, a planet moves on an ellipse with the Sun at one focus, so its distance from the Sun changes through the year. Second, a line from the Sun to the planet sweeps out equal areas in equal times, which means the planet moves faster when it is nearer the Sun. Third, the square of the orbital period is proportional to the cube of the average orbital radius, so distant planets take much longer to complete a circuit. Earth takes 365.25 days to orbit the Sun and the Moon takes about 27.3 days to orbit the Earth.\n\nEngineers choose an orbit to suit the job. A satellite in low Earth orbit, 300 to 1,000 kilometres up, circles the planet in about 90 minutes and is used for imaging and for the Space Station. A geostationary satellite sits about 36,000 kilometres above the equator, takes exactly 24 hours to circle the Earth and so appears to hang over one spot - ideal for communications, weather watching and hurricane tracking over the Caribbean. Astronauts in orbit feel weightless not because gravity is absent but because they and their spacecraft are falling together around the Earth.",
+        "objectives": [
+          "Explain what holds a satellite in orbit and why orbital speed depends on height",
+          "State and apply Kepler's three laws of planetary motion",
+          "Compare low Earth orbit with geostationary orbit and give a use for each"
+        ],
+        "concepts": [
+          "Orbit",
+          "Gravity",
+          "Ellipse",
+          "Kepler's laws",
+          "Geostationary",
+          "Satellite",
+          "Escape velocity",
+          "Orbital period"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Orbit Terms Match: Match each orbital term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-3",
+        "title": "The Solar System",
+        "content": "The Solar System is the Sun and everything bound to it by gravity: eight planets, their moons, dwarf planets such as Pluto, and countless asteroids, comets and particles of dust. The Sun holds 99.8 per cent of all the mass in the system, and its core fuses hydrogen into helium, releasing the light and heat that make life on Earth possible. Everything else is a small remnant of the cloud from which the Sun formed about 4.6 billion years ago.\n\nThe four inner planets - Mercury, Venus, Earth and Mars - are small, dense and rocky, with solid surfaces and few or no moons. They formed close to the Sun, where it was too hot for ice or gas to condense, so only rock and metal could collect. Beyond Mars lies the asteroid belt, and then the four outer planets - Jupiter, Saturn, Uranus and Neptune - which are far larger and are built mainly of gas and ice around small rocky cores. They grew far enough from the Sun for water, ammonia and methane to freeze, and their gravity captured many moons and ring systems.\n\nComets are icy bodies from the cold outer reaches, the Kuiper belt and the Oort cloud, that develop a glowing coma and a tail when they come near the Sun. The scale of the system is hard to picture: if the Sun were a football, the Earth would be a grain of sand 30 metres away and Neptune would be a pea a kilometre away. Understanding the layout helps explain why the inner planets are rocky and the outer ones gassy, why impacts and comets arrive from the cold edges, and why Earth, alone among the planets we know, has liquid water on its surface.",
+        "objectives": [
+          "Describe the Sun and the main bodies of the Solar System and their order from the Sun",
+          "Distinguish the inner rocky planets from the outer gas and ice giants and explain why they differ",
+          "Explain where asteroids and comets come from and why they are studied"
+        ],
+        "concepts": [
+          "Sun",
+          "Terrestrial planet",
+          "Gas giant",
+          "Asteroid belt",
+          "Comet",
+          "Dwarf planet",
+          "Nebula",
+          "Kuiper belt"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Planet Sort: Sort each body of the Solar System into the group it belongs to."
+        }
+      },
+      {
+        "id": "is-l23-4",
+        "title": "Earth's Interactions with Celestial Bodies",
+        "content": "The Earth moves in two ways at once, and both change life on its surface. It spins on its axis once every 24 hours, producing day and night, and it travels around the Sun once every 365.25 days. The axis is tilted at 23.5 degrees to the plane of its orbit, so as the Earth travels round, each hemisphere leans towards the Sun for part of the year and away for the rest. That tilt, not the distance from the Sun, is why the Caribbean has a wet and a dry season while the far north has summer and winter.\n\nThe Moon orbits the Earth every 27.3 days and always keeps the same face towards us. Sunlight falls on different parts of it as it goes round, so we see phases - new, crescent, quarter, gibbous and full - and the phase we see depends on the Moon's position relative to the Sun and the Earth. When the three line up, one body can shadow another and we see an eclipse: a solar eclipse when the Moon passes between the Sun and the Earth, and a lunar eclipse when the Earth's shadow falls across the Moon. Eclipses do not happen every month because the Moon's orbit is tilted about 5 degrees to the Earth's, so the alignment is usually missed.\n\nSmall pieces of rock and dust from space meet the Earth constantly. A meteoroid is such a body in space; a meteor is the streak of light it makes as it burns up in the atmosphere, which we call a shooting star; and a meteorite is the piece that survives to reach the ground. Larger events, such as the impact that formed the Chicxulub crater 66 million years ago, have changed the climate and the course of life. The Sun also affects us through space weather: bursts of charged particles disturb satellites, radio and power grids, and the Earth's magnetic field deflects most of them and produces the aurora near the poles.",
+        "objectives": [
+          "Relate day and night and the seasons to the Earth's rotation, revolution and tilted axis",
+          "Explain the phases of the Moon and the causes of solar and lunar eclipses",
+          "Distinguish meteoroid, meteor and meteorite and describe how space weather affects the Earth"
+        ],
+        "concepts": [
+          "Rotation",
+          "Revolution",
+          "Eclipse",
+          "Phase",
+          "Meteoroid",
+          "Meteorite",
+          "Magnetosphere",
+          "Axial tilt"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Sky Events Match: Match each motion or event to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-5",
+        "title": "Human Exploration of the Universe",
+        "content": "People have studied the sky with the naked eye for thousands of years, and Caribbean navigators and farmers used the stars to find their way and to time planting long before telescopes existed. The telescope changed the pace: Galileo's simple instrument showed moons around Jupiter and mountains on the Moon, and modern observatories on mountain tops use mirrors several metres across to collect faint light from distant galaxies. Radio telescopes listen to wavelengths our eyes cannot see, and telescopes in orbit such as Hubble and James Webb avoid the blurring of the atmosphere altogether.\n\nGetting off the Earth takes a rocket, because a spacecraft must reach about 11 kilometres per second to escape Earth's gravity. Rockets carry their own oxygen, burn for a few minutes and then fall away in stages, leaving the payload in orbit or on its way. Robotic probes have flown past, orbited and landed on every planet, and rovers drive across the surface of Mars. Crewed missions have taken people to the Moon and keep a continuous presence on the International Space Station, where the effects of weightlessness on the body are studied.\n\nMost of the practical benefit is closer to home. Weather satellites track hurricanes across the Atlantic and give the Caribbean its early warnings; communication satellites carry telephone and internet traffic; navigation satellites give positions to ships, aircraft and phones; and remote sensing satellites watch coastal erosion, coral bleaching, deforestation and crop health. Technology developed for space - lightweight materials, solar panels, water purification, insulation - has passed into everyday use. Exploration also creates problems that must be managed: thousands of pieces of space debris now orbit the Earth and threaten working satellites and crews.",
+        "objectives": [
+          "Describe how telescopes, probes, satellites and crewed missions are used to study space",
+          "Explain why a rocket must reach escape velocity and what staging achieves",
+          "Evaluate the practical benefits and the problems that come from space exploration"
+        ],
+        "concepts": [
+          "Telescope",
+          "Satellite",
+          "Space probe",
+          "Rocket",
+          "Remote sensing",
+          "GPS",
+          "Space debris",
+          "Spinoff"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Exploration Tools Match: Match each tool of exploration to the job it does."
+        }
+      }
+    ]
   },
   {
     "id": "is-c2",
@@ -1918,7 +2039,7 @@
     "lessons": [
       {
         "id": "is-l6-1",
-        "title": "Earth Structure, Rocks and Soil",
+        "title": "Earth Structure, Rocks, Soil Formation, Soil Fertility and Soil Erosion and Prevention",
         "content": "The Earth is layered: a thin rocky crust, a hot mantle that slowly flows, a liquid outer core and a solid inner core. Movement of material in the mantle drives the tectonic plates that make up the crust, and where plates meet we find earthquakes, volcanoes, fold mountains and ocean trenches. The Caribbean sits on a plate boundary, which is why the region experiences earthquakes and volcanic activity - and why hazard preparedness is part of everyday life.\n\nRocks are classified by how they formed. Igneous rocks crystallise from magma or lava and may be coarse or fine grained; sedimentary rocks form from compacted and cemented sediment and may contain fossils; metamorphic rocks are changed by heat and pressure, which makes them hard and often banded. The rock cycle links all three through melting, weathering, erosion, deposition and metamorphism.\n\nSoil is the product of weathered rock mixed with organic matter, air and water. Its fertility depends on mineral particles, humus, soil organisms and pH, and its depth and texture decide what can be grown and how easily it erodes. Terracing, contour ploughing, mulching, cover crops and windbreaks all hold soil in place, which matters greatly on steep Caribbean hillsides where heavy rain can strip a field in a season.",
         "objectives": [
           "Describe the Earth's layers and the causes of earthquakes and volcanoes",
@@ -1938,6 +2059,30 @@
         "experiment": {
           "type": "classifier-sim",
           "description": "Earth and Rocks Match: Match each layer of the Earth, rock type and soil term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-6",
+        "title": "Soil Types and Functions",
+        "content": "Soil is a mixture of broken rock particles, humus, air, water and living organisms, and the size of its mineral particles decides how it behaves. Sand particles are large, so water drains through quickly and air stays in the spaces; clay particles are tiny and flat, so they hold water and nutrients tightly but drain badly and pack hard when wet. Silt lies between the two. A soil with a balanced mixture of sand, silt and clay is called a loam, and loams are the best agricultural soils because they hold water without waterlogging and let roots and air through.\n\nDig a soil pit and the layers, or horizons, show plainly: a dark topsoil rich in humus where roots and soil life are concentrated, a paler subsoil where minerals and clay have washed down, then weathered rock fragments and finally solid bedrock. Soil texture controls how much water the soil can hold, how quickly it warms, how easily roots push through it and how readily it erodes. Adding organic matter improves almost every soil: it binds sandy soil so it holds water, and opens clay soil so it drains. Acidity is corrected by adding lime, and alkalinity by adding organic matter or gypsum.\n\nSoil does far more than hold plants up. It stores water and releases it slowly, filters and cleans the water that passes through it, supplies dissolved minerals, houses an enormous community of bacteria, fungi, worms and insects that break down dead matter and recycle nutrients, stores carbon, and provides the foundation on which buildings, roads and dams stand. Caribbean soils show the range well: heavy clay soils waterlog in the wet season and crack in the dry, the sandy coastal soils drain and dry out quickly, and the volcanic soils of the Windward Islands are deep and fertile. Protecting the soil protects everything that depends on it.",
+        "objectives": [
+          "Classify soils by particle size and explain how texture affects drainage and fertility",
+          "Describe a soil profile and the role of humus in improving soil",
+          "Explain the functions soil performs for plants, water and the wider environment"
+        ],
+        "concepts": [
+          "Sand",
+          "Silt",
+          "Clay",
+          "Loam",
+          "Humus",
+          "Soil profile",
+          "Water-holding capacity",
+          "Aeration"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Soil Match: Match each soil term to the meaning that matches it."
         }
       }
     ]
@@ -1969,6 +2114,30 @@
           "type": "waste-sorter",
           "description": "Biotic or Abiotic: Sort the factors in a habitat into biotic and abiotic groups."
         }
+      },
+      {
+        "id": "is-l23-7",
+        "title": "Biogeochemical Cycles",
+        "content": "Unlike energy, which flows through an ecosystem once and leaves as heat, matter is recycled. The same atoms of carbon, nitrogen, phosphorus and water are used again and again, moving between living things and the non-living environment through a set of cycles called biogeochemical cycles. Each element has reservoirs, where it is stored, and flows, by which it moves between them. Understanding the cycles explains why forests can grow on the same soil for centuries and why a nutrient in the wrong place becomes a pollutant.\n\nIn the carbon cycle, plants take carbon dioxide from the air by photosynthesis and build it into sugars; animals pass the carbon along food chains; respiration returns it to the air; and decomposers release it from dead matter. Carbon is also stored in the oceans, in soil and in fossil fuels, and burning those fuels moves carbon from a store that took millions of years to build into the atmosphere in a few decades. In the nitrogen cycle, nitrogen gas makes up most of the air but plants cannot use it directly: nitrogen-fixing bacteria in the root nodules of legumes, and lightning, convert it to usable compounds; nitrifying bacteria turn ammonium into nitrates, which plants absorb; decomposers return nitrogen from dead matter; and denitrifying bacteria release it back to the air. The phosphorus cycle has no gaseous stage at all - phosphorus is released by the weathering of rock and moves through soil, plants and animals before settling into sediments.\n\nHuman activity has altered every one of these cycles. Burning fossil fuels raises atmospheric carbon dioxide; fertiliser adds far more nitrogen and phosphorus than crops can take up; and deforestation removes the trees that would have taken the carbon back. When excess nitrate and phosphate wash into rivers and the sea they cause eutrophication - algal blooms that die, decay and strip the oxygen from the water, killing fish. Managing these cycles, by cutting emissions, using fertiliser carefully, treating sewage and keeping vegetation on the land, is one of the central practical tasks of environmental science.",
+        "objectives": [
+          "Describe the carbon, nitrogen and phosphorus cycles and their main reservoirs and flows",
+          "Explain the role of bacteria and decomposers in recycling nutrients",
+          "Evaluate how human activity disturbs these cycles and how the effects can be reduced"
+        ],
+        "concepts": [
+          "Carbon cycle",
+          "Nitrogen fixation",
+          "Nitrification",
+          "Denitrification",
+          "Reservoir",
+          "Decomposition",
+          "Eutrophication",
+          "Phosphorus cycle"
+        ],
+        "experiment": {
+          "type": "interactive-pathway",
+          "description": "Nitrogen Cycle in Order: Arrange the stages of the nitrogen cycle in order."
+        }
       }
     ]
   },
@@ -1999,6 +2168,174 @@
           "type": "data-explorer",
           "description": "Water Cycle Order: Arrange the stages of the water cycle in order."
         }
+      },
+      {
+        "id": "is-l23-8",
+        "title": "Air Masses and Pollution Spread",
+        "content": "An air mass is a large body of air, hundreds of kilometres across, that has picked up the temperature and humidity of the surface beneath it. Air masses are named for where they form: maritime air forms over the ocean and is humid, continental air forms over land and is dry, and tropical or polar tells you whether it is warm or cold. When an air mass moves, it carries its own weather with it. The Caribbean sits in the path of maritime tropical air carried on the north-east trade winds, which is why the islands are humid and why most rain arrives with the wind from the Atlantic.\n\nWinds blow because air moves from higher pressure to lower pressure, and the stronger the difference in pressure the stronger the wind. Locally, the land heats faster than the sea by day, so air rises over the land and cooler air flows in from the sea as a sea breeze; at night the pattern reverses and a land breeze blows out to sea. These local circulations matter for fishermen, for sailors and for anyone who notices that showers build up over the interior of an island in the afternoon.\n\nPollution travels with the same winds. Smoke, dust and gases released at ground level are carried and diluted by the air, but the dilution depends on the weather. On a normal day warm air near the ground rises and carries pollution away, but when a layer of warm air sits above cooler air - a temperature inversion - the polluted air is trapped underneath and smog builds up in valleys and cities. This is why chimney height, factory siting and the timing of burning matter. The Caribbean receives Saharan dust blown across the Atlantic in summer, which colours the sky, adds nutrients to soils and the sea, and worsens asthma for some people. Air quality is monitored by measuring suspended particles and gases, and the readings are published as an air quality index so that people can take sensible precautions.",
+        "objectives": [
+          "Describe how air masses form, how they are named and how they carry weather",
+          "Explain sea breezes and land breezes in terms of air pressure and heating",
+          "Explain how wind, temperature inversions and distance affect the spread of pollution"
+        ],
+        "concepts": [
+          "Air mass",
+          "Trade winds",
+          "Humidity",
+          "Temperature inversion",
+          "Dispersion",
+          "Saharan dust",
+          "Sea breeze",
+          "Air quality index"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Air and Wind Match: Match each term of air movement to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-9",
+        "title": "Local Fronts and Weather",
+        "content": "When two air masses of different temperature and humidity meet, they do not simply mix. The warmer, lighter air rises over the cooler, denser air, and the boundary between them is called a front. At a cold front the advancing cold air pushes steeply under the warm air, lifting it fast: expect towering cloud, a short spell of heavy rain, thunder and gusty wind, and then cooler, drier, clearer air behind it. At a warm front the warm air rides gently up over the retreating cold air, producing a long, gradual slope of cloud and hours of steady drizzle, followed by milder weather. When a cold front catches up a warm one, the warm air is lifted clear of the ground and the result is an occluded front.\n\nWeather is measured, not guessed. A barometer records air pressure, and a steady fall warns that a low-pressure system is approaching; a hygrometer measures humidity; an anemometer measures wind speed and a wind vane its direction; a rain gauge measures rainfall; and a thermometer records temperature. On a weather map, lines called isobars join places of equal pressure, and the closer they are, the stronger the wind. Fronts are drawn as lines with triangles or semicircles showing which way they are moving, and a trained reader can forecast the next day from the map alone.\n\nLocal geography makes its own weather on top of this. Air forced to rise over mountains cools and drops its moisture, so the windward slopes are wet and the leeward side lies in a rain shadow, which is why the Blue Mountains of Jamaica are soaked while parts of the south coast are dry. Over islands, strong afternoon heating produces convectional rain: warm air rises in a column, the cloud builds vertically, and a heavy shower falls in the late afternoon, often with thunder. Knowing the pattern of local fronts and local effects is what allows farmers to time planting and harvests and allows fishers and small craft to stay off the water when a front is due.",
+        "objectives": [
+          "Describe the weather produced by cold, warm and occluded fronts",
+          "Read a weather map, naming the instruments that supply its data",
+          "Explain rain shadow and convectional rain in terms of rising and cooling air"
+        ],
+        "concepts": [
+          "Front",
+          "Cold front",
+          "Warm front",
+          "Isobar",
+          "Barometer",
+          "Anemometer",
+          "Convectional rain",
+          "Rain shadow"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Fronts and Instruments Match: Match each term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-10",
+        "title": "Cyclonic Storms",
+        "content": "A tropical cyclone is a huge, rotating low-pressure storm that forms over a warm ocean. It needs sea-surface temperatures above about 26.5 degrees Celsius to a depth of 50 metres, plenty of evaporating water, and a steady wind pattern aloft. Warm, moist air rises and condenses, releasing latent heat that drives more rising air, and the whole system begins to spin because the Earth's rotation deflects the inflowing air - the Coriolis effect. That is why cyclones do not form within about 5 degrees of the equator, where the Coriolis effect is too weak to start the spin.\n\nThe structure is unmistakable from a satellite. At the centre is the eye, a calm, clear, low-pressure region 20 to 50 kilometres across; around it is the eyewall, a ring of the most violent wind and heaviest rain; and outside that are spiral bands of cloud that sweep across the islands one after another. The energy comes from the warm sea, so a cyclone weakens quickly once it moves over land or cold water. In the Atlantic and Caribbean they are called hurricanes and are graded 1 to 5 on the Saffir-Simpson scale by their sustained wind speed, from 119 kilometres per hour at category 1 to more than 252 at category 5.\n\nThe danger is not only wind. A storm surge - the sea pushed ashore by the wind and by the low pressure - drowns low-lying coasts, and the rainfall brings flash flooding and landslides on steep hillsides. The Atlantic hurricane season runs from June to November, peaking in September, and the Caribbean is one of the most exposed regions in the world. Preparedness is a science in itself: tracking the storm with aircraft and satellite, issuing warnings early enough to act on, fitting storm shutters, keeping a hurricane kit of water, food, torches, documents and medicine, cutting overhanging branches, knowing the nearest shelter, and evacuating when told to. Buildings are now designed and tied down to resist uplift, and mangroves and reefs are protected because they absorb surge and wave energy.",
+        "objectives": [
+          "Explain the conditions needed for a tropical cyclone to form and why it spins",
+          "Describe the eye, the eyewall and the spiral bands and the hazards each brings",
+          "Evaluate the measures a household and a community can take to prepare for a hurricane"
+        ],
+        "concepts": [
+          "Tropical cyclone",
+          "Eye",
+          "Eyewall",
+          "Storm surge",
+          "Coriolis effect",
+          "Saffir-Simpson scale",
+          "Hurricane season",
+          "Preparedness"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Storm Structure Match: Match each part of a cyclone to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-11",
+        "title": "Tidal Waves",
+        "content": "The everyday name 'tidal wave' is misleading, because a tsunami has nothing to do with tides. A tsunami is a series of waves set off by a sudden displacement of the sea floor or of a large body of water. Most are caused by undersea earthquakes, where a plate boundary ruptures and a block of ocean floor drops or lifts; landslides, volcanic eruptions and, rarely, meteorite impacts cause the rest. The Caribbean has felt all three: the 1867 earthquake off the Virgin Islands sent a tsunami across the northern islands, and the submarine volcano Kick 'em Jenny, north of Grenada, is monitored because of the hazard it poses.\n\nIn the open ocean a tsunami is almost invisible. The wave may be only a metre high but hundreds of kilometres long, and it travels at 700 to 900 kilometres per hour, as fast as a jet aircraft. Because the height is small and the length is great, ships at sea barely notice it. The danger comes as it reaches shallow water: the wave slows, its front is held back by the bottom while the water behind piles up, and the height grows enormously. This shallow-water amplification can turn a one-metre swell into a wall of water ten metres high. The first sign on a coast may be the sea drawing back and exposing the seabed, and the first wave is often not the largest - several arrive over an hour or more.\n\nDefence against a tsunami is warning and distance from the shore. Seismic networks detect the earthquake within minutes, sea-floor pressure sensors and buoys confirm that a wave has been generated, and warnings are issued to national agencies; sirens, radio and mobile alerts then tell people to move immediately to high ground or to the upper floors of a strong building. The rule for anyone on a beach who feels a strong earthquake or sees the sea retreat is to move inland and uphill at once, without waiting for an official warning. Coastal defences work differently: mangroves, reefs and dunes slow and break the wave and are far cheaper than concrete walls, which is one more reason to protect them.",
+        "objectives": [
+          "Explain what causes a tsunami and why it is not a tidal phenomenon",
+          "Describe how a tsunami behaves in deep water and why it grows in shallow water",
+          "Explain the warning systems and the actions that protect people on a coast"
+        ],
+        "concepts": [
+          "Tsunami",
+          "Submarine earthquake",
+          "Wavelength",
+          "Shallow-water amplification",
+          "Run-up",
+          "Inundation",
+          "Warning system",
+          "Mangrove buffer"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Wave Terms Match: Match each tsunami term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-12",
+        "title": "Volcanic Eruptions",
+        "content": "Magma is molten rock formed where the mantle melts, and it rises because it is less dense than the rock around it. How it erupts depends on two things: how easily it flows, which is governed by how much silica it contains, and how much gas is dissolved in it. Basaltic magma is low in silica, runny and lets its gas escape easily, so it produces quiet, effusive eruptions - lava flows and fountains that people can usually outwalk. Rhyolitic magma is high in silica, stiff and sticky, and traps its gas until the pressure is released in an explosion that shatters the magma into ash and pumice.\n\nThe products of an eruption are as varied as its style. Lava cools into flows of different roughness; ash and larger fragments called tephra are thrown high into the atmosphere and can travel thousands of kilometres; pumice is so full of gas holes that it floats. The most deadly product is the pyroclastic flow, a fast-moving cloud of hot gas and rock that races down the slope at hundreds of kilometres per hour. Mixing with rain or meltwater, loose ash turns into a lahar, a mud flow that can bury a town far from the crater. Volcanoes also release gases, including carbon dioxide and sulphur dioxide, which can cool the climate for a year or two after a large eruption.\n\nThe shape of a volcano records its history. Shield volcanoes are broad and gently sloping, built of many thin lava flows. Composite or stratovolcanoes are steep cones built of alternating lava and ash, and they are the dangerous ones. A caldera forms when a magma chamber empties and the ground above collapses into it. The Caribbean's volcanoes sit on the Lesser Antilles arc, where the Atlantic plate sinks beneath the Caribbean plate: Soufriere Hills on Montserrat began erupting in 1995 and buried the capital, and La Soufriere on St Vincent erupted in 2021. Volcanoes are not only a hazard - their ash weathers into the deep fertile soils of the Windward Islands, the heat underground can be tapped as geothermal energy, and the cones draw visitors.",
+        "objectives": [
+          "Explain how the silica content and gas content of magma decide the style of an eruption",
+          "Describe the main products of an eruption and the hazards each creates",
+          "Distinguish shield, composite and caldera volcanoes and give the Caribbean examples"
+        ],
+        "concepts": [
+          "Magma",
+          "Lava",
+          "Viscosity",
+          "Pyroclastic flow",
+          "Lahar",
+          "Stratovolcano",
+          "Caldera",
+          "Geothermal energy"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Eruption Sort: Sort each feature into the eruption style it belongs to."
+        }
+      },
+      {
+        "id": "is-l23-13",
+        "title": "Earthquakes and Volcanoes",
+        "content": "The Earth's outer shell is broken into plates that move a few centimetres a year, and most earthquakes and volcanoes happen where those plates meet. At a divergent boundary the plates pull apart and new rock rises to fill the gap. At a convergent boundary one plate sinks beneath another in a process called subduction, and the sinking plate melts and feeds volcanoes above it. At a transform boundary the plates slide past one another, and the friction between them is released as earthquakes. The Caribbean plate is bounded by all three, which is why the region has both volcanic islands and a history of damaging earthquakes.\n\nRock at a boundary bends under stress and stores energy like a spring. When the rock finally breaks, it snaps back to its former shape - elastic rebound - and the energy radiates out as seismic waves. The point underground where the break happens is the focus, and the point on the surface directly above it is the epicentre. The fast, compressional P waves arrive first; the slower, transverse S waves arrive next; and the surface waves arrive last and do the most damage to buildings. A seismograph records the arrival times, and the difference between the P and S arrival times gives the distance to the epicentre, so three stations can locate it by drawing circles that meet at one point.\n\nThe size of an earthquake is reported as magnitude, a logarithmic scale on which each whole step means about thirty times more energy released, and its effects at a place are reported as intensity, which depends on distance, ground conditions and building quality. Volcanoes and earthquakes are studied with the same instruments: seismometers detect the small tremors of moving magma, tiltmeters and GPS measure the swelling of the ground, and gas sensors smell the sulphur dioxide that escapes as magma rises. That monitoring buys time. So does building well: reinforced frames, foundations that resist shaking, and the simple rule to drop, cover and hold on. The 2010 earthquake in Haiti, where buildings were not built to resist shaking, killed more than two hundred thousand people; the same magnitude in a well-built city kills far fewer.",
+        "objectives": [
+          "Relate earthquakes and volcanoes to the three types of plate boundary",
+          "Explain elastic rebound, the types of seismic wave and how an epicentre is located",
+          "Distinguish magnitude from intensity and explain how monitoring and building codes reduce risk"
+        ],
+        "concepts": [
+          "Plate boundary",
+          "Subduction",
+          "Focus",
+          "Epicentre",
+          "Seismic wave",
+          "Seismograph",
+          "Magnitude",
+          "Elastic rebound"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Earthquake Terms Match: Match each seismic term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-14",
+        "title": "Tidal Formation",
+        "content": "Tides are the regular rise and fall of the sea, and they are caused by gravity. The Moon pulls hardest on the water on the side of the Earth nearest to it, drawing it into a bulge, and the Earth and the Moon turn about a point between them, which throws water on the far side into a second bulge. Two bulges, two low-water troughs between them, and the Earth rotating through them twice a day give most coasts two high and two low tides in roughly 24 hours and 50 minutes - the extra 50 minutes being the time the Moon needs to catch up with the Earth's rotation.\n\nThe Sun pulls too, and its pull is added to or subtracted from the Moon's according to where it is. At new moon and full moon the Sun, Moon and Earth are in line, the two pulls add together, and the result is a spring tide with the largest range between high and low water. At the first and third quarters they pull at right angles, partly cancelling, and the result is a neap tide with the smallest range. The tide-raising force falls off with the cube of the distance, which is why the Moon, though far smaller than the Sun, dominates the tides.\n\nThe shape of the coast changes the pattern completely. Some places get two nearly equal highs a day (semidiurnal), some one (diurnal), and many, including much of the Caribbean, a mixed pattern with one large and one small high. Tidal range around the islands is usually only 30 to 60 centimetres, small compared with the Bay of Fundy's 16 metres, but the tidal currents in the channels between islands can still run strongly. Tide tables are calculated years ahead and are used by every ship's captain, by fishermen timing the bite, by coastal engineers designing drains and harbours, and by ecologists studying mangroves and tidal flats. The same predictable flow is also a source of energy: a tidal barrage or an underwater turbine turns the movement of the tide into electricity.",
+        "objectives": [
+          "Explain how the gravitational pull of the Moon and Sun produces two tidal bulges",
+          "Distinguish spring tides from neap tides and explain when each occurs",
+          "Describe how the shape of a coast alters the tidal pattern and give a use of tide tables"
+        ],
+        "concepts": [
+          "Tide",
+          "Spring tide",
+          "Neap tide",
+          "Tidal range",
+          "Semidiurnal",
+          "Sub-lunar bulge",
+          "Tidal day",
+          "Tidal energy"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Spring or Neap: Sort each statement into the tide it describes."
+        }
       }
     ]
   },
@@ -2008,7 +2345,7 @@
     "lessons": [
       {
         "id": "is-l6-3",
-        "title": "Water, Waste and Sustainable Living",
+        "title": "Water Purification, Waste and Sustainable Living",
         "content": "Water is essential, but fresh water is scarce: only a small fraction of the Earth's water is available as usable fresh water, and Caribbean islands depend on rainfall, rivers and aquifers. Water is treated before use by screening, settling, filtration and disinfection, and used water must be treated before it is returned to the environment. In the home, conservation means fixing leaks, using efficient fittings, collecting rainwater and watering gardens in the cool of the evening.\n\nWaste management follows a hierarchy: avoid, reduce, reuse, recycle, recover energy, and dispose of as a last resort. Organic waste can be composted, glass, metal and plastic can be recycled where facilities exist, and hazardous waste - batteries, oils, paints, medical items - must never go into general refuse. Illegal dumping blocks drains, causes flooding and breeds disease vectors, and the costs fall on the whole community.\n\nSustainable living brings these threads together. A household or school can cut its impact by using energy and water efficiently, choosing durable and repairable goods, growing some of its own food, managing waste carefully and reducing pollution. Science contributes the measurements that show whether any of this works: water quality tests, waste audits, energy bills and air or soil analysis. Evidence is what turns good intentions into improvements.",
         "objectives": [
           "Explain the treatment and conservation of water",
@@ -2029,18 +2366,260 @@
           "type": "waste-sorter",
           "description": "Sustainable or Not: Sort each habit into sustainable practice or not sustainable."
         }
+      },
+      {
+        "id": "is-l23-15",
+        "title": "Uses of Water",
+        "content": "Only about 2.5 per cent of the Earth's water is fresh, and most of that is locked up in ice caps and glaciers, so the water actually available for use is a tiny fraction of the whole. People use it for many things at once, and those uses compete. Worldwide, agriculture takes about 70 per cent, mostly for irrigation, because a crop needs hundreds of litres of water for every kilogram of grain it produces. Industry takes about 20 per cent, for cooling, washing, processing and as a raw material in products such as drinks and chemicals. Domestic use - drinking, cooking, washing, cleaning and sanitation - takes the remaining 10 per cent, though in a tourist economy the per-person figure rises sharply because hotels, pools, laundries and gardens all draw on the same supply.\n\nWater is also used in ways that are easy to overlook. Rivers and the sea carry goods and people, so transport is a use; so is fishing and aquaculture; so is electricity generation, where water is boiled to steam in thermal plants and stored behind dams for hydropower; so is recreation, from swimming to diving to the yachting trade; and so is the environment itself, because rivers, wetlands and mangroves need their share to keep functioning. Removing too much water for people leaves too little for the ecosystem that supplies clean water in the first place.\n\nThe water footprint of a person, a school or a hotel is the total volume of fresh water used to produce the goods and services it consumes, and it makes hidden uses visible: a kilogram of beef costs far more water than a kilogram of vegetables. For small Caribbean islands, where rain is seasonal, groundwater is limited and the sea is close enough to intrude into over-pumped wells, managing demand is as important as finding new supply. Metering, repairing leaks, using efficient fittings, irrigating at the coolest part of the day, collecting rainwater and pricing water realistically all reduce the draw on a finite resource.",
+        "objectives": [
+          "Compare the main uses of fresh water and the share each takes",
+          "Explain why water uses compete on a small island and what water scarcity means",
+          "Use the idea of a water footprint to identify hidden water use and ways to reduce it"
+        ],
+        "concepts": [
+          "Fresh water",
+          "Irrigation",
+          "Water footprint",
+          "Domestic use",
+          "Industrial use",
+          "Sanitation",
+          "Hydropower",
+          "Water scarcity"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Water Use Match: Match each use of water to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-16",
+        "title": "Water Properties",
+        "content": "A water molecule is two hydrogen atoms joined to one oxygen atom, and the oxygen end carries a slight negative charge while the hydrogen ends carry a slight positive charge. This makes water a polar molecule, and the attraction between the positive end of one molecule and the negative end of another is called hydrogen bonding. Almost every unusual property of water follows from those bonds, and almost every one of those properties is useful to life.\n\nHydrogen bonds hold water molecules together strongly, so water has a high melting point and a high boiling point for such a small molecule, and it stays liquid over the range of temperatures found on Earth. They also give water a very high specific heat capacity: it takes a great deal of energy to raise its temperature, so the sea warms and cools slowly and moderates the climate of an island, keeping coastal districts cooler by day and warmer by night than the interior. Water also has a high latent heat of vaporisation, which is why sweating and the evaporation of water from leaves cool a body so effectively. The same bonds create surface tension, strong enough to support a water strider and to pull water up narrow tubes by capillary action, which is how water reaches the top of a tall tree.\n\nWater is often called the universal solvent because its polar molecules pull apart ionic compounds, which is why seawater is salty and why water can carry dissolved nutrients to every cell and dissolved pollutants into every river. Its density also behaves strangely: water is densest at 4 degrees Celsius, and ice is less dense than liquid water, so ice floats. A pond therefore freezes from the top down, the ice insulates the water below, and fish survive the winter. Water is transparent enough for light to reach submerged plants, and its high cohesion lets it be drawn up in an unbroken column in the xylem. These properties together are the reason water is the medium in which the chemistry of life takes place.",
+        "objectives": [
+          "Relate the polarity of the water molecule and hydrogen bonding to its properties",
+          "Explain how water's specific heat capacity and latent heat affect climate and cooling",
+          "Explain why ice floats and why water is such a good solvent"
+        ],
+        "concepts": [
+          "Polarity",
+          "Hydrogen bond",
+          "Specific heat capacity",
+          "Latent heat",
+          "Surface tension",
+          "Universal solvent",
+          "Density anomaly",
+          "Capillary action"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Water Property Match: Match each property of water to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-17",
+        "title": "Flotation Principles",
+        "content": "Push a block of wood under water and you feel it push back. That upward force is called upthrust, and Archimedes' principle states that it equals the weight of the fluid the object displaces. An object floats when the upthrust can equal its own weight before it sinks completely; it sinks when its weight is greater than the upthrust on it when fully submerged. Because upthrust depends on the volume displaced, whether something floats comes down to density - mass per unit volume - compared with the density of the fluid.\n\nA steel nail sinks because steel is about eight times denser than water. A steel ship floats because its hull is a hollow shape that encloses a great deal of air: the average density of the whole ship, steel plus the air inside it, is much less than that of water. Load the same ship with too much cargo and the average density rises, the hull sits lower, and eventually the water overtops the deck. Every merchant ship therefore carries a load line, the Plimsoll mark, painted on the hull to show the maximum safe loading in different waters, and the marks differ for summer and winter and for fresh and salt water because warm fresh water is less dense and gives less upthrust.\n\nSubmarines use the same principle deliberately: they take water into ballast tanks to sink and blow it out with compressed air to rise. A hydrometer measures relative density by floating to a depth that depends on the liquid, and it is used to check the acid in a battery, the sugar in a must and the milk in a dairy. Sea water, being denser than fresh water, gives more upthrust, which is why it is easier to float in the sea than in a river and why a ship rides higher in the Caribbean than in the Orinoco. A life jacket works the same way, adding a large volume of very low density material so that the average density of a person falls below that of water and the head stays clear.",
+        "objectives": [
+          "State Archimedes' principle and use it to explain why objects float or sink",
+          "Explain why a steel ship floats while a steel nail sinks, in terms of average density",
+          "Apply flotation to ships' load lines, submarines, hydrometers and life jackets"
+        ],
+        "concepts": [
+          "Upthrust",
+          "Archimedes' principle",
+          "Density",
+          "Relative density",
+          "Displacement",
+          "Ballast",
+          "Plimsoll line",
+          "Hydrometer"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Float or Sink Match: Match each term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-18",
+        "title": "Water Pollution and Aquatic Life",
+        "content": "Water pollution is any substance or condition that makes water unfit for its natural uses. Sewage is the commonest source: it carries disease organisms and a heavy load of organic matter, and the bacteria that break that matter down use up the oxygen dissolved in the water. That oxygen demand can strip a river or a bay of oxygen altogether, so fish and invertebrates suffocate - a condition measured as biochemical oxygen demand. Fertilisers and detergents bring nitrates and phosphates, which feed algal blooms; when the bloom dies and decays, the same oxygen demand follows, and the result is a dead zone where almost nothing can live.\n\nOther pollutants act differently. Industrial effluent can carry heavy metals such as mercury, lead and cadmium, which are not broken down and instead accumulate in the tissues of living things - bioaccumulation - and become more concentrated at each step up the food chain, so the largest predatory fish carry the highest doses. Pesticides washed off fields kill insects far from the crop. Oil spills smother beaches, poison shellfish and destroy the insulating fur and feathers of birds and mammals. Sediment from eroded hillsides clouds the water, blocking light from seagrass and smothering coral, and plastics break into microplastics that are eaten by fish and end up in the catch. Thermal pollution from power-station cooling water reduces the oxygen the warm water can hold.\n\nCoral reefs and mangroves are the nurseries of Caribbean fisheries, and both are sensitive: reefs bleach when water is too warm or too cloudy, and mangroves die when oil or sediment coats their breathing roots. Water quality is therefore measured, not assumed. Dissolved oxygen, biochemical oxygen demand, pH, turbidity, temperature, nitrate and phosphate levels and faecal coliform counts are the standard tests, and the presence or absence of sensitive species such as mayfly larvae is used as a biological indicator. The remedies are known: treat sewage before discharge, keep buffer strips of vegetation along streams, use fertiliser at the rate the crop needs, control industrial discharges, and monitor so that a problem is caught while it can still be fixed.",
+        "objectives": [
+          "Identify the main types of water pollutant and their sources",
+          "Explain oxygen demand, eutrophication and bioaccumulation and their effects on aquatic life",
+          "Describe the tests used to measure water quality and the measures that control pollution"
+        ],
+        "concepts": [
+          "Eutrophication",
+          "Biochemical oxygen demand",
+          "Bioaccumulation",
+          "Biomagnification",
+          "Turbidity",
+          "Effluent",
+          "Dead zone",
+          "Indicator species"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Pollution Terms Match: Match each pollution term to the meaning that matches it."
+        }
       }
     ]
   },
   {
     "id": "is-c6",
     "title": "Maritime Activities",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "is-l23-19",
+        "title": "Fishing Methods",
+        "content": "Caribbean fishing ranges from a man in a small pirogue with a handline to a purse seiner working the Atlantic for tuna, and every method has its own effect on the sea. Hook-and-line fishing - handlining, trolling a lure behind a moving boat, and longlining with hundreds of baited hooks on a line - catches fish one at a time, and handlining and trolling take very little bycatch. Longlining set for tuna, however, also hooks turtles, seabirds and sharks. Traps and pots are the workhorses of the insular shelf: a fish trap is a wire or wooden cage with a funnel entrance, and it catches the reef fish that the market wants. Gill nets hang like a curtain and catch fish by the gills; they work well, but they take whatever swims into them, and lost nets go on fishing for years as ghost nets. Cast nets and beach seines encircle a shoal from the shore.\n\nThe most damaging methods are the least selective. A bottom trawl drags a weighted net across the sea floor, catching everything in its path and tearing up the coral, sponge and seagrass that the fishery depends on. Dynamite fishing and the use of bleach or cyanide stun and kill everything in the area and destroy the reef itself. Both are illegal in Caribbean states, and both still appear where enforcement is weak, because the short-term catch is easy.\n\nSustainable fishing is mostly a matter of choosing the gear, the place and the time. Larger mesh sizes let small fish escape and breed before they are caught; escape gaps in traps do the same. Closed seasons protect fish during spawning - the closed season for the spiny lobster and the quota on queen conch are Caribbean examples - and marine protected areas set aside no-take zones that restock the water around them. Turtle excluder devices let turtles out of trawl nets, and fish aggregation devices can concentrate a fishery so that open water is left alone. Aquaculture, farming fish, shellfish and shrimp in ponds or cages, takes pressure off wild stocks, but it brings its own problems of feed, waste and escaped fish.",
+        "objectives": [
+          "Describe the main fishing methods used in the Caribbean and the gear each depends on",
+          "Explain what bycatch and ghost nets are and why a trawl damages more than it catches",
+          "Evaluate the measures that make a fishery sustainable and give a Caribbean example of each"
+        ],
+        "concepts": [
+          "Gill net",
+          "Trawl",
+          "Bycatch",
+          "Purse seine",
+          "Fish trap",
+          "Aquaculture",
+          "Marine protected area",
+          "Closed season"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Gear Sort: Sort each fishing method by how selective it is."
+        }
+      },
+      {
+        "id": "is-l23-20",
+        "title": "Navigational Devices",
+        "content": "Before instruments, a sailor knew where he was by the stars, the sun, the colour of the water and the smell of the land, and Caribbean seafarers crossed open water with exactly those skills. A magnetic compass then gave a steady heading; the variation between magnetic north and true north is printed on every chart and must be allowed for, along with the deviation caused by the iron and electronics on the boat itself. Dead reckoning is the oldest calculation in navigation: knowing the course steered and the distance run, the navigator works forward from a known position to an estimated one, correcting for current and leeway as experience allows. A sextant measures the angle of the sun or a star above the horizon, and from that a trained navigator finds latitude and, with an accurate chronometer, longitude.\n\nThe electronic aids have not replaced those skills - they depend on them. A GPS receiver listens to timing signals from several satellites and works out its position from the differences, giving an accuracy of a few metres. A chartplotter draws that position on an electronic chart, and an echo sounder measures the depth beneath the keel with a pulse of sound, which is how a boat is kept off a reef. Radar sends out a pulse of radio waves and listens for the echo, giving range and bearing to other vessels, land and squalls, day or night and in rain. AIS broadcasts a vessel's identity and position to other traffic, an autopilot holds a heading, and radio direction finders and the VHF radio complete the set.\n\nNone of it is any use without the paper side of navigation. Charts show depths, hazards, channels and buoyage, and a chart is only trustworthy if it is kept up to date with notices to mariners. Buoys, beacons and lighthouses mark the safe route into a harbour, each with its own colour, shape and light pattern so that it can be recognised in the dark. Passage planning brings the whole set together: the route is drawn, the weather forecast is read, the tides and currents are worked out, a safe speed and a watch routine are agreed, and the boat leaves knowing where it is going, what lies in the way and what to do if the electronics fail.",
+        "objectives": [
+          "Describe the traditional aids to navigation and the information each gives",
+          "Explain what GPS, radar and an echo sounder each measure and how they are used together",
+          "Explain why charts, buoyage and a passage plan remain necessary alongside electronic aids"
+        ],
+        "concepts": [
+          "Compass",
+          "Sextant",
+          "Dead reckoning",
+          "GPS",
+          "Radar",
+          "Echo sounder",
+          "Chart",
+          "Buoy"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Navigation Match: Match each navigational device to what it tells the navigator."
+        }
+      },
+      {
+        "id": "is-l23-21",
+        "title": "Water Safety Devices",
+        "content": "Drowning kills people who never intended to be in the water, so the equipment carried on a boat is designed for the moment someone is. A life jacket, or personal flotation device, is the single most important item: it keeps an unconscious or exhausted person's head clear of the water, and it only works if it is worn. It must fit - a child in an adult jacket slips out of it - and it must be checked, because perished foam and a broken zip turn a life jacket into luggage. A buoyancy aid helps a conscious swimmer but will not turn a face-down casualty over, which is why the two are not interchangeable.\n\nAround the boat and on the shore there is a hierarchy of equipment. A lifebuoy on a line is thrown to someone who has fallen in, and a throw bag of floating rope does the same job with more reach. A life raft is the last resort when the boat itself is lost, carrying water, a canopy, rations and a means of attracting attention. A dan buoy marks a spot, and a harness and lifeline keep a person working on deck attached to the boat. In cold or rough water an immersion suit slows the loss of body heat.\n\nWhen something goes wrong, the ability to call for help matters as much as the ability to float. A red hand flare and an orange smoke signal are seen for miles in daylight and dark; an EPIRB, which is registered to the vessel, transmits a distress alert with the boat's identity to the rescue services by satellite; a VHF radio on channel 16 reaches other vessels and the coastguard; and a whistle or torch draws attention at close range. Every vessel should also carry a first aid kit, and everyone aboard should know where the equipment is and how to use it. The rest is prevention: wear the jacket, check the weather, do not overload the boat, keep children supervised near water, learn what a rip current looks like and swim parallel to the shore to escape it, and swim where a lifeguard can see you.",
+        "objectives": [
+          "Distinguish a life jacket from a buoyancy aid and explain why fit and condition matter",
+          "Describe the flotation and distress equipment carried on a small vessel and what each is for",
+          "Explain the preventive measures and the rip-current escape rule that reduce drowning"
+        ],
+        "concepts": [
+          "Life jacket",
+          "Personal flotation device",
+          "Lifebuoy",
+          "Life raft",
+          "Flare",
+          "EPIRB",
+          "Immersion suit",
+          "Rip current"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Safety Kit Sort: Sort each item into what it does for a person in trouble."
+        }
+      },
+      {
+        "id": "is-l23-22",
+        "title": "Scuba Diving Hazards",
+        "content": "Every ten metres of sea water adds about one atmosphere of pressure, so a diver at 30 metres is under four atmospheres and the air in the lungs is squeezed to a quarter of its surface volume. That simple fact explains most diving injuries. Descending, the gas spaces in the ears and sinuses must be equalised by pinching the nose and blowing gently, or the eardrum is stretched and torn - barotrauma. Ascending, the gas in the lungs expands, and a diver who holds the breath while rising can rupture lung tissue and force air bubbles into the bloodstream, an arterial gas embolism. The rule is absolute: never hold your breath on scuba, and breathe out on the way up.\n\nAt depth, the extra pressure forces nitrogen from the air into the blood and tissues. Nitrogen under pressure causes narcosis, a drunken euphoria that impairs judgement below about 30 metres, and if the diver ascends too quickly the dissolved nitrogen comes out of solution as bubbles in the joints and tissues - decompression sickness, the bends. Ascending slowly, making a safety stop of three to five minutes at five metres, and staying within the limits of a dive table or computer prevent it. Other hazards come from the environment and the equipment: oxygen toxicity with enriched air at depth, cold and exhaustion, currents, entanglement and low visibility, cuts from coral, spines from sea urchins, stings from jellyfish and the venomous spines of the lionfish; and, always, the possibility of a regulator failure, a lost air supply or an empty tank.\n\nDive planning is what keeps those hazards small. A diver's training teaches buoyancy control, so that the reef is not damaged and the diver neither sinks nor rockets to the surface; the buddy system means no one dives alone and every diver is checked by another before entering the water; hand signals, a surface marker buoy, a dive computer and a planned maximum depth and time make the dive predictable. After diving, a no-fly interval is observed before boarding an aircraft, because the cabin is pressurised to a lower pressure than the surface and would bring on the bends. In the Caribbean, where reef diving is a large part of the tourist economy, responsible operators brief every diver, limit depths and never let a diver go under alone.",
+        "objectives": [
+          "Explain how pressure changes with depth and why gas spaces in the body are affected",
+          "Distinguish barotrauma, lung overexpansion, nitrogen narcosis and decompression sickness",
+          "Describe the planning, procedures and buddy rules that make a dive safe"
+        ],
+        "concepts": [
+          "Atmospheric pressure",
+          "Barotrauma",
+          "Decompression sickness",
+          "Nitrogen narcosis",
+          "Buoyancy control",
+          "Buddy system",
+          "Safety stop",
+          "Lung overexpansion"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Diving Hazard Match: Match each diving hazard to the meaning that matches it."
+        }
+      }
+    ]
   },
   {
     "id": "is-c7",
     "title": "Energy Resources",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "is-l23-23",
+        "title": "Fossil Fuels",
+        "content": "Fossil fuels are the remains of living things that were buried, compressed and heated over millions of years. Coal formed from swamp forests: plant material accumulated as peat, and as layer upon layer of sediment pressed down on it, the peat lost water and gases until it became lignite, then bituminous coal, and in the most deeply buried seams anthracite. Oil and natural gas formed mainly from marine plankton that settled on the sea floor, was buried in mud, and was cooked at the right temperature to release liquid and gaseous hydrocarbons, which then migrated upwards until they were trapped in a porous reservoir rock beneath an impermeable cap rock.\n\nGetting it out and making it useful are separate problems. A well is drilled into the reservoir; fracturing the rock with high-pressure fluid releases oil and gas held tightly in shale; and crude oil is separated by fractional distillation in a refinery, where the different hydrocarbons are boiled off at different temperatures to give gases, petrol, kerosene, diesel, lubricating oils and bitumen. Burning any of them produces carbon dioxide and water, and in practice also sulphur dioxide, oxides of nitrogen and soot, which are the raw material of smog and acid rain and a burden on people with asthma.\n\nFossil fuels are cheap per unit of energy, easy to store and transport, and the whole world's infrastructure is built around them: cars, ships, aircraft, generators and the fertiliser made from natural gas. Trinidad and Tobago's economy has rested on oil and gas for over a century, and Jamaica, with no production of its own, imports almost every litre it burns, so the oil price reaches directly into the electricity bill and the price of food. The problems are equally clear. The resource is finite and will run out; the greenhouse gases from burning it are driving climate change; spills damage coasts and fisheries; and prices are volatile and set elsewhere. Energy security - being able to rely on supplies that cannot be cut off - and the search for alternatives both begin with recognising that the fossil fuel age is a limited one.",
+        "objectives": [
+          "Describe how coal, oil and natural gas were formed and how they are extracted and refined",
+          "Explain the environmental effects of burning fossil fuels and the pressures for alternatives",
+          "Evaluate the advantages and disadvantages of fossil fuels for a small importing island economy"
+        ],
+        "concepts": [
+          "Coal",
+          "Petroleum",
+          "Natural gas",
+          "Fractional distillation",
+          "Non-renewable",
+          "Greenhouse gas",
+          "Reservoir rock",
+          "Energy security"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Fossil Fuel Match: Match each term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-24",
+        "title": "Alternative Energy Sources",
+        "content": "Alternative energy sources are those that are not the fossil fuels: solar, wind, water, geothermal, biomass and the energy of the sea. What they have in common is that they are renewable - the energy is replenished by sunlight, the Earth's heat or the movement of air and water - and that, in use, they produce little or no carbon dioxide.\n\nSolar energy can be used as heat or as electricity. A solar water heater, a black collector with a tank above it, supplies hot water at almost no running cost and is on thousands of Caribbean roofs; Barbados made them a standard by policy decades ago. A photovoltaic panel converts sunlight directly into electricity, and the price of panels has fallen so far that a school or a household can generate its own. Wind turbines have been installed on the ridges of Jamaica and on the islands of the eastern Caribbean, because the trade winds blow steadily there for most of the year. Geothermal power taps the heat of volcanic rock: Dominica, St Lucia, Nevis and Montserrat have all assessed the resource, and a plant produces steady power day and night. Hydroelectricity from mountain streams is small in the Caribbean but important in Guyana and Belize, and biomass - particularly bagasse, the fibre left after sugar cane is crushed - is burned to make electricity and heat in the cane industry.\n\nThe problems are real and are engineering problems, not reasons to give up. The sun does not shine at night and the wind does not always blow, so a grid needs storage (batteries, pumped hydro) or a mix of sources, and the grid itself must be managed to cope with power that comes from thousands of small sources rather than one power station. Land and capital are needed up front, and the running cost is then very low. The cheapest energy of all, however, is the energy that is never used: efficient lights, appliances, insulation and pumps reduce the size of the power station that has to be built. Renewable energy, energy efficiency and a fair price for the electricity that households and businesses generate for the grid are the three legs on which a Caribbean energy transition stands.",
+        "objectives": [
+          "Compare the main renewable energy sources and how each is converted into electricity or heat",
+          "Evaluate the strengths and the limits of renewable sources, especially intermittency",
+          "Explain why energy efficiency is the cheapest way to meet a growing demand for electricity"
+        ],
+        "concepts": [
+          "Renewable energy",
+          "Solar photovoltaic",
+          "Wind turbine",
+          "Geothermal",
+          "Biomass",
+          "Bagasse",
+          "Intermittency",
+          "Battery storage"
+        ],
+        "experiment": {
+          "type": "classifier-sim",
+          "description": "Renewable Sort: Sort each energy source into the group it belongs to."
+        }
+      }
+    ]
   },
   {
     "id": "is-c8",
@@ -2048,7 +2627,7 @@
     "lessons": [
       {
         "id": "is-l4-2",
-        "title": "Forces, Motion and Pressure",
+        "title": "Principles of Forces, Motion and Pressure",
         "content": "A force is a push or a pull that can change an object's speed, direction or shape; it is measured in newtons. Forces are often in balance, as when a book rests on a table (weight downward balanced by the table's upward force), and motion changes only when the forces are unbalanced. Friction opposes motion between surfaces and produces heat; it is reduced by lubrication, streamlining and bearings, and it is useful when we need grip - walking, braking, tyres on a wet road.\n\nSpeed is distance divided by time, and velocity includes direction; acceleration measures how quickly velocity changes. Objects fall under gravity with an acceleration of about 10 metres per second each second, but air resistance limits the top speed of a falling object. Mass and weight are different: mass is the amount of matter in kilograms and does not change with location, while weight is the force in newtons and depends on gravity. Pressure is force per unit area, which is why a sharp knife cuts more easily than a blunt one and why wide tyres sink less in soft ground.\n\nThese ideas explain equipment around the home and workplace: brakes, seat belts and airbags, pumps, hydraulic jacks, syringes and water tanks. A small force applied over a small area produces a large transmitted pressure in hydraulic systems, which is how a jack lifts a car.",
         "objectives": [
           "Describe the effects of balanced and unbalanced forces",
@@ -2068,6 +2647,54 @@
         "experiment": {
           "type": "balance-scale",
           "description": "Force Terms Match: Match each force, motion and pressure term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-25",
+        "title": "Gravity and Stability",
+        "content": "Gravity is the force of attraction that every mass exerts on every other mass, and it is the force that keeps us on the Earth and holds the Moon in orbit. The Earth's pull on an object is its weight, measured in newtons, and weight is calculated as mass multiplied by the gravitational field strength, about 9.8 newtons per kilogram at the Earth's surface, or 10 for quick calculations. Mass, in kilograms, is the same everywhere; weight changes with the strength of gravity, so a person weighs about one sixth as much on the Moon.\n\nStability is a separate question from gravity: it is about what happens when something is pushed. An object is stable if a small push makes it rock and then settle back where it was. The test is whether the line of action of its weight - a vertical line drawn straight down from its centre of gravity - still falls inside the area of its base. Rock the object far enough and the line falls outside the base, the weight and the pivot create a turning effect, and the object topples. This gives two rules that explain almost everything: a wider base makes an object more stable, and a lower centre of gravity makes it more stable, because both make it harder for the vertical line to leave the base.\n\nEvery one of the observations students make around them follows from those two rules. A tall thin vase topples more easily than a squat bowl. A double-decker bus leans outwards on a corner because its centre of gravity is high, so passengers are told to hold on and speed is limited. A crane uses wide outriggers to increase its base. Racing cars are built long, wide and low. A water tank on a roof, a ladder against a wall, a wardrobe that must be fixed to the wall in an earthquake zone, a retaining wall holding back a hillside, and a hurricane-resistant house with a low roof and a tied-down frame are all stability engineering. Ships are the same problem in a fluid: the hull must be loaded so that it stays upright, and a ship loaded too tall for its beam will capsize.",
+        "objectives": [
+          "Distinguish mass from weight and calculate weight from mass",
+          "Use the line of action of the weight and the base area to explain why an object topples or stays stable",
+          "Apply the rules of stability to vehicles, buildings and boats"
+        ],
+        "concepts": [
+          "Gravity",
+          "Weight",
+          "Stability",
+          "Base area",
+          "Centre of gravity",
+          "Toppling",
+          "Line of action",
+          "Metacentre"
+        ],
+        "experiment": {
+          "type": "matching-game",
+          "description": "Gravity and Stability Match: Match each term to the meaning that matches it."
+        }
+      },
+      {
+        "id": "is-l23-26",
+        "title": "Centre of Gravity and Equilibrium",
+        "content": "The centre of gravity of an object is the point at which its whole weight may be taken to act. For a uniform, symmetrical object it is at the geometric centre: the centre of a ruler, the middle of a uniform disc, the midpoint of a sphere. For an irregular shape it must be found. Hang a lamina from a pin through a hole near its edge, let it swing freely, and hang a plumb line from the same pin: the centre of gravity lies somewhere on the vertical line the plumb line traces, because that is the only line about which the weight produces no turning effect. Mark the line, hang the lamina from a second hole, mark that line too, and the two lines cross at the centre of gravity.\n\nA body is in equilibrium when the forces on it balance and the turning effects on it balance. There are three kinds. In stable equilibrium a small displacement raises the centre of gravity and the object returns - a cone standing on its base. In unstable equilibrium a small displacement lowers the centre of gravity and the object moves further away - the same cone balanced on its point. In neutral equilibrium the centre of gravity stays at the same height however the object is moved - a ball on a flat table, or a cone lying on its side.\n\nTurning effects are calculated as moments, and the moment of a force about a pivot is the force multiplied by the perpendicular distance from the pivot to the line of action. The principle of moments says that for a body in equilibrium the total clockwise moment equals the total anticlockwise moment, which is why a small child can balance a large adult on a see-saw by sitting further from the pivot. The same calculation sizes a crane's counterweight, decides where to put a load in a boat so that it floats level, explains why a heavy door is pushed near the handle rather than near the hinge, and lets a mobile be balanced above a cot. Equilibrium is the quietest and most useful state in mechanics, and the centre of gravity is the point that decides whether a body is in it.",
+        "objectives": [
+          "Find the centre of gravity of an irregular lamina using a plumb line",
+          "Classify equilibrium as stable, unstable or neutral and explain each in terms of the centre of gravity",
+          "Apply the principle of moments to a balanced beam and to a practical situation"
+        ],
+        "concepts": [
+          "Centre of gravity",
+          "Plumb line",
+          "Moment",
+          "Principle of moments",
+          "Stable equilibrium",
+          "Unstable equilibrium",
+          "Neutral equilibrium",
+          "Counterweight"
+        ],
+        "experiment": {
+          "type": "interactive-pathway",
+          "description": "Finding the Centre of Gravity in Order: Arrange the steps of the plumb-line method in order."
         }
       }
     ]

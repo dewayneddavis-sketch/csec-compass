@@ -119,17 +119,17 @@ check(
     : `catalog entries with no content: ${missingContent.join(", ")}`
 );
 
-// The one subject whose module shape is deliberately ahead of its lessons.
-// These three modules are NAMED, not merely tolerated: the guard stays strict
-// for every other module of every other subject, and it also fails if one of
-// these stops being empty (a lesson landed, so the declared set is out of date).
-// Integrated Science ships the owner's 24-module plan; 21 of them have lessons,
-// after the Section A build filled is-a5, is-a6 and is-a7 and the Section B build
-// filled is-b1..is-b9. Only the three Section C modules still to be built are empty.
+// The one subject whose module shape was deliberately ahead of its lessons.
+// When a module is empty it must be NAMED here, not merely tolerated: the guard
+// stays strict for every other module of every other subject, and it also fails
+// if a named module stops being empty (a lesson landed, so the declared set is
+// out of date). Integrated Science shipped the owner's 24-module plan ahead of
+// its lessons and the declaration held the gap open through Sections A and B.
+// The Section C slice filled is-c1, is-c6 and is-c7 - the last three - so the
+// declaration is now EMPTY: every one of the 24 modules holds at least one
+// lesson, and the rule binds them all with nothing excused.
 const DECLARED_EMPTY_MODULES = {
-  "integrated-science": [
-    "is-c1", "is-c6", "is-c7",
-  ],
+  "integrated-science": [],
 };
 
 // Pure, so the red controls can drive it with synthetic data instead of mutating
@@ -328,7 +328,8 @@ function control(name, expected, run) {
 // The controls read real data, so first prove that data can carry them: a
 // control whose subject or module is missing tests nothing.
 check(isModules.some((m) => Array.isArray(m.lessons) && m.lessons.length > 0), "a non-empty Integrated Science module exists for the control to empty");
-check(isModules.some((m) => isDeclared.includes(m.id)), "a declared-empty Integrated Science module exists for the control to revive");
+check(isDeclared.length === 0 && isModules.every((m) => Array.isArray(m.lessons) && m.lessons.length > 0),
+  `the declared-empty set has ended at zero: all ${isModules.length} Integrated Science modules hold lessons, so nothing is excused`);
 check(!!strictSubject, `a finished subject ships modules for the controls to bind (${strictSubject || "none found"})`);
 
 control("emptying one more Integrated Science module reds the run", "holds no lesson and is not declared empty", () => {
@@ -348,11 +349,18 @@ control(`giving ${strictSubject} an empty module reds the run`, "holds no lesson
   return moduleShapeProblems(mods, []);
 });
 
+// The tree no longer declares any module empty, so this control SYNTHESISES the
+// state it needs: it empties a real module and declares it, then writes a lesson
+// into it. A control that read "the first declared-empty module" of an empty list
+// would test nothing at all.
 control("writing a lesson into a declared-empty Integrated Science module reds the run", "now holds lessons", () => {
   const mods = clone(isModules);
-  const revived = mods.find((m) => isDeclared.includes(m.id));
+  const revived = mods.find((m) => Array.isArray(m.lessons) && m.lessons.length > 0);
+  const declared = [revived.id];
+  revived.lessons = [];
+  if (moduleShapeProblems(mods, declared).length) throw new Error("the synthesised declared-empty state does not hold");
   revived.lessons = [{ id: "red-control-lesson", title: "red control lesson" }];
-  return moduleShapeProblems(mods, isDeclared);
+  return moduleShapeProblems(mods, declared);
 });
 
 console.log(`\n${pass} passed, ${fail} failed${notCaught ? `, ${notCaught} red control(s) not caught` : ""}`);
