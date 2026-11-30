@@ -1,57 +1,5 @@
 [
   {
-    "id": "kc1",
-    "question": "Which apparatus should be used to hold a test tube being heated?",
-    "options": [
-      "Tongs",
-      "Test tube holder",
-      "Spatula",
-      "Funnel"
-    ],
-    "answer": "Test tube holder",
-    "explanation": "A test tube holder keeps the hand away from the hot glass.",
-    "topic": "is-l1-1"
-  },
-  {
-    "id": "kc3",
-    "question": "The SI unit of force is the:",
-    "options": [
-      "Kilogram",
-      "Newton",
-      "Joule",
-      "Watt"
-    ],
-    "answer": "Newton",
-    "explanation": "Force is measured in newtons.",
-    "topic": "is-l1-2"
-  },
-  {
-    "id": "kc5",
-    "question": "In an investigation into how light affects plant growth, the dependent variable is:",
-    "options": [
-      "Amount of light",
-      "Height of the plant",
-      "Type of soil",
-      "Size of pot"
-    ],
-    "answer": "Height of the plant",
-    "explanation": "The dependent variable is what is measured as a result.",
-    "topic": "is-l1-3"
-  },
-  {
-    "id": "kc6",
-    "question": "Which graph is best for comparing the amount of waste produced by five schools?",
-    "options": [
-      "Line graph",
-      "Bar chart",
-      "Pie chart of one school",
-      "Scatter graph"
-    ],
-    "answer": "Bar chart",
-    "explanation": "Bar charts compare values across categories.",
-    "topic": "is-l1-3"
-  },
-  {
     "id": "kc7",
     "question": "Which structure controls what enters and leaves a cell?",
     "options": [
@@ -65,17 +13,17 @@
     "topic": "is-l2-1"
   },
   {
-    "id": "kc8",
-    "question": "A plant wilts in dry soil because:",
+    "id": "kc28",
+    "question": "Which of these infections is caused by a bacterium and can be treated with antibiotics?",
     "options": [
-      "Cells lose water and become flaccid",
-      "Cells gain water and burst",
-      "Chlorophyll is destroyed",
-      "Roots stop respiring"
+      "Gonorrhoea",
+      "HIV",
+      "Genital herpes",
+      "Hepatitis B"
     ],
-    "answer": "Cells lose water and become flaccid",
-    "explanation": "Without water uptake, cells lose turgor and the plant droops.",
-    "topic": "is-l2-1"
+    "answer": "Gonorrhoea",
+    "explanation": "Gonorrhoea is bacterial, so antibiotics cure it; the other three are viral.",
+    "topic": "is-l8-4"
   },
   {
     "id": "kc9",
@@ -91,95 +39,69 @@
     "topic": "is-l2-2"
   },
   {
-    "id": "kc10",
-    "question": "Which substance is needed for aerobic respiration?",
+    "id": "kc29",
+    "question": "Which blood vessels carry blood back towards the heart?",
     "options": [
-      "Carbon dioxide",
+      "Veins",
+      "Arteries",
+      "Capillaries",
+      "Bronchi"
+    ],
+    "answer": "Veins",
+    "explanation": "Veins carry blood back to the heart and have valves to stop it flowing backwards.",
+    "topic": "is-l10-2"
+  },
+  {
+    "id": "kc30",
+    "question": "Which type of joint is found at the elbow?",
+    "options": [
+      "Hinge",
+      "Ball and socket",
+      "Pivot",
+      "Fixed"
+    ],
+    "answer": "Hinge",
+    "explanation": "A hinge joint allows movement in one plane only, like the elbow and the knee.",
+    "topic": "is-l11-2"
+  },
+  {
+    "id": "kc31",
+    "question": "Which waste product is removed from the blood by the kidneys?",
+    "options": [
+      "Urea",
+      "Glucose",
       "Oxygen",
-      "Ethanol",
-      "Lactic acid"
+      "Carbon dioxide"
     ],
-    "answer": "Oxygen",
-    "explanation": "Aerobic respiration requires oxygen to release energy from glucose.",
-    "topic": "is-l2-2"
+    "answer": "Urea",
+    "explanation": "The kidneys filter urea out of the blood and pass it out in the urine.",
+    "topic": "is-l12-1"
   },
   {
-    "id": "kc11",
-    "question": "In an ecosystem, energy enters mainly from:",
+    "id": "kc32",
+    "question": "Which method of pest control uses the pest's natural enemy against it?",
     "options": [
-      "The soil",
-      "Sunlight",
-      "Decomposers",
-      "Rainfall"
+      "Biological control",
+      "Chemical control with insecticide",
+      "Burning the crop remains",
+      "Spraying with detergent"
     ],
-    "answer": "Sunlight",
-    "explanation": "Producers capture light energy, which then passes along food chains.",
-    "topic": "is-l2-3"
+    "answer": "Biological control",
+    "explanation": "Biological control introduces or encourages a predator or parasite of the pest.",
+    "topic": "is-l13-2"
   },
   {
-    "id": "kc12",
-    "question": "Which is an example of habitat destruction?",
+    "id": "kc3",
+    "question": "The SI unit of force is the:",
     "options": [
-      "Replanting a mangrove swamp",
-      "Clearing forest for a housing scheme",
-      "Building a wildlife reserve",
-      "Composting kitchen waste"
+      "Kilogram",
+      "Newton",
+      "Joule",
+      "Watt"
     ],
-    "answer": "Clearing forest for a housing scheme",
-    "explanation": "Removing vegetation destroys shelter and food for many species.",
-    "topic": "is-l2-3"
-  },
-  {
-    "id": "kc13",
-    "question": "Which statement about gas particles is correct?",
-    "options": [
-      "They are tightly packed and vibrate in place",
-      "They are far apart and move rapidly",
-      "They cannot move",
-      "They are fixed in a regular pattern"
-    ],
-    "answer": "They are far apart and move rapidly",
-    "explanation": "The particle model explains why gases fill containers and compress easily.",
-    "topic": "is-l3-1"
-  },
-  {
-    "id": "kc14",
-    "question": "Which method would separate a mixture of sand and water?",
-    "options": [
-      "Distillation",
-      "Filtration",
-      "Chromatography",
-      "Neutralisation"
-    ],
-    "answer": "Filtration",
-    "explanation": "Sand is insoluble, so filter paper traps it.",
-    "topic": "is-l3-2"
-  },
-  {
-    "id": "kc15",
-    "question": "A solution with pH 12 is:",
-    "options": [
-      "Strongly acidic",
-      "Neutral",
-      "Alkaline",
-      "Weakly acidic"
-    ],
-    "answer": "Alkaline",
-    "explanation": "Values above 7 are alkaline, and 12 is strongly so.",
-    "topic": "is-l3-3"
-  },
-  {
-    "id": "kc16",
-    "question": "Antacid tablets relieve indigestion because they:",
-    "options": [
-      "Add acid",
-      "Neutralise stomach acid",
-      "Increase acidity",
-      "Coat the throat"
-    ],
-    "answer": "Neutralise stomach acid",
-    "explanation": "They are bases that neutralise excess hydrochloric acid.",
-    "topic": "is-l3-3"
+    "answer": "Newton",
+    "explanation": "Force is measured in newtons.",
+    "topic": "is-l1-2"
   },
   {
     "id": "kc17",
@@ -195,30 +117,30 @@
     "topic": "is-l4-1"
   },
   {
-    "id": "kc18",
-    "question": "A force of 20 N moves a box 3 m. The work done is:",
+    "id": "kc21",
+    "question": "Which component measures current in a circuit?",
     "options": [
-      "6 J",
-      "23 J",
-      "60 J",
-      "0.15 J"
+      "Voltmeter",
+      "Ammeter",
+      "Fuse",
+      "Resistor"
     ],
-    "answer": "60 J",
-    "explanation": "Work = force x distance = 20 x 3.",
-    "topic": "is-l4-2"
+    "answer": "Ammeter",
+    "explanation": "An ammeter is connected in series to measure current.",
+    "topic": "is-l5-1"
   },
   {
-    "id": "kc19",
-    "question": "Wide foundations are used under buildings because they:",
+    "id": "kc1",
+    "question": "Which apparatus should be used to hold a test tube being heated?",
     "options": [
-      "Increase pressure",
-      "Reduce pressure by spreading the load",
-      "Increase weight",
-      "Reduce friction"
+      "Tongs",
+      "Test tube holder",
+      "Spatula",
+      "Funnel"
     ],
-    "answer": "Reduce pressure by spreading the load",
-    "explanation": "A larger area lowers the pressure on the ground.",
-    "topic": "is-l4-2"
+    "answer": "Test tube holder",
+    "explanation": "A test tube holder keeps the hand away from the hot glass.",
+    "topic": "is-l1-1"
   },
   {
     "id": "kc20",
@@ -234,43 +156,82 @@
     "topic": "is-l4-3"
   },
   {
-    "id": "kc21",
-    "question": "Which component measures current in a circuit?",
+    "id": "kc33",
+    "question": "Which property makes plastic a good material for the handle of a saucepan?",
     "options": [
-      "Voltmeter",
-      "Ammeter",
-      "Fuse",
-      "Resistor"
+      "It is a poor conductor of heat",
+      "It is a very good conductor of heat",
+      "It melts at a low temperature",
+      "It is heavier than metal"
     ],
-    "answer": "Ammeter",
-    "explanation": "An ammeter is connected in series to measure current.",
-    "topic": "is-l5-1"
+    "answer": "It is a poor conductor of heat",
+    "explanation": "A poor conductor keeps the heat in the pan and away from the hand.",
+    "topic": "is-l19-2"
   },
   {
-    "id": "kc22",
-    "question": "Which device converts electrical energy into kinetic energy using magnetism?",
+    "id": "kc34",
+    "question": "Which method protects iron from rusting by coating it with a layer of zinc?",
     "options": [
-      "Generator",
-      "Electric motor",
-      "Transformer",
-      "Thermometer"
+      "Galvanising",
+      "Anodising",
+      "Painting",
+      "Alloying with chromium"
     ],
-    "answer": "Electric motor",
-    "explanation": "A current-carrying coil in a magnetic field turns, driving the motor.",
-    "topic": "is-l5-2"
+    "answer": "Galvanising",
+    "explanation": "Galvanising dips the iron in molten zinc, which also protects it where the coat is scratched.",
+    "topic": "is-l20-4"
   },
   {
-    "id": "kc23",
-    "question": "A wooden spoon is used to stir hot food because wood:",
+    "id": "kc14",
+    "question": "Which method would separate a mixture of sand and water?",
     "options": [
-      "Conducts heat well",
-      "Is a poor conductor of heat",
-      "Reflects radiation",
-      "Is a good conductor"
+      "Distillation",
+      "Filtration",
+      "Chromatography",
+      "Neutralisation"
     ],
-    "answer": "Is a poor conductor of heat",
-    "explanation": "Wood insulates, so the handle stays cool enough to hold.",
-    "topic": "is-l5-3"
+    "answer": "Filtration",
+    "explanation": "Sand is insoluble, so filter paper traps it.",
+    "topic": "is-l3-2"
+  },
+  {
+    "id": "kc35",
+    "question": "Which method removes temporary hardness from water but leaves permanent hardness behind?",
+    "options": [
+      "Boiling",
+      "Adding washing soda",
+      "Ion exchange",
+      "Filtration through sand"
+    ],
+    "answer": "Boiling",
+    "explanation": "Boiling breaks down the hydrogencarbonates, which is why temporary hardness leaves scale in a kettle.",
+    "topic": "is-l22-3"
+  },
+  {
+    "id": "kc37",
+    "question": "Which force keeps a satellite in orbit around the Earth?",
+    "options": [
+      "Gravity",
+      "Friction",
+      "Upthrust",
+      "Magnetism"
+    ],
+    "answer": "Gravity",
+    "explanation": "Gravity pulls the satellite towards the Earth and provides the force that bends its path into an orbit.",
+    "topic": "is-l23-2"
+  },
+  {
+    "id": "kc36",
+    "question": "Which is the largest planet in the Solar System?",
+    "options": [
+      "Jupiter",
+      "Saturn",
+      "Neptune",
+      "Earth"
+    ],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the largest gas giant, with a mass greater than all the other planets together.",
+    "topic": "is-l23-3"
   },
   {
     "id": "kc24",
@@ -284,6 +245,19 @@
     "answer": "Metamorphic",
     "explanation": "Metamorphic rocks are altered by heat and pressure.",
     "topic": "is-l6-1"
+  },
+  {
+    "id": "kc11",
+    "question": "In an ecosystem, energy enters mainly from:",
+    "options": [
+      "The soil",
+      "Sunlight",
+      "Decomposers",
+      "Rainfall"
+    ],
+    "answer": "Sunlight",
+    "explanation": "Producers capture light energy, which then passes along food chains.",
+    "topic": "is-l2-3"
   },
   {
     "id": "kc25",
@@ -312,16 +286,42 @@
     "topic": "is-l6-3"
   },
   {
-    "id": "kc27",
-    "question": "Water conservation in the home includes:",
+    "id": "kc38",
+    "question": "Which fishing method is most likely to catch large amounts of unwanted species as bycatch?",
     "options": [
-      "Leaving taps running",
-      "Fixing leaks and using efficient fittings",
-      "Watering at midday",
-      "Washing cars daily"
+      "Trawling",
+      "Using a fish trap",
+      "Line fishing with a single hook",
+      "Hand gathering"
     ],
-    "answer": "Fixing leaks and using efficient fittings",
-    "explanation": "Leaks waste large volumes and efficient fittings cut use per task.",
-    "topic": "is-l6-3"
+    "answer": "Trawling",
+    "explanation": "A trawl sweeps a wide net through the water and takes everything in its path.",
+    "topic": "is-l23-19"
+  },
+  {
+    "id": "kc39",
+    "question": "Which fossil fuel is mainly methane?",
+    "options": [
+      "Natural gas",
+      "Coal",
+      "Petrol",
+      "Diesel"
+    ],
+    "answer": "Natural gas",
+    "explanation": "Natural gas is mostly methane, which burns with a clean blue flame.",
+    "topic": "is-l23-23"
+  },
+  {
+    "id": "kc18",
+    "question": "A force of 20 N moves a box 3 m. The work done is:",
+    "options": [
+      "6 J",
+      "23 J",
+      "60 J",
+      "0.15 J"
+    ],
+    "answer": "60 J",
+    "explanation": "Work = force x distance = 20 x 3.",
+    "topic": "is-l4-2"
   }
 ]

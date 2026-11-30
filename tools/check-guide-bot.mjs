@@ -351,10 +351,15 @@ check(
   [...stated].every((n) => allowedSizes.has(n)),
   `stated ${[...stated]}, allowed ${[...allowedSizes]}`
 );
-// RED CONTROL, in-file: a typed "200 questions" claim must fail the same scan.
+// RED CONTROL, in-file: a typed claim about a bank size that does NOT ship must fail the same
+// scan. The number is DERIVED from the shipped set, never typed: the first version of this
+// control typed "200", and the day Integrated Science's bank really became 200 the control
+// started asserting that a true statement was false — it went red without the guard changing.
+// A control keyed to a literal is a control that expires.
+const unshippedSize = Math.max(...allowedSizes) + 1;
 check(
-  "RED CONTROL: a typed 200-question claim fails the advertised-size scan",
-  ![...statedSizes("a 200 questions bank")].every((n) => allowedSizes.has(n)),
+  "RED CONTROL: a typed claim about a bank size that does not ship fails the advertised-size scan",
+  ![...statedSizes(`a ${unshippedSize} questions bank`)].every((n) => allowedSizes.has(n)),
   `allowed ${[...allowedSizes]}`
 );
 

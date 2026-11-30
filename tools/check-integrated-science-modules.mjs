@@ -68,7 +68,15 @@ const MODULES = `content/${SUBJECT}/modules.json`;
 const MIRROR = `public/${MODULES}`;
 const METADATA = `content/${SUBJECT}/metadata.json`;
 const META_MIRROR = `public/${METADATA}`;
-const BANKS = ["practice.json", "knowledge-check.json", "paper2.json", "sba.json"];
+// The two banks this harness still freezes. practice.json and knowledge-check.json came out of
+// this list when the bank re-balance (docs/integrated-science-bank-rebalance.md) rewrote them on
+// purpose: the section build froze all four, and a frozen bank cannot be re-balanced. The pin on
+// those two did not weaken, it MOVED to a stricter one — tools/check-integrated-science-bank-balance.mjs
+// asserts their exact size, their paper split, every lesson drilled, the KC module coverage and the
+// ledger's arithmetic, which is more than "the bytes did not move" ever said. paper2.json and
+// sba.json stay here because this pass does not touch them, and the bank-drift control is aimed at
+// paper2.json so the "unchanged unless pinned" rule is still proved by a mutation that bites.
+const BANKS = ["paper2.json", "sba.json"];
 const BASELINE = "origin/main";
 
 // The owner's 24 modules: id, title, and the number of chapters the chapters file lists under each.
@@ -360,7 +368,7 @@ export function runChecks(st) {
   }
 
   // ---------------------------------------------------------------- 7. banks and figures did not move
-  section("7. the banks and every figures[].src are byte-unchanged against origin/main");
+  section("7. the two banks this pass does not touch, and every figures[].src, are byte-unchanged against origin/main");
   check(!st.baseline.error, `origin/main is readable (git show failed: ${st.baseline.error})`);
   if (!st.baseline.error) {
     for (const b of BANKS)
@@ -486,8 +494,8 @@ export const RED_CONTROLS = {
   },
   // one byte of the public mirror moves
   "mirror-perturbed": (st) => { st.mirrorText = st.mirrorText.replace("{", "{ "); },
-  // one byte of a bank moves — the git baseline must notice
-  "bank-drift": (st) => { st.banks["practice.json"] = st.banks["practice.json"].replace("{", "{ "); },
+  // one byte of a bank this pass does not touch moves — the git baseline must notice
+  "bank-drift": (st) => { st.banks["paper2.json"] = st.banks["paper2.json"].replace("{", "{ "); },
   // a figure is re-pointed
   "figure-src-moved": (st) => {
     const l = moduleOf(st, "is-l2-1").lessons.find((x) => x.id === "is-l2-1");
@@ -578,7 +586,7 @@ export const RED_EXPECT = {
   "lesson-duplicated": ["no lesson id appears twice across the 24 modules (is-l6-1)"],
   "generic-module-id": ["no module id matches ^is-mod- (found: is-mod-1)"],
   "mirror-perturbed": ["public/content/integrated-science/modules.json is byte-identical to content/integrated-science/modules.json"],
-  "bank-drift": ["content/integrated-science/practice.json is byte-unchanged against origin/main"],
+  "bank-drift": ["content/integrated-science/paper2.json is byte-unchanged against origin/main"],
   "figure-src-moved": ["is-l2-1's figures[].src array is byte-unchanged against origin/main"],
   "sharpened-title-drifted": ['is-l3-1\'s title is the pinned chapter name "Properties of States of Matter" (found "States of Matter and Changes")'],
   "untouched-title-changed": ['is-l6-2\'s title is unchanged (found "Weather and Climate", was "Weather, Climate and the Water Cycle")'],

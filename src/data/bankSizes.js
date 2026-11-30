@@ -19,7 +19,11 @@ export const KNOWLEDGE_CHECK_DEFAULT = 25;
 // assertion exists to catch (tools/check-subject-catalog.mjs).
 // Mathematics is the owner's one exception (ruling 2026-11-05): a 150-question
 // practice bank, 30 per paper. Its knowledge check stays 25.
-export const PRACTICE_BANK_OVERRIDES = { mathematics: 150 };
+// Integrated Science is the owner's second exception (ruling 2026-11-28): 200 questions,
+// 40 per paper, because its coverage build took the subject to 96 lessons and a
+// 100-question bank would give every lesson a single question. Its knowledge check
+// stays 25. docs/integrated-science-bank-rebalance.md holds the trade.
+export const PRACTICE_BANK_OVERRIDES = { mathematics: 150, "integrated-science": 200 };
 
 export function practiceBankSize(subjectId) {
   return Object.prototype.hasOwnProperty.call(PRACTICE_BANK_OVERRIDES, subjectId)
