@@ -36,7 +36,9 @@
 //      origin/main: re-homing moves a lesson between modules, it does not rewrite it. Their TITLES are
 //      unchanged too, except for the three pinned in SHARPENED_TITLES, which the chapter build retitled so
 //      that the chapter each already taught is findable by name; a retitle to anything but the pinned
-//      wording reds the run;
+//      wording reds the run. The COPY is rewritten only where REWRITTEN_COPY declares the exact edit, and
+//      then the pin gets stricter, not weaker: the tree must equal the origin/main copy with precisely
+//      those substitutions applied, so a partial revert or a stray sentence reds the run;
 //   9. content/ and public/content/ are byte-identical for every file this harness reads.
 //
 // What it CANNOT prove: that a lesson belongs under the module it was put in — that is a reading judgement
@@ -49,7 +51,7 @@
 // the control is FOR still checks anything.
 //
 // Usage
-//   node tools/check-integrated-science-modules.mjs                  # the real check + all 16 red controls
+//   node tools/check-integrated-science-modules.mjs                  # the real check + all 21 red controls
 //   node tools/check-integrated-science-modules.mjs --no-red-control # the real check only
 //   node tools/check-integrated-science-modules.mjs --red-control lesson-dropped
 import fs from "node:fs";
@@ -205,6 +207,22 @@ export const SHARPENED_TITLES = {
   "is-l4-2": "Principles of Forces, Motion and Pressure",
 };
 
+// The four prose fix-ups the Section C gate found (branch is-section-c-prose-fixups) rewrite TWO of the
+// re-homed lessons, because a chapter named in a title must be TAUGHT, not gestured at: is-l6-1's soil
+// paragraph now explains how soil forms (weathering, humus, soil organisms, the centuries it takes) and
+// is-l6-3's water paragraph now walks the treatment stages and why their order matters. Each entry below
+// declares the exact edit; the tree's copy must equal the origin/main copy with those substitutions
+// applied and nothing else, so a partial revert or a stray sentence reds the run. The other two fix-ups
+// (is-l23-2's date, is-l23-25's metacentre) are chapter-build lessons this harness never froze.
+export const REWRITTEN_COPY = {
+  "is-l6-1": [
+    { from: "of weathered rock mixed with organic matter, air and water. Its fertility depends on mineral particl", to: "of weathered rock mixed with organic matter, air and water. Formation begins when the rock is broken down where it lies: rain and running water wear it away, the daily heating and cooling of the surface cracks it, water freezing in those cracks prises pieces off, and roots widen the gaps they grow into. The loose mineral grains left behind are slowly colonised by plants and soil animals, and as these die and decay, bacteria and fungi break their remains down into humus, which works into the grains and darkens them. The process is slow: a few centimetres of soil can take centuries to build, which is why soil stripped off by erosion is not replaced within a farmer's lifetime. Its fertility depends on mineral particl" },
+  ],
+  "is-l6-3": [
+    { from: " rainfall, rivers and aquifers. Water is treated before use by screening, settling, filtration and disinfection, and used water must be treated before it is returned to the environment. In the home, conservation means fixin", to: " rainfall, rivers and aquifers. Water is treated before use in stages, and the order matters because each stage hands the next one something it can cope with. Screening at the intake removes sticks, leaves, rags and other large debris that would clog the works. Coagulation and settling come next: a chemical is added that makes the fine suspended particles clump into larger, heavier flocs, which sink to the bottom as sludge and carry much of the cloudiness and the microbes attached to those particles down with them. Filtration through beds of sand and gravel traps most of what is left. Disinfection comes last, with chlorine, ozone or ultraviolet light, and kills the pathogens that remain; it comes last because the earlier stages have already taken out the material that would shield those pathogens and use up the disinfectant. Used water must be treated in the same spirit before it is returned to the environment, and a treatment works is only as good as the water entering it and the tests that check what leaves it. In the home, conservation means fixin" },
+  ],
+};
+
 /** Read a file as it stands on origin/main. Never a copy: a hardcoded baseline proves nothing. */
 function fromGit(rel) {
   return execFileSync("git", ["show", `${BASELINE}:${rel}`], {
@@ -221,6 +239,7 @@ function loadState() {
     placement: clone(PLACEMENT),
     newLessons: clone(NEW_LESSONS),
     sharpened: clone(SHARPENED_TITLES),
+    rewritten: clone(REWRITTEN_COPY),
     modules: JSON.parse(modulesText),
     modulesText,
     mirrorText: read(MIRROR),
@@ -378,10 +397,24 @@ export function runChecks(st) {
       const before = baseLessons.get(id);
       check(!!before, `${id} exists on ${BASELINE}`);
       if (!now || !before) continue;
-      // The science itself is frozen: the chapter build may retitle a lesson, never rewrite it.
-      const fields = ["content", "concepts", "objectives", "experiment"];
+      // The science itself is frozen: the chapter build may retitle a lesson, never rewrite it — and a
+      // rewrite is allowed only where REWRITTEN_COPY declares the exact edit, checked as a substitution
+      // on the origin/main copy so that a partial revert or a stray sentence still reds the run.
+      const edits = st.rewritten[id];
+      const fields = ["content", "concepts", "objectives", "experiment"].filter((f) => !(edits && f === "content"));
       const drift = fields.filter((f) => JSON.stringify(now[f]) !== JSON.stringify(before[f]));
       check(drift.length === 0, `${id}'s ${fields.join("/")} is unchanged (drifted: ${drift.join(", ") || "none"})`);
+      if (edits) {
+        // The pin holds in both worlds: before the fix-up lands on origin/main the tree must be the
+        // origin/main copy with exactly the declared substitution applied; after it lands, the tree must
+        // be the origin/main copy unchanged. Either way the pinned new prose must still be there.
+        const base = String(before.content);
+        const expected = edits.reduce((s, e) => (s.split(e.from).length - 1 === 1 ? s.replace(e.from, e.to) : s), base);
+        check(now.content === expected,
+          `${id}'s content is the ${BASELINE} copy with exactly its pinned ${edits.length} edit(s) applied (drifted: ${now.content === expected ? "none" : "yes"})`);
+        check(edits.every((e) => String(now.content).includes(e.to)),
+          `${id}'s content still carries the prose its rewrite pins`);
+      }
       // A title is unchanged too, unless this build pinned a sharpened one for it.
       const pinned = st.sharpened[id];
       if (pinned) check(now.title === pinned, `${id}'s title is the pinned chapter name "${pinned}" (found "${now.title}")`);
@@ -389,6 +422,8 @@ export function runChecks(st) {
     }
     for (const id of Object.keys(st.sharpened))
       check(LESSON_ORDER.includes(id), `the sharpened-title table names a lesson this build re-homed (${id})`);
+    for (const id of Object.keys(st.rewritten))
+      check(LESSON_ORDER.includes(id), `the rewritten-copy table names a lesson this build re-homed (${id})`);
   }
 
   // ---------------------------------------------------------------- 9. the two trees
@@ -507,6 +542,19 @@ export const RED_CONTROLS = {
   "undeclared-lesson": (st) => {
     st.modules.find((x) => x.id === "is-b6").lessons.push({ id: "is-zz-1", title: "A lesson nobody declared" });
   },
+  // the pinned rewrite drifts: one extra sentence is appended to the lesson whose copy REWRITTEN_COPY
+  // declares, so the tree no longer equals the origin/main copy with exactly that edit applied
+  "rewritten-copy-drifted": (st) => {
+    const l = moduleOf(st, "is-l6-1").lessons.find((x) => x.id === "is-l6-1");
+    l.content = l.content + " Soil is also very interesting.";
+  },
+  // the pin's other half: the fix is undone — the lesson is put back to the origin/main copy — so the
+  // tree no longer carries the prose the rewrite pins
+  "rewritten-fix-reverted": (st) => {
+    const l = moduleOf(st, "is-l6-3").lessons.find((x) => x.id === "is-l6-3");
+    const base = st.baseline.modules.flatMap((m) => m.lessons || []).find((x) => x.id === "is-l6-3");
+    l.content = base.content;
+  },
 };
 
 // What each control must be caught BY.
@@ -551,6 +599,8 @@ export const RED_EXPECT = {
     "module is-c7 holds no chapter-build lesson that another module declares (found: is-l23-26)",
   ],
   "undeclared-lesson": ["no lesson appears that this harness has never heard of (unexpected: is-zz-1)"],
+  "rewritten-copy-drifted": ["is-l6-1's content is the origin/main copy with exactly its pinned 1 edit(s) applied (drifted: yes)"],
+  "rewritten-fix-reverted": ["is-l6-3's content still carries the prose its rewrite pins"],
 };
 
 function runControl(name) {
