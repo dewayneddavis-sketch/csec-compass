@@ -548,12 +548,13 @@ export const RED_CONTROLS = {
     const l = moduleOf(st, "is-l6-1").lessons.find((x) => x.id === "is-l6-1");
     l.content = l.content + " Soil is also very interesting.";
   },
-  // the pin's other half: the fix is undone — the lesson is put back to the origin/main copy — so the
-  // tree no longer carries the prose the rewrite pins
+  // the pin's other half: the fix is undone — the declared substitution is applied INVERSE, putting the
+  // pinned prose back to the text it replaced — so the tree no longer carries the prose the rewrite pins.
+  // It is the inverse, not a copy of origin/main's lesson, because after this branch lands origin/main IS
+  // the fixed copy and that copy would be a no-op here, leaving the control blind in the merged world.
   "rewritten-fix-reverted": (st) => {
     const l = moduleOf(st, "is-l6-3").lessons.find((x) => x.id === "is-l6-3");
-    const base = st.baseline.modules.flatMap((m) => m.lessons || []).find((x) => x.id === "is-l6-3");
-    l.content = base.content;
+    for (const e of st.rewritten["is-l6-3"]) l.content = l.content.replace(e.to, e.from);
   },
 };
 
