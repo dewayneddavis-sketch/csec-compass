@@ -1,135 +1,5 @@
 [
   {
-    "id": "p1",
-    "question": "Which piece of apparatus measures liquid volume most accurately?",
-    "options": [
-      "Beaker",
-      "Measuring cylinder",
-      "Conical flask",
-      "Evaporating dish"
-    ],
-    "answer": "Measuring cylinder",
-    "explanation": "A measuring cylinder is graduated for volume; a beaker only holds liquids approximately.",
-    "topic": "is-l1-1"
-  },
-  {
-    "id": "p2",
-    "question": "Before smelling an unknown chemical in the laboratory you should:",
-    "options": [
-      "Put your nose over the mouth of the container",
-      "Waft the vapour towards you with your hand",
-      "Shake the container",
-      "Heat it gently"
-    ],
-    "answer": "Waft the vapour towards you with your hand",
-    "explanation": "Wafting brings a little vapour to the nose and avoids inhaling concentrated fumes.",
-    "topic": "is-l1-1"
-  },
-  {
-    "id": "p3",
-    "question": "Hot glassware should be handled with:",
-    "options": [
-      "Damp cloth",
-      "Tongs",
-      "Bare hands",
-      "Filter paper"
-    ],
-    "answer": "Tongs",
-    "explanation": "Tongs grip hot glass without burning the hand.",
-    "topic": "is-l1-1"
-  },
-  {
-    "id": "p4",
-    "question": "Which apparatus is best for heating a crucible to a very high temperature?",
-    "options": [
-      "Tripod and gauze",
-      "Evaporating dish",
-      "Bunsen burner flame directly on glass",
-      "Water bath"
-    ],
-    "answer": "Tripod and gauze",
-    "explanation": "A tripod and gauze support a vessel safely over the flame.",
-    "topic": "is-l1-1"
-  },
-  {
-    "id": "p5",
-    "question": "A spatula is used to:",
-    "options": [
-      "Measure liquids",
-      "Transfer small amounts of solid",
-      "Hold a test tube",
-      "Filter a mixture"
-    ],
-    "answer": "Transfer small amounts of solid",
-    "explanation": "A spatula transfers small quantities of solid chemicals.",
-    "topic": "is-l1-1"
-  },
-  {
-    "id": "p7",
-    "question": "The SI unit of mass is the:",
-    "options": [
-      "Newton",
-      "Kilogram",
-      "Joule",
-      "Litre"
-    ],
-    "answer": "Kilogram",
-    "explanation": "Mass is measured in kilograms; the newton is a unit of force.",
-    "topic": "is-l1-2"
-  },
-  {
-    "id": "p8",
-    "question": "Volume of an irregular solid is found by:",
-    "options": [
-      "Multiplying length x width x height",
-      "Displacement of water in a measuring cylinder",
-      "Weighing it on a balance",
-      "Using a thermometer"
-    ],
-    "answer": "Displacement of water in a measuring cylinder",
-    "explanation": "The rise in water level when the solid is submerged equals its volume.",
-    "topic": "is-l1-2"
-  },
-  {
-    "id": "p9",
-    "question": "A mass of 2.5 kg is equal to:",
-    "options": [
-      "25 g",
-      "250 g",
-      "2500 g",
-      "25000 g"
-    ],
-    "answer": "2500 g",
-    "explanation": "Kilo means 1000, so 2.5 kg = 2500 g.",
-    "topic": "is-l1-2"
-  },
-  {
-    "id": "p10",
-    "question": "Repeated readings that are close to each other but far from the true value show:",
-    "options": [
-      "Good accuracy, poor precision",
-      "Good precision, poor accuracy",
-      "Both good",
-      "Both poor"
-    ],
-    "answer": "Good precision, poor accuracy",
-    "explanation": "Clustering shows precision; a shift from the true value indicates systematic error.",
-    "topic": "is-l1-2"
-  },
-  {
-    "id": "p11",
-    "question": "Which is a systematic error?",
-    "options": [
-      "An electronic balance that reads 0.5 g high",
-      "A reading misrecorded once",
-      "Wind shaking a balance",
-      "A dropped thermometer"
-    ],
-    "answer": "An electronic balance that reads 0.5 g high",
-    "explanation": "A zero error shifts every reading in the same direction.",
-    "topic": "is-l1-2"
-  },
-  {
     "id": "p13",
     "question": "The variable the experimenter deliberately changes is the:",
     "options": [
@@ -260,162 +130,6 @@
     "topic": "is-l2-1"
   },
   {
-    "id": "p25",
-    "question": "Photosynthesis uses carbon dioxide and water to make:",
-    "options": [
-      "Starch and nitrogen",
-      "Glucose and oxygen",
-      "Protein and carbon dioxide",
-      "Fat and water"
-    ],
-    "answer": "Glucose and oxygen",
-    "explanation": "Light energy drives the conversion of carbon dioxide and water into glucose, releasing oxygen.",
-    "topic": "is-l2-2"
-  },
-  {
-    "id": "p26",
-    "question": "Which nutrient is mainly needed for growth and repair?",
-    "options": [
-      "Carbohydrate",
-      "Protein",
-      "Fat",
-      "Fibre"
-    ],
-    "answer": "Protein",
-    "explanation": "Proteins supply the amino acids used to build and repair tissue.",
-    "topic": "is-l2-2"
-  },
-  {
-    "id": "p27",
-    "question": "Aerobic respiration produces:",
-    "options": [
-      "Lactic acid only",
-      "Carbon dioxide, water and a large amount of energy",
-      "Ethanol and oxygen",
-      "Glucose and oxygen"
-    ],
-    "answer": "Carbon dioxide, water and a large amount of energy",
-    "explanation": "With oxygen, glucose is fully broken down, releasing much more energy than anaerobically.",
-    "topic": "is-l2-2"
-  },
-  {
-    "id": "p28",
-    "question": "Anaerobic respiration in yeast produces:",
-    "options": [
-      "Lactic acid",
-      "Ethanol and carbon dioxide",
-      "Oxygen",
-      "Starch"
-    ],
-    "answer": "Ethanol and carbon dioxide",
-    "explanation": "Yeast ferments sugar to ethanol and carbon dioxide.",
-    "topic": "is-l2-2"
-  },
-  {
-    "id": "p29",
-    "question": "Water and dissolved minerals move up a plant in the:",
-    "options": [
-      "Phloem",
-      "Xylem",
-      "Stomata",
-      "Cambium"
-    ],
-    "answer": "Xylem",
-    "explanation": "Xylem vessels carry water and minerals from the roots.",
-    "topic": "is-l2-2"
-  },
-  {
-    "id": "p30",
-    "question": "Loss of water vapour from leaves is called:",
-    "options": [
-      "Translocation",
-      "Transpiration",
-      "Respiration",
-      "Photosynthesis"
-    ],
-    "answer": "Transpiration",
-    "explanation": "Transpiration occurs mainly through stomata.",
-    "topic": "is-l2-2"
-  },
-  {
-    "id": "p33",
-    "question": "Organisms that make their own food in a food chain are:",
-    "options": [
-      "Consumers",
-      "Producers",
-      "Decomposers",
-      "Predators"
-    ],
-    "answer": "Producers",
-    "explanation": "Green plants are producers: they capture energy from sunlight.",
-    "topic": "is-l2-3"
-  },
-  {
-    "id": "p34",
-    "question": "Energy is lost at each step of a food chain mainly as:",
-    "options": [
-      "Sound",
-      "Heat",
-      "Light",
-      "Matter"
-    ],
-    "answer": "Heat",
-    "explanation": "Most energy is dissipated as heat, which is why food chains are short.",
-    "topic": "is-l2-3"
-  },
-  {
-    "id": "p35",
-    "question": "Decomposers are important because they:",
-    "options": [
-      "Produce oxygen",
-      "Return nutrients to the soil",
-      "Eat producers",
-      "Reduce rainfall"
-    ],
-    "answer": "Return nutrients to the soil",
-    "explanation": "Decomposers break down dead material and release nutrients for reuse.",
-    "topic": "is-l2-3"
-  },
-  {
-    "id": "p36",
-    "question": "The maximum population an area can support is its:",
-    "options": [
-      "Biotic potential",
-      "Carrying capacity",
-      "Population density",
-      "Habitat"
-    ],
-    "answer": "Carrying capacity",
-    "explanation": "Carrying capacity is set by food, space, disease and competition.",
-    "topic": "is-l2-3"
-  },
-  {
-    "id": "p37",
-    "question": "Which human activity most directly destroys coastal nursery habitats?",
-    "options": [
-      "Planting mangroves",
-      "Removing mangroves for development",
-      "Recycling glass",
-      "Terracing hillsides"
-    ],
-    "answer": "Removing mangroves for development",
-    "explanation": "Mangroves are nurseries for fish and protect coasts; clearing them removes both services.",
-    "topic": "is-l2-3"
-  },
-  {
-    "id": "p38",
-    "question": "A sustainable fishing rule would be to:",
-    "options": [
-      "Fish during the breeding season",
-      "Set minimum mesh and catch sizes",
-      "Increase the fleet each year",
-      "Target the largest breeders"
-    ],
-    "answer": "Set minimum mesh and catch sizes",
-    "explanation": "Size limits let fish breed at least once before capture.",
-    "topic": "is-l2-3"
-  },
-  {
     "id": "p39",
     "question": "In which state are particles furthest apart?",
     "options": [
@@ -492,6 +206,1371 @@
     "answer": "Gas to liquid",
     "explanation": "Condensation turns vapour into liquid as energy is lost.",
     "topic": "is-l3-1"
+  },
+  {
+    "id": "p107",
+    "question": "Which group of micro-organisms is not made of cells at all?",
+    "options": [
+      "Bacteria",
+      "Viruses",
+      "Fungi",
+      "Protozoa"
+    ],
+    "answer": "Viruses",
+    "explanation": "A virus is genetic material in a protein coat and can only reproduce inside a host cell.",
+    "topic": "is-l7-1"
+  },
+  {
+    "id": "p108",
+    "question": "Antibiotics such as penicillin were originally obtained from which group of micro-organisms?",
+    "options": [
+      "Fungi",
+      "Viruses",
+      "Protozoa",
+      "Algae"
+    ],
+    "answer": "Fungi",
+    "explanation": "Penicillin comes from the mould Penicillium, a fungus; antibiotics do not work against viruses.",
+    "topic": "is-l7-1"
+  },
+  {
+    "id": "p109",
+    "question": "Which is an example of asexual reproduction?",
+    "options": [
+      "A strawberry plant forming runners",
+      "A frog releasing eggs that are fertilised by sperm",
+      "A flower being pollinated by a bee",
+      "A seed growing after fertilisation"
+    ],
+    "answer": "A strawberry plant forming runners",
+    "explanation": "A runner is a stem that grows a new plant without any gametes or fertilisation.",
+    "topic": "is-l8-1"
+  },
+  {
+    "id": "p110",
+    "question": "Why is variation in a population useful?",
+    "options": [
+      "Some individuals may survive when conditions change",
+      "It makes every offspring identical to its parent",
+      "It stops mutations from ever happening",
+      "It halves the number of offspring produced"
+    ],
+    "answer": "Some individuals may survive when conditions change",
+    "explanation": "Variation means a change in conditions may suit some individuals, so the population survives.",
+    "topic": "is-l8-1"
+  },
+  {
+    "id": "p111",
+    "question": "The male part of a flower that produces pollen is the:",
+    "options": [
+      "Stamen",
+      "Carpel",
+      "Stigma",
+      "Ovary"
+    ],
+    "answer": "Stamen",
+    "explanation": "The stamen is the anther on its filament; the carpel is the female part.",
+    "topic": "is-l8-2"
+  },
+  {
+    "id": "p112",
+    "question": "After fertilisation, the ovule of a flower develops into the:",
+    "options": [
+      "Seed",
+      "Fruit",
+      "Pollen grain",
+      "Stigma"
+    ],
+    "answer": "Seed",
+    "explanation": "The ovule becomes the seed and the ovary around it becomes the fruit.",
+    "topic": "is-l8-2"
+  },
+  {
+    "id": "p113",
+    "question": "In a 28-day menstrual cycle, ovulation normally happens on about day:",
+    "options": [
+      "14",
+      "1",
+      "7",
+      "28"
+    ],
+    "answer": "14",
+    "explanation": "Ovulation is about halfway through the cycle, roughly 14 days before the next period.",
+    "topic": "is-l8-3"
+  },
+  {
+    "id": "p114",
+    "question": "Which of these infections is caused by a virus rather than a bacterium?",
+    "options": [
+      "HIV",
+      "Gonorrhoea",
+      "Syphilis",
+      "Chlamydia"
+    ],
+    "answer": "HIV",
+    "explanation": "HIV is a virus; gonorrhoea, syphilis and chlamydia are all caused by bacteria.",
+    "topic": "is-l8-4"
+  },
+  {
+    "id": "p36",
+    "question": "The maximum population an area can support is its:",
+    "options": [
+      "Biotic potential",
+      "Carrying capacity",
+      "Population density",
+      "Habitat"
+    ],
+    "answer": "Carrying capacity",
+    "explanation": "Carrying capacity is set by food, space, disease and competition.",
+    "topic": "is-l8-5"
+  },
+  {
+    "id": "p25",
+    "question": "Photosynthesis uses carbon dioxide and water to make:",
+    "options": [
+      "Starch and nitrogen",
+      "Glucose and oxygen",
+      "Protein and carbon dioxide",
+      "Fat and water"
+    ],
+    "answer": "Glucose and oxygen",
+    "explanation": "Light energy drives the conversion of carbon dioxide and water into glucose, releasing oxygen.",
+    "topic": "is-l2-2"
+  },
+  {
+    "id": "p26",
+    "question": "Which nutrient is mainly needed for growth and repair?",
+    "options": [
+      "Carbohydrate",
+      "Protein",
+      "Fat",
+      "Fibre"
+    ],
+    "answer": "Protein",
+    "explanation": "Proteins supply the amino acids used to build and repair tissue.",
+    "topic": "is-l2-2"
+  },
+  {
+    "id": "p27",
+    "question": "Aerobic respiration produces:",
+    "options": [
+      "Lactic acid only",
+      "Carbon dioxide, water and a large amount of energy",
+      "Ethanol and oxygen",
+      "Glucose and oxygen"
+    ],
+    "answer": "Carbon dioxide, water and a large amount of energy",
+    "explanation": "With oxygen, glucose is fully broken down, releasing much more energy than anaerobically.",
+    "topic": "is-l2-2"
+  },
+  {
+    "id": "p28",
+    "question": "Anaerobic respiration in yeast produces:",
+    "options": [
+      "Lactic acid",
+      "Ethanol and carbon dioxide",
+      "Oxygen",
+      "Starch"
+    ],
+    "answer": "Ethanol and carbon dioxide",
+    "explanation": "Yeast ferments sugar to ethanol and carbon dioxide.",
+    "topic": "is-l2-2"
+  },
+  {
+    "id": "p115",
+    "question": "A farmer applies nitrate fertiliser to a crop mainly to supply the element the plant needs for:",
+    "options": [
+      "Making proteins and growing",
+      "Making chlorophyll only",
+      "Storing energy as starch",
+      "Absorbing water through the roots"
+    ],
+    "answer": "Making proteins and growing",
+    "explanation": "Nitrates supply nitrogen, which the plant uses to build amino acids and proteins.",
+    "topic": "is-l9-1"
+  },
+  {
+    "id": "p116",
+    "question": "Why does each level of a food chain hold less energy than the level below it?",
+    "options": [
+      "Energy is lost as heat and in parts that are not eaten",
+      "Energy is created by the producers",
+      "Energy is stored in the Sun",
+      "Energy passes back up the chain"
+    ],
+    "answer": "Energy is lost as heat and in parts that are not eaten",
+    "explanation": "Only about a tenth of the energy at one level is passed on to the next.",
+    "topic": "is-l9-1"
+  },
+  {
+    "id": "p117",
+    "question": "Refrigeration preserves food because a low temperature:",
+    "options": [
+      "Slows the growth and reproduction of micro-organisms",
+      "Kills every bacterium on the food",
+      "Removes all the water from the food",
+      "Neutralises the acid in the food"
+    ],
+    "answer": "Slows the growth and reproduction of micro-organisms",
+    "explanation": "Cold slows microbial growth and enzyme action but does not sterilise the food.",
+    "topic": "is-l9-2"
+  },
+  {
+    "id": "p118",
+    "question": "Bile helps the digestion of fats because it:",
+    "options": [
+      "Emulsifies fat into small droplets",
+      "Breaks fat down into glycerol and fatty acids",
+      "Digests protein in the stomach",
+      "Absorbs water from the food"
+    ],
+    "answer": "Emulsifies fat into small droplets",
+    "explanation": "Bile emulsifies fat into droplets with a larger surface area for lipase to act on.",
+    "topic": "is-l9-3"
+  },
+  {
+    "id": "p119",
+    "question": "Most absorption of digested food takes place in the:",
+    "options": [
+      "Small intestine",
+      "Stomach",
+      "Large intestine",
+      "Oesophagus"
+    ],
+    "answer": "Small intestine",
+    "explanation": "The villi of the small intestine give a very large surface area for absorption.",
+    "topic": "is-l9-3"
+  },
+  {
+    "id": "p120",
+    "question": "A small organism can rely on diffusion alone because it has:",
+    "options": [
+      "A large surface area compared with its volume",
+      "A small surface area compared with its volume",
+      "No need for oxygen",
+      "A heart to pump blood"
+    ],
+    "answer": "A large surface area compared with its volume",
+    "explanation": "The surface area to volume ratio falls as an organism gets bigger, so large ones need a transport system.",
+    "topic": "is-l10-1"
+  },
+  {
+    "id": "p121",
+    "question": "Which is NOT a feature that transport systems share?",
+    "options": [
+      "A rigid cell wall",
+      "A pump or other driving force",
+      "A transport medium",
+      "Exchange surfaces"
+    ],
+    "answer": "A rigid cell wall",
+    "explanation": "Every transport system needs a medium, a driving force and exchange surfaces, not a cell wall.",
+    "topic": "is-l10-1"
+  },
+  {
+    "id": "p29",
+    "question": "Water and dissolved minerals move up a plant in the:",
+    "options": [
+      "Phloem",
+      "Xylem",
+      "Stomata",
+      "Cambium"
+    ],
+    "answer": "Xylem",
+    "explanation": "Xylem vessels carry water and minerals from the roots.",
+    "topic": "is-l10-2"
+  },
+  {
+    "id": "p30",
+    "question": "Loss of water vapour from leaves is called:",
+    "options": [
+      "Translocation",
+      "Transpiration",
+      "Respiration",
+      "Photosynthesis"
+    ],
+    "answer": "Transpiration",
+    "explanation": "Transpiration occurs mainly through stomata.",
+    "topic": "is-l10-2"
+  },
+  {
+    "id": "p122",
+    "question": "A person with blood group O is called the universal donor because their red cells:",
+    "options": [
+      "Carry neither A nor B antigens",
+      "Carry both A and B antigens",
+      "Carry no antibodies in the plasma",
+      "Carry only the rhesus antigen"
+    ],
+    "answer": "Carry neither A nor B antigens",
+    "explanation": "Group O red cells carry no A or B antigen, so no recipient's antibodies attack them.",
+    "topic": "is-l10-3"
+  },
+  {
+    "id": "p123",
+    "question": "Atherosclerosis narrows an artery because:",
+    "options": [
+      "Plaque containing cholesterol builds up in the artery wall",
+      "The artery wall stretches permanently",
+      "The blood loses its platelets",
+      "The red cells become larger"
+    ],
+    "answer": "Plaque containing cholesterol builds up in the artery wall",
+    "explanation": "Fatty plaque narrows the lumen and roughens the lining, so a clot can block the vessel.",
+    "topic": "is-l10-4"
+  },
+  {
+    "id": "p124",
+    "question": "Which of these is a risk factor for cardiovascular disease?",
+    "options": [
+      "High blood pressure",
+      "Regular exercise",
+      "A diet high in fruit and vegetables",
+      "Not smoking"
+    ],
+    "answer": "High blood pressure",
+    "explanation": "High blood pressure damages artery walls; exercise, a good diet and not smoking lower the risk.",
+    "topic": "is-l10-4"
+  },
+  {
+    "id": "p125",
+    "question": "Which group of drugs slows down the activity of the nervous system?",
+    "options": [
+      "Depressants",
+      "Stimulants",
+      "Hallucinogens",
+      "Analgesics"
+    ],
+    "answer": "Depressants",
+    "explanation": "Alcohol is a depressant: it slows reactions and judgement.",
+    "topic": "is-l11-1"
+  },
+  {
+    "id": "p126",
+    "question": "Regular aerobic exercise improves stamina mainly because:",
+    "options": [
+      "The heart muscle strengthens and the number of mitochondria increases",
+      "The number of bones in the body increases",
+      "The blood loses red cells",
+      "The lungs become smaller"
+    ],
+    "answer": "The heart muscle strengthens and the number of mitochondria increases",
+    "explanation": "Training enlarges the heart, improves muscle blood supply and increases mitochondria.",
+    "topic": "is-l11-1"
+  },
+  {
+    "id": "p127",
+    "question": "Which joint allows movement in all directions, as at the shoulder?",
+    "options": [
+      "Ball and socket",
+      "Hinge",
+      "Pivot",
+      "Fixed"
+    ],
+    "answer": "Ball and socket",
+    "explanation": "A ball and socket joint allows movement in every plane; a hinge joint allows movement in one plane only.",
+    "topic": "is-l11-2"
+  },
+  {
+    "id": "p128",
+    "question": "Gas exchange in the lungs is fast because the alveoli:",
+    "options": [
+      "Give a very large moist surface with thin walls and a good blood supply",
+      "Are thick walled and dry",
+      "Hold a large volume of air but little blood",
+      "Contract to push air out of the lungs"
+    ],
+    "answer": "Give a very large moist surface with thin walls and a good blood supply",
+    "explanation": "A large, thin, moist surface next to a dense capillary network keeps the diffusion path short.",
+    "topic": "is-l11-3"
+  },
+  {
+    "id": "p129",
+    "question": "During inhalation the diaphragm:",
+    "options": [
+      "Contracts and flattens",
+      "Relaxes and domes upwards",
+      "Stays completely still",
+      "Closes the trachea"
+    ],
+    "answer": "Contracts and flattens",
+    "explanation": "The chest cavity enlarges, the pressure inside falls and air is drawn in.",
+    "topic": "is-l11-3"
+  },
+  {
+    "id": "p130",
+    "question": "Carbon monoxide is dangerous because it:",
+    "options": [
+      "Binds to haemoglobin, so the blood carries less oxygen",
+      "Burns the lining of the nose",
+      "Has a strong smell that irritates the lungs",
+      "Dissolves in the blood and makes it acidic"
+    ],
+    "answer": "Binds to haemoglobin, so the blood carries less oxygen",
+    "explanation": "It is colourless and odourless and binds haemoglobin far more strongly than oxygen does.",
+    "topic": "is-l11-4"
+  },
+  {
+    "id": "p131",
+    "question": "Which of these is excretion?",
+    "options": [
+      "Removing carbon dioxide from the blood in the lungs",
+      "Passing undigested food out as faeces",
+      "Releasing saliva into the mouth",
+      "Producing tears when the eye is irritated"
+    ],
+    "answer": "Removing carbon dioxide from the blood in the lungs",
+    "explanation": "Excretion removes metabolic waste; faeces are unabsorbed food and are egested, not excreted.",
+    "topic": "is-l12-1"
+  },
+  {
+    "id": "p132",
+    "question": "Selective reabsorption in the kidney tubule means that:",
+    "options": [
+      "Useful substances such as glucose are taken back into the blood",
+      "All filtered substances are lost in the urine",
+      "Blood cells are filtered out of the blood",
+      "Water is added to the urine"
+    ],
+    "answer": "Useful substances such as glucose are taken back into the blood",
+    "explanation": "Glucose, most salts and most of the water are reabsorbed; only the surplus leaves as urine.",
+    "topic": "is-l12-1"
+  },
+  {
+    "id": "p133",
+    "question": "The part of the eye that controls how much light enters is the:",
+    "options": [
+      "Iris",
+      "Cornea",
+      "Retina",
+      "Optic nerve"
+    ],
+    "answer": "Iris",
+    "explanation": "The iris changes the size of the pupil, the hole through which light enters.",
+    "topic": "is-l12-2"
+  },
+  {
+    "id": "p134",
+    "question": "A short-sighted person cannot see distant objects clearly because the lens:",
+    "options": [
+      "Focuses the image in front of the retina",
+      "Focuses the image behind the retina",
+      "Does not bend light at all",
+      "Is too flat and too thin"
+    ],
+    "answer": "Focuses the image in front of the retina",
+    "explanation": "A concave lens diverges the light a little so that the image falls on the retina.",
+    "topic": "is-l12-2"
+  },
+  {
+    "id": "p135",
+    "question": "The structure that carries sound vibrations from the eardrum to the cochlea is the:",
+    "options": [
+      "Ossicles",
+      "Pinna",
+      "Auditory nerve",
+      "Eustachian tube"
+    ],
+    "answer": "Ossicles",
+    "explanation": "The three ossicles pass the vibration across the middle ear to the cochlea.",
+    "topic": "is-l12-3"
+  },
+  {
+    "id": "p136",
+    "question": "Washing the hands with soap after using the toilet breaks the:",
+    "options": [
+      "Faecal-oral route",
+      "Airborne route",
+      "Blood route",
+      "Genetic route"
+    ],
+    "answer": "Faecal-oral route",
+    "explanation": "Hand washing removes pathogens that would otherwise reach the mouth from faeces.",
+    "topic": "is-l13-1"
+  },
+  {
+    "id": "p137",
+    "question": "Dengue fever is spread by:",
+    "options": [
+      "The bite of an infected Aedes aegypti mosquito",
+      "Drinking contaminated water",
+      "Touching an infected person's skin",
+      "Breathing droplets in the air"
+    ],
+    "answer": "The bite of an infected Aedes aegypti mosquito",
+    "explanation": "Aedes aegypti breeds in standing water around the home, so removing that water reduces dengue.",
+    "topic": "is-l13-1"
+  },
+  {
+    "id": "p138",
+    "question": "Houseflies contaminate food mainly because they:",
+    "options": [
+      "Carry pathogens on their legs and mouthparts from waste to food",
+      "Bite people and inject venom",
+      "Lay eggs that hatch into maggots inside the stomach",
+      "Suck sap from vegetables"
+    ],
+    "answer": "Carry pathogens on their legs and mouthparts from waste to food",
+    "explanation": "A fly moves between refuse and uncovered food, carrying bacteria on its body.",
+    "topic": "is-l13-2"
+  },
+  {
+    "id": "p101",
+    "question": "Which is the first step of the waste hierarchy?",
+    "options": [
+      "Recycle",
+      "Avoid or reduce",
+      "Dispose in landfill",
+      "Burn"
+    ],
+    "answer": "Avoid or reduce",
+    "explanation": "Preventing waste avoids all the costs of handling it.",
+    "topic": "is-l13-3"
+  },
+  {
+    "id": "p102",
+    "question": "Composting is suitable for:",
+    "options": [
+      "Batteries",
+      "Vegetable peelings and garden waste",
+      "Used engine oil",
+      "Medical waste"
+    ],
+    "answer": "Vegetable peelings and garden waste",
+    "explanation": "Organic waste decomposes into useful compost; other items are hazardous or non-compostable.",
+    "topic": "is-l13-3"
+  },
+  {
+    "id": "p103",
+    "question": "Which item must never be placed in general household refuse?",
+    "options": [
+      "Newspaper",
+      "Used battery",
+      "Plastic bottle",
+      "Cardboard box"
+    ],
+    "answer": "Used battery",
+    "explanation": "Batteries contain heavy metals and must be collected separately.",
+    "topic": "is-l13-3"
+  },
+  {
+    "id": "p104",
+    "question": "Illegal dumping of solid waste in drains most directly causes:",
+    "options": [
+      "Cleaner streets",
+      "Blocked drains and flooding",
+      "Lower rainfall",
+      "Better water quality"
+    ],
+    "answer": "Blocked drains and flooding",
+    "explanation": "Blocked watercourses overflow after heavy rain, causing flooding and disease risk.",
+    "topic": "is-l13-3"
+  },
+  {
+    "id": "p7",
+    "question": "The SI unit of mass is the:",
+    "options": [
+      "Newton",
+      "Kilogram",
+      "Joule",
+      "Litre"
+    ],
+    "answer": "Kilogram",
+    "explanation": "Mass is measured in kilograms; the newton is a unit of force.",
+    "topic": "is-l1-2"
+  },
+  {
+    "id": "p8",
+    "question": "Volume of an irregular solid is found by:",
+    "options": [
+      "Multiplying length x width x height",
+      "Displacement of water in a measuring cylinder",
+      "Weighing it on a balance",
+      "Using a thermometer"
+    ],
+    "answer": "Displacement of water in a measuring cylinder",
+    "explanation": "The rise in water level when the solid is submerged equals its volume.",
+    "topic": "is-l1-2"
+  },
+  {
+    "id": "p9",
+    "question": "A mass of 2.5 kg is equal to:",
+    "options": [
+      "25 g",
+      "250 g",
+      "2500 g",
+      "25000 g"
+    ],
+    "answer": "2500 g",
+    "explanation": "Kilo means 1000, so 2.5 kg = 2500 g.",
+    "topic": "is-l1-2"
+  },
+  {
+    "id": "p10",
+    "question": "Repeated readings that are close to each other but far from the true value show:",
+    "options": [
+      "Good accuracy, poor precision",
+      "Good precision, poor accuracy",
+      "Both good",
+      "Both poor"
+    ],
+    "answer": "Good precision, poor accuracy",
+    "explanation": "Clustering shows precision; a shift from the true value indicates systematic error.",
+    "topic": "is-l1-2"
+  },
+  {
+    "id": "p11",
+    "question": "Which is a systematic error?",
+    "options": [
+      "An electronic balance that reads 0.5 g high",
+      "A reading misrecorded once",
+      "Wind shaking a balance",
+      "A dropped thermometer"
+    ],
+    "answer": "An electronic balance that reads 0.5 g high",
+    "explanation": "A zero error shifts every reading in the same direction.",
+    "topic": "is-l1-2"
+  },
+  {
+    "id": "p84",
+    "question": "Heat transfer by convection occurs in:",
+    "options": [
+      "Solids only",
+      "Fluids",
+      "A vacuum",
+      "Metals only"
+    ],
+    "answer": "Fluids",
+    "explanation": "Warm fluid expands, rises and is replaced by cooler fluid, forming a convection current.",
+    "topic": "is-l5-3"
+  },
+  {
+    "id": "p85",
+    "question": "Which method of heat transfer does not need a medium?",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Evaporation"
+    ],
+    "answer": "Radiation",
+    "explanation": "Radiation travels as electromagnetic waves, which is how the Sun's heat reaches us.",
+    "topic": "is-l5-3"
+  },
+  {
+    "id": "p87",
+    "question": "A thermos flask reduces heat loss by:",
+    "options": [
+      "Conduction only",
+      "Using a vacuum, silvered surfaces and a stopper",
+      "Adding water",
+      "Increasing pressure"
+    ],
+    "answer": "Using a vacuum, silvered surfaces and a stopper",
+    "explanation": "The vacuum stops conduction and convection, and shiny surfaces reduce radiation.",
+    "topic": "is-l5-3"
+  },
+  {
+    "id": "p88",
+    "question": "Coastal areas have steadier temperatures than inland areas mainly because:",
+    "options": [
+      "Water has a high specific heat capacity",
+      "Seas are colder",
+      "Wind is weaker",
+      "There are more clouds"
+    ],
+    "answer": "Water has a high specific heat capacity",
+    "explanation": "Water takes in and releases large amounts of energy with little temperature change.",
+    "topic": "is-l5-3"
+  },
+  {
+    "id": "p139",
+    "question": "The bimetallic strip in a thermostat bends when it is heated because the two metals:",
+    "options": [
+      "Expand by different amounts",
+      "Melt at the same temperature",
+      "Conduct heat equally well",
+      "Become magnetic when warm"
+    ],
+    "answer": "Expand by different amounts",
+    "explanation": "Brass expands more than iron, so the strip curves and opens or closes the contacts.",
+    "topic": "is-l14-1"
+  },
+  {
+    "id": "p140",
+    "question": "A thermostat keeps a room at a steady temperature by:",
+    "options": [
+      "Negative feedback that switches the heater off when the set temperature is reached",
+      "Adding heat only when the room is below freezing",
+      "Running the heater for a fixed time each hour",
+      "Measuring the pressure of the air"
+    ],
+    "answer": "Negative feedback that switches the heater off when the set temperature is reached",
+    "explanation": "The sensor switches off at the set point and on again when the room cools, holding a narrow band.",
+    "topic": "is-l14-1"
+  },
+  {
+    "id": "p141",
+    "question": "A clinical thermometer keeps its reading after it is taken out of the mouth because it has:",
+    "options": [
+      "A constriction in the tube",
+      "A very wide bore",
+      "No scale on the stem",
+      "A bulb filled with water"
+    ],
+    "answer": "A constriction in the tube",
+    "explanation": "The constriction stops the liquid running back until the thermometer is shaken.",
+    "topic": "is-l14-2"
+  },
+  {
+    "id": "p142",
+    "question": "Sweating cools the body because:",
+    "options": [
+      "The fastest molecules escape as vapour, taking energy from the skin",
+      "The sweat is colder than the body",
+      "Sweat reflects heat radiation away",
+      "Sweat blocks the pores and traps the heat"
+    ],
+    "answer": "The fastest molecules escape as vapour, taking energy from the skin",
+    "explanation": "Evaporation removes the most energetic molecules, so the remaining liquid and the skin cool.",
+    "topic": "is-l14-3"
+  },
+  {
+    "id": "p143",
+    "question": "Evaporation from a wet surface is fastest when:",
+    "options": [
+      "The air is dry and moving over a large surface",
+      "The air is humid and still",
+      "The wet surface is small and covered",
+      "The liquid is sealed in a closed jar"
+    ],
+    "answer": "The air is dry and moving over a large surface",
+    "explanation": "Dry moving air carries vapour away, and a large surface lets more molecules escape.",
+    "topic": "is-l14-3"
+  },
+  {
+    "id": "p144",
+    "question": "The stack effect moves air through a building because:",
+    "options": [
+      "Warm air rises and escapes at the top, drawing cooler air in low down",
+      "Cool air rises and escapes at the top",
+      "The wind always blows from the same direction",
+      "Air is pushed in by the roof"
+    ],
+    "answer": "Warm air rises and escapes at the top, drawing cooler air in low down",
+    "explanation": "Warm air is less dense, so it rises out of high openings and cooler air enters at low ones.",
+    "topic": "is-l14-4"
+  },
+  {
+    "id": "p57",
+    "question": "The SI unit of energy is the:",
+    "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "answer": "Joule",
+    "explanation": "Work and energy are measured in joules.",
+    "topic": "is-l4-1"
+  },
+  {
+    "id": "p58",
+    "question": "A stretched rubber band stores:",
+    "options": [
+      "Kinetic energy",
+      "Elastic potential energy",
+      "Thermal energy",
+      "Chemical energy"
+    ],
+    "answer": "Elastic potential energy",
+    "explanation": "Strain energy is stored when an elastic object is deformed.",
+    "topic": "is-l4-1"
+  },
+  {
+    "id": "p59",
+    "question": "Energy is conserved, which means it:",
+    "options": [
+      "Cannot be created or destroyed, only transferred",
+      "Always becomes kinetic energy",
+      "Disappears as heat",
+      "Increases in every change"
+    ],
+    "answer": "Cannot be created or destroyed, only transferred",
+    "explanation": "The total amount of energy stays the same, though some is dissipated.",
+    "topic": "is-l4-1"
+  },
+  {
+    "id": "p60",
+    "question": "A lamp with 100 J input gives 20 J of useful light. Its efficiency is:",
+    "options": [
+      "20%",
+      "80%",
+      "120%",
+      "5%"
+    ],
+    "answer": "20%",
+    "explanation": "Efficiency = useful output / total input x 100 per cent.",
+    "topic": "is-l4-1"
+  },
+  {
+    "id": "p62",
+    "question": "Energy that is dissipated is usually seen as:",
+    "options": [
+      "Light and sound",
+      "Heat and sound",
+      "Chemical energy",
+      "Potential energy"
+    ],
+    "answer": "Heat and sound",
+    "explanation": "Friction and movement usually dissipate energy as heat and sound.",
+    "topic": "is-l15-1"
+  },
+  {
+    "id": "p145",
+    "question": "A body of mass 4 kg moving at 3 m/s has a momentum of:",
+    "options": [
+      "12 kg m/s",
+      "7 kg m/s",
+      "1.3 kg m/s",
+      "36 kg m/s"
+    ],
+    "answer": "12 kg m/s",
+    "explanation": "Momentum is mass times velocity: 4 x 3 = 12 kg m/s.",
+    "topic": "is-l15-2"
+  },
+  {
+    "id": "p146",
+    "question": "A car's crumple zone reduces injury in a crash because it:",
+    "options": [
+      "Increases the time taken to stop, so the force on the occupants is smaller",
+      "Increases the force on the occupants",
+      "Reduces the mass of the car",
+      "Increases the momentum of the car"
+    ],
+    "answer": "Increases the time taken to stop, so the force on the occupants is smaller",
+    "explanation": "The change in momentum is fixed, so a longer stopping time means a smaller force.",
+    "topic": "is-l15-2"
+  },
+  {
+    "id": "p73",
+    "question": "Current is measured in:",
+    "options": [
+      "Volts",
+      "Amperes",
+      "Ohms",
+      "Watts"
+    ],
+    "answer": "Amperes",
+    "explanation": "Current is the rate of flow of charge and is measured in amperes.",
+    "topic": "is-l5-1"
+  },
+  {
+    "id": "p74",
+    "question": "In a series circuit the current:",
+    "options": [
+      "Splits between components",
+      "Is the same at every point",
+      "Is zero",
+      "Doubles at each component"
+    ],
+    "answer": "Is the same at every point",
+    "explanation": "There is only one path, so the same current flows throughout.",
+    "topic": "is-l5-1"
+  },
+  {
+    "id": "p75",
+    "question": "Household wiring uses parallel circuits because:",
+    "options": [
+      "Components share the voltage equally",
+      "Each appliance receives the full voltage and can be switched separately",
+      "It uses less wire",
+      "Current is the same in every branch"
+    ],
+    "answer": "Each appliance receives the full voltage and can be switched separately",
+    "explanation": "Parallel branches operate independently at full mains voltage.",
+    "topic": "is-l5-1"
+  },
+  {
+    "id": "p78",
+    "question": "Which is the safest practice?",
+    "options": [
+      "Touching switches with wet hands",
+      "Overloading one socket with adaptors",
+      "Switching off and unplugging before repairs",
+      "Running cables under water"
+    ],
+    "answer": "Switching off and unplugging before repairs",
+    "explanation": "Isolating an appliance prevents electric shock during work.",
+    "topic": "is-l5-1"
+  },
+  {
+    "id": "p79",
+    "question": "Like magnetic poles:",
+    "options": [
+      "Attract each other",
+      "Repel each other",
+      "Have no effect",
+      "Cancel out"
+    ],
+    "answer": "Repel each other",
+    "explanation": "Like poles repel; unlike poles attract.",
+    "topic": "is-l5-2"
+  },
+  {
+    "id": "p80",
+    "question": "A magnetic field around a magnet can be shown using:",
+    "options": [
+      "Litmus paper",
+      "Iron filings or a plotting compass",
+      "A thermometer",
+      "A measuring cylinder"
+    ],
+    "answer": "Iron filings or a plotting compass",
+    "explanation": "Filings line up along the field lines, and a compass needle points along them.",
+    "topic": "is-l5-2"
+  },
+  {
+    "id": "p81",
+    "question": "An electromagnet is made by:",
+    "options": [
+      "Heating a magnet",
+      "Passing current through a coil around an iron core",
+      "Cooling a magnet",
+      "Hammering a magnet"
+    ],
+    "answer": "Passing current through a coil around an iron core",
+    "explanation": "A current in a coil magnetises the core and can be switched off.",
+    "topic": "is-l5-2"
+  },
+  {
+    "id": "p82",
+    "question": "The motor effect occurs when:",
+    "options": [
+      "A coil carrying current is placed in a magnetic field",
+      "Iron is heated",
+      "A magnet is dropped",
+      "Two magnets are separated"
+    ],
+    "answer": "A coil carrying current is placed in a magnetic field",
+    "explanation": "The force on the coil turns it, which drives motors.",
+    "topic": "is-l5-2"
+  },
+  {
+    "id": "p83",
+    "question": "A generator produces electricity by:",
+    "options": [
+      "Heating a coil",
+      "Moving a magnet near a coil",
+      "Burning fuel directly",
+      "Charging a battery chemically"
+    ],
+    "answer": "Moving a magnet near a coil",
+    "explanation": "Electromagnetic induction generates a current in a coil.",
+    "topic": "is-l5-2"
+  },
+  {
+    "id": "p86",
+    "question": "Metals are good conductors because they have:",
+    "options": [
+      "Closely packed particles only",
+      "Free electrons that transfer energy quickly",
+      "No particles",
+      "Low density"
+    ],
+    "answer": "Free electrons that transfer energy quickly",
+    "explanation": "Free electrons carry energy through the metal rapidly.",
+    "topic": "is-l16-1"
+  },
+  {
+    "id": "p76",
+    "question": "A fuse protects a circuit by:",
+    "options": [
+      "Increasing the current",
+      "Melting and breaking the circuit when the current is too high",
+      "Raising the voltage",
+      "Storing charge"
+    ],
+    "answer": "Melting and breaking the circuit when the current is too high",
+    "explanation": "The fuse wire overheats and melts, cutting the supply.",
+    "topic": "is-l16-2"
+  },
+  {
+    "id": "p147",
+    "question": "An appliance rated at 2400 W on a 120 V supply draws a current of:",
+    "options": [
+      "20 A",
+      "2 A",
+      "288 A",
+      "0.05 A"
+    ],
+    "answer": "20 A",
+    "explanation": "Current is power divided by voltage: 2400 / 120 = 20 A.",
+    "topic": "is-l16-3"
+  },
+  {
+    "id": "p148",
+    "question": "An appliance draws a working current of 9 A. From the standard ratings 3 A, 5 A, 13 A and 30 A, the most suitable fuse is:",
+    "options": [
+      "13 A",
+      "3 A",
+      "5 A",
+      "30 A"
+    ],
+    "answer": "13 A",
+    "explanation": "The fuse must carry 9 A without blowing but be the smallest rating that protects the cable.",
+    "topic": "is-l16-3"
+  },
+  {
+    "id": "p77",
+    "question": "Electrical energy used in the home is charged in:",
+    "options": [
+      "Newtons",
+      "Kilowatt-hours",
+      "Ohms",
+      "Volts"
+    ],
+    "answer": "Kilowatt-hours",
+    "explanation": "Bills charge for energy: power x time in kW h.",
+    "topic": "is-l16-4"
+  },
+  {
+    "id": "p149",
+    "question": "An LED lamp is preferred to a filament lamp of the same brightness because the LED:",
+    "options": [
+      "Gives more light per watt and lasts longer",
+      "Turns most of its energy into heat",
+      "Uses a very thin tungsten filament",
+      "Needs no electricity at all"
+    ],
+    "answer": "Gives more light per watt and lasts longer",
+    "explanation": "A filament lamp wastes most of its energy as heat, so an LED gives the same light for far less energy.",
+    "topic": "is-l16-5"
+  },
+  {
+    "id": "p1",
+    "question": "Which piece of apparatus measures liquid volume most accurately?",
+    "options": [
+      "Beaker",
+      "Measuring cylinder",
+      "Conical flask",
+      "Evaporating dish"
+    ],
+    "answer": "Measuring cylinder",
+    "explanation": "A measuring cylinder is graduated for volume; a beaker only holds liquids approximately.",
+    "topic": "is-l1-1"
+  },
+  {
+    "id": "p2",
+    "question": "Before smelling an unknown chemical in the laboratory you should:",
+    "options": [
+      "Put your nose over the mouth of the container",
+      "Waft the vapour towards you with your hand",
+      "Shake the container",
+      "Heat it gently"
+    ],
+    "answer": "Waft the vapour towards you with your hand",
+    "explanation": "Wafting brings a little vapour to the nose and avoids inhaling concentrated fumes.",
+    "topic": "is-l1-1"
+  },
+  {
+    "id": "p3",
+    "question": "Hot glassware should be handled with:",
+    "options": [
+      "Damp cloth",
+      "Tongs",
+      "Bare hands",
+      "Filter paper"
+    ],
+    "answer": "Tongs",
+    "explanation": "Tongs grip hot glass without burning the hand.",
+    "topic": "is-l1-1"
+  },
+  {
+    "id": "p4",
+    "question": "Which apparatus is best for heating a crucible to a very high temperature?",
+    "options": [
+      "Tripod and gauze",
+      "Evaporating dish",
+      "Bunsen burner flame directly on glass",
+      "Water bath"
+    ],
+    "answer": "Tripod and gauze",
+    "explanation": "A tripod and gauze support a vessel safely over the flame.",
+    "topic": "is-l1-1"
+  },
+  {
+    "id": "p5",
+    "question": "A spatula is used to:",
+    "options": [
+      "Measure liquids",
+      "Transfer small amounts of solid",
+      "Hold a test tube",
+      "Filter a mixture"
+    ],
+    "answer": "Transfer small amounts of solid",
+    "explanation": "A spatula transfers small quantities of solid chemicals.",
+    "topic": "is-l1-1"
+  },
+  {
+    "id": "p150",
+    "question": "The first thing to check when you reach an accident casualty is:",
+    "options": [
+      "That the scene is safe for you and the casualty",
+      "Whether the casualty has a fracture",
+      "Whether the casualty is thirsty",
+      "Whether the casualty is wearing shoes"
+    ],
+    "answer": "That the scene is safe for you and the casualty",
+    "explanation": "The danger check comes first: a second casualty helps nobody.",
+    "topic": "is-l17-1"
+  },
+  {
+    "id": "p151",
+    "question": "The correct first aid for a small burn is to:",
+    "options": [
+      "Cool it with clean, cool running water for at least ten minutes",
+      "Apply butter or oil to the burn",
+      "Burst any blisters that form",
+      "Rub the area with ice until it is numb"
+    ],
+    "answer": "Cool it with clean, cool running water for at least ten minutes",
+    "explanation": "Cooling stops the burning continuing into the tissue; grease, blisters and ice all make it worse.",
+    "topic": "is-l17-1"
+  },
+  {
+    "id": "p152",
+    "question": "A fire extinguisher puts out a fire by:",
+    "options": [
+      "Removing one side of the fire triangle",
+      "Adding fuel to the fire",
+      "Increasing the oxygen supply",
+      "Raising the temperature of the fuel"
+    ],
+    "answer": "Removing one side of the fire triangle",
+    "explanation": "A fire needs fuel, oxygen and heat; removing any one of them stops it.",
+    "topic": "is-l17-2"
+  },
+  {
+    "id": "p153",
+    "question": "Water must never be used on an electrical fire because:",
+    "options": [
+      "Water conducts electricity and can give the user a shock",
+      "Water is too heavy to throw",
+      "Water cools the fire too quickly",
+      "Water removes the fuel from the fire"
+    ],
+    "answer": "Water conducts electricity and can give the user a shock",
+    "explanation": "Switch off the supply and use a carbon dioxide extinguisher instead.",
+    "topic": "is-l17-2"
+  },
+  {
+    "id": "p154",
+    "question": "A socket overloaded with too many adaptors is dangerous because:",
+    "options": [
+      "The total current can overheat the wiring",
+      "The supply voltage falls to zero",
+      "The appliances stop using electricity",
+      "The plug becomes waterproof"
+    ],
+    "answer": "The total current can overheat the wiring",
+    "explanation": "Every appliance adds to the current, and too much current makes the cable hot.",
+    "topic": "is-l17-3"
+  },
+  {
+    "id": "p155",
+    "question": "Safety goggles are worn in the laboratory to protect the eyes from:",
+    "options": [
+      "Flying fragments and splashes",
+      "Loud noise",
+      "Dust on the floor",
+      "Hot surfaces touched by the hands"
+    ],
+    "answer": "Flying fragments and splashes",
+    "explanation": "Goggles seal around the eyes, so a splash cannot reach them from the side.",
+    "topic": "is-l17-4"
+  },
+  {
+    "id": "p68",
+    "question": "Work is done when:",
+    "options": [
+      "A force moves an object over a distance",
+      "An object stays still",
+      "A force is applied to a wall with no movement",
+      "Mass is measured"
+    ],
+    "answer": "A force moves an object over a distance",
+    "explanation": "Work = force x distance moved in the direction of the force.",
+    "topic": "is-l4-3"
+  },
+  {
+    "id": "p69",
+    "question": "Power is measured in:",
+    "options": [
+      "Joules",
+      "Watts",
+      "Newtons",
+      "Metres"
+    ],
+    "answer": "Watts",
+    "explanation": "One watt is one joule per second.",
+    "topic": "is-l4-3"
+  },
+  {
+    "id": "p70",
+    "question": "A lever helps because it:",
+    "options": [
+      "Reduces the total work needed",
+      "Changes the size or direction of the force",
+      "Removes friction",
+      "Increases the load"
+    ],
+    "answer": "Changes the size or direction of the force",
+    "explanation": "Machines trade force for distance; total work is not reduced.",
+    "topic": "is-l18-1"
+  },
+  {
+    "id": "p71",
+    "question": "In a pulley system the effort must move:",
+    "options": [
+      "A shorter distance than the load",
+      "A greater distance than the load",
+      "The same distance as the load",
+      "No distance"
+    ],
+    "answer": "A greater distance than the load",
+    "explanation": "Reducing the effort requires pulling a longer rope.",
+    "topic": "is-l18-2"
+  },
+  {
+    "id": "p72",
+    "question": "The efficiency of a real machine is always less than 100 per cent because of:",
+    "options": [
+      "Gravity",
+      "Friction and energy losses",
+      "Air pressure",
+      "The load"
+    ],
+    "answer": "Friction and energy losses",
+    "explanation": "Friction converts some input energy to heat and sound.",
+    "topic": "is-l18-3"
+  },
+  {
+    "id": "p156",
+    "question": "A material that can be hammered into thin sheets without breaking is said to be:",
+    "options": [
+      "Malleable",
+      "Brittle",
+      "Elastic",
+      "Tough"
+    ],
+    "answer": "Malleable",
+    "explanation": "Malleability is the property that lets a metal be rolled or hammered into sheet.",
+    "topic": "is-l19-1"
+  },
+  {
+    "id": "p157",
+    "question": "A cable in a suspension bridge must be made of a material that is:",
+    "options": [
+      "Strong in tension and elastic",
+      "Brittle and very hard",
+      "A good electrical insulator",
+      "Soluble in water"
+    ],
+    "answer": "Strong in tension and elastic",
+    "explanation": "The cable is pulled, so it must carry a large tensile load and stretch without breaking.",
+    "topic": "is-l19-1"
+  },
+  {
+    "id": "p158",
+    "question": "A thermoplastic such as polythene can be:",
+    "options": [
+      "Softened and reshaped many times by heating",
+      "Softened only once and never again",
+      "Melted only above 1000 degrees Celsius",
+      "Dissolved in water to make a solution"
+    ],
+    "answer": "Softened and reshaped many times by heating",
+    "explanation": "Thermoplastics soften on heating and set on cooling, so they can be recycled by melting.",
+    "topic": "is-l19-2"
+  },
+  {
+    "id": "p159",
+    "question": "Which of these metals is the most reactive?",
+    "options": [
+      "Potassium",
+      "Iron",
+      "Copper",
+      "Gold"
+    ],
+    "answer": "Potassium",
+    "explanation": "The reactivity series runs potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, copper, silver, gold.",
+    "topic": "is-l20-1"
+  },
+  {
+    "id": "p160",
+    "question": "Zinc displaces copper from copper sulfate solution because zinc is:",
+    "options": [
+      "More reactive than copper",
+      "Less reactive than copper",
+      "A non-metal",
+      "Insoluble in water"
+    ],
+    "answer": "More reactive than copper",
+    "explanation": "A more reactive metal takes the place of a less reactive one in its salt.",
+    "topic": "is-l20-1"
+  },
+  {
+    "id": "p161",
+    "question": "Aluminium cooking utensils do not corrode away quickly because:",
+    "options": [
+      "A thin, tough oxide layer forms and protects the metal below",
+      "Aluminium does not react with oxygen",
+      "Aluminium is more reactive than potassium",
+      "The metal is coated with copper at the factory"
+    ],
+    "answer": "A thin, tough oxide layer forms and protects the metal below",
+    "explanation": "The oxide layer is impermeable and reforms at once if it is scratched.",
+    "topic": "is-l20-2"
+  },
+  {
+    "id": "p162",
+    "question": "Brass is an alloy of:",
+    "options": [
+      "Copper and zinc",
+      "Copper and tin",
+      "Iron and carbon",
+      "Aluminium and copper"
+    ],
+    "answer": "Copper and zinc",
+    "explanation": "Brass is copper with zinc; bronze is copper with tin and steel is iron with carbon.",
+    "topic": "is-l20-3"
+  },
+  {
+    "id": "p163",
+    "question": "Rusting of iron needs:",
+    "options": [
+      "Both water and oxygen",
+      "Water only",
+      "Oxygen only",
+      "Carbon dioxide only"
+    ],
+    "answer": "Both water and oxygen",
+    "explanation": "Iron rusts only where both air and water reach it, which is what the test-tube experiments show.",
+    "topic": "is-l20-4"
+  },
+  {
+    "id": "p164",
+    "question": "Galvanising protects iron because the zinc:",
+    "options": [
+      "Coats the iron and corrodes in preference to it",
+      "Is less reactive than iron",
+      "Reacts with the iron to form an alloy",
+      "Repels water magnetically"
+    ],
+    "answer": "Coats the iron and corrodes in preference to it",
+    "explanation": "Zinc is more reactive, so it corrodes first and keeps protecting the iron where the coat is scratched.",
+    "topic": "is-l20-4"
   },
   {
     "id": "p45",
@@ -650,56 +1729,771 @@
     "topic": "is-l3-3"
   },
   {
-    "id": "p57",
-    "question": "The SI unit of energy is the:",
+    "id": "p165",
+    "question": "Which mixture shows the Tyndall effect?",
     "options": [
-      "Newton",
-      "Joule",
-      "Watt",
-      "Pascal"
+      "A colloid, because its particles scatter a beam of light",
+      "A true solution, because its particles are too small",
+      "A suspension that has already settled out",
+      "A pure compound dissolved in water"
     ],
-    "answer": "Joule",
-    "explanation": "Work and energy are measured in joules.",
-    "topic": "is-l4-1"
+    "answer": "A colloid, because its particles scatter a beam of light",
+    "explanation": "Colloid particles are big enough to scatter light, which is why the beam is visible from the side.",
+    "topic": "is-l21-1"
   },
   {
-    "id": "p58",
-    "question": "A stretched rubber band stores:",
+    "id": "p166",
+    "question": "A saturated solution is one that:",
     "options": [
-      "Kinetic energy",
-      "Elastic potential energy",
-      "Thermal energy",
-      "Chemical energy"
+      "Cannot dissolve any more solute at that temperature",
+      "Contains no solute at all",
+      "Has more solvent than solute",
+      "Is always a colloid"
     ],
-    "answer": "Elastic potential energy",
-    "explanation": "Strain energy is stored when an elastic object is deformed.",
-    "topic": "is-l4-1"
+    "answer": "Cannot dissolve any more solute at that temperature",
+    "explanation": "Adding more solute leaves it undissolved until the temperature is raised.",
+    "topic": "is-l21-1"
   },
   {
-    "id": "p59",
-    "question": "Energy is conserved, which means it:",
+    "id": "p167",
+    "question": "Bleach must never be mixed with ammonia because the mixture:",
     "options": [
-      "Cannot be created or destroyed, only transferred",
-      "Always becomes kinetic energy",
-      "Disappears as heat",
-      "Increases in every change"
+      "Releases a toxic gas",
+      "Becomes a harmless salt solution",
+      "Turns into clean water",
+      "Freezes instantly"
     ],
-    "answer": "Cannot be created or destroyed, only transferred",
-    "explanation": "The total amount of energy stays the same, though some is dissipated.",
-    "topic": "is-l4-1"
+    "answer": "Releases a toxic gas",
+    "explanation": "Bleach and ammonia react to give chloramine gas, which damages the lungs.",
+    "topic": "is-l22-1"
   },
   {
-    "id": "p60",
-    "question": "A lamp with 100 J input gives 20 J of useful light. Its efficiency is:",
+    "id": "p168",
+    "question": "A cleaning product labelled corrosive:",
     "options": [
-      "20%",
-      "80%",
-      "120%",
-      "5%"
+      "Attacks and destroys living tissue on contact",
+      "Is safe to touch with bare hands",
+      "Only irritates the skin mildly",
+      "Is flammable when wet"
     ],
-    "answer": "20%",
-    "explanation": "Efficiency = useful output / total input x 100 per cent.",
-    "topic": "is-l4-1"
+    "answer": "Attacks and destroys living tissue on contact",
+    "explanation": "Corrosive products burn skin and eyes, so gloves and eye protection are needed.",
+    "topic": "is-l22-1"
+  },
+  {
+    "id": "p169",
+    "question": "A detergent removes grease because each molecule has:",
+    "options": [
+      "A tail that dissolves in grease and a head that stays in the water",
+      "Two ends that are both attracted to water",
+      "A head that dissolves in grease",
+      "A tail that is attracted to water"
+    ],
+    "answer": "A tail that dissolves in grease and a head that stays in the water",
+    "explanation": "The grease-loving tails bury themselves in the droplet while the water-loving heads keep it suspended.",
+    "topic": "is-l22-2"
+  },
+  {
+    "id": "p170",
+    "question": "A micelle is:",
+    "options": [
+      "A cluster of detergent molecules with their tails inwards around a grease droplet",
+      "A single detergent molecule in water",
+      "A crystal of soap on the surface",
+      "A bubble of air trapped in water"
+    ],
+    "answer": "A cluster of detergent molecules with their tails inwards around a grease droplet",
+    "explanation": "The tails point into the grease and the heads out into the water, so the droplet washes away.",
+    "topic": "is-l22-2"
+  },
+  {
+    "id": "p171",
+    "question": "Water is described as hard when it contains dissolved:",
+    "options": [
+      "Calcium and magnesium ions",
+      "Sodium chloride only",
+      "Oxygen",
+      "Chlorine"
+    ],
+    "answer": "Calcium and magnesium ions",
+    "explanation": "These ions come from the rocks the water has passed through and they stop soap lathering.",
+    "topic": "is-l22-3"
+  },
+  {
+    "id": "p172",
+    "question": "Soap is made by boiling fats or oils with:",
+    "options": [
+      "Sodium hydroxide",
+      "Hydrochloric acid",
+      "Sodium chloride",
+      "Calcium carbonate"
+    ],
+    "answer": "Sodium hydroxide",
+    "explanation": "Saponification splits the fat into soap and glycerol using an alkali.",
+    "topic": "is-l22-4"
+  },
+  {
+    "id": "p173",
+    "question": "One light year is a measure of:",
+    "options": [
+      "Distance",
+      "Time",
+      "Brightness",
+      "Mass"
+    ],
+    "answer": "Distance",
+    "explanation": "A light year is the distance light travels in a year, about 9.5 million million kilometres.",
+    "topic": "is-l23-1"
+  },
+  {
+    "id": "p174",
+    "question": "The Sun is a star in which galaxy?",
+    "options": [
+      "The Milky Way",
+      "Andromeda",
+      "The asteroid belt",
+      "The Oort cloud"
+    ],
+    "answer": "The Milky Way",
+    "explanation": "The Solar System sits in one arm of the Milky Way galaxy.",
+    "topic": "is-l23-1"
+  },
+  {
+    "id": "p175",
+    "question": "A geostationary satellite must orbit:",
+    "options": [
+      "Above the equator with a period of 24 hours",
+      "Over the poles once every 90 minutes",
+      "Above the equator once every 90 minutes",
+      "At any height with any period"
+    ],
+    "answer": "Above the equator with a period of 24 hours",
+    "explanation": "Matching the Earth's spin keeps the satellite over the same point, which dishes can point at.",
+    "topic": "is-l23-2"
+  },
+  {
+    "id": "p176",
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "answer": "Mercury",
+    "explanation": "The order from the Sun is Mercury, Venus, Earth, Mars, then the gas and ice giants.",
+    "topic": "is-l23-3"
+  },
+  {
+    "id": "p177",
+    "question": "The outer planets are gas and ice giants because they:",
+    "options": [
+      "Formed further out where it was cold enough for gases and ices to condense",
+      "Are made mostly of rock and metal",
+      "Orbit closer to the Sun than the inner planets",
+      "Have no moons of their own"
+    ],
+    "answer": "Formed further out where it was cold enough for gases and ices to condense",
+    "explanation": "Beyond the frost line water, ammonia and methane could condense, so the outer planets kept thick atmospheres.",
+    "topic": "is-l23-3"
+  },
+  {
+    "id": "p178",
+    "question": "The seasons are caused by:",
+    "options": [
+      "The tilt of the Earth's axis as it orbits the Sun",
+      "The Earth moving closer to and further from the Sun",
+      "The Moon's shadow falling on the Earth",
+      "The Earth turning once every 24 hours"
+    ],
+    "answer": "The tilt of the Earth's axis as it orbits the Sun",
+    "explanation": "The tilt means each hemisphere receives sunlight more directly for part of the year.",
+    "topic": "is-l23-4"
+  },
+  {
+    "id": "p179",
+    "question": "A solar eclipse happens when:",
+    "options": [
+      "The Moon passes between the Sun and the Earth",
+      "The Earth passes between the Sun and the Moon",
+      "The Sun passes behind the Moon at night",
+      "The Earth's shadow falls on the Sun"
+    ],
+    "answer": "The Moon passes between the Sun and the Earth",
+    "explanation": "The Moon's shadow falls on part of the Earth; a lunar eclipse is the Earth's shadow on the Moon.",
+    "topic": "is-l23-4"
+  },
+  {
+    "id": "p180",
+    "question": "A rocket must reach escape velocity in order to:",
+    "options": [
+      "Overcome the Earth's gravity and leave orbit",
+      "Stay inside the atmosphere",
+      "Land safely back on the launch pad",
+      "Orbit the Moon without any fuel"
+    ],
+    "answer": "Overcome the Earth's gravity and leave orbit",
+    "explanation": "Below escape velocity gravity pulls the rocket back; staging sheds mass to help it get there.",
+    "topic": "is-l23-5"
+  },
+  {
+    "id": "p89",
+    "question": "The outermost layer of the Earth is the:",
+    "options": [
+      "Mantle",
+      "Crust",
+      "Outer core",
+      "Inner core"
+    ],
+    "answer": "Crust",
+    "explanation": "The crust is the thin rocky outer layer on which we live.",
+    "topic": "is-l6-1"
+  },
+  {
+    "id": "p91",
+    "question": "Rock formed from cooled magma is:",
+    "options": [
+      "Sedimentary",
+      "Igneous",
+      "Metamorphic",
+      "Fossiliferous"
+    ],
+    "answer": "Igneous",
+    "explanation": "Igneous rocks crystallise from molten material.",
+    "topic": "is-l6-1"
+  },
+  {
+    "id": "p92",
+    "question": "Fossils are most likely to be found in:",
+    "options": [
+      "Igneous rock",
+      "Sedimentary rock",
+      "Metamorphic rock",
+      "Lava"
+    ],
+    "answer": "Sedimentary rock",
+    "explanation": "Layers of sediment can preserve the remains of organisms.",
+    "topic": "is-l6-1"
+  },
+  {
+    "id": "p93",
+    "question": "Soil fertility is increased by:",
+    "options": [
+      "Removing humus",
+      "Adding compost and preventing erosion",
+      "Compacting the soil",
+      "Burning all vegetation"
+    ],
+    "answer": "Adding compost and preventing erosion",
+    "explanation": "Organic matter supplies nutrients and improves soil structure.",
+    "topic": "is-l6-1"
+  },
+  {
+    "id": "p94",
+    "question": "Contour ploughing on a hillside reduces:",
+    "options": [
+      "Soil erosion",
+      "Rainfall",
+      "Sunlight",
+      "Soil fertility"
+    ],
+    "answer": "Soil erosion",
+    "explanation": "Ploughing across the slope slows run-off and holds soil in place.",
+    "topic": "is-l6-1"
+  },
+  {
+    "id": "p181",
+    "question": "Which soil type drains most quickly?",
+    "options": [
+      "Sandy soil",
+      "Clay soil",
+      "Loam",
+      "A soil rich in humus"
+    ],
+    "answer": "Sandy soil",
+    "explanation": "Sand particles are large, so the spaces between them are big and water passes through fast.",
+    "topic": "is-l23-6"
+  },
+  {
+    "id": "p182",
+    "question": "Humus improves a soil mainly by:",
+    "options": [
+      "Holding water and nutrients and improving its structure",
+      "Making it drain instantly",
+      "Raising the amount of clay in it",
+      "Removing all the air from it"
+    ],
+    "answer": "Holding water and nutrients and improving its structure",
+    "explanation": "Decayed organic matter binds soil crumbs, holds water and supplies nutrients.",
+    "topic": "is-l23-6"
+  },
+  {
+    "id": "p33",
+    "question": "Organisms that make their own food in a food chain are:",
+    "options": [
+      "Consumers",
+      "Producers",
+      "Decomposers",
+      "Predators"
+    ],
+    "answer": "Producers",
+    "explanation": "Green plants are producers: they capture energy from sunlight.",
+    "topic": "is-l2-3"
+  },
+  {
+    "id": "p34",
+    "question": "Energy is lost at each step of a food chain mainly as:",
+    "options": [
+      "Sound",
+      "Heat",
+      "Light",
+      "Matter"
+    ],
+    "answer": "Heat",
+    "explanation": "Most energy is dissipated as heat, which is why food chains are short.",
+    "topic": "is-l2-3"
+  },
+  {
+    "id": "p35",
+    "question": "Decomposers are important because they:",
+    "options": [
+      "Produce oxygen",
+      "Return nutrients to the soil",
+      "Eat producers",
+      "Reduce rainfall"
+    ],
+    "answer": "Return nutrients to the soil",
+    "explanation": "Decomposers break down dead material and release nutrients for reuse.",
+    "topic": "is-l2-3"
+  },
+  {
+    "id": "p37",
+    "question": "Which human activity most directly destroys coastal nursery habitats?",
+    "options": [
+      "Planting mangroves",
+      "Removing mangroves for development",
+      "Recycling glass",
+      "Terracing hillsides"
+    ],
+    "answer": "Removing mangroves for development",
+    "explanation": "Mangroves are nurseries for fish and protect coasts; clearing them removes both services.",
+    "topic": "is-l2-3"
+  },
+  {
+    "id": "p98",
+    "question": "Water vapour becomes liquid water in the water cycle by:",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Infiltration"
+    ],
+    "answer": "Condensation",
+    "explanation": "Cooling vapour condenses into droplets, forming clouds.",
+    "topic": "is-l23-7"
+  },
+  {
+    "id": "p95",
+    "question": "Weather differs from climate because weather:",
+    "options": [
+      "Is the long-term average",
+      "Describes conditions at a particular time",
+      "Never changes",
+      "Applies only to the tropics"
+    ],
+    "answer": "Describes conditions at a particular time",
+    "explanation": "Climate is the pattern of weather averaged over many years.",
+    "topic": "is-l6-2"
+  },
+  {
+    "id": "p96",
+    "question": "Humidity is measured with a:",
+    "options": [
+      "Barometer",
+      "Hygrometer",
+      "Anemometer",
+      "Thermometer"
+    ],
+    "answer": "Hygrometer",
+    "explanation": "A hygrometer measures the water vapour in the air.",
+    "topic": "is-l6-2"
+  },
+  {
+    "id": "p97",
+    "question": "Air pressure is measured with a:",
+    "options": [
+      "Barometer",
+      "Rain gauge",
+      "Wind vane",
+      "Hygrometer"
+    ],
+    "answer": "Barometer",
+    "explanation": "A barometer measures atmospheric pressure.",
+    "topic": "is-l6-2"
+  },
+  {
+    "id": "p99",
+    "question": "Sea-level rise threatens Caribbean islands mainly by:",
+    "options": [
+      "Increasing rainfall",
+      "Flooding coasts, eroding beaches and contaminating wells",
+      "Cooling the sea",
+      "Reducing hurricanes"
+    ],
+    "answer": "Flooding coasts, eroding beaches and contaminating wells",
+    "explanation": "Rising seas erode coasts and allow salt water into freshwater supplies.",
+    "topic": "is-l6-2"
+  },
+  {
+    "id": "p100",
+    "question": "Which is an adaptation to climate change?",
+    "options": [
+      "Increasing emissions",
+      "Building sea walls and restoring mangroves",
+      "Ignoring weather warnings",
+      "Clearing watersheds"
+    ],
+    "answer": "Building sea walls and restoring mangroves",
+    "explanation": "Adaptation reduces vulnerability to impacts; mitigation reduces emissions.",
+    "topic": "is-l6-2"
+  },
+  {
+    "id": "p183",
+    "question": "Pollution released in one place can reach another hundreds of kilometres away because:",
+    "options": [
+      "Air masses carry it with the prevailing winds",
+      "Pollution sinks straight down and stays there",
+      "Wind destroys all pollution",
+      "The Earth's rotation stops air from moving"
+    ],
+    "answer": "Air masses carry it with the prevailing winds",
+    "explanation": "An air mass carries its pollutants with it until rain washes them out or it meets another mass.",
+    "topic": "is-l23-8"
+  },
+  {
+    "id": "p184",
+    "question": "At a cold front the advancing cold air:",
+    "options": [
+      "Slides under the warm air and pushes it up, giving tall cloud and heavy rain",
+      "Rises over the warm air",
+      "Stops the warm air from moving anywhere",
+      "Always brings clear, dry weather"
+    ],
+    "answer": "Slides under the warm air and pushes it up, giving tall cloud and heavy rain",
+    "explanation": "Cold air is denser, so it wedges under the warm air and lifts it quickly.",
+    "topic": "is-l23-9"
+  },
+  {
+    "id": "p185",
+    "question": "A warm front usually brings:",
+    "options": [
+      "Long periods of steady, light rain",
+      "Sudden violent thunderstorms",
+      "Clear skies with no cloud",
+      "Heavy snow in the Caribbean"
+    ],
+    "answer": "Long periods of steady, light rain",
+    "explanation": "Warm air rides slowly over the cold air, so the cloud is layered and the rain is steady.",
+    "topic": "is-l23-9"
+  },
+  {
+    "id": "p186",
+    "question": "A tropical cyclone gains its energy from:",
+    "options": [
+      "Warm ocean water, whose vapour releases latent heat as it condenses",
+      "Cold ocean water",
+      "The Earth's magnetic field",
+      "Melting icebergs"
+    ],
+    "answer": "Warm ocean water, whose vapour releases latent heat as it condenses",
+    "explanation": "That is why cyclones form over warm seas and weaken once they move over land.",
+    "topic": "is-l23-10"
+  },
+  {
+    "id": "p187",
+    "question": "The calm centre of a tropical cyclone is called the:",
+    "options": [
+      "Eye",
+      "Eyewall",
+      "Storm surge",
+      "Front"
+    ],
+    "answer": "Eye",
+    "explanation": "The eye is calm and clear; the strongest winds and rain are in the eyewall around it.",
+    "topic": "is-l23-10"
+  },
+  {
+    "id": "p188",
+    "question": "A tsunami is caused by:",
+    "options": [
+      "An underwater earthquake, landslide or volcanic eruption",
+      "The pull of the Moon",
+      "Strong daily winds",
+      "Heavy rainfall at sea"
+    ],
+    "answer": "An underwater earthquake, landslide or volcanic eruption",
+    "explanation": "A sudden movement of the sea floor displaces a whole column of water, which becomes a tsunami.",
+    "topic": "is-l23-11"
+  },
+  {
+    "id": "p189",
+    "question": "Volcanoes usually form:",
+    "options": [
+      "At plate boundaries where magma reaches the surface",
+      "In the middle of continents",
+      "Only at the bottom of the deepest ocean trench",
+      "At the North and South Poles"
+    ],
+    "answer": "At plate boundaries where magma reaches the surface",
+    "explanation": "Magma rises where plates separate, collide or one sinks beneath another.",
+    "topic": "is-l23-12"
+  },
+  {
+    "id": "p190",
+    "question": "Caribbean island-arc volcanoes such as those of St Vincent and Montserrat form because:",
+    "options": [
+      "One plate sinks beneath another and magma rises",
+      "Two plates slide past each other with no melting",
+      "The sea floor spreads with no subduction",
+      "Rainwater melts the crust"
+    ],
+    "answer": "One plate sinks beneath another and magma rises",
+    "explanation": "Subduction carries water down, which lowers the melting point of the mantle above it.",
+    "topic": "is-l23-12"
+  },
+  {
+    "id": "p90",
+    "question": "Earthquakes and volcanoes are most common:",
+    "options": [
+      "In the middle of plates",
+      "At plate boundaries",
+      "Only on continents",
+      "Only under oceans"
+    ],
+    "answer": "At plate boundaries",
+    "explanation": "Movement and interaction at plate margins cause most earthquakes and volcanic activity.",
+    "topic": "is-l23-13"
+  },
+  {
+    "id": "p191",
+    "question": "Spring tides, with the largest tidal range, occur when:",
+    "options": [
+      "The Sun and Moon pull in line",
+      "The Sun and Moon pull at right angles",
+      "The Moon is directly overhead at noon",
+      "The Earth is furthest from the Sun"
+    ],
+    "answer": "The Sun and Moon pull in line",
+    "explanation": "Their pulls add together at new and full Moon, giving the highest and lowest tides.",
+    "topic": "is-l23-14"
+  },
+  {
+    "id": "p105",
+    "question": "A rainwater harvesting system helps a household mainly by:",
+    "options": [
+      "Increasing water bills",
+      "Providing an alternative water supply",
+      "Reducing soil fertility",
+      "Increasing energy use"
+    ],
+    "answer": "Providing an alternative water supply",
+    "explanation": "Stored rainwater reduces demand on mains supply, which matters in the dry season.",
+    "topic": "is-l6-3"
+  },
+  {
+    "id": "p106",
+    "question": "Water is disinfected during treatment in order to:",
+    "options": [
+      "Add minerals",
+      "Kill disease-causing micro-organisms",
+      "Remove colour only",
+      "Increase hardness"
+    ],
+    "answer": "Kill disease-causing micro-organisms",
+    "explanation": "Chlorination or ultraviolet treatment destroys pathogens that cause disease.",
+    "topic": "is-l6-3"
+  },
+  {
+    "id": "p192",
+    "question": "On a small island, the largest share of fresh water usually goes to:",
+    "options": [
+      "Agriculture, mainly irrigation",
+      "Drinking water for households",
+      "Washing cars",
+      "Fighting fires"
+    ],
+    "answer": "Agriculture, mainly irrigation",
+    "explanation": "About seven tenths of the fresh water used worldwide goes to farming.",
+    "topic": "is-l23-15"
+  },
+  {
+    "id": "p193",
+    "question": "Water has a high specific heat capacity, which means it:",
+    "options": [
+      "Takes a lot of energy to warm up and gives it out slowly",
+      "Warms up and cools down very quickly",
+      "Cannot dissolve salts",
+      "Boils at 50 degrees Celsius"
+    ],
+    "answer": "Takes a lot of energy to warm up and gives it out slowly",
+    "explanation": "That is why the sea keeps coastal air cooler in the day and warmer at night.",
+    "topic": "is-l23-16"
+  },
+  {
+    "id": "p194",
+    "question": "Ice floats on water because:",
+    "options": [
+      "Its density is lower than that of liquid water",
+      "It is colder than the water around it",
+      "It has no mass",
+      "It contains only air bubbles"
+    ],
+    "answer": "Its density is lower than that of liquid water",
+    "explanation": "Hydrogen bonds hold the molecules of ice in an open lattice, which takes up more space.",
+    "topic": "is-l23-16"
+  },
+  {
+    "id": "p195",
+    "question": "A steel ship floats because:",
+    "options": [
+      "Its average density is less than that of water",
+      "Steel itself is less dense than water",
+      "It displaces no water at all",
+      "Water pushes it downwards"
+    ],
+    "answer": "Its average density is less than that of water",
+    "explanation": "The hollow hull holds air, so the whole ship is less dense than the water it displaces.",
+    "topic": "is-l23-17"
+  },
+  {
+    "id": "p196",
+    "question": "Archimedes' principle says that the upthrust on a body is equal to the:",
+    "options": [
+      "Weight of the fluid it displaces",
+      "Weight of the body itself",
+      "Volume of the body",
+      "Mass of the body"
+    ],
+    "answer": "Weight of the fluid it displaces",
+    "explanation": "That is why a body floats when it can displace its own weight of fluid.",
+    "topic": "is-l23-17"
+  },
+  {
+    "id": "p197",
+    "question": "Eutrophication kills fish in a river because:",
+    "options": [
+      "Nutrients cause an algal bloom and its decay uses up the oxygen",
+      "The algae add oxygen to the water",
+      "The water becomes too salty",
+      "The nutrients poison the fish directly"
+    ],
+    "answer": "Nutrients cause an algal bloom and its decay uses up the oxygen",
+    "explanation": "Bacteria breaking down the dead algae take the dissolved oxygen the fish need.",
+    "topic": "is-l23-18"
+  },
+  {
+    "id": "p38",
+    "question": "A sustainable fishing rule would be to:",
+    "options": [
+      "Fish during the breeding season",
+      "Set minimum mesh and catch sizes",
+      "Increase the fleet each year",
+      "Target the largest breeders"
+    ],
+    "answer": "Set minimum mesh and catch sizes",
+    "explanation": "Size limits let fish breed at least once before capture.",
+    "topic": "is-l23-19"
+  },
+  {
+    "id": "p198",
+    "question": "An echo sounder measures:",
+    "options": [
+      "The depth of water below a vessel",
+      "The vessel's speed through the air",
+      "The direction of the wind",
+      "The salinity of the water"
+    ],
+    "answer": "The depth of water below a vessel",
+    "explanation": "It times a sound pulse to the sea bed and back and halves it to give the depth.",
+    "topic": "is-l23-20"
+  },
+  {
+    "id": "p199",
+    "question": "GPS gives a vessel its:",
+    "options": [
+      "Position, from signals from satellites",
+      "Depth of water under the hull",
+      "Wind speed",
+      "Engine temperature"
+    ],
+    "answer": "Position, from signals from satellites",
+    "explanation": "The receiver times signals from several satellites to work out its position.",
+    "topic": "is-l23-20"
+  },
+  {
+    "id": "p200",
+    "question": "The correct way to escape a rip current is to:",
+    "options": [
+      "Swim parallel to the shore until you are out of it",
+      "Swim straight against it towards the beach",
+      "Stand still and wait for it to stop",
+      "Dive to the bottom and hold your breath"
+    ],
+    "answer": "Swim parallel to the shore until you are out of it",
+    "explanation": "A rip current is narrow, so swimming across it takes you out of the flow.",
+    "topic": "is-l23-21"
+  },
+  {
+    "id": "p201",
+    "question": "A life jacket differs from a buoyancy aid because a life jacket:",
+    "options": [
+      "Will turn an unconscious wearer face up in the water",
+      "Only helps a conscious swimmer",
+      "Is not designed to float at all",
+      "Is worn only on land"
+    ],
+    "answer": "Will turn an unconscious wearer face up in the water",
+    "explanation": "A buoyancy aid only adds flotation and needs the wearer to keep themselves upright.",
+    "topic": "is-l23-21"
+  },
+  {
+    "id": "p202",
+    "question": "Decompression sickness in divers is caused by:",
+    "options": [
+      "Nitrogen dissolving in the blood and forming bubbles when the diver ascends too fast",
+      "Too much oxygen in the tank",
+      "Cold water entering the lungs",
+      "Holding the breath on the way down"
+    ],
+    "answer": "Nitrogen dissolving in the blood and forming bubbles when the diver ascends too fast",
+    "explanation": "Ascending slowly lets the nitrogen come out of solution gradually, through the lungs.",
+    "topic": "is-l23-22"
+  },
+  {
+    "id": "p203",
+    "question": "Fossil fuels are called non-renewable because:",
+    "options": [
+      "They formed over millions of years and are used far faster than they form",
+      "They cannot be burned",
+      "They are made from plants growing today",
+      "They are found only in the sea"
+    ],
+    "answer": "They formed over millions of years and are used far faster than they form",
+    "explanation": "Coal, oil and gas are finite stores of ancient solar energy.",
+    "topic": "is-l23-23"
+  },
+  {
+    "id": "p204",
+    "question": "Which gas is released in the largest quantity when fossil fuels burn in plenty of air?",
+    "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Helium"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "Carbon in the fuel combines with oxygen to give carbon dioxide, the main greenhouse gas.",
+    "topic": "is-l23-23"
   },
   {
     "id": "p61",
@@ -712,20 +2506,7 @@
     ],
     "answer": "Wind",
     "explanation": "Wind is replenished naturally and produces no fuel emissions in use.",
-    "topic": "is-l4-1"
-  },
-  {
-    "id": "p62",
-    "question": "Energy that is dissipated is usually seen as:",
-    "options": [
-      "Light and sound",
-      "Heat and sound",
-      "Chemical energy",
-      "Potential energy"
-    ],
-    "answer": "Heat and sound",
-    "explanation": "Friction and movement usually dissipate energy as heat and sound.",
-    "topic": "is-l4-1"
+    "topic": "is-l23-24"
   },
   {
     "id": "p63",
@@ -790,513 +2571,32 @@
     ],
     "answer": "The Moon has less gravity",
     "explanation": "Weight depends on the gravitational field strength, which is weaker on the Moon.",
-    "topic": "is-l4-2"
+    "topic": "is-l23-25"
   },
   {
-    "id": "p68",
-    "question": "Work is done when:",
+    "id": "p205",
+    "question": "A body is in stable equilibrium when, after being tilted slightly:",
     "options": [
-      "A force moves an object over a distance",
-      "An object stays still",
-      "A force is applied to a wall with no movement",
-      "Mass is measured"
+      "Its centre of gravity rises and it tips back to its rest position",
+      "Its centre of gravity falls and it topples over",
+      "It stays in the new position",
+      "Its mass increases"
     ],
-    "answer": "A force moves an object over a distance",
-    "explanation": "Work = force x distance moved in the direction of the force.",
-    "topic": "is-l4-3"
+    "answer": "Its centre of gravity rises and it tips back to its rest position",
+    "explanation": "A stable body has a wide base and a low centre of gravity, so the line of action stays inside the base.",
+    "topic": "is-l23-26"
   },
   {
-    "id": "p69",
-    "question": "Power is measured in:",
+    "id": "p206",
+    "question": "A bus is made more stable by:",
     "options": [
-      "Joules",
-      "Watts",
-      "Newtons",
-      "Metres"
+      "Keeping heavy luggage low down and the wheels far apart",
+      "Carrying heavy luggage on the roof",
+      "Bringing the wheels closer together",
+      "Raising the centre of gravity"
     ],
-    "answer": "Watts",
-    "explanation": "One watt is one joule per second.",
-    "topic": "is-l4-3"
-  },
-  {
-    "id": "p70",
-    "question": "A lever helps because it:",
-    "options": [
-      "Reduces the total work needed",
-      "Changes the size or direction of the force",
-      "Removes friction",
-      "Increases the load"
-    ],
-    "answer": "Changes the size or direction of the force",
-    "explanation": "Machines trade force for distance; total work is not reduced.",
-    "topic": "is-l4-3"
-  },
-  {
-    "id": "p71",
-    "question": "In a pulley system the effort must move:",
-    "options": [
-      "A shorter distance than the load",
-      "A greater distance than the load",
-      "The same distance as the load",
-      "No distance"
-    ],
-    "answer": "A greater distance than the load",
-    "explanation": "Reducing the effort requires pulling a longer rope.",
-    "topic": "is-l4-3"
-  },
-  {
-    "id": "p72",
-    "question": "The efficiency of a real machine is always less than 100 per cent because of:",
-    "options": [
-      "Gravity",
-      "Friction and energy losses",
-      "Air pressure",
-      "The load"
-    ],
-    "answer": "Friction and energy losses",
-    "explanation": "Friction converts some input energy to heat and sound.",
-    "topic": "is-l4-3"
-  },
-  {
-    "id": "p73",
-    "question": "Current is measured in:",
-    "options": [
-      "Volts",
-      "Amperes",
-      "Ohms",
-      "Watts"
-    ],
-    "answer": "Amperes",
-    "explanation": "Current is the rate of flow of charge and is measured in amperes.",
-    "topic": "is-l5-1"
-  },
-  {
-    "id": "p74",
-    "question": "In a series circuit the current:",
-    "options": [
-      "Splits between components",
-      "Is the same at every point",
-      "Is zero",
-      "Doubles at each component"
-    ],
-    "answer": "Is the same at every point",
-    "explanation": "There is only one path, so the same current flows throughout.",
-    "topic": "is-l5-1"
-  },
-  {
-    "id": "p75",
-    "question": "Household wiring uses parallel circuits because:",
-    "options": [
-      "Components share the voltage equally",
-      "Each appliance receives the full voltage and can be switched separately",
-      "It uses less wire",
-      "Current is the same in every branch"
-    ],
-    "answer": "Each appliance receives the full voltage and can be switched separately",
-    "explanation": "Parallel branches operate independently at full mains voltage.",
-    "topic": "is-l5-1"
-  },
-  {
-    "id": "p76",
-    "question": "A fuse protects a circuit by:",
-    "options": [
-      "Increasing the current",
-      "Melting and breaking the circuit when the current is too high",
-      "Raising the voltage",
-      "Storing charge"
-    ],
-    "answer": "Melting and breaking the circuit when the current is too high",
-    "explanation": "The fuse wire overheats and melts, cutting the supply.",
-    "topic": "is-l5-1"
-  },
-  {
-    "id": "p77",
-    "question": "Electrical energy used in the home is charged in:",
-    "options": [
-      "Newtons",
-      "Kilowatt-hours",
-      "Ohms",
-      "Volts"
-    ],
-    "answer": "Kilowatt-hours",
-    "explanation": "Bills charge for energy: power x time in kW h.",
-    "topic": "is-l5-1"
-  },
-  {
-    "id": "p78",
-    "question": "Which is the safest practice?",
-    "options": [
-      "Touching switches with wet hands",
-      "Overloading one socket with adaptors",
-      "Switching off and unplugging before repairs",
-      "Running cables under water"
-    ],
-    "answer": "Switching off and unplugging before repairs",
-    "explanation": "Isolating an appliance prevents electric shock during work.",
-    "topic": "is-l5-1"
-  },
-  {
-    "id": "p79",
-    "question": "Like magnetic poles:",
-    "options": [
-      "Attract each other",
-      "Repel each other",
-      "Have no effect",
-      "Cancel out"
-    ],
-    "answer": "Repel each other",
-    "explanation": "Like poles repel; unlike poles attract.",
-    "topic": "is-l5-2"
-  },
-  {
-    "id": "p80",
-    "question": "A magnetic field around a magnet can be shown using:",
-    "options": [
-      "Litmus paper",
-      "Iron filings or a plotting compass",
-      "A thermometer",
-      "A measuring cylinder"
-    ],
-    "answer": "Iron filings or a plotting compass",
-    "explanation": "Filings line up along the field lines, and a compass needle points along them.",
-    "topic": "is-l5-2"
-  },
-  {
-    "id": "p81",
-    "question": "An electromagnet is made by:",
-    "options": [
-      "Heating a magnet",
-      "Passing current through a coil around an iron core",
-      "Cooling a magnet",
-      "Hammering a magnet"
-    ],
-    "answer": "Passing current through a coil around an iron core",
-    "explanation": "A current in a coil magnetises the core and can be switched off.",
-    "topic": "is-l5-2"
-  },
-  {
-    "id": "p82",
-    "question": "The motor effect occurs when:",
-    "options": [
-      "A coil carrying current is placed in a magnetic field",
-      "Iron is heated",
-      "A magnet is dropped",
-      "Two magnets are separated"
-    ],
-    "answer": "A coil carrying current is placed in a magnetic field",
-    "explanation": "The force on the coil turns it, which drives motors.",
-    "topic": "is-l5-2"
-  },
-  {
-    "id": "p83",
-    "question": "A generator produces electricity by:",
-    "options": [
-      "Heating a coil",
-      "Moving a magnet near a coil",
-      "Burning fuel directly",
-      "Charging a battery chemically"
-    ],
-    "answer": "Moving a magnet near a coil",
-    "explanation": "Electromagnetic induction generates a current in a coil.",
-    "topic": "is-l5-2"
-  },
-  {
-    "id": "p84",
-    "question": "Heat transfer by convection occurs in:",
-    "options": [
-      "Solids only",
-      "Fluids",
-      "A vacuum",
-      "Metals only"
-    ],
-    "answer": "Fluids",
-    "explanation": "Warm fluid expands, rises and is replaced by cooler fluid, forming a convection current.",
-    "topic": "is-l5-3"
-  },
-  {
-    "id": "p85",
-    "question": "Which method of heat transfer does not need a medium?",
-    "options": [
-      "Conduction",
-      "Convection",
-      "Radiation",
-      "Evaporation"
-    ],
-    "answer": "Radiation",
-    "explanation": "Radiation travels as electromagnetic waves, which is how the Sun's heat reaches us.",
-    "topic": "is-l5-3"
-  },
-  {
-    "id": "p86",
-    "question": "Metals are good conductors because they have:",
-    "options": [
-      "Closely packed particles only",
-      "Free electrons that transfer energy quickly",
-      "No particles",
-      "Low density"
-    ],
-    "answer": "Free electrons that transfer energy quickly",
-    "explanation": "Free electrons carry energy through the metal rapidly.",
-    "topic": "is-l5-3"
-  },
-  {
-    "id": "p87",
-    "question": "A thermos flask reduces heat loss by:",
-    "options": [
-      "Conduction only",
-      "Using a vacuum, silvered surfaces and a stopper",
-      "Adding water",
-      "Increasing pressure"
-    ],
-    "answer": "Using a vacuum, silvered surfaces and a stopper",
-    "explanation": "The vacuum stops conduction and convection, and shiny surfaces reduce radiation.",
-    "topic": "is-l5-3"
-  },
-  {
-    "id": "p88",
-    "question": "Coastal areas have steadier temperatures than inland areas mainly because:",
-    "options": [
-      "Water has a high specific heat capacity",
-      "Seas are colder",
-      "Wind is weaker",
-      "There are more clouds"
-    ],
-    "answer": "Water has a high specific heat capacity",
-    "explanation": "Water takes in and releases large amounts of energy with little temperature change.",
-    "topic": "is-l5-3"
-  },
-  {
-    "id": "p89",
-    "question": "The outermost layer of the Earth is the:",
-    "options": [
-      "Mantle",
-      "Crust",
-      "Outer core",
-      "Inner core"
-    ],
-    "answer": "Crust",
-    "explanation": "The crust is the thin rocky outer layer on which we live.",
-    "topic": "is-l6-1"
-  },
-  {
-    "id": "p90",
-    "question": "Earthquakes and volcanoes are most common:",
-    "options": [
-      "In the middle of plates",
-      "At plate boundaries",
-      "Only on continents",
-      "Only under oceans"
-    ],
-    "answer": "At plate boundaries",
-    "explanation": "Movement and interaction at plate margins cause most earthquakes and volcanic activity.",
-    "topic": "is-l6-1"
-  },
-  {
-    "id": "p91",
-    "question": "Rock formed from cooled magma is:",
-    "options": [
-      "Sedimentary",
-      "Igneous",
-      "Metamorphic",
-      "Fossiliferous"
-    ],
-    "answer": "Igneous",
-    "explanation": "Igneous rocks crystallise from molten material.",
-    "topic": "is-l6-1"
-  },
-  {
-    "id": "p92",
-    "question": "Fossils are most likely to be found in:",
-    "options": [
-      "Igneous rock",
-      "Sedimentary rock",
-      "Metamorphic rock",
-      "Lava"
-    ],
-    "answer": "Sedimentary rock",
-    "explanation": "Layers of sediment can preserve the remains of organisms.",
-    "topic": "is-l6-1"
-  },
-  {
-    "id": "p93",
-    "question": "Soil fertility is increased by:",
-    "options": [
-      "Removing humus",
-      "Adding compost and preventing erosion",
-      "Compacting the soil",
-      "Burning all vegetation"
-    ],
-    "answer": "Adding compost and preventing erosion",
-    "explanation": "Organic matter supplies nutrients and improves soil structure.",
-    "topic": "is-l6-1"
-  },
-  {
-    "id": "p94",
-    "question": "Contour ploughing on a hillside reduces:",
-    "options": [
-      "Soil erosion",
-      "Rainfall",
-      "Sunlight",
-      "Soil fertility"
-    ],
-    "answer": "Soil erosion",
-    "explanation": "Ploughing across the slope slows run-off and holds soil in place.",
-    "topic": "is-l6-1"
-  },
-  {
-    "id": "p95",
-    "question": "Weather differs from climate because weather:",
-    "options": [
-      "Is the long-term average",
-      "Describes conditions at a particular time",
-      "Never changes",
-      "Applies only to the tropics"
-    ],
-    "answer": "Describes conditions at a particular time",
-    "explanation": "Climate is the pattern of weather averaged over many years.",
-    "topic": "is-l6-2"
-  },
-  {
-    "id": "p96",
-    "question": "Humidity is measured with a:",
-    "options": [
-      "Barometer",
-      "Hygrometer",
-      "Anemometer",
-      "Thermometer"
-    ],
-    "answer": "Hygrometer",
-    "explanation": "A hygrometer measures the water vapour in the air.",
-    "topic": "is-l6-2"
-  },
-  {
-    "id": "p97",
-    "question": "Air pressure is measured with a:",
-    "options": [
-      "Barometer",
-      "Rain gauge",
-      "Wind vane",
-      "Hygrometer"
-    ],
-    "answer": "Barometer",
-    "explanation": "A barometer measures atmospheric pressure.",
-    "topic": "is-l6-2"
-  },
-  {
-    "id": "p98",
-    "question": "Water vapour becomes liquid water in the water cycle by:",
-    "options": [
-      "Evaporation",
-      "Condensation",
-      "Precipitation",
-      "Infiltration"
-    ],
-    "answer": "Condensation",
-    "explanation": "Cooling vapour condenses into droplets, forming clouds.",
-    "topic": "is-l6-2"
-  },
-  {
-    "id": "p99",
-    "question": "Sea-level rise threatens Caribbean islands mainly by:",
-    "options": [
-      "Increasing rainfall",
-      "Flooding coasts, eroding beaches and contaminating wells",
-      "Cooling the sea",
-      "Reducing hurricanes"
-    ],
-    "answer": "Flooding coasts, eroding beaches and contaminating wells",
-    "explanation": "Rising seas erode coasts and allow salt water into freshwater supplies.",
-    "topic": "is-l6-2"
-  },
-  {
-    "id": "p100",
-    "question": "Which is an adaptation to climate change?",
-    "options": [
-      "Increasing emissions",
-      "Building sea walls and restoring mangroves",
-      "Ignoring weather warnings",
-      "Clearing watersheds"
-    ],
-    "answer": "Building sea walls and restoring mangroves",
-    "explanation": "Adaptation reduces vulnerability to impacts; mitigation reduces emissions.",
-    "topic": "is-l6-2"
-  },
-  {
-    "id": "p101",
-    "question": "Which is the first step of the waste hierarchy?",
-    "options": [
-      "Recycle",
-      "Avoid or reduce",
-      "Dispose in landfill",
-      "Burn"
-    ],
-    "answer": "Avoid or reduce",
-    "explanation": "Preventing waste avoids all the costs of handling it.",
-    "topic": "is-l6-3"
-  },
-  {
-    "id": "p102",
-    "question": "Composting is suitable for:",
-    "options": [
-      "Batteries",
-      "Vegetable peelings and garden waste",
-      "Used engine oil",
-      "Medical waste"
-    ],
-    "answer": "Vegetable peelings and garden waste",
-    "explanation": "Organic waste decomposes into useful compost; other items are hazardous or non-compostable.",
-    "topic": "is-l6-3"
-  },
-  {
-    "id": "p103",
-    "question": "Which item must never be placed in general household refuse?",
-    "options": [
-      "Newspaper",
-      "Used battery",
-      "Plastic bottle",
-      "Cardboard box"
-    ],
-    "answer": "Used battery",
-    "explanation": "Batteries contain heavy metals and must be collected separately.",
-    "topic": "is-l6-3"
-  },
-  {
-    "id": "p104",
-    "question": "Illegal dumping of solid waste in drains most directly causes:",
-    "options": [
-      "Cleaner streets",
-      "Blocked drains and flooding",
-      "Lower rainfall",
-      "Better water quality"
-    ],
-    "answer": "Blocked drains and flooding",
-    "explanation": "Blocked watercourses overflow after heavy rain, causing flooding and disease risk.",
-    "topic": "is-l6-3"
-  },
-  {
-    "id": "p105",
-    "question": "A rainwater harvesting system helps a household mainly by:",
-    "options": [
-      "Increasing water bills",
-      "Providing an alternative water supply",
-      "Reducing soil fertility",
-      "Increasing energy use"
-    ],
-    "answer": "Providing an alternative water supply",
-    "explanation": "Stored rainwater reduces demand on mains supply, which matters in the dry season.",
-    "topic": "is-l6-3"
-  },
-  {
-    "id": "p106",
-    "question": "Water is disinfected during treatment in order to:",
-    "options": [
-      "Add minerals",
-      "Kill disease-causing micro-organisms",
-      "Remove colour only",
-      "Increase hardness"
-    ],
-    "answer": "Kill disease-causing micro-organisms",
-    "explanation": "Chlorination or ultraviolet treatment destroys pathogens that cause disease.",
-    "topic": "is-l6-3"
+    "answer": "Keeping heavy luggage low down and the wheels far apart",
+    "explanation": "A low centre of gravity and a wide base keep the line of action inside the base when the bus tilts.",
+    "topic": "is-l23-26"
   }
 ]
