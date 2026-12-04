@@ -7419,6 +7419,28 @@ export const lessonSets = {
         { id: "i8", label: "For example, in 2019 the eastern villages went without water for six weeks", category: "cut" },
       ],
     },
+    "expository-writing": {
+      title: "Which Expository Pattern?",
+      subtitle: "Sort each opening sentence into the expository pattern it uses.",
+      kind: "sort",
+      categories: [
+        { id: "definition", label: "Definition: what a term means" },
+        { id: "classification", label: "Classification: which group it belongs to" },
+        { id: "process", label: "Process: the steps in order" },
+        { id: "cause", label: "Cause and effect: why it happens" },
+        { id: "compare", label: "Compare and contrast: two things side by side" },
+      ],
+      items: [
+        { id: "i1", label: "A budget is a plan that sets how much will be spent and on what", category: "definition" },
+        { id: "i2", label: "Corrosion is the slow eating away of metal by air and water", category: "definition" },
+        { id: "i3", label: "Transport in the parish falls into three kinds: road, rail and sea", category: "classification" },
+        { id: "i4", label: "The cocoa is fermented for six days, then dried, then roasted", category: "process" },
+        { id: "i5", label: "Next the water is filtered and then pumped to the storage tank", category: "process" },
+        { id: "i6", label: "Bare hillsides lose their soil, so the gullies widen every rainy season", category: "cause" },
+        { id: "i7", label: "Because the market road floods, traders from the east arrive late", category: "cause" },
+        { id: "i8", label: "Both the bicycle and the bus are cheap, but only the bus carries goods", category: "compare" },
+      ],
+    },
   },
   // City & Guilds English - one topic-matched lab per lesson (18 sets), keyed by lesson
   // id. Every displayed string is a verbatim phrase from that lesson's own text (asserted
