@@ -201,9 +201,24 @@ check(
 );
 check("the select is labelled (htmlFor on the label)", /htmlFor=\{`buyer-role-\$\{plan\.id\}`\}/.test(pricingSrc));
 check("the select has an id to match", /id=\{`buyer-role-\$\{plan\.id\}`\}/.test(pricingSrc));
+// Owner 2026-11-30: the button is NEVER dead. A greyed-out "Buy Now" that
+// explains nothing reads as a blocked purchase — it stopped a real brand-new
+// account, which reported the whole of purchasing as blocked. So the old pin
+// ("the buyer cannot pay without answering", satisfied by the disabled
+// expression) moves INTO a stricter pair: the click is still refused, and the
+// gap is now always said in place.
 check(
-  "the buyer cannot pay without answering",
-  /disabled=\{\s*busy === plan\.id \|\|[\s\S]{0,200}?cleanBuyerRole\(buyerRole\)/.test(pricingSrc)
+  "the button is never disabled for a missing answer (only while busy)",
+  /disabled=\{busy === plan\.id\}/.test(pricingSrc) &&
+    !/disabled=\{[\s\S]{0,300}?cleanBuyerRole\(buyerRole\)/.test(pricingSrc),
+  "a dead Buy Now with no explanation is what made a new account think buying was blocked"
+);
+check(
+  "a missing answer is explained in place, from the shared copy",
+  /buyMissing\(plan\.id, subjectId, buyerRole\)/.test(pricingSrc) &&
+    /pricing-buy-hint/.test(pricingSrc) &&
+    /return BUYER_ROLE_REQUIRED_MESSAGE;/.test(pricingSrc) &&
+    /Choose the subject you want above/.test(pricingSrc)
 );
 check(
   "handleBuy refuses an unanswered role before it posts",

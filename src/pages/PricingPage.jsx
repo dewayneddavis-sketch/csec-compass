@@ -25,6 +25,20 @@ import "./Pricing.css";
 // from content/subjects.json (see src/data/pricingSubjects.js) so it cannot fall
 // behind the catalog again. The bundle's saving is computed from the number of
 // subjects rather than written down, so the copy stays true as subjects ship.
+// What still has to be answered before "Buy Now" can reach Stripe, said in the
+// buyer's own words. "" means nothing is missing. The button stays clickable and
+// this line carries the explanation, because a disabled button that says nothing
+// is indistinguishable from a purchase that is blocked (owner, 2026-11-30).
+function buyMissing(planId, subjectId, buyerRole) {
+  if (planId === "subject" && !subjectId) {
+    return "Choose the subject you want above, then press Buy Now.";
+  }
+  if ((planId === "subject" || planId === "bundle") && !cleanBuyerRole(buyerRole)) {
+    return BUYER_ROLE_REQUIRED_MESSAGE;
+  }
+  return "";
+}
+
 function plansFor(subjectCount) {
   return [
     {
@@ -282,17 +296,22 @@ export default function PricingPage() {
                 <p className="pricing-role-hint">{BUYER_ROLE_HINT}</p>
               </div>
             )}
+            {/* Owner 2026-11-30: the button is NEVER dead. A greyed-out "Buy
+                Now" that explains nothing is what made a brand-new account
+                believe purchasing was blocked — the school cards next to it
+                were live, so the two consumer cards looked broken. The gap is
+                now said in place, and the click still refuses exactly as
+                before (handleBuy keeps both guards). */}
             <button
               className="pricing-btn"
               onClick={() => handleBuy(plan.id, plan.id === "subject" ? subjectId : null)}
-              disabled={
-                busy === plan.id ||
-                (plan.id === "subject" && !subjectId) ||
-                ((plan.id === "subject" || plan.id === "bundle") && !cleanBuyerRole(buyerRole))
-              }
+              disabled={busy === plan.id}
             >
               {busy === plan.id ? "Redirecting..." : "Buy Now"}
             </button>
+            {buyMissing(plan.id, subjectId, buyerRole) && (
+              <p className="pricing-buy-hint">{buyMissing(plan.id, subjectId, buyerRole)}</p>
+            )}
           </div>
         ))}
       </div>
