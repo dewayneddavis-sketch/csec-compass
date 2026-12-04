@@ -174,8 +174,27 @@
         "title": "Expository and Argumentative Writing",
         "lessons": [
             {
+                "id": "expository-writing",
+                "title": "Expository Writing",
+                "objectives": [
+                    "Recognise which expository pattern a question is asking for",
+                    "Explain a term to a reader who does not know it",
+                    "Write a topic sentence, support it, and link it to the next point"
+                ],
+                "concepts": [
+                    "Definition, classification, process, cause and effect, compare and contrast",
+                    "Topic sentence, support and link",
+                    "An impersonal register: the subject acts, not the writer"
+                ],
+                "experiment": {
+                    "type": "outliner",
+                    "description": "Pattern Sort: sort each opening sentence into the expository pattern it uses \u2014 definition, classification, process, cause and effect, or compare and contrast."
+                },
+                "content": "Expository writing explains or informs; it does not take sides. A CSEC question that asks you to say what something is, how it works, why it happens, or how two things differ is asking for exposition, and five patterns cover almost every such task. DEFINITION says what a term means and what it does not mean. CLASSIFICATION puts things into groups and says what separates one group from another. PROCESS gives the steps in order and the reason for each step. CAUSE AND EFFECT names the cause and then traces what follows from it. COMPARE AND CONTRAST sets two things side by side on the same points. Choose the pattern from the question's own instruction words - 'explain how', 'explain why', 'distinguish between' - before you write a sentence, because an answer that drifts between two patterns satisfies neither.\n\nEach paragraph does one job. The topic sentence states what the paragraph will explain; two or three sentences of support follow - a fact, an example, a step, or a point of comparison; then a closing link carries the reader on: 'A second cause follows from the first.' The register is impersonal, so the subject does the acting: 'the drains overflow' rather than 'I saw the drains overflow', and 'I' appears only where the task asks you to write about yourself. When the reader may not know a term, define it before you use it - put it in a class the reader already recognises, then say what marks it out: 'A gully is a channel cut by running water; the one behind the school widens every rainy season because the soil above it is bare.'\n\nIn the exam, spend two minutes listing what the reader must be told and in what order, then let the pattern show in your topic sentences so the examiner can follow the answer without effort. Where the task asks you to take a side and defend it, the essay shape belongs to Argumentative and Persuasive Writing; where it asks you to create a scene or a person, it belongs to Descriptive Writing. Practise on a process you know well - how a market day begins, or how water reaches a tap - and on a pair you can compare point by point, such as two ways of travelling to school."
+            },
+            {
                 "id": "argument-structure",
-                "title": "Structuring an Argument",
+                "title": "Argumentative and Persuasive Writing",
                 "objectives": [
                     "Develop a clear thesis statement",
                     "Organise points logically using transitions"
@@ -187,7 +206,7 @@
                     "type": "outliner",
                     "description": "Argument Organiser: Drag and drop 'Intro', 'Body Paragraphs', and 'Conclusion' blocks into the correct order to form a coherent essay structure."
                 },
-                "content": "Persuasive and argumentative writing requires a clear, logical structure. Start with a strong introduction that states your position (thesis) and previews your main arguments. Each body paragraph should present one main point, supported by evidence, examples, or reasoning. Use transition words (firstly, furthermore, however, consequently, in conclusion) to guide the reader through your argument.\n\nA key CSEC distinction: persuasive writing aims to convince the reader to adopt your viewpoint or take action, while argumentative writing presents both sides of an issue before arriving at a reasoned conclusion. In either case, address counterarguments \u2014 acknowledging the opposing view and explaining why your position is stronger makes your writing more convincing and mature.\n\nEnd with a conclusion that restates your position (in different words), summarises your key points, and leaves the reader with a final thought or call to action. Avoid introducing new arguments in the conclusion. Practise by taking a stand on Caribbean-relevant topics like environmental protection, technology in education, or youth involvement in politics."
+                "content": "Argumentative and persuasive writing is built on one shape. Start with an introduction that states your position - the thesis - and previews the main reasons for it, and use transition words (firstly, furthermore, however, consequently, in conclusion) to guide the reader through the argument. Each body paragraph then follows PEEL. POINT: its first sentence states one claim that supports the thesis. EVIDENCE: the next sentences give the proof - a statistic, an example, a quotation, or a chain of reasoning. EXPLANATION: the sentence that says what the evidence shows and why it proves the point, because evidence left unexplained earns nothing. LINK: the closing sentence ties the paragraph back to the thesis, or forward to the next point. One paragraph carries one point; a paragraph carrying two claims explains neither.\n\nA key CSEC distinction: persuasive writing aims to convince the reader to adopt your viewpoint or take action, while argumentative writing presents both sides of an issue before arriving at a reasoned conclusion. In either case, address counterarguments - acknowledging the opposing view and explaining why your position is stronger makes your writing more convincing and mature.\n\nEnd with a conclusion that restates your position in different words, summarises your key points, and leaves the reader with a final thought or call to action. Avoid introducing new arguments in the conclusion. In Paper 02 Section D the marks are split - 15 for argument and content and 10 for expression - so vary sentence length for emphasis, use connectives so the examiner can follow your reasoning, keep the register formal enough for a speech or a letter to the editor, and proofread for the expression marks. Practise by taking a stand on Caribbean-relevant topics like environmental protection, technology in education, or youth involvement in politics."
             },
             {
                 "id": "persuasive-techniques",
@@ -200,14 +219,13 @@
                 "concepts": [
                     "Rhetorical devices",
                     "Ethos, pathos and logos",
-                    "Tone and register",
-                    "Structuring an argument"
+                    "Tone and register"
                 ],
                 "experiment": {
                     "type": "matching-game",
                     "description": "Device Match: match each persuasive device (rhetorical question, repetition, emotive language, statistic, anecdote) to the sentence that uses it, then to the appeal it works through."
                 },
-                "content": "Persuasive writers use a small set of devices on purpose: the rhetorical question that makes the reader answer silently, the rule of three, deliberate repetition ('not now, not ever'), emotive words chosen to shock or comfort, statistics that lend weight, personal anecdote that creates sympathy, and the direct address of 'you'. When a Paper 01 question asks how the writer persuades, name the device and then state its effect on the reader - the effect is the mark, not the label.\n\nBehind the devices sit three appeals. LOGOS appeals to reason through evidence and logical steps; PATHOS appeals to feeling through story, image and language; ETHOS appeals to the writer's credibility through expertise, fairness or shared values. Strong Caribbean argument on paper uses all three: a statistic, a story from a real community, and a tone that sounds reasonable. Tone is a choice, not a mood: angry, ironic, respectful and urgent tones each suit a different audience, and the same argument can fail simply because the tone insults the reader.\n\nIn Paper 02 Section D, structure earns marks as surely as ideas. Open by stating your position clearly; then give two or three developed reasons, each with evidence or example; then answer the strongest objection against you before dismissing it; then close by restating your position in different words. Vary sentence length for emphasis, use connectives so the examiner can follow your reasoning, and keep the register formal enough for a speech or a letter to the editor. Argument and content carry 15 marks and expression 10, so proofread for the expression marks."
+                "content": "Persuasive writers use a small set of devices on purpose: the rhetorical question that makes the reader answer silently, the rule of three, deliberate repetition ('not now, not ever'), emotive words chosen to shock or comfort, statistics that lend weight, personal anecdote that creates sympathy, and the direct address of 'you'. When a Paper 01 question asks how the writer persuades, name the device and then state its effect on the reader - the effect is the mark, not the label.\n\nBehind the devices sit three appeals. LOGOS appeals to reason through evidence and logical steps; PATHOS appeals to feeling through story, image and language; ETHOS appeals to the writer's credibility through expertise, fairness or shared values. Strong Caribbean argument on paper uses all three: a statistic, a story from a real community, and a tone that sounds reasonable. Tone is a choice, not a mood: angry, ironic, respectful and urgent tones each suit a different audience, and the same argument can fail simply because the tone insults the reader.\n\nIn Paper 02 Section D the shape of the answer - position, developed reasons, the objection answered, the close - is taught in Argumentative and Persuasive Writing; the work here is the language that carries that shape, in the device, the appeal and the tone you choose for this reader."
             }
         ]
     },

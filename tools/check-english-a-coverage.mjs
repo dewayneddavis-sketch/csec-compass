@@ -20,8 +20,9 @@
 //      while a vague resemblance does not. A retitle that drops the owner's name goes red.
 //   3. every PENDING topic is GENUINELY untaught today — no lesson title carries it — and names
 //      the slice that will teach it. This is what keeps the list honest rather than decorative:
-//      the day slice 3 retitles `argument-structure`, this goes red until the entry moves from
-//      PENDING to TAUGHT. A pending list that only documented a gap could never fail.
+//      the day a slice teaches one, this goes red until the entry moves from PENDING to TAUGHT
+//      (slice 3 moved Expository Writing and Argumentative And Persuasive Writing that way).
+//      A pending list that only documented a gap could never fail.
 //   4. the ONE approved module-title exception (lead, 2026-12-04): "Narrative And Descriptive
 //      Writing" is carried by the module title `narrative-descriptive-writing`, because neither
 //      `plot-structure` nor `descriptive-writing` can honestly print the whole phrase. It stays
@@ -72,19 +73,19 @@ export const OWNER_TOPICS = [
   "Grammar, Mechanics and Language Use",
 ];
 
-// Taught by name after slice 2. `module` is where the lesson must live.
+// Taught by name after slice 3. `module` is where the lesson must live.
 export const TAUGHT = [
   { topic: "Main Points Identification", lesson: "identifying-main-points", module: "summary-writing" },
   { topic: "Condensing And Paraphrasing", lesson: "condensing-and-paraphrasing", module: "summary-writing" },
   { topic: "Summary Structure And Cohesion", lesson: "summary-structure-and-cohesion", module: "summary-writing" },
+  // slice 3 (2026-12-04): the new expository-writing lesson, and the retitled argument-structure
+  // (id untouched) — the owner's own phrase printed in the title, so both are findable by name.
+  { topic: "Argumentative And Persuasive Writing", lesson: "argument-structure", module: "essay-writing" },
+  { topic: "Expository Writing", lesson: "expository-writing", module: "essay-writing" },
 ];
 
 // Not taught by name yet. Each entry names the slice that teaches it and what is missing today.
 export const PENDING = [
-  { topic: "Expository Writing", slice: 3,
-    why: "no lesson writes to explain: definition, classification, process, cause-and-effect, compare-and-contrast. `expository-and-poetic-comprehension` reads expository prose; it does not teach the writing job. Slice 3 adds `expository-writing`." },
-  { topic: "Argumentative And Persuasive Writing", slice: 3,
-    why: "the substance is taught twice over (`argument-structure`, `persuasive-techniques`) but no title prints the owner's name. Slice 3 retitles `argument-structure` to the owner's phrase, id untouched." },
   { topic: "Language Use And Context", slice: 4,
     why: "the rhetorical sense sits in `diction-context` and one sentence of `functional-writing`; the usage sense (standard English, colloquial vs formal, jargon, slang, confusable words) is in no lesson body. Slice 4 adds `language-use-and-context`." },
   { topic: "Narrative And Descriptive Writing", slice: 4,
@@ -309,7 +310,7 @@ export const RED_CONTROLS = {
     st.lessons = st.lessons.filter((l) => l.id !== "condensing-and-paraphrasing");
   },
   "condensing-moved-module": (st) => { moveLesson(st, "condensing-and-paraphrasing", "essay-writing"); },
-  "pending-topic-now-taught": (st) => { lessonIn(st, "argument-structure").title = "Argumentative and Persuasive Writing"; },
+  "pending-topic-now-taught": (st) => { lessonIn(st, "diction-context").title = "Language Use And Context"; },
   "owner-topic-lost": (st) => { st.topics = st.topics.filter((t) => t !== "Expository Writing"); },
   "topic-double-counted": (st) => { st.pending.push({ topic: "Condensing And Paraphrasing", slice: 3, why: "x".repeat(60) }); },
   "pending-without-slice": (st) => { st.pending[0].slice = 0; },
@@ -339,10 +340,10 @@ export const RED_EXPECT = {
   // §2's module-membership assertion — the name is intact, so only the module fails.
   "condensing-moved-module": ["condensing-and-paraphrasing sits in module summary-writing (found essay-writing)"],
   // §3's live half: a pending topic that becomes taught must move out of PENDING.
-  "pending-topic-now-taught": ['"Argumentative And Persuasive Writing" is still untaught by name, so it stays PENDING'],
+  "pending-topic-now-taught": ['"Language Use And Context" is still untaught by name, so it stays PENDING'],
   "owner-topic-lost": ["the owner's list holds 8 topics (found 7)"],
   "topic-double-counted": ['"Condensing And Paraphrasing" is declared both TAUGHT and PENDING'],
-  "pending-without-slice": ['pending "Expository Writing" names the slice that will teach it'],
+  "pending-without-slice": ['pending "Language Use And Context" names the slice that will teach it'],
   // §4's module-title assertion: the exception rests on that exact title.
   "narrative-module-retitled": ['the module title narrative-descriptive-writing is the owner\'s "Narrative And Descriptive Writing"'],
   // §4's second half: the day a lesson carries the phrase, it must stop being an exception.
