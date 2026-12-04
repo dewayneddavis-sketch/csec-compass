@@ -7264,9 +7264,10 @@ export const lessonSets = {
     },
   },
   "english-a": {
-    // Per-lesson labs for the English A syllabus-gap lessons. The 10 older
-    // lessons are deliberately NOT keys here: they keep resolving through
-    // englishSets[experimentType] exactly as before.
+    // Per-lesson labs for the English A syllabus-gap lessons and for every
+    // lesson authored since. The 10 older lessons are deliberately NOT keys
+    // here: they keep resolving through englishSets[experimentType] exactly as
+    // before (asserted by tools/check-english-a-gap-labs.mjs §3).
     "visual-text-literacy": {
       title: "What the Visual Says",
       subtitle: "Match each visual-text term to what it tells a reader.",
@@ -7382,6 +7383,40 @@ export const lessonSets = {
         { id: "i6", label: "Short lines with a contact for replies", category: "notice" },
         { id: "i7", label: "Headline and byline", category: "article" },
         { id: "i8", label: "Lively first-person opening", category: "article" },
+      ],
+    },
+    "condensing-and-paraphrasing": {
+      title: "Cut and Keep",
+      subtitle: "Match each padded sentence from one passage to the condensed version that keeps its point.",
+      kind: "match",
+      pairs: [
+        { id: "p1", target: "Eastern villages lose their water every dry season", label: "Every dry season, and this has been true for as long as most residents can remember, the pipes that carry water to the eastern villages run dry" },
+        { id: "p2", target: "The mains date from the 1970s and have never been replaced", label: "The parish engineer, a man who has held the post for eleven years, told the council that the mains were laid in the 1970s and have never been replaced" },
+        { id: "p3", target: "Residents complain that the morning water tastes, looks and smells bad", label: "Residents have complained about the taste, the colour and the smell of the water that comes out of the taps in the mornings" },
+        { id: "p4", target: "Water must be pumped uphill to reach the highest houses", label: "Because the reservoir sits below the level of the highest houses, water has to be pumped uphill before it can reach them" },
+        { id: "p5", target: "The council promises new works before the next dry season", label: "The council has promised a new tank, a new pumping station and a programme of pipe replacement, all of which it says will be finished before the next dry season" },
+        { id: "p6", target: "Many households now store rainwater", label: "Many householders, especially those with young children and elderly relatives, have begun to store rainwater in drums behind their homes" },
+      ],
+    },
+    "summary-structure-and-cohesion": {
+      title: "The Shape of a Summary",
+      subtitle: "Sort each line of a draft summary by the job it does in the answer.",
+      kind: "sort",
+      categories: [
+        { id: "opening", label: "The opening sentence" },
+        { id: "point", label: "A point, in the passage's order" },
+        { id: "connective", label: "A connective that carries the reader" },
+        { id: "cut", label: "An example or opinion that must be cut" },
+      ],
+      items: [
+        { id: "i1", label: "The article gives three reasons why the water fails each dry season", category: "opening" },
+        { id: "i2", label: "The mains were laid in the 1970s and have never been replaced", category: "point" },
+        { id: "i3", label: "The council has promised new works before the next dry season", category: "point" },
+        { id: "i4", label: "As a result", category: "connective" },
+        { id: "i5", label: "In addition", category: "connective" },
+        { id: "i6", label: "The bakery on King Street shut after eight months", category: "cut" },
+        { id: "i7", label: "The council's plan is clearly a good one", category: "cut" },
+        { id: "i8", label: "For example, in 2019 the eastern villages went without water for six weeks", category: "cut" },
       ],
     },
   },
