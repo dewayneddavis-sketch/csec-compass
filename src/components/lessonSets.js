@@ -7441,6 +7441,42 @@ export const lessonSets = {
         { id: "i8", label: "Both the bicycle and the bus are cheap, but only the bus carries goods", category: "compare" },
       ],
     },
+    "narrative-writing": {
+      title: "Narrative Craft",
+      subtitle: "Sort each note on a draft story into the narrative rule the note says it has broken.",
+      kind: "sort",
+      categories: [
+        { id: "open", label: "Open in the action" },
+        { id: "pov", label: "Hold one point of view" },
+        { id: "dialogue", label: "New speaker, new paragraph" },
+        { id: "pace", label: "Spend the words on the moment that matters" },
+        { id: "end", label: "Close on a resolved ending" },
+      ],
+      items: [
+        { id: "i1", label: "The first paragraph explains that it was a Tuesday in March before anything happens", category: "open" },
+        { id: "i2", label: "The story begins with the character waking, dressing and eating breakfast", category: "open" },
+        { id: "i3", label: "The narration says 'I' in the first paragraph and 'he' in the second", category: "pov" },
+        { id: "i4", label: "The narrator reports a conversation held in another room, out of sight", category: "pov" },
+        { id: "i5", label: "Two different speakers have their lines in the same paragraph", category: "dialogue" },
+        { id: "i6", label: "The speech marks close after the reporting clause instead of before it", category: "dialogue" },
+        { id: "i7", label: "Three pages describe the journey to the place where the story happens", category: "pace" },
+        { id: "i8", label: "The last paragraph adds one more incident after the moment that matters", category: "end" },
+      ],
+    },
+    "language-use-and-context": {
+      title: "Language Use",
+      subtitle: "Match each language-use term to the choice it describes.",
+      kind: "match",
+      pairs: [
+        { id: "p1", label: "Register", target: "How formal the wording must sound for this reader and occasion" },
+        { id: "p2", label: "Formal language", target: "Standard wording with no contractions and no slang" },
+        { id: "p3", label: "Colloquial", target: "Everyday conversational wording, such as 'she gone home'" },
+        { id: "p4", label: "Slang", target: "Very informal words shared by one group and one year" },
+        { id: "p5", label: "Jargon", target: "Specialised vocabulary only one trade or subject uses" },
+        { id: "p6", label: "Standard English", target: "The grammar and spelling an examiner marks as correct" },
+      ],
+    },
+
   },
   // City & Guilds English - one topic-matched lab per lesson (18 sets), keyed by lesson
   // id. Every displayed string is a verbatim phrase from that lesson's own text (asserted
