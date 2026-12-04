@@ -65,8 +65,6 @@ const sampleDecks = {
     { front: "Denotation", back: "The literal dictionary meaning of a word" },
     { front: "Tone", back: "The writer's attitude conveyed through word choice" },
     { front: "Nuance", back: "A subtle difference in meaning or tone" },
-    { front: "Figurative", back: "Words used imaginatively, not literally" },
-    { front: "Precise", back: "Exact and accurate in word choice" },
   ]},
   mathematics: { title: "Mathematics Terms", cards: [
     { front: "Mean", back: "Sum of values divided by the number of values" },

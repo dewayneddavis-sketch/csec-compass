@@ -1,30 +1,33 @@
 #!/usr/bin/env node
-// Harness: every English A lesson that needs its OWN Play-tab lab has one.
+// Harness: every English A lesson's Play tab is a lab built for that lesson.
 //
-// English A routes labs by experiment type (englishSets[type]); lessons authored since
-// the audit carry per-lesson sets in lessonSets["english-a"] and the english-a branch of
-// ExperimentSandbox must resolve them by lessonId BEFORE the type library, otherwise a
-// functional-writing lesson would show the punctuation deck that belongs to another lesson.
+// English A used to route labs by experiment type (englishSets[type] in DragDropLabel),
+// which is why 15 of 17 lessons told a student one thing and gave them another: the
+// diction lesson showed a definition deck, the punctuation lesson tested neither a
+// semicolon nor a colon, the summary lesson had no transition words. Every English A
+// lesson now carries a per-lesson set in lessonSets["english-a"] and the english-a
+// branch of ExperimentSandbox resolves it by lessonId BEFORE the type library.
 //
 // What it pins
-//   1. every lesson that is not one of the 10 OLDER_LESSONS has a lessonSets["english-a"]
-//      entry, and there are no stray sets. The count is DERIVED from modules.json (the
-//      subject's lesson count minus the 10 older lessons that still route by type) — it was
-//      a literal 7, and a literal pin expires the moment the subject grows a lesson, which
-//      is exactly what this slice did. Derived, it also makes the rule stricter than the
-//      literal was: a lesson added tomorrow with no lab set goes red here, not just a count.
+//   1. every lesson in modules.json has exactly one lessonSets["english-a"] entry and
+//      there are no stray keys. The count is DERIVED from modules.json, never a
+//      literal: the old pin was "lesson count minus the 10 older lessons", and a
+//      literal expires the moment the data changes. Derived, it is also stricter — a
+//      lesson added tomorrow with no lab set goes red here, not just a count.
 //   2. every set is well formed and matched to its lesson (match: >=4 unique labels AND
 //      unique targets; sort: 4-8 items, every category used).
-//   3. the 10 older lessons are untouched — no per-lesson set, so englishSets[type] still
-//      applies — AND stricter than that: each one's experiment type is one the SHIPPED
-//      router in ExperimentSandbox.jsx still serves (ENG_DRAG_TYPES -> DragDropLabel,
-//      ENG_DICTION_TYPES -> the diction deck). The type sets are extracted from that file,
-//      not quoted here, so this half cannot drift from the code it is about. It is aimed at
-//      the older lessons, which this slice genuinely does not touch; the absence pin alone
-//      would expire the day a later slice authors their sets, the routability pin does not.
+//   3. no lesson falls through to the shared type library, AND the library that the
+//      subject-page Play tab still renders is intact: every experiment type a lesson
+//      stores still has its deck in DragDropLabel's englishSets, and the subject-page
+//      branch that renders it is still there. This replaced an absence pin ("the 10
+//      older lessons have no set of their own") which this slice made false; the pin
+//      moved into a stricter one rather than disappearing.
 //   4. routing: lessonId resolves before the experiment-type library.
-//   5. every lesson with its own set uses an experiment type in ENG_DRAG_TYPES, so a new
-//      lesson cannot land on the diction flashcard deck by accident.
+//   5. every lesson's experiment type is one ENG_DRAG_TYPES still routes to
+//      DragDropLabel, so a lesson cannot land on the diction flashcard deck by accident.
+//   6. the diction flashcard deck carries only words the diction-context lesson says.
+//      Slice 4 flagged two cards ("Figurative", "Precise") the lesson body never uses;
+//      this pin is what stops a card drifting back in.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -36,16 +39,12 @@ let pass = 0, fail = 0;
 const check = (cond, msg) => { if (cond) pass++; else { fail++; console.log("FAIL: " + msg); } };
 const section = (t) => console.log(`\n== ${t}`);
 
-// The 7 syllabus-gap lessons the first English A build authored labs for.
+// The 7 syllabus-gap lessons the first English A build authored labs for. Kept only as
+// an identity check (they must still be real lesson ids) — the coverage pin no longer
+// depends on this list.
 const GAP_LESSONS = [
     "visual-text-literacy", "expository-and-poetic-comprehension", "syntax-and-sentence-structure",
     "descriptive-writing", "persuasive-techniques", "functional-writing", "functional-text-formats",
-];
-// The 10 lessons that predate the build and keep resolving through englishSets[type].
-const OLDER_LESSONS = [
-    "literal-meaning", "figurative-language", "identifying-main-points", "drafting-summary",
-    "subject-verb-agreement", "punctuation-mastery", "synonyms-antonyms", "diction-context",
-    "plot-structure", "argument-structure",
 ];
 
 // ---- the shipped router's type families, extracted from the code, not quoted ---------------
@@ -69,16 +68,38 @@ const lessonIds = new Set(lessons.map((l) => l.id));
 const lessonOf = (id) => lessons.find((l) => l.id === id) || null;
 const typeOf = (l) => (typeof l.experiment === "string" ? l.experiment : (l.experiment || {}).type || null);
 
-section("1. every lesson that needs its own lab set has one");
+// ---- the shared type-level decks, extracted from DragDropLabel.jsx -------------------------
+const ddl = read("src/components/DragDropLabel.jsx");
+function objectKeys(src, header) {
+    const at = src.indexOf(header);
+    if (at < 0) return null;
+    const start = src.indexOf("{", at + header.length - 1);
+    if (start < 0) return null;
+    let depth = 0, end = -1;
+    for (let i = start; i < src.length; i++) {
+        if (src[i] === "{") depth++;
+        else if (src[i] === "}") { depth--; if (depth === 0) { end = i; break; } }
+    }
+    if (end < 0) return null;
+    const body = src.slice(start + 1, end);
+    return new Set([...body.matchAll(/^ {2}"([a-z0-9-]+)":\s*\{/gm)].map((m) => m[1]));
+}
+const ENGLISH_SETS = objectKeys(ddl, "const englishSets = {");
+
+section("1. every English A lesson has exactly one lab set of its own");
 check(!!ENG_DRAG_TYPES && ENG_DRAG_TYPES.size > 0, "ENG_DRAG_TYPES was extracted from ExperimentSandbox.jsx");
 check(!!ENG_DICTION_TYPES && ENG_DICTION_TYPES.size > 0, "ENG_DICTION_TYPES was extracted from ExperimentSandbox.jsx");
-const needsOwnSet = [...lessonIds].filter((id) => !OLDER_LESSONS.includes(id));
-for (const id of needsOwnSet) check(!!sets[id], `${id}: has a lessonSets["english-a"] entry`);
-check(Object.keys(sets).length === needsOwnSet.length,
-    `no stray english-a sets (${Object.keys(sets).length} keys for ${needsOwnSet.length} lessons that need one`
-    + ` — derived from modules.json's ${lessonIds.size} lessons minus the ${OLDER_LESSONS.length} older ones)`);
+const lessonList = lessons.map((l) => l.id);
+check(Object.keys(sets).length === lessonList.length,
+    `exactly one set per lesson: ${Object.keys(sets).length} lessonSets["english-a"] keys for the`
+    + ` ${lessonList.length} lessons in modules.json (derived from the file, never a literal)`);
+for (const id of lessonList) check(!!sets[id], `${id}: has a lessonSets["english-a"] entry`);
+for (const id of Object.keys(sets)) check(lessonIds.has(id), `${id}: the set's key is a real lesson id in modules.json`);
 for (const id of GAP_LESSONS) check(lessonIds.has(id), `${id}: is a real lesson id in modules.json`);
-for (const id of OLDER_LESSONS) check(lessonIds.has(id), `${id}: the older lesson still exists`);
+{
+    const titles = Object.values(sets).map((s) => s.title);
+    check(new Set(titles).size === titles.length, "no two English A sets share a title");
+}
 
 section("2. every set is well formed and matched to its lesson");
 for (const [id, set] of Object.entries(sets)) {
@@ -107,16 +128,20 @@ for (const [id, set] of Object.entries(sets)) {
     }
 }
 
-section("3. the older lessons are untouched and still reach a lab the shipped router serves");
-for (const id of OLDER_LESSONS) {
-    check(!sets[id], `${id}: untouched (no per-lesson set, so englishSets[type] still applies)`);
-    const l = lessonOf(id);
-    if (!l) { check(false, `${id}: exists in modules.json`); continue; }
-    const t = typeOf(l);
-    check(!!t && ROUTABLE.has(t),
-        `${id}: experiment type "${t}" is one ExperimentSandbox still routes for English A`
-        + ` (${[...ROUTABLE].join(", ")})`);
+section("3. no lesson falls through to the type library, and that library is intact for the subject page");
+check(!!ENGLISH_SETS && ENGLISH_SETS.size > 0, "englishSets was extracted from DragDropLabel.jsx");
+for (const l of lessons) {
+    // The per-lesson branch in ExperimentSandbox is guarded by `lessonId && lessonSets[...]`,
+    // so a lesson with a set never reaches the type library. Without one it would.
+    check(!!sets[l.id], `${l.id}: resolves its own set, so it cannot fall through to englishSets[type]`);
 }
+for (const t of [...(ENG_DRAG_TYPES || [])].sort()) {
+    check(!!ENGLISH_SETS && ENGLISH_SETS.has(t),
+        `englishSets["${t}"] still exists in DragDropLabel: the subject-page Play tab (no lessonId)`
+        + ` still renders the type library, and this slice does not touch it`);
+}
+check(/if \(ENG_DRAG_TYPES\.has\(t\)\) return <DragDropLabel subjectId="english-a" experimentType=\{t\} \/>/.test(sandbox),
+    "the subject-page branch (ENG_DRAG_TYPES -> DragDropLabel with no lessonId) is still in ExperimentSandbox");
 
 section("4. routing: lessonId resolves before the experiment-type library");
 const branch = sandbox.slice(sandbox.indexOf('if (subjectId === "english-a")'));
@@ -131,12 +156,38 @@ check(/if \(lessonId && lessonSets\["english-a"\]/.test(branch),
 check(/lessonId=\{lessonId\}/.test(branch.slice(perLesson, perLesson + 240)),
     "the per-lesson branch passes lessonId through to DragDropLabel");
 
-section("5. the lessons with their own set use a lab type English A already understands");
-for (const id of needsOwnSet) {
-    const l = lessonOf(id);
-    if (!l) { check(false, `${id}: exists in modules.json`); continue; }
+section("5. every lesson uses a lab type English A routes to DragDropLabel");
+for (const l of lessons) {
     const t = typeOf(l);
-    check(!!t && ENG_DRAG_TYPES.has(t), `${id}: experiment type "${t}" is one English A routes to DragDropLabel`);
+    check(!!t && ENG_DRAG_TYPES.has(t), `${l.id}: experiment type "${t}" is one English A routes to DragDropLabel`
+        + ` (${[...ENG_DRAG_TYPES].join(", ")})`);
+    check(!t || !(ENG_DICTION_TYPES || new Set()).has(t),
+        `${l.id}: does not use a flashcard type ("${t}") now that it has its own drag set`);
+}
+
+section("6. the diction deck carries only words the diction-context lesson says");
+const flash = read("src/components/FlashcardSystem.jsx");
+const deckAt = flash.indexOf('"english-diction": {');
+check(deckAt !== -1, "the english-diction deck still exists in FlashcardSystem.jsx");
+{
+    const deckEnd = flash.indexOf("]}", deckAt);
+    const deckBody = deckAt === -1 ? "" : flash.slice(deckAt, deckEnd);
+    const cards = [...deckBody.matchAll(/front:\s*"([^"]+)"/g)].map((m) => m[1]);
+    check(cards.length >= 4, `the diction deck has cards (${cards.length})`);
+    const diction = lessonOf("diction-context");
+    if (!diction) {
+        check(false, "diction-context exists in modules.json");
+    } else {
+        const taught = [diction.content, ...(diction.concepts || []), ...(diction.objectives || [])]
+            .join(" ").toLowerCase();
+        for (const card of cards) {
+            check(taught.includes(card.toLowerCase()),
+                `deck card "${card}" is a word the diction-context lesson actually says`);
+        }
+        for (const gone of ["Figurative", "Precise"]) {
+            check(!cards.includes(gone), `deck card "${gone}" is gone: the lesson body never says it`);
+        }
+    }
 }
 
 console.log(`\ncheck-english-a-gap-labs: ${pass} passed, ${fail} failed`);
