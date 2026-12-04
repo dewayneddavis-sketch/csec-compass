@@ -1,12 +1,51 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import AccountRolePicker from "../components/AccountRolePicker";
 import { ACCOUNT_ROLE_REQUIRED_MESSAGE, cleanAccountRole } from "../data/accountRoles";
 import "./Auth.css";
 
+// ---------------------------------------------------------------------------
+// BRIDGE — DELETE THIS BLOCK once the Supabase project's redirect allow-list
+// includes https://www.csec-compass.com/auth.
+//
+// Measured on the live site 2026-12-01: Supabase answers a signup for
+// www.csec-compass.com with a link carrying redirect_to=https://csec-compass.vercel.app,
+// because www is not yet in the allow-list. That old domain's /auth used to render a
+// bare Sign In form and dead-end the student (the owner's "students can't buy").
+// Until the setting changes, the old host forwards the callback to the canonical
+// domain instead of swallowing it.
+//
+// It cannot loop: the guard is the EXACT hostname, so once the browser is on
+// www.csec-compass.com (or anywhere else) the bridge does not fire again.
+const LEGACY_VERCEL_HOST = "csec-compass.vercel.app";
+const CANONICAL_ORIGIN = "https://www.csec-compass.com";
+
+function forwardLegacyCallback() {
+  if (typeof window === "undefined") return false;
+  const { hostname, pathname, search, hash } = window.location;
+  if (hostname !== LEGACY_VERCEL_HOST) return false;
+  if (!/(^#|&)(access_token|error)=/.test(hash)) return false;
+  window.location.replace(CANONICAL_ORIGIN + pathname + search + hash);
+  return true;
+}
+
+// The hash Supabase puts on the callback URL is the ONLY place the outcome of a
+// confirmation / recovery link is stated, and the old page never read it — which
+// is why a confirmed student was shown a blank form with no idea what happened.
+// Types are matched exactly; anything else falls through to the normal form.
+function readCallbackKind(hash) {
+  if (!hash || hash.length < 2) return null;
+  const params = new URLSearchParams(hash.replace(/^#/, ""));
+  if (params.get("error") || params.get("error_code")) return "error";
+  const type = params.get("type");
+  if (type === "signup") return "signup";
+  if (type === "recovery") return "recovery";
+  return null;
+}
+
 export default function AuthPage({ mode: initialMode }) {
-  const { signIn, signUp, resetPassword } = useAuth();
+  const { signIn, signUp, resetPassword, user, loading } = useAuth();
   const [mode, setMode] = useState(initialMode || "signin");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -21,6 +60,54 @@ export default function AuthPage({ mode: initialMode }) {
   // on the site, so a step one form skipped would not be a required step at all
   // (the same reasoning as the consent box above).
   const [role, setRole] = useState("");
+  // "signup" | "recovery" | "error" when this page load IS a link callback.
+  const [callback, setCallback] = useState(null);
+  // The bridge may already be sending this tab to the canonical domain.
+  const [forwarding] = useState(() => forwardLegacyCallback());
+
+  // Read the callback hash ONCE, on mount, before anything can clear it.
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const kind = readCallbackKind(window.location.hash || "");
+    if (!kind) return;
+    setCallback(kind);
+    if (kind === "error") {
+      // Never the raw error_description: it is written for developers and the
+      // student can do nothing with it. Say what happened and where to go.
+      setError("This link has expired or has already been used. Use “Forgot password?” below to get a fresh one.");
+      setMode("signin");
+    } else if (kind === "recovery") {
+      setMessage("Your password reset link has been accepted. Sign in below, or use “Forgot password?” for a fresh link.");
+      setMode("signin");
+    }
+  }, []);
+
+  // A confirmed student has a session, so do not leave them on a form: send them
+  // to the subject list. The message shows first — the page has to say what just
+  // happened, not silently teleport. A same-origin load (not a router push) keeps
+  // this page free of a second router import for one redirect, and re-reads the
+  // session the client has already stored.
+  useEffect(() => {
+    if (callback !== "signup" || loading) return;
+    if (!user) {
+      setMessage("Your email address is confirmed — sign in below to continue.");
+      return;
+    }
+    setMessage("Your email address is confirmed. Taking you to the subjects…");
+    const t = setTimeout(() => window.location.replace("/#subjects"), 1200);
+    return () => clearTimeout(t);
+  }, [callback, loading, user]);
+
+  // Strip the hash only AFTER the auth client has consumed it: AuthContext sets
+  // loading=false once getSession() has resolved, and that is the call that turns
+  // #access_token=… into a session. Stripping earlier would sign the student out
+  // and repeat the message on every refresh.
+  useEffect(() => {
+    if (loading || !callback) return;
+    if (typeof window !== "undefined" && window.location.hash) {
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  }, [loading, callback]);
 
   async function handleSubmit(e) {
     e.preventDefault();
@@ -62,6 +149,8 @@ export default function AuthPage({ mode: initialMode }) {
 
   const title = mode === "signin" ? "Sign In" : mode === "signup" ? "Create Account" : "Reset Password";
   const altText = mode === "signin" ? "Need an account?" : mode === "signup" ? "Already have an account?" : "";
+
+  if (forwarding) return null;
 
   return (
     <div className="auth-page">
