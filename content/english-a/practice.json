@@ -1,16 +1,16 @@
 [
  {
-  "id": "p27",
-  "question": "What does the idiom 'to bite the bullet' mean?",
+  "id": "p170",
+  "question": "A passage explains that the pumps fail whenever the river is low, so the eastern streets lose water pressure first. Which text structure is the passage using?",
   "options": [
-   "to face a difficult situation bravely",
-   "to eat quickly",
-   "to hurt someone",
-   "to speak harshly"
+   "Cause and effect",
+   "Compare and contrast",
+   "Problem and solution",
+   "A list of steps in order"
   ],
-  "answer": "to face a difficult situation bravely",
-  "explanation": "It means to endure something painful with courage.",
-  "topic": "literal-meaning"
+  "answer": "Cause and effect",
+  "explanation": "One thing is offered as the reason for another, and 'so' is the signal, so the passage is built on cause and effect. Compare and contrast would set two things side by side on the same points, and problem and solution would put a remedy beside the difficulty.",
+  "topic": "text-structures"
  },
  {
   "id": "p9",
@@ -65,17 +65,17 @@
   "topic": "subject-verb-agreement"
  },
  {
-  "id": "p3",
-  "question": "Which word is the best synonym for 'meticulous' in the sentence: 'She was meticulous about her work'?",
+  "id": "p171",
+  "question": "A passage sets out what a leaking school roof is doing to four classrooms and then describes the repair the board has approved. Which text structure is the passage using?",
   "options": [
-   "Careful",
-   "Fast",
-   "Careless",
-   "Happy"
+   "Problem and solution",
+   "Cause and effect",
+   "Compare and contrast",
+   "Definition"
   ],
-  "answer": "Careful",
-  "explanation": "'Meticulous' means showing great attention to detail; very careful and precise.",
-  "topic": "synonyms-antonyms"
+  "answer": "Problem and solution",
+  "explanation": "A difficulty is stated, the people it affects are named, and a remedy is put beside it, which is the problem-and-solution pattern. Cause and effect would trace why the roof leaks, and compare and contrast would weigh two roofs on the same points.",
+  "topic": "text-structures"
  },
  {
   "id": "p105",
@@ -117,17 +117,17 @@
   "topic": "drafting-summary"
  },
  {
-  "id": "p10",
-  "question": "What is a 'thesis statement' in an argumentative essay?",
+  "id": "p172",
+  "question": "A web page on hurricane preparedness names no author, was last updated eight years ago, and describes a parish that is not yours. Which judgement is right?",
   "options": [
-   "A summary of the conclusion",
-   "A statement of the writer's main position",
-   "A quote from an expert",
-   "A list of references"
+   "All three tests fail: credibility, currency and relevance",
+   "Only currency fails, because the page is old",
+   "Only relevance fails, because it is about another parish",
+   "None fails, because the page was updated recently"
   ],
-  "answer": "A statement of the writer's main position",
-  "explanation": "The thesis statement, usually in the introduction, clearly expresses the main argument or viewpoint of the essay.",
-  "topic": "argument-structure"
+  "answer": "All three tests fail: credibility, currency and relevance",
+  "explanation": "No named author or publisher makes the page uncheckable, eight years without an update puts its figures in doubt, and another parish makes it answer a different question. Each test is applied separately, and here each one fails.",
+  "topic": "judging-sources"
  },
  {
   "id": "p156",
@@ -195,17 +195,17 @@
   "topic": "condensing-and-paraphrasing"
  },
  {
-  "id": "p26",
-  "question": "Which of the following is a compound sentence?",
+  "id": "p173",
+  "question": "Two pages say the same thing about a bridge closure. One is the parish council's own notice; the other is a comment under a photograph with no name on it. Which is the better source, and why?",
   "options": [
-   "She slept and dreamed.",
-   "Tired, she slept.",
-   "She slept peacefully.",
-   "Because she was tired, she slept."
+   "The council notice, because you can check who issued it and when",
+   "The comment, because it is written by an ordinary resident",
+   "Both equally, because they say the same thing",
+   "Neither, because a bridge closure cannot be checked"
   ],
-  "answer": "She slept and dreamed.",
-  "explanation": "Two independent clauses joined by 'and'.",
-  "topic": "syntax-and-sentence-structure"
+  "answer": "The council notice, because you can check who issued it and when",
+  "explanation": "The council notice names the body that issued it, so its credibility can be checked and its date can be checked for currency. The anonymous comment can be checked for neither, and two sources saying the same thing does not make the uncheckable one checkable.",
+  "topic": "judging-sources"
  },
  {
   "id": "p102",

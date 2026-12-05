@@ -22,10 +22,10 @@
 //      and no question is tagged to a lesson that does not exist. The run prints the per-lesson
 //      table either way.
 //   3. the knowledge check holds exactly knowledgeCheckSize() questions, on that many DISTINCT
-//      lessons, covering all 7 modules - and exactly ONE lesson goes without a knowledge-check
-//      item, which is the lesson KC_EXCEPTION names, with its reason. With 25 items and 26
-//      lessons that is arithmetic, not a choice the bank can avoid; naming which lesson and why
-//      is the part that has to be written down.
+//      lessons, covering all 7 modules - and the lessons that go without a knowledge-check item
+//      are exactly the ones KC_EXCEPTIONS names, each with its reason. With 25 items and 28
+//      lessons three lessons must go without: that is arithmetic, not a choice the bank can
+//      avoid; naming which three, and why, is the part that has to be written down.
 //   4. metadata.estimatedModules equals the real module count.
 //   5. no two questions in a bank carry the same prompt text (case- and space-folded), no prompt
 //      is shared between the two banks, ids are unique, and every item is a well-formed MCQ: four
@@ -73,22 +73,45 @@ const STANDARD_KC = 25;
 // never renumbered or reused, so every id above these is newly authored by this pass.
 const PREVIOUS_MAX = { practice: 107, kc: 29 };
 
-// 25 knowledge-check items cannot reach 26 lessons. Exactly one lesson goes without, and it is
-// this one, for this reason.
-const KC_EXCEPTION = {
-  lesson: "identifying-main-points",
-  reason:
-    "Selecting the main points is the first step of both summary lessons that follow it, so the " +
-    "knowledge-check items on drafting-summary and condensing-and-paraphrasing can only be " +
-    "answered by doing this lesson's work; the lesson also keeps four practice questions of its " +
-    "own, so the skill is examined inside those two items and drilled in its own bank.",
-};
+// 25 knowledge-check items cannot reach 28 lessons. Three lessons go without, and they are these
+// three, for these reasons. The list is asserted as a SET: a fourth lesson losing its item, or one
+// of these gaining one, goes red.
+const KC_EXCEPTIONS = [
+  {
+    lesson: "identifying-main-points",
+    reason:
+      "Selecting the main points is the first step of both summary lessons that follow it, so the " +
+      "knowledge-check items on drafting-summary and condensing-and-paraphrasing can only be " +
+      "answered by doing this lesson's work; the lesson also keeps four practice questions of its " +
+      "own, so the skill is examined inside those two items and drilled in its own bank.",
+  },
+  {
+    lesson: "synonyms-antonyms",
+    reason:
+      "The vocabulary module's knowledge-check slot is kept by diction-context, whose item asks a " +
+      "reader to work a word's meaning out of a sentence rather than recall a gloss; the synonym " +
+      "and antonym demand is drilled by three practice items on this lesson (p4, p24, p56), so the " +
+      "skill is examined in the bank without taking one of the 25 slots.",
+  },
+  {
+    lesson: "plot-structure",
+    reason:
+      "The narrative-descriptive module keeps two knowledge-check items that test what a writer " +
+      "does (q37 on first-person narration, q27 on showing rather than telling), and the five plot " +
+      "stages are drilled by four practice items on this lesson (p7, p29, p60, p155), so a fifth " +
+      "item on a definition of the climax would spend a slot on recall.",
+  },
+];
 
 // The pass's written record. Every retirement carries a reason naming what keeps its content
 // alive; the harness reads this table back, so a retirement can never be dropped or added
 // silently, and a reason can never be blanked.
 const RETIREMENTS = {
   practice: {
+    p27: "An idiom-meaning item filed under literal-meaning; idiom and proverb meaning is diction-context's ground and is drilled there by p60 and p75, while literal-meaning keeps three items (p108, p109, p110) on literal and inferential meaning.",
+    p3: "A single-word synonym item; the synonym demand is kept by p24 ('benevolent' most nearly means 'kind') and the antonym demand by p4 and p56, so the vocabulary lesson still holds three items across its two objectives.",
+    p10: "A definition of the thesis statement; p149 tests the same ground at the demand the exam sets (choosing the best thesis for an argumentative essay), and argument-structure keeps three items (p148, p149, p150) on PEEL and the thesis.",
+    p26: "A compound-sentence identification item whose demand is exactly the knowledge-check item q18 ('Which of these is a compound sentence?'); syntax-and-sentence-structure keeps three practice items (p32 the relative clause, p38 the simple sentence, p80 the complex sentence).",
     p5: "Its ground (the apostrophe in 'its') is not part of punctuation-mastery's examined core, which is commas, colons and semicolons; the lesson still teaches the apostrophe and four retained items (p2, p17, p23, p87) drill the core.",
     p8: "A false-friend item about Spanish and English; no English A lesson examines translation between languages, and the vocabulary bank keeps four items on context clues, word meaning, proverbs and idioms.",
     p13: "Filed under subject-verb agreement but tests the passive voice; the syntax bank keeps its four items on sentence types and clauses, and the lesson body still teaches voice.",
@@ -153,6 +176,8 @@ const RETIREMENTS = {
     p100: "A single-word meaning item duplicating p24's demand; the vocabulary bank keeps p3 and p24 for synonyms and p4 and p56 for antonyms.",
   },
   kc: {
+    q11: "A one-word synonym item ('procrastinate' -> 'delay'); the vocabulary module's knowledge-check slot is kept by q13, which asks the reader to work a meaning out of a sentence, and the synonym demand is drilled in practice (p24).",
+    q7: "A definition of the climax; the module keeps q37 (first-person narration) and q27 (showing rather than telling), which test what a writer does, and the plot stages are drilled in four practice items (p7, p29, p60, p155).",
     q6: "A second metaphor-identification item; q1 already carries the device-identification demand for the figurative-language lesson.",
     q10: "A second punctuation item in a bank that allows one per lesson; q5 keeps the semicolon, which is the lesson's stated core.",
     q14: "A context-clue item; q13 keeps the slot because it asks the student to work the meaning out of the sentence rather than pick a noun.",
@@ -319,14 +344,22 @@ function runChecks(st) {
     noKc.length === lessonIds.length - wantKc,
     `${lessonIds.length} lessons and ${wantKc} knowledge-check items leave exactly ${lessonIds.length - wantKc} lesson(s) without an item (found ${noKc.length})`,
   );
+  const namedExceptions = KC_EXCEPTIONS.map((e) => e.lesson);
   check(
-    noKc.length === 1 && noKc[0] === KC_EXCEPTION.lesson,
-    `the one lesson without a knowledge-check item is the named exception "${KC_EXCEPTION.lesson}" (found: ${noKc.join(", ") || "none"})`,
+    noKc.length === namedExceptions.length && noKc.every((id) => namedExceptions.includes(id)),
+    `the lessons without a knowledge-check item are exactly the named exceptions (${namedExceptions.join(", ")}) (found: ${noKc.join(", ") || "none"})`,
   );
   check(
-    typeof KC_EXCEPTION.reason === "string" && KC_EXCEPTION.reason.trim().length >= 80,
-    "the knowledge-check exception carries a written reason",
+    new Set(namedExceptions).size === namedExceptions.length,
+    `no lesson is named twice as a knowledge-check exception (${namedExceptions.join(", ")})`,
   );
+  for (const e of KC_EXCEPTIONS) {
+    check(lessonModule.has(e.lesson), `the knowledge-check exception "${e.lesson}" is a real lesson of this subject`);
+    check(
+      typeof e.reason === "string" && e.reason.trim().length >= 80,
+      `the knowledge-check exception "${e.lesson}" carries a written reason`,
+    );
+  }
   note(`knowledge check per module: ${moduleIds.map((id) => `${id}=${kcDistinct.filter((t) => lessonModule.get(t) === id).length}`).join(" ")}`);
 
   // 4. metadata tells the truth about the module count
@@ -486,7 +519,9 @@ export const RED_CONTROLS = {
   // give the named exception a KC item -> the exception assertion must bite
   "kc-exception-covered": (st) => {
     mustFind(st.kc.length > 0, "a KC question");
-    st.kc = st.kc.map((q, i) => (i === 0 ? { ...q, topic: KC_EXCEPTION.lesson } : q));
+    const victim = KC_EXCEPTIONS[0].lesson;
+    mustFind(!st.kc.some((q) => q.topic === victim), `a lesson without a KC item (${victim})`);
+    st.kc = st.kc.map((q, i) => (i === 0 ? { ...q, topic: victim } : q));
   },
   // drift one mirror -> the byte-identity assertion must bite
   "mirror-drifted": (st) => {
@@ -582,7 +617,7 @@ export const RED_EXPECT = {
   "options-not-distinct": ["offers four distinct options"],
   "kc-module-uncovered": ["every module carries a knowledge-check question"],
   "kc-lesson-repeated": () => [`the knowledge check sits on ${knowledgeCheckSize()} distinct lessons`],
-  "kc-exception-covered": ['the one lesson without a knowledge-check item is the named exception'],
+  "kc-exception-covered": ["the lessons without a knowledge-check item are exactly the named exceptions"],
   "mirror-drifted": ["is byte-identical to content/english-a/practice.json"],
   "estimated-modules-drifted": ["metadata.estimatedModules is the real module count"],
   "retirement-reason-blanked": ["every practice retirement carries a written reason"],

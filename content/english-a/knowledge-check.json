@@ -39,17 +39,17 @@
   "topic": "expository-writing"
  },
  {
-  "id": "q7",
-  "question": "What is the 'climax' of a story?",
+  "id": "q41",
+  "question": "A student's project quotes a web page with no author and no date. What is the honest thing to say about it?",
   "options": [
-   "The beginning where characters are introduced.",
-   "The part where the conflict is resolved.",
-   "The point of highest tension or a major turning point.",
-   "The very last sentence of the book."
+   "Its credibility and its currency cannot be checked",
+   "It is false, because it names no author",
+   "It is reliable, because it is on the internet",
+   "It is biased, because it gives no date"
   ],
-  "answer": "The point of highest tension or a major turning point.",
-  "explanation": "The climax is the peak of the story's action.",
-  "topic": "plot-structure"
+  "answer": "Its credibility and its currency cannot be checked",
+  "explanation": "With no author or publisher the source cannot be checked for credibility, and with no date it cannot be checked for currency. Uncheckable is not the same as false, and nothing in the question shows the page is biased.",
+  "topic": "judging-sources"
  },
  {
   "id": "q4",
@@ -65,17 +65,17 @@
   "topic": "subject-verb-agreement"
  },
  {
-  "id": "q11",
-  "question": "Choose the synonym for the word 'procrastinate':",
+  "id": "q40",
+  "question": "A passage says 'The difficulty is that nine hundred pupils share one tap, so the board should sink a second well.' Which text structure is it using?",
   "options": [
-   "Hurry",
-   "Delay",
-   "Decide",
-   "Perform"
+   "Problem and solution",
+   "Compare and contrast",
+   "Cause and effect",
+   "Process in order"
   ],
-  "answer": "Delay",
-  "explanation": "To procrastinate means to put off or delay doing something.",
-  "topic": "synonyms-antonyms"
+  "answer": "Problem and solution",
+  "explanation": "'The difficulty is' states the problem and 'should' puts a remedy beside it, which is the problem-and-solution pattern. A cause-and-effect answer would trace why the tap runs dry, and compare and contrast would weigh two water sources on the same points.",
+  "topic": "text-structures"
  },
  {
   "id": "q39",
