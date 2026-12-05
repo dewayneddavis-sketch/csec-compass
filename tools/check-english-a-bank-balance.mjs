@@ -14,7 +14,10 @@
 //      from src/data/bankSizes.js, never a number retyped here, and English A has no owner
 //      exception so that promise is the standard 100. The per-paper size is DERIVED from it
 //      through questionsPerPaper(), never hardcoded, and the five papers must between them hold
-//      every question exactly once.
+//      every question exactly once. The bank's ORDER *is* the split (src/data/practicePapers.js
+//      slices it into consecutive runs), so every one of the five papers must also span ALL 7
+//      modules: a paper that drifts into one module's tail sets twenty questions on one skill,
+//      and a spread that looks right in the bank can still be three modules wide in paper 5.
 //   2. EVERY lesson id in modules.json appears as the topic of at least one practice question,
 //      and no question is tagged to a lesson that does not exist. The run prints the per-lesson
 //      table either way.
@@ -260,6 +263,24 @@ function runChecks(st) {
   check(
     [...reached.values()].every((n) => n === 1),
     `no practice question sits in two papers (${[...reached.entries()].filter(([, n]) => n !== 1).map(([id]) => id).join(", ") || "none"})`,
+  );
+
+  // 1b. every paper spans every module. The split is positional, so this is an assertion about the
+  // bank's ORDER: each consecutive run of perPaper questions must carry at least one question from
+  // each module. Both the module list and the paper size are read from the data, so neither the
+  // count of modules nor the count of papers is retyped here.
+  for (const p of papers) {
+    const paperModules = new Set(p.questions.map((q) => lessonModule.get(q.topic)));
+    const missingFromPaper = moduleIds.filter((id) => !paperModules.has(id));
+    check(
+      missingFromPaper.length === 0,
+      `practice paper ${p.paper} spans all ${moduleIds.length} modules (spans ${paperModules.size}; missing: ${missingFromPaper.join(", ") || "none"})`,
+    );
+  }
+  note(
+    `practice paper module spread: ${papers
+      .map((p) => `${p.paper}=${new Set(p.questions.map((q) => lessonModule.get(q.topic))).size}/${moduleIds.length}`)
+      .join(" ")}`,
   );
 
   // 2. every lesson drilled
@@ -513,6 +534,43 @@ export const RED_CONTROLS = {
     mustFind(st.practice.length > 0, "a practice question");
     st.practice = st.practice.slice(1);
   },
+  // move every question of one module out of the first paper, swapping them with questions from
+  // later papers whose module the first paper already carries -> the per-paper spread assertion
+  // must bite. The bank keeps its size, its ids and its every-lesson drill; only the ORDER changes,
+  // which is exactly the defect the assertion exists for.
+  "paper-module-uncovered": (st) => {
+    const lessonModule = new Map();
+    for (const m of st.modules) for (const l of m.lessons) lessonModule.set(l.id, m.id);
+    const per = questionsPerPaper(practiceBankSize(SUBJECT));
+    const papers = splitPracticePapers(st.practice, per);
+    mustFind(papers.length > 1, "more than one practice paper");
+    const first = papers[0];
+    const byModule = new Map();
+    for (const q of first.questions) {
+      const m = lessonModule.get(q.topic);
+      if (!byModule.has(m)) byModule.set(m, []);
+      byModule.get(m).push(q);
+    }
+    const victim = fewest([...byModule.entries()]);
+    mustFind(victim, "a module inside the first paper");
+    const inFirst = new Set(first.questions.map((q) => q.id));
+    const victims = victim[1];
+    // donors: questions outside paper 1 whose module paper 1 already carries - so paper 1 gains
+    // nothing it did not have and only the victim's module disappears from it.
+    const donors = st.practice.filter(
+      (q) => !inFirst.has(q.id) && byModule.has(lessonModule.get(q.topic)) && lessonModule.get(q.topic) !== victim[0],
+    );
+    mustFind(donors.length >= victims.length, "a later-paper question whose module paper 1 already carries");
+    const swapIn = donors.slice(0, victims.length).map((q) => q.id);
+    const at = new Map(st.practice.map((q, i) => [q.id, i]));
+    const byId = new Map(st.practice.map((q) => [q.id, q]));
+    const next = st.practice.slice();
+    victims.forEach((q, i) => {
+      next[at.get(q.id)] = byId.get(swapIn[i]);
+      next[at.get(swapIn[i])] = q;
+    });
+    st.practice = next;
+  },
 };
 
 // What each control must be caught BY. An entry may be a function of the state when the message
@@ -533,6 +591,7 @@ export const RED_EXPECT = {
   "ledger-count-broken": ["the kc retirements equal the authored questions"],
   "cohort-year-added": ["no newly authored item names a year"],
   "bank-size-drifted": ["practice holds exactly the promised"],
+  "paper-module-uncovered": (st) => [`practice paper 1 spans all ${st.modules.length} modules`],
 };
 
 function runControl(name) {
