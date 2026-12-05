@@ -1,18 +1,5 @@
 [
  {
-  "id": "q1",
-  "question": "Which of the following is an example of a simile?",
-  "options": [
-   "The wind whispered in my ear.",
-   "He is a lion in battle.",
-   "She is as brave as a lion.",
-   "The sun smiled down at us."
-  ],
-  "answer": "She is as brave as a lion.",
-  "explanation": "A simile compares two things using 'like' or 'as'.",
-  "topic": "figurative-language"
- },
- {
   "id": "q2",
   "question": "What is 'inferential meaning'?",
   "options": [
@@ -39,43 +26,17 @@
   "topic": "drafting-summary"
  },
  {
-  "id": "q4",
-  "question": "Which sentence shows correct subject-verb agreement?",
+  "id": "q9",
+  "question": "Which of the following is an expository writing task?",
   "options": [
-   "The team of players are ready.",
-   "The team of players is ready.",
-   "The players is ready.",
-   "Every player have a ball."
+   "Writing a sci-fi short story.",
+   "Writing a poem about nature.",
+   "Writing an instruction manual on how to build a shelf.",
+   "Writing a letter to the editor to complain about noise."
   ],
-  "answer": "The team of players is ready.",
-  "explanation": "'Team' is a collective noun and takes a singular verb 'is'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "q5",
-  "question": "Which punctuation mark is used to connect two closely related independent clauses?",
-  "options": [
-   "Comma",
-   "Semi-colon",
-   "Colon",
-   "Hyphen"
-  ],
-  "answer": "Semi-colon",
-  "explanation": "A semi-colon joins two independent sentences without a conjunction.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "q6",
-  "question": "Identify the metaphor:",
-  "options": [
-   "The stars twinkled like diamonds.",
-   "Time is a thief.",
-   "The waves crashed loudly.",
-   "As quiet as a mouse."
-  ],
-  "answer": "Time is a thief.",
-  "explanation": "A metaphor makes a direct comparison without using 'like' or 'as'.",
-  "topic": "figurative-language"
+  "answer": "Writing an instruction manual on how to build a shelf.",
+  "explanation": "Expository writing aims to inform or explain.",
+  "topic": "expository-writing"
  },
  {
   "id": "q7",
@@ -91,43 +52,17 @@
   "topic": "plot-structure"
  },
  {
-  "id": "q8",
-  "question": "What does the 'E' in the PEEL acronym for essay writing stand for?",
+  "id": "q4",
+  "question": "Which sentence shows correct subject-verb agreement?",
   "options": [
-   "Ending",
-   "Example/Evidence",
-   "Emphasis",
-   "Exclamation"
+   "The team of players are ready.",
+   "The team of players is ready.",
+   "The players is ready.",
+   "Every player have a ball."
   ],
-  "answer": "Example/Evidence",
-  "explanation": "PEEL stands for Point, Evidence/Example, Explanation, Link.",
-  "topic": "argument-structure"
- },
- {
-  "id": "q9",
-  "question": "Which of the following is an expository writing task?",
-  "options": [
-   "Writing a sci-fi short story.",
-   "Writing a poem about nature.",
-   "Writing an instruction manual on how to build a shelf.",
-   "Writing a letter to the editor to complain about noise."
-  ],
-  "answer": "Writing an instruction manual on how to build a shelf.",
-  "explanation": "Expository writing aims to inform or explain.",
-  "topic": "functional-writing"
- },
- {
-  "id": "q10",
-  "question": "Which sentence is punctuated correctly?",
-  "options": [
-   "I bought apples oranges and pears.",
-   "I bought: apples, oranges, and pears.",
-   "I bought apples, oranges, and pears.",
-   "I bought apples, oranges and, pears."
-  ],
-  "answer": "I bought apples, oranges, and pears.",
-  "explanation": "Commas are used to separate items in a list.",
-  "topic": "punctuation-mastery"
+  "answer": "The team of players is ready.",
+  "explanation": "'Team' is a collective noun and takes a singular verb 'is'.",
+  "topic": "subject-verb-agreement"
  },
  {
   "id": "q11",
@@ -143,6 +78,84 @@
   "topic": "synonyms-antonyms"
  },
  {
+  "id": "q39",
+  "question": "A task says 'Write a notice for the school gate announcing a change of dismissal time.' What must the form do?",
+  "options": [
+   "Address one named reader.",
+   "Give the change at a glance to everyone who passes the gate.",
+   "Include a postal address and a sign-off.",
+   "Argue the case for the change."
+  ],
+  "answer": "Give the change at a glance to everyone who passes the gate.",
+  "explanation": "A notice is read in passing by many people, so the change has to be visible at a glance. Addressing one reader makes it a letter; a postal address and sign-off belong to a letter too; and arguing a case is an essay's job, not a notice's.",
+  "topic": "functional-writing"
+ },
+ {
+  "id": "q1",
+  "question": "Which of the following is an example of a simile?",
+  "options": [
+   "The wind whispered in my ear.",
+   "He is a lion in battle.",
+   "She is as brave as a lion.",
+   "The sun smiled down at us."
+  ],
+  "answer": "She is as brave as a lion.",
+  "explanation": "A simile compares two things using 'like' or 'as'.",
+  "topic": "figurative-language"
+ },
+ {
+  "id": "q35",
+  "question": "Which change condenses 'the people who were living in the village' most cleanly?",
+  "options": [
+   "'the village residents'",
+   "'the people in the village who lived there'",
+   "'those people'",
+   "'the villagers who were living there at the time'"
+  ],
+  "answer": "'the village residents'",
+  "explanation": "The first turns a clause into two words and keeps the meaning. The second and fourth are longer than the original; the third loses the village.",
+  "topic": "condensing-and-paraphrasing"
+ },
+ {
+  "id": "q8",
+  "question": "What does the 'E' in the PEEL acronym for essay writing stand for?",
+  "options": [
+   "Ending",
+   "Example/Evidence",
+   "Emphasis",
+   "Exclamation"
+  ],
+  "answer": "Example/Evidence",
+  "explanation": "PEEL stands for Point, Evidence/Example, Explanation, Link.",
+  "topic": "argument-structure"
+ },
+ {
+  "id": "q37",
+  "question": "A story is told by a narrator who says 'I'. What must the writer not do?",
+  "options": [
+   "Use dialogue.",
+   "Report what another character is thinking with no sign of how the narrator knows it.",
+   "Use the past tense.",
+   "Begin in the middle of an action."
+  ],
+  "answer": "Report what another character is thinking with no sign of how the narrator knows it.",
+  "explanation": "A first-person narrator can only tell what they could know, so another character's thoughts need a sign of how they came to the narrator. Dialogue, the past tense and an opening in the action are all available to a first-person narrator.",
+  "topic": "narrative-writing"
+ },
+ {
+  "id": "q5",
+  "question": "Which punctuation mark is used to connect two closely related independent clauses?",
+  "options": [
+   "Comma",
+   "Semi-colon",
+   "Colon",
+   "Hyphen"
+  ],
+  "answer": "Semi-colon",
+  "explanation": "A semi-colon joins two independent sentences without a conjunction.",
+  "topic": "punctuation-mastery"
+ },
+ {
   "id": "q13",
   "question": "In the sentence 'The ominous clouds gathered in the sky', what does 'ominous' mean?",
   "options": [
@@ -156,121 +169,17 @@
   "topic": "diction-context"
  },
  {
-  "id": "q14",
-  "question": "Which word correctly completes the sentence: 'The _______ of the cake was delicious.'",
+  "id": "q29",
+  "question": "Which text type needs a subject line and a polite salutation, but no postal address of the sender?",
   "options": [
-   "Scent",
-   "Sent",
-   "Cent",
-   "Scents"
+   "An email",
+   "A report",
+   "A notice",
+   "A newspaper article"
   ],
-  "answer": "Scent",
-  "explanation": "Scent refers to a smell; sent is the past tense of send; cent is a unit of money.",
-  "topic": "diction-context"
- },
- {
-  "id": "q15",
-  "question": "Identify the part of speech for the word 'quickly' in the sentence: 'He ran quickly to the store.'",
-  "options": [
-   "Noun",
-   "Verb",
-   "Adjective",
-   "Adverb"
-  ],
-  "answer": "Adverb",
-  "explanation": "'Quickly' describes the verb 'ran', so it is an adverb.",
-  "topic": "syntax-and-sentence-structure"
- },
- {
-  "id": "q16",
-  "question": "Which word is the most appropriate synonym for 'meticulous'?",
-  "options": [
-   "Careless",
-   "Diligent",
-   "Fast",
-   "Lazy"
-  ],
-  "answer": "Diligent",
-  "explanation": "Meticulous means showing great attention to detail; very careful and precise.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "q17",
-  "question": "Identify the subject in the sentence: 'The old man walked slowly across the road.'",
-  "options": [
-   "Old man",
-   "Walked",
-   "Slowly",
-   "Road"
-  ],
-  "answer": "Old man",
-  "explanation": "The subject is the person or thing performing the action.",
-  "topic": "syntax-and-sentence-structure"
- },
- {
-  "id": "q18",
-  "question": "Which of these is a compound sentence?",
-  "options": [
-   "He ran home.",
-   "She likes tea but he likes coffee.",
-   "Because it was raining.",
-   "The cat slept."
-  ],
-  "answer": "She likes tea but he likes coffee.",
-  "explanation": "A compound sentence contains at least two independent clauses joined by a coordinating conjunction.",
-  "topic": "syntax-and-sentence-structure"
- },
- {
-  "id": "q21",
-  "question": "Which sentence uses the apostrophe correctly?",
-  "options": [
-   "The dogs' bowl is full.",
-   "The dog's bowl is full.",
-   "The dogs bowl's is full.",
-   "The dogs bowl is full."
-  ],
-  "answer": "The dog's bowl is full.",
-  "explanation": "Use an apostrophe and 's' to show possession for a singular noun.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "q22",
-  "question": "'Break a leg' is an example of an:",
-  "options": [
-   "Idiom",
-   "Simile",
-   "Onomatopoeia",
-   "Alliteration"
-  ],
-  "answer": "Idiom",
-  "explanation": "An idiom is a phrase whose meaning is not deducible from the individual words.",
-  "topic": "diction-context"
- },
- {
-  "id": "q23",
-  "question": "What is the main purpose of an expository essay?",
-  "options": [
-   "To tell a story",
-   "To persuade",
-   "To explain or inform",
-   "To describe a scene"
-  ],
-  "answer": "To explain or inform",
-  "explanation": "Expository writing is intended to explain, inform, or describe a subject.",
-  "topic": "argument-structure"
- },
- {
-  "id": "q25",
-  "question": "Which of these is an example of alliteration?",
-  "options": [
-   "Boom!",
-   "Peter Piper picked a peck.",
-   "He was as cold as ice.",
-   "The wind whispered."
-  ],
-  "answer": "Peter Piper picked a peck.",
-  "explanation": "Alliteration is the repetition of the same letter or sound at the beginning of adjacent or closely connected words.",
-  "topic": "figurative-language"
+  "answer": "An email",
+  "explanation": "An email keeps the politeness of a letter but replaces the addresses with a subject line that tells the reader what the message is about. A report uses headed sections, a notice is posted for a group, and an article carries a headline and byline.",
+  "topic": "functional-text-formats"
  },
  {
   "id": "q26",
@@ -286,17 +195,17 @@
   "topic": "visual-text-literacy"
  },
  {
-  "id": "q27",
-  "question": "Which sentence best shows rather than tells?",
+  "id": "q36",
+  "question": "Which is the best opening sentence for a summary of a passage about coastal erosion?",
   "options": [
-   "Wet sand squeaked underfoot",
-   "The beach was very nice",
-   "It was a pleasant day at the sea",
-   "The beach was extremely lovely"
+   "Coastal erosion is a serious problem.",
+   "The passage describes the causes and effects of coastal erosion in three fishing villages.",
+   "In my opinion the passage is about erosion.",
+   "The first paragraph says that the sea is rising."
   ],
-  "answer": "Wet sand squeaked underfoot",
-  "explanation": "Three options tell the reader the beach was pleasant and rely on adjectives to do the work. The first gives a sound the reader can almost hear, so the pleasantness is inferred. Concrete detail beats stacked adjectives in descriptive writing.",
-  "topic": "descriptive-writing"
+  "answer": "The passage describes the causes and effects of coastal erosion in three fishing villages.",
+  "explanation": "The second names what is being summarised and in what terms. The first states a judgement of its own; the third offers an opinion, which a summary must not carry; and the fourth starts on a point before the reader has a frame.",
+  "topic": "summary-structure-and-cohesion"
  },
  {
   "id": "q28",
@@ -312,16 +221,107 @@
   "topic": "persuasive-techniques"
  },
  {
-  "id": "q29",
-  "question": "Which text type needs a subject line and a polite salutation, but no postal address of the sender?",
+  "id": "q27",
+  "question": "Which sentence best shows rather than tells?",
   "options": [
-   "An email",
-   "A report",
-   "A notice",
-   "A newspaper article"
+   "Wet sand squeaked underfoot",
+   "The beach was very nice",
+   "It was a pleasant day at the sea",
+   "The beach was extremely lovely"
   ],
-  "answer": "An email",
-  "explanation": "An email keeps the politeness of a letter but replaces the addresses with a subject line that tells the reader what the message is about. A report uses headed sections, a notice is posted for a group, and an article carries a headline and byline.",
-  "topic": "functional-text-formats"
+  "answer": "Wet sand squeaked underfoot",
+  "explanation": "Three options tell the reader the beach was pleasant and rely on adjectives to do the work. The first gives a sound the reader can almost hear, so the pleasantness is inferred. Concrete detail beats stacked adjectives in descriptive writing.",
+  "topic": "descriptive-writing"
+ },
+ {
+  "id": "q18",
+  "question": "Which of these is a compound sentence?",
+  "options": [
+   "He ran home.",
+   "She likes tea but he likes coffee.",
+   "Because it was raining.",
+   "The cat slept."
+  ],
+  "answer": "She likes tea but he likes coffee.",
+  "explanation": "A compound sentence contains at least two independent clauses joined by a coordinating conjunction.",
+  "topic": "syntax-and-sentence-structure"
+ },
+ {
+  "id": "q30",
+  "question": "In a poem, what does the 'speaker' mean?",
+  "options": [
+   "The poet's own voice, always.",
+   "The voice the poem creates, which may differ from the poet.",
+   "The person the poem is about.",
+   "The poem's rhyme scheme."
+  ],
+  "answer": "The voice the poem creates, which may differ from the poet.",
+  "explanation": "The speaker is the voice the poem constructs, and a poet can invent a voice unlike their own. The first option confuses the poet with the speaker; the third names the poem's subject; and a rhyme scheme is a pattern of sound, not a voice.",
+  "topic": "expository-and-poetic-comprehension"
+ },
+ {
+  "id": "q38",
+  "question": "Which sentence is in standard English for a formal report?",
+  "options": [
+   "The fence is, like, totally broken.",
+   "The fence has not been repaired and is unsafe.",
+   "The fence is a right mess, innit.",
+   "The fence? Broken."
+  ],
+  "answer": "The fence has not been repaired and is unsafe.",
+  "explanation": "The second keeps formal wording and a complete sentence. The others use slang, a tag question or a fragment, none of which belongs in a formal report.",
+  "topic": "language-use-and-context"
+ },
+ {
+  "id": "q31",
+  "question": "Which statement is an OPINION?",
+  "options": [
+   "The road was resurfaced in March.",
+   "The road is 3.2 kilometres long.",
+   "The road is a scandal.",
+   "The road has two bridges."
+  ],
+  "answer": "The road is a scandal.",
+  "explanation": "'A scandal' is a judgement no record can settle. The date, the length and the bridges can each be checked, so all three are facts.",
+  "topic": "fact-and-opinion"
+ },
+ {
+  "id": "q32",
+  "question": "Two passages discuss school uniforms. Passage A says they are cheaper; Passage B says they cost more once they are replaced each year. What is the honest comparison?",
+  "options": [
+   "They contradict each other, so one must be wrong.",
+   "They disagree about cost because they are counting different things.",
+   "They agree about cost.",
+   "Cost cannot be compared at all."
+  ],
+  "answer": "They disagree about cost because they are counting different things.",
+  "explanation": "Each passage counts something different, the first purchase against a year of replacements, so the disagreement is about the measure rather than the facts. Neither need be wrong; they do not agree; and cost can be compared once you say what is being counted.",
+  "topic": "comparing-two-texts"
+ },
+ {
+  "id": "q33",
+  "question": "A speech opens 'Friends, we all know what it costs to fill a tank.' Who is it written for?",
+  "options": [
+   "People who already know the cost of water.",
+   "People who have never paid for water.",
+   "Government ministers only.",
+   "Young children."
+  ],
+  "answer": "People who already know the cost of water.",
+  "explanation": "The speech assumes shared knowledge, which tells you it is written for people who already know the cost. Readers who had never paid would need the cost explained; nothing in the opening addresses ministers; and children would not be assumed to know it.",
+  "topic": "writer-purpose-and-audience"
+ },
+ {
+  "id": "q34",
+  "question": "What does 'nevertheless' usually signal?",
+  "options": [
+   "An example of the previous point.",
+   "A step that concedes something and still holds the writer's position.",
+   "The end of the passage.",
+   "A list of causes."
+  ],
+  "answer": "A step that concedes something and still holds the writer's position.",
+  "explanation": "'Nevertheless' concedes and continues, which is why the writer's position survives it. It does not introduce an example; a single connective cannot close a passage; and it does not list causes.",
+  "topic": "passage-structure"
  }
 ]

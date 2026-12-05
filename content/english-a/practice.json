@@ -1,94 +1,16 @@
 [
  {
-  "id": "p2",
-  "question": "Choose the correctly punctuated sentence.",
+  "id": "p27",
+  "question": "What does the idiom 'to bite the bullet' mean?",
   "options": [
-   "She studied hard, consequently she passed.",
-   "She studied hard; consequently, she passed.",
-   "She studied hard; consequently she passed.",
-   "She studied hard consequently, she passed."
+   "to face a difficult situation bravely",
+   "to eat quickly",
+   "to hurt someone",
+   "to speak harshly"
   ],
-  "answer": "She studied hard; consequently, she passed.",
-  "explanation": "A semicolon joins two independent clauses when a conjunctive adverb like 'consequently' is used, which is followed by a comma.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p3",
-  "question": "Which word is the best synonym for 'meticulous' in the sentence: 'She was meticulous about her work'?",
-  "options": [
-   "Careful",
-   "Fast",
-   "Careless",
-   "Happy"
-  ],
-  "answer": "Careful",
-  "explanation": "'Meticulous' means showing great attention to detail; very careful and precise.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p4",
-  "question": "Choose the best antonym for 'adversity'.",
-  "options": [
-   "Hardship",
-   "Prosperity",
-   "Conflict",
-   "Poverty"
-  ],
-  "answer": "Prosperity",
-  "explanation": "'Adversity' refers to a difficult or unpleasant situation; 'prosperity' refers to the state of being successful and flourishing.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p5",
-  "question": "Which sentence uses the apostrophe correctly?",
-  "options": [
-   "The boys' are playing football.",
-   "Its' a beautiful day.",
-   "The dog wagged its tail.",
-   "I saw the three cat's in the garden."
-  ],
-  "answer": "The dog wagged its tail.",
-  "explanation": "'Its' is the possessive form and does not take an apostrophe. 'It's' is the contraction of 'it is'.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p6",
-  "question": "Identify the figure of speech in: 'The world is a stage.'",
-  "options": [
-   "Simile",
-   "Metaphor",
-   "Personification",
-   "Onomatopoeia"
-  ],
-  "answer": "Metaphor",
-  "explanation": "This is a direct comparison between the world and a stage without using 'like' or 'as'.",
-  "topic": "figurative-language"
- },
- {
-  "id": "p7",
-  "question": "What is the purpose of the 'rising action' in a narrative?",
-  "options": [
-   "To introduce the characters",
-   "To resolve the conflict",
-   "To build tension and develop the conflict",
-   "To conclude the story"
-  ],
-  "answer": "To build tension and develop the conflict",
-  "explanation": "The rising action is the part of the plot where the conflict develops and tension increases toward the climax.",
-  "topic": "plot-structure"
- },
- {
-  "id": "p8",
-  "question": "Which of these is a 'false friend' when translating from Spanish 'embarazada' to English?",
-  "options": [
-   "Embarrassed",
-   "Pregnant",
-   "Enthusiastic",
-   "Excited"
-  ],
-  "answer": "Embarrassed",
-  "explanation": "'Embarazada' in Spanish means 'pregnant,' not 'embarrassed,' making it a classic false friend.",
-  "topic": "diction-context"
+  "answer": "to face a difficult situation bravely",
+  "explanation": "It means to endure something painful with courage.",
+  "topic": "literal-meaning"
  },
  {
   "id": "p9",
@@ -104,30 +26,30 @@
   "topic": "identifying-main-points"
  },
  {
-  "id": "p10",
-  "question": "What is a 'thesis statement' in an argumentative essay?",
+  "id": "p144",
+  "question": "A question says 'Describe the process of registering a business.' Which expository pattern does it ask for?",
   "options": [
-   "A summary of the conclusion",
-   "A statement of the writer's main position",
-   "A quote from an expert",
-   "A list of references"
+   "Cause and effect.",
+   "Process.",
+   "Compare and contrast.",
+   "Definition."
   ],
-  "answer": "A statement of the writer's main position",
-  "explanation": "The thesis statement, usually in the introduction, clearly expresses the main argument or viewpoint of the essay.",
-  "topic": "argument-structure"
+  "answer": "Process.",
+  "explanation": "'Process' asks for the stages in order, which is what the question names. Cause and effect would ask why something happened; compare and contrast would set two things side by side; and definition would ask what a term means.",
+  "topic": "expository-writing"
  },
  {
-  "id": "p11",
-  "question": "Which word best completes the sentence: 'The smell of the roses was ________.'",
+  "id": "p7",
+  "question": "What is the purpose of the 'rising action' in a narrative?",
   "options": [
-   "pungent",
-   "fragrant",
-   "stagnant",
-   "odorous"
+   "To introduce the characters",
+   "To resolve the conflict",
+   "To build tension and develop the conflict",
+   "To conclude the story"
   ],
-  "answer": "fragrant",
-  "explanation": "'Fragrant' specifically refers to a pleasant or sweet smell, which is appropriate for roses.",
-  "topic": "diction-context"
+  "answer": "To build tension and develop the conflict",
+  "explanation": "The rising action is the part of the plot where the conflict develops and tension increases toward the climax.",
+  "topic": "plot-structure"
  },
  {
   "id": "p12",
@@ -143,1122 +65,17 @@
   "topic": "subject-verb-agreement"
  },
  {
-  "id": "p13",
-  "question": "Which of the following sentences is in the passive voice?",
+  "id": "p3",
+  "question": "Which word is the best synonym for 'meticulous' in the sentence: 'She was meticulous about her work'?",
   "options": [
-   "The chef cooked the meal.",
-   "The meal was cooked by the chef.",
-   "The chef is cooking the meal.",
-   "The chef will cook the meal."
+   "Careful",
+   "Fast",
+   "Careless",
+   "Happy"
   ],
-  "answer": "The meal was cooked by the chef.",
-  "explanation": "In passive voice, the subject receives the action: 'The meal was cooked'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p15",
-  "question": "What is the antonym of 'candid'?",
-  "options": [
-   "frank",
-   "secretive",
-   "open",
-   "honest"
-  ],
-  "answer": "secretive",
-  "explanation": "'Candid' means honest/open; the opposite is 'secretive'.",
+  "answer": "Careful",
+  "explanation": "'Meticulous' means showing great attention to detail; very careful and precise.",
   "topic": "synonyms-antonyms"
- },
- {
-  "id": "p17",
-  "question": "Which sentence uses the colon correctly?",
-  "options": [
-   "She bought: apples, pears and grapes.",
-   "She bought apples, pears: and grapes.",
-   "She bought the following: apples, pears and grapes.",
-   "She bought: apples, pears and grapes."
-  ],
-  "answer": "She bought the following: apples, pears and grapes.",
-  "explanation": "A colon introduces a list only after a complete sentence.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p18",
-  "question": "The prefix 'inter-' in 'international' means:",
-  "options": [
-   "between",
-   "within",
-   "against",
-   "self"
-  ],
-  "answer": "between",
-  "explanation": "'Inter-' means between or among.",
-  "topic": "diction-context"
- },
- {
-  "id": "p19",
-  "question": "Choose the best synonym for 'hasten'.",
-  "options": [
-   "hurry",
-   "delay",
-   "stop",
-   "ignore"
-  ],
-  "answer": "hurry",
-  "explanation": "'Hasten' means to hurry or move quickly.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p20",
-  "question": "Which word is a conjunction?",
-  "options": [
-   "because",
-   "quickly",
-   "under",
-   "beautiful"
-  ],
-  "answer": "because",
-  "explanation": "'Because' joins clauses; the others are adverb, preposition, adjective.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p21",
-  "question": "What is the plural of 'analysis'?",
-  "options": [
-   "analyses",
-   "analysises",
-   "analysi",
-   "analysis"
-  ],
-  "answer": "analyses",
-  "explanation": "Words ending in -sis form plurals by changing to -ses.",
-  "topic": "diction-context"
- },
- {
-  "id": "p22",
-  "question": "Identify the figure of speech: 'The wind whispered through the trees.'",
-  "options": [
-   "personification",
-   "simile",
-   "metaphor",
-   "alliteration"
-  ],
-  "answer": "personification",
-  "explanation": "The wind is given human qualities (whispering).",
-  "topic": "figurative-language"
- },
- {
-  "id": "p23",
-  "question": "Which sentence is correctly punctuated?",
-  "options": [
-   "'Hello,' she said.",
-   "'Hello' she said.",
-   "'Hello,' She said.",
-   "'Hello.' she said,"
-  ],
-  "answer": "'Hello,' she said.",
-  "explanation": "Comma after the greeting, inside the quotation marks.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p24",
-  "question": "The word 'benevolent' most nearly means:",
-  "options": [
-   "kind",
-   "wealthy",
-   "famous",
-   "strict"
-  ],
-  "answer": "kind",
-  "explanation": "'Benevolent' means well-meaning and kind.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p25",
-  "question": "Choose the correct pronoun: 'Everyone must bring ___ own lunch.'",
-  "options": [
-   "their",
-   "his or her",
-   "them",
-   "they"
-  ],
-  "answer": "their",
-  "explanation": "With 'everyone', singular 'his or her' is formally correct.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p26",
-  "question": "Which of the following is a compound sentence?",
-  "options": [
-   "She slept and dreamed.",
-   "Tired, she slept.",
-   "She slept peacefully.",
-   "Because she was tired, she slept."
-  ],
-  "answer": "She slept and dreamed.",
-  "explanation": "Two independent clauses joined by 'and'.",
-  "topic": "syntax-and-sentence-structure"
- },
- {
-  "id": "p27",
-  "question": "What does the idiom 'to bite the bullet' mean?",
-  "options": [
-   "to face a difficult situation bravely",
-   "to eat quickly",
-   "to hurt someone",
-   "to speak harshly"
-  ],
-  "answer": "to face a difficult situation bravely",
-  "explanation": "It means to endure something painful with courage.",
-  "topic": "literal-meaning"
- },
- {
-  "id": "p29",
-  "question": "The opposite of 'expand' is:",
-  "options": [
-   "contract",
-   "enlarge",
-   "extend",
-   "increase"
-  ],
-  "answer": "contract",
-  "explanation": "'Contract' means to shrink or become smaller.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p30",
-  "question": "Which sentence contains an adverb?",
-  "options": [
-   "The dog barked loudly.",
-   "The loud dog barked.",
-   "The dog is loud.",
-   "The dog barked all night."
-  ],
-  "answer": "The dog barked loudly.",
-  "explanation": "'Loudly' modifies the verb 'barked'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p31",
-  "question": "Choose the correct form: 'She has ___ to the market.'",
-  "options": [
-   "gone",
-   "went",
-   "go",
-   "going"
-  ],
-  "answer": "gone",
-  "explanation": "Present perfect 'has gone' requires the past participle.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p32",
-  "question": "In the sentence 'The runner, who trains daily, won the race', the clause 'who trains daily' is:",
-  "options": [
-   "relative clause",
-   "adverbial clause",
-   "noun clause",
-   "main clause"
-  ],
-  "answer": "relative clause",
-  "explanation": "It starts with 'who' and modifies 'the runner'.",
-  "topic": "syntax-and-sentence-structure"
- },
- {
-  "id": "p33",
-  "question": "What is the main function of a full stop?",
-  "options": [
-   "to end a declarative sentence",
-   "to ask a question",
-   "to show surprise",
-   "to pause briefly"
-  ],
-  "answer": "to end a declarative sentence",
-  "explanation": "A full stop ends a statement.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p34",
-  "question": "Which word is an abstract noun?",
-  "options": [
-   "bravery",
-   "table",
-   "river",
-   "teacher"
-  ],
-  "answer": "bravery",
-  "explanation": "'Bravery' is a quality, not a physical object.",
-  "topic": "diction-context"
- },
- {
-  "id": "p35",
-  "question": "Choose the correct word: 'The committee ___ agreed on the decision.'",
-  "options": [
-   "has",
-   "have",
-   "were",
-   "are"
-  ],
-  "answer": "has",
-  "explanation": "A committee acts as one unit here, so singular 'has'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p36",
-  "question": "The suffix '-less' in 'fearless' means:",
-  "options": [
-   "without",
-   "full of",
-   "able to",
-   "one who"
-  ],
-  "answer": "without",
-  "explanation": "'-less' means without.",
-  "topic": "diction-context"
- },
- {
-  "id": "p37",
-  "question": "Identify the metaphor: 'Time is a thief.'",
-  "options": [
-   "metaphor",
-   "simile",
-   "personification",
-   "hyperbole"
-  ],
-  "answer": "metaphor",
-  "explanation": "It compares time to a thief directly, without 'like' or 'as'.",
-  "topic": "figurative-language"
- },
- {
-  "id": "p38",
-  "question": "Which of the following is a simple sentence?",
-  "options": [
-   "The cat sat on the mat.",
-   "The cat sat on the mat and the dog slept.",
-   "Because the cat sat, the dog slept.",
-   "The cat, which is black, sat."
-  ],
-  "answer": "The cat sat on the mat.",
-  "explanation": "One independent clause only.",
-  "topic": "syntax-and-sentence-structure"
- },
- {
-  "id": "p39",
-  "question": "The word 'deceive' means to:",
-  "options": [
-   "mislead",
-   "discover",
-   "decide",
-   "deliver"
-  ],
-  "answer": "mislead",
-  "explanation": "'Deceive' means to trick or mislead.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p41",
-  "question": "What is the antonym of 'ancient'?",
-  "options": [
-   "modern",
-   "old",
-   "aged",
-   "historic"
-  ],
-  "answer": "modern",
-  "explanation": "'Modern' is the opposite of ancient.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p42",
-  "question": "Which punctuation mark ends a question?",
-  "options": [
-   "question mark",
-   "exclamation mark",
-   "full stop",
-   "comma"
-  ],
-  "answer": "question mark",
-  "explanation": "A question mark ends an interrogative sentence.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p43",
-  "question": "Identify the misspelt word:",
-  "options": [
-   "recieve",
-   "believe",
-   "achieve",
-   "grieve"
-  ],
-  "answer": "recieve",
-  "explanation": "'Receive' follows 'i before e except after c'.",
-  "topic": "diction-context"
- },
- {
-  "id": "p44",
-  "question": "Choose the correct preposition: 'She is interested ___ music.'",
-  "options": [
-   "in",
-   "on",
-   "at",
-   "for"
-  ],
-  "answer": "in",
-  "explanation": "'Interested in' is the correct collocation.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p45",
-  "question": "The phrase 'at the eleventh hour' means:",
-  "options": [
-   "at the last moment",
-   "at noon",
-   "very early",
-   "at 11 o'clock"
-  ],
-  "answer": "at the last moment",
-  "explanation": "It means just in time, at the last minute.",
-  "topic": "diction-context"
- },
- {
-  "id": "p46",
-  "question": "Which word is an adjective in: 'The quick brown fox jumps.'",
-  "options": [
-   "quick",
-   "brown",
-   "fox",
-   "jumps"
-  ],
-  "answer": "quick",
-  "explanation": "'Quick' and 'brown' are adjectives; choose the clearest: 'quick'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p47",
-  "question": "Choose the correct form: 'If I ___ you, I would apologise.'",
-  "options": [
-   "were",
-   "was",
-   "am",
-   "be"
-  ],
-  "answer": "were",
-  "explanation": "In the subjunctive, 'were' is used with 'if I'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p48",
-  "question": "The root word in 'transportation' is:",
-  "options": [
-   "port",
-   "trans",
-   "tion",
-   "transpor"
-  ],
-  "answer": "port",
-  "explanation": "'Port' (to carry) is the root; trans- and -tion are affixes.",
-  "topic": "diction-context"
- },
- {
-  "id": "p49",
-  "question": "Which of these is an example of alliteration?",
-  "options": [
-   "Peter picked a peck of pickled peppers",
-   "He is as strong as an ox",
-   "The world is a stage",
-   "I've told you a million times"
-  ],
-  "answer": "Peter picked a peck of pickled peppers",
-  "explanation": "Repeated initial consonant 'p'.",
-  "topic": "figurative-language"
- },
- {
-  "id": "p51",
-  "question": "Choose the correctly punctuated sentence:",
-  "options": [
-   "He asked, 'Where are you going?'",
-   "He asked 'Where are you going'?",
-   "He asked where are you going?",
-   "'Where are you going?' he asked."
-  ],
-  "answer": "He asked, 'Where are you going?'",
-  "explanation": "Quoted question keeps the question mark inside quotes.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p52",
-  "question": "The word 'diligent' means:",
-  "options": [
-   "hardworking",
-   "lazy",
-   "careless",
-   "angry"
-  ],
-  "answer": "hardworking",
-  "explanation": "'Diligent' means showing care and effort.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p53",
-  "question": "Which sentence has correct subject-verb agreement?",
-  "options": [
-   "The list of items is on the desk.",
-   "The list of items are on the desk.",
-   "The items of the list is on the desk.",
-   "The list with items are on the desk."
-  ],
-  "answer": "The list of items is on the desk.",
-  "explanation": "The subject is 'list' (singular), so 'is'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p54",
-  "question": "Identify the onomatopoeia:",
-  "options": [
-   "buzz",
-   "run",
-   "think",
-   "sleep"
-  ],
-  "answer": "buzz",
-  "explanation": "'Buzz' imitates the sound it names.",
-  "topic": "figurative-language"
- },
- {
-  "id": "p55",
-  "question": "What is the purpose of a topic sentence in a paragraph?",
-  "options": [
-   "to state the main idea",
-   "to give an example",
-   "to conclude the paragraph",
-   "to ask a question"
-  ],
-  "answer": "to state the main idea",
-  "explanation": "A topic sentence expresses the paragraph's main idea.",
-  "topic": "identifying-main-points"
- },
- {
-  "id": "p56",
-  "question": "The opposite of 'transparent' is:",
-  "options": [
-   "opaque",
-   "clear",
-   "translucent",
-   "visible"
-  ],
-  "answer": "opaque",
-  "explanation": "'Opaque' means not allowing light through.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p57",
-  "question": "Choose the correct form: 'He does not ___ football.'",
-  "options": [
-   "play",
-   "plays",
-   "playing",
-   "played"
-  ],
-  "answer": "play",
-  "explanation": "After 'does not', use the base form.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p58",
-  "question": "Which word is a verb in: 'She gave a brilliant performance.'",
-  "options": [
-   "gave",
-   "brilliant",
-   "performance",
-   "she"
-  ],
-  "answer": "gave",
-  "explanation": "'Gave' is the action word.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p59",
-  "question": "The comma in 'After dinner, we went home' is used to:",
-  "options": [
-   "separate an introductory phrase",
-   "list items",
-   "join sentences",
-   "show possession"
-  ],
-  "answer": "separate an introductory phrase",
-  "explanation": "A comma follows the introductory phrase 'After dinner'.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p60",
-  "question": "What does the proverb 'Actions speak louder than words' mean?",
-  "options": [
-   "what you do matters more than what you say",
-   "talking is important",
-   "listen before acting",
-   "words are powerful"
-  ],
-  "answer": "what you do matters more than what you say",
-  "explanation": "It emphasises deeds over promises.",
-  "topic": "diction-context"
- },
- {
-  "id": "p61",
-  "question": "Which of the following is a compound word?",
-  "options": [
-   "rainbow",
-   "happily",
-   "quickly",
-   "teacher"
-  ],
-  "answer": "rainbow",
-  "explanation": "'Rainbow' = rain + bow.",
-  "topic": "diction-context"
- },
- {
-  "id": "p62",
-  "question": "Choose the best conjunction: 'Study hard ___ you will fail.'",
-  "options": [
-   "or",
-   "and",
-   "but",
-   "so"
-  ],
-  "answer": "or",
-  "explanation": "'Or' presents the alternative consequence.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p63",
-  "question": "Identify the error: 'The team were playing well when the rain came.' (In formal writing, 'team' as a unit is...)",
-  "options": [
-   "singular — should be 'was'",
-   "correct as written",
-   "plural always",
-   "uncountable"
-  ],
-  "answer": "singular — should be 'was'",
-  "explanation": "As a collective unit, 'team' takes a singular verb in formal usage.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p64",
-  "question": "The word 'ambiguous' means:",
-  "options": [
-   "having more than one possible meaning",
-   "clearly defined",
-   "very short",
-   "extremely loud"
-  ],
-  "answer": "having more than one possible meaning",
-  "explanation": "'Ambiguous' means open to more than one interpretation.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p65",
-  "question": "Which sentence uses the semicolon correctly?",
-  "options": [
-   "She was tired; nevertheless, she continued.",
-   "She was tired; and continued.",
-   "She was; tired but continued.",
-   "She was tired; therefore."
-  ],
-  "answer": "She was tired; nevertheless, she continued.",
-  "explanation": "Semicolons join related independent clauses.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p66",
-  "question": "Choose the correct form: 'This is the book ___ I told you about.'",
-  "options": [
-   "which",
-   "who",
-   "whom",
-   "whose"
-  ],
-  "answer": "which",
-  "explanation": "'Which' refers to things (the book).",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p67",
-  "question": "What is the comparative form of 'good'?",
-  "options": [
-   "better",
-   "gooder",
-   "more good",
-   "best"
-  ],
-  "answer": "better",
-  "explanation": "Irregular comparative: good → better.",
-  "topic": "diction-context"
- },
- {
-  "id": "p68",
-  "question": "The suffix '-ology' means:",
-  "options": [
-   "study of",
-   "fear of",
-   "full of",
-   "without"
-  ],
-  "answer": "study of",
-  "explanation": "E.g. biology = study of life.",
-  "topic": "diction-context"
- },
- {
-  "id": "p69",
-  "question": "Identify the hyperbole: 'I'm so hungry I could eat a horse.'",
-  "options": [
-   "hyperbole",
-   "simile",
-   "metaphor",
-   "irony"
-  ],
-  "answer": "hyperbole",
-  "explanation": "Deliberate exaggeration for effect.",
-  "topic": "figurative-language"
- },
- {
-  "id": "p70",
-  "question": "Choose the correct pronoun: 'The prize was given to Maria and ___.'",
-  "options": [
-   "me",
-   "I",
-   "myself",
-   "mine"
-  ],
-  "answer": "me",
-  "explanation": "Object of the preposition 'to' → object pronoun 'me'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p71",
-  "question": "The word 'courteous' most nearly means:",
-  "options": [
-   "polite",
-   "rude",
-   "quiet",
-   "bold"
-  ],
-  "answer": "polite",
-  "explanation": "'Courteous' means polite and respectful.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p72",
-  "question": "Which is the correct spelling?",
-  "options": [
-   "necessary",
-   "neccessary",
-   "necesary",
-   "necessery"
-  ],
-  "answer": "necessary",
-  "explanation": "'Necessary' — one c, double s.",
-  "topic": "diction-context"
- },
- {
-  "id": "p73",
-  "question": "What type of sentence is: 'What a beautiful sunset!'",
-  "options": [
-   "exclamatory",
-   "interrogative",
-   "imperative",
-   "declarative"
-  ],
-  "answer": "exclamatory",
-  "explanation": "It expresses strong emotion with '!'.",
-  "topic": "syntax-and-sentence-structure"
- },
- {
-  "id": "p74",
-  "question": "Choose the correct form: 'Each of the students ___ a book.'",
-  "options": [
-   "has",
-   "have",
-   "were",
-   "are"
-  ],
-  "answer": "has",
-  "explanation": "'Each' is singular → 'has'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p75",
-  "question": "The idiom 'break the ice' means:",
-  "options": [
-   "to start a conversation to reduce tension",
-   "to break something frozen",
-   "to be cold",
-   "to end a friendship"
-  ],
-  "answer": "to start a conversation to reduce tension",
-  "explanation": "It means to make people feel more comfortable.",
-  "topic": "diction-context"
- },
- {
-  "id": "p76",
-  "question": "Which word is the odd one out?",
-  "options": [
-   "blue",
-   "green",
-   "guitar",
-   "red"
-  ],
-  "answer": "guitar",
-  "explanation": "Guitar is an object; the others are colours.",
-  "topic": "diction-context"
- },
- {
-  "id": "p77",
-  "question": "Which option contains no grammatical error?",
-  "options": [
-   "The data are sufficient.",
-   "The data is sufficient.",
-   "The datas are sufficient.",
-   "The data's sufficient."
-  ],
-  "answer": "The data is sufficient.",
-  "explanation": "'Data' is commonly treated as singular mass noun in modern usage.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p78",
-  "question": "The word 'fragile' means:",
-  "options": [
-   "easily broken",
-   "very strong",
-   "heavy",
-   "expensive"
-  ],
-  "answer": "easily broken",
-  "explanation": "'Fragile' means delicate and easily damaged.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p79",
-  "question": "Identify the error: 'He don't like coffee.'",
-  "options": [
-   "don't should be doesn't",
-   "like should be likes",
-   "He should be Him",
-   "no error"
-  ],
-  "answer": "don't should be doesn't",
-  "explanation": "Third-person singular requires 'doesn't'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p80",
-  "question": "Which of the following is a complex sentence?",
-  "options": [
-   "When the bell rang, the students left.",
-   "The students left.",
-   "The students left and the bell rang.",
-   "The bell rang loudly."
-  ],
-  "answer": "When the bell rang, the students left.",
-  "explanation": "Dependent clause + independent clause.",
-  "topic": "syntax-and-sentence-structure"
- },
- {
-  "id": "p81",
-  "question": "What does the prefix 'anti-' mean?",
-  "options": [
-   "against",
-   "before",
-   "after",
-   "with"
-  ],
-  "answer": "against",
-  "explanation": "'Anti-' means against (e.g. anti-war).",
-  "topic": "diction-context"
- },
- {
-  "id": "p82",
-  "question": "Choose the correct form: 'She sings ___ than her sister.'",
-  "options": [
-   "better",
-   "good",
-   "well",
-   "best"
-  ],
-  "answer": "better",
-  "explanation": "Comparative of 'well' is 'better'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p83",
-  "question": "The phrase 'once in a blue moon' means:",
-  "options": [
-   "rarely",
-   "often",
-   "always",
-   "every month"
-  ],
-  "answer": "rarely",
-  "explanation": "It means very rarely.",
-  "topic": "diction-context"
- },
- {
-  "id": "p84",
-  "question": "Which sentence uses 'their' correctly?",
-  "options": [
-   "They left their books at home.",
-   "Their going to the park.",
-   "The dog wagged their tail.",
-   "Their is a car outside."
-  ],
-  "answer": "They left their books at home.",
-  "explanation": "'Their' shows possession by 'they'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p85",
-  "question": "Identify the simile: 'Her smile was like sunshine.'",
-  "options": [
-   "simile",
-   "metaphor",
-   "personification",
-   "alliteration"
-  ],
-  "answer": "simile",
-  "explanation": "Uses 'like' to compare.",
-  "topic": "figurative-language"
- },
- {
-  "id": "p86",
-  "question": "The word 'deficient' means:",
-  "options": [
-   "lacking",
-   "abundant",
-   "sufficient",
-   "excessive"
-  ],
-  "answer": "lacking",
-  "explanation": "'Deficient' means not enough of something.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p87",
-  "question": "Choose the correct punctuation: 'We visited Paris France and London England.'",
-  "options": [
-   "We visited Paris, France, and London, England.",
-   "We visited Paris France and London England.",
-   "We visited Paris, France and London England.",
-   "We visited Paris France, and London, England."
-  ],
-  "answer": "We visited Paris, France, and London, England.",
-  "explanation": "Commas separate city and country pairs.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p88",
-  "question": "What is the superlative form of 'bad'?",
-  "options": [
-   "worst",
-   "badder",
-   "more bad",
-   "baddest"
-  ],
-  "answer": "worst",
-  "explanation": "Irregular: bad → worse → worst.",
-  "topic": "diction-context"
- },
- {
-  "id": "p89",
-  "question": "Which word is a determiner?",
-  "options": [
-   "this",
-   "quickly",
-   "run",
-   "beautiful"
-  ],
-  "answer": "this",
-  "explanation": "'This' points to a noun; the others are adverb, verb, adjective.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p90",
-  "question": "The phrase 'the calm before the storm' refers to:",
-  "options": [
-   "a quiet period before trouble",
-   "weather forecasting",
-   "a peaceful storm",
-   "a loud silence"
-  ],
-  "answer": "a quiet period before trouble",
-  "explanation": "It means a peaceful moment before problems begin.",
-  "topic": "diction-context"
- },
- {
-  "id": "p91",
-  "question": "Choose the correct form: 'I wish I ___ more time.'",
-  "options": [
-   "had",
-   "have",
-   "will have",
-   "am having"
-  ],
-  "answer": "had",
-  "explanation": "After 'I wish' about the present, use past tense 'had'.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p92",
-  "question": "The word 'persuade' means to:",
-  "options": [
-   "convince",
-   "confuse",
-   "prevent",
-   "permit"
-  ],
-  "answer": "convince",
-  "explanation": "'Persuade' means to convince someone.",
-  "topic": "argument-structure"
- },
- {
-  "id": "p93",
-  "question": "Which sentence is in the present continuous tense?",
-  "options": [
-   "She is reading now.",
-   "She reads daily.",
-   "She read yesterday.",
-   "She has read."
-  ],
-  "answer": "She is reading now.",
-  "explanation": "'is reading' = present continuous.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p94",
-  "question": "Identify the direct object in: 'John threw the ball.'",
-  "options": [
-   "the ball",
-   "John",
-   "threw",
-   "the"
-  ],
-  "answer": "the ball",
-  "explanation": "The ball receives the action of the verb.",
-  "topic": "subject-verb-agreement"
- },
- {
-  "id": "p95",
-  "question": "What does 'sincerely' indicate in a letter?",
-  "options": [
-   "the closing of a formal letter",
-   "the greeting",
-   "the address",
-   "the date"
-  ],
-  "answer": "the closing of a formal letter",
-  "explanation": "'Yours sincerely' closes formal letters.",
-  "topic": "plot-structure"
- },
- {
-  "id": "p97",
-  "question": "The word 'rural' describes:",
-  "options": [
-   "the countryside",
-   "the city",
-   "the coast",
-   "the desert"
-  ],
-  "answer": "the countryside",
-  "explanation": "'Rural' relates to country areas.",
-  "topic": "diction-context"
- },
- {
-  "id": "p98",
-  "question": "Which of the following is a proper noun?",
-  "options": [
-   "Mount Kilimanjaro",
-   "mountain",
-   "river",
-   "city"
-  ],
-  "answer": "Mount Kilimanjaro",
-  "explanation": "It names a specific place and is capitalised.",
-  "topic": "diction-context"
- },
- {
-  "id": "p99",
-  "question": "Select the sentence with correct capitalisation:",
-  "options": [
-   "We visited the Eiffel Tower in Paris.",
-   "We visited the eiffel tower in paris.",
-   "We visited The Eiffel Tower in Paris.",
-   "We visited the Eiffel tower in paris."
-  ],
-  "answer": "We visited the Eiffel Tower in Paris.",
-  "explanation": "Proper nouns: Eiffel Tower and Paris are capitalised.",
-  "topic": "punctuation-mastery"
- },
- {
-  "id": "p100",
-  "question": "The word 'reluctant' means:",
-  "options": [
-   "unwilling",
-   "eager",
-   "quick",
-   "happy"
-  ],
-  "answer": "unwilling",
-  "explanation": "'Reluctant' means hesitant or unwilling.",
-  "topic": "synonyms-antonyms"
- },
- {
-  "id": "p101",
-  "question": "A bar chart is titled 'Road deaths by parish, 2019-2023' but the vertical axis starts at 40 instead of 0. What is the main risk for a reader?",
-  "options": [
-   "The bars look more dramatic than the real differences",
-   "The title no longer matches the data",
-   "The chart cannot show a trend over time",
-   "The parishes must be listed in the wrong order"
-  ],
-  "answer": "The bars look more dramatic than the real differences",
-  "explanation": "A truncated axis is the most common trick in graphs. Starting at 40 instead of 0 stretches every bar until a small change looks like a cliff. Read the axis before you read the bars, and quote the numbers rather than the impression the picture gives.",
-  "topic": "visual-text-literacy"
- },
- {
-  "id": "p102",
-  "question": "An expository extract argues that schools should ban plastic bottles. Which of these is EVIDENCE rather than a claim?",
-  "options": [
-   "A school of 900 pupils discards 1,200 bottles every week",
-   "Schools have a duty to protect the environment",
-   "This waste is shameful and must stop",
-   "Bottled water is more convenient for students"
-  ],
-  "answer": "A school of 900 pupils discards 1,200 bottles every week",
-  "explanation": "Evidence is a fact that can be checked; a claim is a position that has to be proved. The number of bottles discarded in a week is evidence because a reader could verify it. 'Schools have a duty' and 'must stop' are claims, and 'more convenient' is the opposing view.",
-  "topic": "expository-and-poetic-comprehension"
- },
- {
-  "id": "p103",
-  "question": "Which sentence uses the 'show, don't tell' technique?",
-  "options": [
-   "He read the same line of the letter three times",
-   "He was extremely nervous about the letter",
-   "The letter made him feel very anxious indeed",
-   "He felt nervous as he opened the letter"
-  ],
-  "answer": "He read the same line of the letter three times",
-  "explanation": "Three of the four options name the emotion ('nervous', 'anxious') and leave the reader to take the writer's word for it. The first option gives observable behaviour instead, so the reader infers the nervousness. In Section C that inference is what earns the creative marks.",
-  "topic": "descriptive-writing"
- },
- {
-  "id": "p104",
-  "question": "'Do we really want our children breathing this air?' - which persuasive device is being used?",
-  "options": [
-   "Rhetorical question",
-   "Rule of three",
-   "Anecdote",
-   "Statistic"
-  ],
-  "answer": "Rhetorical question",
-  "explanation": "A rhetorical question is asked for effect, not for an answer: it pushes the reader to agree before they have thought about it. Naming the device earns part of the mark; the rest comes from stating the effect, here that it makes the reader feel responsible for children's health.",
-  "topic": "persuasive-techniques"
  },
  {
   "id": "p105",
@@ -1274,17 +91,17 @@
   "topic": "functional-writing"
  },
  {
-  "id": "p106",
-  "question": "You must write to a business whose manager's name you do not know. Which salutation is correct?",
+  "id": "p6",
+  "question": "Identify the figure of speech in: 'The world is a stage.'",
   "options": [
-   "Dear Sir or Madam",
-   "Dear Manager Smith",
-   "Hi there",
-   "Hello friend"
+   "Simile",
+   "Metaphor",
+   "Personification",
+   "Onomatopoeia"
   ],
-  "answer": "Dear Sir or Madam",
-  "explanation": "A named recipient takes 'Dear Mr/Ms [name]' and closes with 'Yours sincerely'. An unnamed recipient takes 'Dear Sir or Madam' and closes with 'Yours faithfully'. Inventing a name, or opening with 'Hi there', breaks the register of a business letter.",
-  "topic": "functional-text-formats"
+  "answer": "Metaphor",
+  "explanation": "This is a direct comparison between the world and a stage without using 'like' or 'as'.",
+  "topic": "figurative-language"
  },
  {
   "id": "p107",
@@ -1298,5 +115,1188 @@
   "answer": "Replace wordy phrases with single words",
   "explanation": "Cutting wordiness keeps the marks because no point is lost: 'at this point in time' becomes 'now' and 'in spite of the fact that' becomes 'although'. Deleting a whole sentence loses a point, and removing transitions damages the flow that the expression marks reward.",
   "topic": "drafting-summary"
+ },
+ {
+  "id": "p10",
+  "question": "What is a 'thesis statement' in an argumentative essay?",
+  "options": [
+   "A summary of the conclusion",
+   "A statement of the writer's main position",
+   "A quote from an expert",
+   "A list of references"
+  ],
+  "answer": "A statement of the writer's main position",
+  "explanation": "The thesis statement, usually in the introduction, clearly expresses the main argument or viewpoint of the essay.",
+  "topic": "argument-structure"
+ },
+ {
+  "id": "p156",
+  "question": "Which opening places the reader inside a moment already in motion?",
+  "options": [
+   "It was a Tuesday in April, and the day began as usual.",
+   "The door banged open and Aunt Ivy was already shouting my name.",
+   "This story is about my Aunt Ivy.",
+   "I will never forget my Aunt Ivy."
+  ],
+  "answer": "The door banged open and Aunt Ivy was already shouting my name.",
+  "explanation": "The second drops the reader into an action that has already started. The first warms up with background before anything happens; the third announces the topic instead of beginning; and the fourth tells the reader what to feel before there is anything to feel.",
+  "topic": "narrative-writing"
+ },
+ {
+  "id": "p2",
+  "question": "Choose the correctly punctuated sentence.",
+  "options": [
+   "She studied hard, consequently she passed.",
+   "She studied hard; consequently, she passed.",
+   "She studied hard; consequently she passed.",
+   "She studied hard consequently, she passed."
+  ],
+  "answer": "She studied hard; consequently, she passed.",
+  "explanation": "A semicolon joins two independent clauses when a conjunctive adverb like 'consequently' is used, which is followed by a comma.",
+  "topic": "punctuation-mastery"
+ },
+ {
+  "id": "p11",
+  "question": "Which word best completes the sentence: 'The smell of the roses was ________.'",
+  "options": [
+   "pungent",
+   "fragrant",
+   "stagnant",
+   "odorous"
+  ],
+  "answer": "fragrant",
+  "explanation": "'Fragrant' specifically refers to a pleasant or sweet smell, which is appropriate for roses.",
+  "topic": "diction-context"
+ },
+ {
+  "id": "p101",
+  "question": "A bar chart is titled 'Road deaths by parish, 2019-2023' but the vertical axis starts at 40 instead of 0. What is the main risk for a reader?",
+  "options": [
+   "The bars look more dramatic than the real differences",
+   "The title no longer matches the data",
+   "The chart cannot show a trend over time",
+   "The parishes must be listed in the wrong order"
+  ],
+  "answer": "The bars look more dramatic than the real differences",
+  "explanation": "A truncated axis is the most common trick in graphs. Starting at 40 instead of 0 stretches every bar until a small change looks like a cliff. Read the axis before you read the bars, and quote the numbers rather than the impression the picture gives.",
+  "topic": "visual-text-literacy"
+ },
+ {
+  "id": "p137",
+  "question": "A summary question asks for three reasons and your draft gives four. What should you do?",
+  "options": [
+   "Keep all four and hope the extra is ignored.",
+   "Cut the weakest and keep exactly three.",
+   "Merge two of them into one sentence.",
+   "Keep four but number them."
+  ],
+  "answer": "Cut the weakest and keep exactly three.",
+  "explanation": "The count is part of the task, so the answer must hold exactly three. An extra point is a content error; merging two reasons into one sentence still leaves four reasons in the answer; and numbering them does not reduce the count.",
+  "topic": "condensing-and-paraphrasing"
+ },
+ {
+  "id": "p26",
+  "question": "Which of the following is a compound sentence?",
+  "options": [
+   "She slept and dreamed.",
+   "Tired, she slept.",
+   "She slept peacefully.",
+   "Because she was tired, she slept."
+  ],
+  "answer": "She slept and dreamed.",
+  "explanation": "Two independent clauses joined by 'and'.",
+  "topic": "syntax-and-sentence-structure"
+ },
+ {
+  "id": "p102",
+  "question": "An expository extract argues that schools should ban plastic bottles. Which of these is EVIDENCE rather than a claim?",
+  "options": [
+   "A school of 900 pupils discards 1,200 bottles every week",
+   "Schools have a duty to protect the environment",
+   "This waste is shameful and must stop",
+   "Bottled water is more convenient for students"
+  ],
+  "answer": "A school of 900 pupils discards 1,200 bottles every week",
+  "explanation": "Evidence is a fact that can be checked; a claim is a position that has to be proved. The number of bottles discarded in a week is evidence because a reader could verify it. 'Schools have a duty' and 'must stop' are claims, and 'more convenient' is the opposing view.",
+  "topic": "expository-and-poetic-comprehension"
+ },
+ {
+  "id": "p117",
+  "question": "Which sentence states an OPINION?",
+  "options": [
+   "The bridge was completed in April.",
+   "The bridge was closed for repairs last month.",
+   "The bridge was built far too late.",
+   "The bridge carries two lanes of traffic."
+  ],
+  "answer": "The bridge was built far too late.",
+  "explanation": "'Far too late' judges the timing, and no record can settle whether a completion date is too late. The date, the closure and the number of lanes can each be checked against a record, so all three are facts.",
+  "topic": "fact-and-opinion"
+ },
+ {
+  "id": "p121",
+  "question": "Passage A names three sources and gives dated figures. Passage B says 'everyone agrees'. A question asks which passage makes the stronger case. What is the reason?",
+  "options": [
+   "Passage A is longer.",
+   "Passage A's claims can be checked against named sources and dates, while Passage B's cannot be checked at all.",
+   "Passage B is an opinion, so nothing in it can count.",
+   "Passage A was written first."
+  ],
+  "answer": "Passage A's claims can be checked against named sources and dates, while Passage B's cannot be checked at all.",
+  "explanation": "A case is stronger when its claims can be checked, and named sources with dates can be. Length is not evidence; a passage can contain opinion and still make a case, so opinion alone does not disqualify it; and nothing in the two passages tells you which was written first.",
+  "topic": "comparing-two-texts"
+ },
+ {
+  "id": "p125",
+  "question": "A leaflet about water rates never explains what a 'water rate' is. What does that tell you about its audience?",
+  "options": [
+   "It is written for readers who already know the term.",
+   "It is written for young children.",
+   "It is simply badly written.",
+   "It is written for visitors from another country."
+  ],
+  "answer": "It is written for readers who already know the term.",
+  "explanation": "What a passage assumes you already know is the clearest evidence of who it was written for, and this one assumes the reader knows the term. Children would need the term explained; calling it bad writing judges the leaflet instead of reading its audience; and visitors would need far more explanation than this.",
+  "topic": "writer-purpose-and-audience"
+ },
+ {
+  "id": "p141",
+  "question": "How should a summary open?",
+  "options": [
+   "With the first of the points.",
+   "With one sentence naming what is being summarised.",
+   "With your opinion of the passage.",
+   "With the passage's own first sentence, copied."
+  ],
+  "answer": "With one sentence naming what is being summarised.",
+  "explanation": "An opening sentence orients the reader before the points begin. Starting with the first point leaves the reader without a frame; an opinion has no place in a summary at all; and copying the passage's first sentence is neither your own words nor a frame for the points.",
+  "topic": "summary-structure-and-cohesion"
+ },
+ {
+  "id": "p92",
+  "question": "The word 'persuade' means to:",
+  "options": [
+   "convince",
+   "confuse",
+   "prevent",
+   "permit"
+  ],
+  "answer": "convince",
+  "explanation": "'Persuade' means to convince someone.",
+  "topic": "persuasive-techniques"
+ },
+ {
+  "id": "p103",
+  "question": "Which sentence uses the 'show, don't tell' technique?",
+  "options": [
+   "He read the same line of the letter three times",
+   "He was extremely nervous about the letter",
+   "The letter made him feel very anxious indeed",
+   "He felt nervous as he opened the letter"
+  ],
+  "answer": "He read the same line of the letter three times",
+  "explanation": "Three of the four options name the emotion ('nervous', 'anxious') and leave the reader to take the writer's word for it. The first option gives observable behaviour instead, so the reader infers the nervousness. In Section C that inference is what earns the creative marks.",
+  "topic": "descriptive-writing"
+ },
+ {
+  "id": "p162",
+  "question": "A report to a school board opens 'The toilets is a disgrace, innit.' What is wrong with it?",
+  "options": [
+   "The register is colloquial and the subject and verb do not agree.",
+   "Nothing; the meaning is clear.",
+   "It is too formal for a report.",
+   "It uses a semicolon incorrectly."
+  ],
+  "answer": "The register is colloquial and the subject and verb do not agree.",
+  "explanation": "A report to a board needs standard English, and 'innit' is colloquial, while 'toilets is' breaks subject-verb agreement. Clarity is not the standard for a board report; the problem is the opposite of too formal; and there is no semicolon in the sentence.",
+  "topic": "language-use-and-context"
+ },
+ {
+  "id": "p4",
+  "question": "Choose the best antonym for 'adversity'.",
+  "options": [
+   "Hardship",
+   "Prosperity",
+   "Conflict",
+   "Poverty"
+  ],
+  "answer": "Prosperity",
+  "explanation": "'Adversity' refers to a difficult or unpleasant situation; 'prosperity' refers to the state of being successful and flourishing.",
+  "topic": "synonyms-antonyms"
+ },
+ {
+  "id": "p95",
+  "question": "What does 'sincerely' indicate in a letter?",
+  "options": [
+   "the closing of a formal letter",
+   "the greeting",
+   "the address",
+   "the date"
+  ],
+  "answer": "the closing of a formal letter",
+  "explanation": "'Yours sincerely' closes formal letters.",
+  "topic": "functional-text-formats"
+ },
+ {
+  "id": "p129",
+  "question": "A paragraph about the project's cost comes just before the writer's real argument. What job is that paragraph doing?",
+  "options": [
+   "It is the writer's main point.",
+   "It concedes a point before the writer's real one.",
+   "It is an example of the argument.",
+   "It summarises the whole passage."
+  ],
+  "answer": "It concedes a point before the writer's real one.",
+  "explanation": "A paragraph can deal with a subject and still be doing the job of conceding, which is what placing it before the main argument shows. If cost were the main point the argument would follow it, not the other way round; there is no argument yet for it to illustrate; and a summary would not be followed by the real argument.",
+  "topic": "passage-structure"
+ },
+ {
+  "id": "p55",
+  "question": "What is the purpose of a topic sentence in a paragraph?",
+  "options": [
+   "to state the main idea",
+   "to give an example",
+   "to conclude the paragraph",
+   "to ask a question"
+  ],
+  "answer": "to state the main idea",
+  "explanation": "A topic sentence expresses the paragraph's main idea.",
+  "topic": "identifying-main-points"
+ },
+ {
+  "id": "p145",
+  "question": "Which opening sentence is impersonal, as expository writing requires?",
+  "options": [
+   "I think the water cycle is fascinating.",
+   "The water cycle moves water between the sea, the air and the land.",
+   "You will love the water cycle.",
+   "Let me explain the water cycle to you."
+  ],
+  "answer": "The water cycle moves water between the sea, the air and the land.",
+  "explanation": "In an impersonal register the subject acts and the writer stays out of the sentence, which is what the second option does. The others put the writer or the reader in the subject position and make the piece about them.",
+  "topic": "expository-writing"
+ },
+ {
+  "id": "p153",
+  "question": "What happens in the exposition of a story?",
+  "options": [
+   "The conflict reaches its peak.",
+   "The setting, the characters and the situation are established.",
+   "The loose ends are tied off.",
+   "The tension begins to fall."
+  ],
+  "answer": "The setting, the characters and the situation are established.",
+  "explanation": "The exposition sets the story up before the conflict develops. The peak of the conflict is the climax; tying off the loose ends is the resolution; and falling tension belongs to the falling action.",
+  "topic": "plot-structure"
+ },
+ {
+  "id": "p53",
+  "question": "Which sentence has correct subject-verb agreement?",
+  "options": [
+   "The list of items is on the desk.",
+   "The list of items are on the desk.",
+   "The items of the list is on the desk.",
+   "The list with items are on the desk."
+  ],
+  "answer": "The list of items is on the desk.",
+  "explanation": "The subject is 'list' (singular), so 'is'.",
+  "topic": "subject-verb-agreement"
+ },
+ {
+  "id": "p60",
+  "question": "What does the proverb 'Actions speak louder than words' mean?",
+  "options": [
+   "what you do matters more than what you say",
+   "talking is important",
+   "listen before acting",
+   "words are powerful"
+  ],
+  "answer": "what you do matters more than what you say",
+  "explanation": "It emphasises deeds over promises.",
+  "topic": "diction-context"
+ },
+ {
+  "id": "p108",
+  "question": "Read: 'Kemar closed the shop early, counted the till twice and locked the door behind him.' Which statement is INFERENTIAL rather than literal?",
+  "options": [
+   "Kemar closed the shop early.",
+   "Kemar counted the till twice.",
+   "Kemar locked the door behind him.",
+   "Kemar was uneasy about the day's takings."
+  ],
+  "answer": "Kemar was uneasy about the day's takings.",
+  "explanation": "Only the fourth is not stated: it is a conclusion you draw from the three actions, and the passage never says Kemar felt anything. The first three are each stated outright, so they are literal and need no deduction.",
+  "topic": "literal-meaning"
+ },
+ {
+  "id": "p134",
+  "question": "A summary question asks for 'a continuous piece of writing'. What must you avoid?",
+  "options": [
+   "Connectives between sentences.",
+   "Bullet points and numbered lists.",
+   "The passage's own order.",
+   "One sentence per point."
+  ],
+  "answer": "Bullet points and numbered lists.",
+  "explanation": "Continuous prose is the form the question sets, so lists are what it rules out. Connectives are what hold continuous prose together; the passage's order is required; and one sentence per point is the structure a summary is marked on.",
+  "topic": "drafting-summary"
+ },
+ {
+  "id": "p148",
+  "question": "In PEEL, what does the final L do?",
+  "options": [
+   "It links the paragraph to the next point or back to the thesis.",
+   "It lists the evidence.",
+   "It explains the evidence.",
+   "It states the point."
+  ],
+  "answer": "It links the paragraph to the next point or back to the thesis.",
+  "explanation": "The last L is the link, which carries the reader out of the paragraph. Listing the evidence is the first E; explaining it is the second E; and stating the point is the P.",
+  "topic": "argument-structure"
+ },
+ {
+  "id": "p17",
+  "question": "Which sentence uses the colon correctly?",
+  "options": [
+   "She bought: apples, pears and grapes.",
+   "She bought apples, pears: and grapes.",
+   "She bought the following: apples, pears and grapes.",
+   "She bought the following; apples, pears and grapes."
+  ],
+  "answer": "She bought the following: apples, pears and grapes.",
+  "explanation": "A colon may introduce a list only after a complete sentence, which the third option has. The first puts a colon straight after the verb, where the sentence is not yet complete; the second drops a colon into the middle of the list; the fourth uses a semicolon, which joins two clauses and cannot introduce a list.",
+  "topic": "punctuation-mastery"
+ },
+ {
+  "id": "p22",
+  "question": "Identify the figure of speech: 'The wind whispered through the trees.'",
+  "options": [
+   "personification",
+   "simile",
+   "metaphor",
+   "alliteration"
+  ],
+  "answer": "personification",
+  "explanation": "The wind is given human qualities (whispering).",
+  "topic": "figurative-language"
+ },
+ {
+  "id": "p111",
+  "question": "An advertisement shows a smiling family beside a bottle, with the words 'Pure refreshment'. What does the picture imply that the words do not state?",
+  "options": [
+   "The bottle contains a drink.",
+   "Families who drink it are happy.",
+   "The drink is refreshing.",
+   "The advertisement contains a photograph."
+  ],
+  "answer": "Families who drink it are happy.",
+  "explanation": "The smiling family is the implied claim, and no word in the advertisement says it. The bottle containing a drink and the drink being refreshing are both carried by the words and the image; that there is a photograph describes the layout, not a meaning.",
+  "topic": "visual-text-literacy"
+ },
+ {
+  "id": "p114",
+  "question": "A poem opens 'Come with me and I will show you the sea.' Who is speaking?",
+  "options": [
+   "The poet, in their own voice.",
+   "The speaker the poem creates, who may not be the poet.",
+   "The reader, who is being invited.",
+   "The sea, which is being described."
+  ],
+  "answer": "The speaker the poem creates, who may not be the poet.",
+  "explanation": "The voice in a poem is a speaker the poem constructs, and a poem may give that speaker a life the poet does not have. Assuming the poet's own voice turns every poem into autobiography; the reader is the one being addressed, not the one addressing; and the sea is what the speaker points at.",
+  "topic": "expository-and-poetic-comprehension"
+ },
+ {
+  "id": "p118",
+  "question": "'The report says the road will close on Monday.' Which is correct?",
+  "options": [
+   "It is an opinion, because the road may not close.",
+   "It is a fact, because you can check what the report says.",
+   "It is an opinion, because it uses the word 'says'.",
+   "It is neither, because it reports someone else's words."
+  ],
+  "answer": "It is a fact, because you can check what the report says.",
+  "explanation": "A reported statement is still a fact: you can check the report, even if the report turns out to be wrong. Whether the road really closes is a different question from what the report says; the verb 'says' does not turn a report into an opinion; and reporting someone else is exactly what makes it checkable.",
+  "topic": "fact-and-opinion"
+ },
+ {
+  "id": "p104",
+  "question": "'Do we really want our children breathing this air?' - which persuasive device is being used?",
+  "options": [
+   "Rhetorical question",
+   "Rule of three",
+   "Anecdote",
+   "Statistic"
+  ],
+  "answer": "Rhetorical question",
+  "explanation": "A rhetorical question is asked for effect, not for an answer: it pushes the reader to agree before they have thought about it. Naming the device earns part of the mark; the rest comes from stating the effect, here that it makes the reader feel responsible for children's health.",
+  "topic": "persuasive-techniques"
+ },
+ {
+  "id": "p157",
+  "question": "A story opens 'I saw the bus leave' and later says 'She knew he had missed it.' What has gone wrong?",
+  "options": [
+   "Nothing; both sentences are clear.",
+   "The point of view has jumped from first person to third.",
+   "The tense has changed to the past.",
+   "A character has been introduced twice."
+  ],
+  "answer": "The point of view has jumped from first person to third.",
+  "explanation": "A story told by an 'I' narrator cannot report what is inside another character's head without a sign of how the narrator knows, and the second sentence does exactly that. Both sentences are clear on their own, which is why the fault is easy to miss; the past tense is used consistently; and no character is introduced twice.",
+  "topic": "narrative-writing"
+ },
+ {
+  "id": "p32",
+  "question": "In the sentence 'The runner, who trains daily, won the race', the clause 'who trains daily' is:",
+  "options": [
+   "relative clause",
+   "adverbial clause",
+   "noun clause",
+   "main clause"
+  ],
+  "answer": "relative clause",
+  "explanation": "It starts with 'who' and modifies 'the runner'.",
+  "topic": "syntax-and-sentence-structure"
+ },
+ {
+  "id": "p24",
+  "question": "The word 'benevolent' most nearly means:",
+  "options": [
+   "kind",
+   "wealthy",
+   "famous",
+   "strict"
+  ],
+  "answer": "kind",
+  "explanation": "'Benevolent' means well-meaning and kind.",
+  "topic": "synonyms-antonyms"
+ },
+ {
+  "id": "p165",
+  "question": "A Section B task asks for a report to the principal on a school clean-up. Which register does it require?",
+  "options": [
+   "Slang and jokes to hold attention.",
+   "Formal and impersonal.",
+   "Second-person instructions to the principal.",
+   "Rhyme and imagery."
+  ],
+  "answer": "Formal and impersonal.",
+  "explanation": "A report goes to a reader with authority over the writer, so the register is formal and the writer stays out of it. Slang and jokes would undercut the report; instructing the principal reverses the relationship; and rhyme and imagery belong to description, not to a report.",
+  "topic": "functional-writing"
+ },
+ {
+  "id": "p122",
+  "question": "A comparison question carries four marks. Which answer earns all four?",
+  "options": [
+   "One paragraph summarising Passage A, then one summarising Passage B.",
+   "Two points, each naming what both passages say and where they part.",
+   "A list of every difference you can find.",
+   "A statement of which passage you preferred."
+  ],
+  "answer": "Two points, each naming what both passages say and where they part.",
+  "explanation": "Comparison marks are earned inside a point, where both passages are handled in the same breath. A paragraph about each passage describes rather than compares; a list of differences leaves out where the passages agree; and a preference is your opinion, which the question did not ask for.",
+  "topic": "comparing-two-texts"
+ },
+ {
+  "id": "p138",
+  "question": "Which is the best condensation of 'The committee, which had met twice in the previous week, decided to postpone the decision'?",
+  "options": [
+   "After two meetings, the committee postponed its decision.",
+   "The committee met twice in the previous week and also decided to postpone the decision, which it did.",
+   "The committee postponed the decision.",
+   "The committee, having met twice, postponed."
+  ],
+  "answer": "After two meetings, the committee postponed its decision.",
+  "explanation": "The first shrinks the clause to a phrase and keeps the link between the meetings and the postponement. The second is longer than the original; the third drops the meetings altogether; and the fourth is not a finished sentence.",
+  "topic": "condensing-and-paraphrasing"
+ },
+ {
+  "id": "p146",
+  "question": "What is the job of a topic sentence in an expository paragraph?",
+  "options": [
+   "To give the first example.",
+   "To state the point the rest of the paragraph supports and then links onward.",
+   "To introduce the writer.",
+   "To conclude the whole essay."
+  ],
+  "answer": "To state the point the rest of the paragraph supports and then links onward.",
+  "explanation": "A topic sentence announces the point, the support follows it, and the link carries the reader to the next point. An example supports the point rather than stating it; introducing the writer breaks the impersonal register; and a conclusion closes the essay, not the paragraph.",
+  "topic": "expository-writing"
+ },
+ {
+  "id": "p160",
+  "question": "Which sentence uses specific sensory detail rather than a general label?",
+  "options": [
+   "The market was busy and noisy.",
+   "The market smelled of wet cardboard and frying fish, and a woman's voice counted yams above the traffic.",
+   "The market was very crowded that day.",
+   "There were many people in the market."
+  ],
+  "answer": "The market smelled of wet cardboard and frying fish, and a woman's voice counted yams above the traffic.",
+  "explanation": "The second gives you a smell and a sound you can hear for yourself. The others label the market as busy, noisy or crowded and leave you to imagine what that was like.",
+  "topic": "descriptive-writing"
+ },
+ {
+  "id": "p163",
+  "question": "Choose the correct word: 'The new rules will ______ all students.'",
+  "options": [
+   "affect",
+   "effect",
+   "inflect",
+   "offence"
+  ],
+  "answer": "affect",
+  "explanation": "'Affect' is the verb meaning to influence, which is what the sentence needs. 'Effect' as a verb means to bring something about and is not used of people; 'inflect' means to change the form of a word; and 'offence' is a noun.",
+  "topic": "language-use-and-context"
+ },
+ {
+  "id": "p106",
+  "question": "You must write to a business whose manager's name you do not know. Which salutation is correct?",
+  "options": [
+   "Dear Sir or Madam",
+   "Dear Manager Smith",
+   "Hi there",
+   "Hello friend"
+  ],
+  "answer": "Dear Sir or Madam",
+  "explanation": "A named recipient takes 'Dear Mr/Ms [name]' and closes with 'Yours sincerely'. An unnamed recipient takes 'Dear Sir or Madam' and closes with 'Yours faithfully'. Inventing a name, or opening with 'Hi there', breaks the register of a business letter.",
+  "topic": "functional-text-formats"
+ },
+ {
+  "id": "p126",
+  "question": "An advertisement lists the product's size and price, and also says 'Order today - stocks are limited'. What is its dominant purpose?",
+  "options": [
+   "To inform.",
+   "To persuade.",
+   "To instruct.",
+   "To entertain."
+  ],
+  "answer": "To persuade.",
+  "explanation": "The size and price inform, but the instruction to order now is what the advertisement is built to achieve, so persuasion dominates. Informing is the supporting purpose, not the dominant one; nothing tells the reader how to use the product; and there is nothing entertaining in it.",
+  "topic": "writer-purpose-and-audience"
+ },
+ {
+  "id": "p142",
+  "question": "In what order should a summary give its points?",
+  "options": [
+   "Your own order, strongest point first.",
+   "The passage's own order.",
+   "The order the marks are listed in.",
+   "Any order, as long as connectives join them."
+  ],
+  "answer": "The passage's own order.",
+  "explanation": "Following the passage's order keeps the relationships between points intact and is what the mark scheme expects. A reordered summary can imply a sequence the passage never made; the marks are not listed in an order to follow; and connectives cannot repair a reordering.",
+  "topic": "summary-structure-and-cohesion"
+ },
+ {
+  "id": "p149",
+  "question": "Which is the best thesis statement for an argumentative essay?",
+  "options": [
+   "School uniforms are a topic many people discuss.",
+   "School uniforms should be compulsory because they reduce visible inequality and cost less than a full wardrobe.",
+   "I will write about school uniforms.",
+   "Uniforms are blue, grey or white."
+  ],
+  "answer": "School uniforms should be compulsory because they reduce visible inequality and cost less than a full wardrobe.",
+  "explanation": "A thesis takes a position and gives the reasons that will carry it, which only the second option does. The first states that a debate exists without joining it; the third announces a topic; and the fourth is a fact about colour.",
+  "topic": "argument-structure"
+ },
+ {
+  "id": "p63",
+  "question": "Identify the error: 'The team were playing well when the rain came.' (In formal writing, 'team' as a unit is...)",
+  "options": [
+   "singular — should be 'was'",
+   "correct as written",
+   "plural always",
+   "uncountable"
+  ],
+  "answer": "singular — should be 'was'",
+  "explanation": "As a collective unit, 'team' takes a singular verb in formal usage.",
+  "topic": "subject-verb-agreement"
+ },
+ {
+  "id": "p130",
+  "question": "'However, the scheme has its costs.' What does 'however' do here?",
+  "options": [
+   "It always reverses the writer's own view.",
+   "It reverses the reader's expectation, and the writer may still end where they began.",
+   "It introduces an example of the previous point.",
+   "It marks the end of the passage."
+  ],
+  "answer": "It reverses the reader's expectation, and the writer may still end where they began.",
+  "explanation": "Connectives steer the reader, and 'however' signals a turn away from what the reader expects, which may be only a concession on the way back to the writer's position. It does not automatically reverse the writer's view; it does not introduce an example; and a single connective cannot mark the end of a passage.",
+  "topic": "passage-structure"
+ },
+ {
+  "id": "p132",
+  "question": "A paragraph describes three repairs to a school roof and never states its main point. How do you find it?",
+  "options": [
+   "Copy its first sentence.",
+   "Work out what the three details add up to and state it in your own words.",
+   "Use its longest sentence.",
+   "Use its last sentence."
+  ],
+  "answer": "Work out what the three details add up to and state it in your own words.",
+  "explanation": "When the point is implied, the details are the evidence you read it from, so you state what they add up to. The first and last sentences may each be one of the details, and length says nothing about importance.",
+  "topic": "identifying-main-points"
+ },
+ {
+  "id": "p109",
+  "question": "A comprehension question asks what the writer SUGGESTS about the crowd. What kind of answer does it want?",
+  "options": [
+   "A sentence copied from the passage about the crowd.",
+   "A statement built from clues in the passage that the writer never states outright.",
+   "The writer's own opinion of the crowd, quoted in full.",
+   "A list of every adjective used to describe the crowd."
+  ],
+  "answer": "A statement built from clues in the passage that the writer never states outright.",
+  "explanation": "'Suggests' asks for inference, so the marks come from a statement the passage supports without stating. A copied sentence answers a literal question instead; quoting the writer's opinion answers an attitude question, not a suggestion about the crowd; and a list of adjectives is feature-spotting with no meaning attached.",
+  "topic": "literal-meaning"
+ },
+ {
+  "id": "p49",
+  "question": "Which of these is an example of alliteration?",
+  "options": [
+   "Peter picked a peck of pickled peppers",
+   "He is as strong as an ox",
+   "The world is a stage",
+   "I've told you a million times"
+  ],
+  "answer": "Peter picked a peck of pickled peppers",
+  "explanation": "Repeated initial consonant 'p'.",
+  "topic": "figurative-language"
+ },
+ {
+  "id": "p112",
+  "question": "A bar chart's category labels are cut off at the edge of the image and one bar has no value printed. A question asks which category is largest. What is the honest answer?",
+  "options": [
+   "Name the longest visible bar and say the chart proves it.",
+   "Say the chart cannot be read reliably because labels and values are missing.",
+   "Choose the darkest coloured bar.",
+   "Answer from general knowledge and ignore the chart."
+  ],
+  "answer": "Say the chart cannot be read reliably because labels and values are missing.",
+  "explanation": "A visual with missing labels and values cannot support a claim about which category is largest, and saying so is the answer the marks reward. Naming a bar assumes the missing data; colour carries no value in a bar chart; and answering from outside the chart answers from general knowledge, which the question did not ask for.",
+  "topic": "visual-text-literacy"
+ },
+ {
+  "id": "p154",
+  "question": "A story's tension peaks when the heroine finally faces the man who took her land. Which stage is this?",
+  "options": [
+   "Rising action.",
+   "Climax.",
+   "Falling action.",
+   "Resolution."
+  ],
+  "answer": "Climax.",
+  "explanation": "The point of highest tension and the turning point of the conflict is the climax. Rising action leads up to it; falling action shows its consequences; and the resolution settles what is left.",
+  "topic": "plot-structure"
+ },
+ {
+  "id": "p23",
+  "question": "Which sentence is correctly punctuated?",
+  "options": [
+   "'Hello,' she said.",
+   "'Hello' she said.",
+   "'Hello,' She said.",
+   "'Hello.' she said,"
+  ],
+  "answer": "'Hello,' she said.",
+  "explanation": "Comma after the greeting, inside the quotation marks.",
+  "topic": "punctuation-mastery"
+ },
+ {
+  "id": "p75",
+  "question": "The idiom 'break the ice' means:",
+  "options": [
+   "to start a conversation to reduce tension",
+   "to break something frozen",
+   "to be cold",
+   "to end a friendship"
+  ],
+  "answer": "to start a conversation to reduce tension",
+  "explanation": "It means to make people feel more comfortable.",
+  "topic": "diction-context"
+ },
+ {
+  "id": "p166",
+  "question": "In planning a Section B answer, what does PARF stand for?",
+  "options": [
+   "Purpose, audience, register, form.",
+   "Paragraph, argument, reason, fact.",
+   "Plan, answer, revise, finish.",
+   "Point, audience, response, format."
+  ],
+  "answer": "Purpose, audience, register, form.",
+  "explanation": "PARF is the four decisions a Section B task sets: why you are writing, who reads it, how formal it must sound and what shape it takes. The other sets are made up, and each leaves out the register or the form.",
+  "topic": "functional-writing"
+ },
+ {
+  "id": "p115",
+  "question": "In a printed scene a stage direction reads '[She turns away, folding the letter.]' What does the direction give the reader that the dialogue cannot?",
+  "options": [
+   "What the character does while the line is spoken.",
+   "The exact words the character says.",
+   "Who wrote the play.",
+   "How many marks the question carries."
+  ],
+  "answer": "What the character does while the line is spoken.",
+  "explanation": "Stage directions carry action, who is on stage and how a line is delivered, which is exactly what dialogue alone leaves out. The words spoken are the dialogue's job; the author's name is not in the direction; and marks are a fact about the paper, not the play.",
+  "topic": "expository-and-poetic-comprehension"
+ },
+ {
+  "id": "p135",
+  "question": "Which sentence may appear in a summary of a passage about road deaths?",
+  "options": [
+   "The figures are shameful.",
+   "Road deaths rose in four of the five parishes studied.",
+   "I think the minister should resign.",
+   "Anyone can see the roads are dangerous."
+  ],
+  "answer": "Road deaths rose in four of the five parishes studied.",
+  "explanation": "A summary carries what the passage says and nothing of your own, and only the second sentence reports the passage's content. The first and fourth are judgements, and the third is your opinion, which a summary must leave out even when you agree with it.",
+  "topic": "drafting-summary"
+ },
+ {
+  "id": "p151",
+  "question": "A speech opens with a doctor describing a child she treated. Which appeal is being used?",
+  "options": [
+   "Logos, because a doctor is a fact.",
+   "Ethos, because the speaker's experience gives her the authority to speak.",
+   "Pathos, because a child is mentioned.",
+   "None, because no figures are given."
+  ],
+  "answer": "Ethos, because the speaker's experience gives her the authority to speak.",
+  "explanation": "The appeal works through who is speaking and what she has seen, which is ethos. Logos works through reasoning and evidence, and a person is not an argument; the child may move the audience, but the authority is the doctor's; and an appeal needs no figures to be an appeal.",
+  "topic": "persuasive-techniques"
+ },
+ {
+  "id": "p158",
+  "question": "Which sentence builds a character by showing rather than telling?",
+  "options": [
+   "Mr Blake was a very mean man.",
+   "Mr Blake counted the sugar spoons back into the tin before he paid the bill.",
+   "Mr Blake was the meanest man in the village.",
+   "Everyone knew Mr Blake was mean."
+  ],
+  "answer": "Mr Blake counted the sugar spoons back into the tin before he paid the bill.",
+  "explanation": "The second lets you watch an action and draw the conclusion yourself. The first and third state the judgement outright, and the fourth reports what other people think instead of showing the man.",
+  "topic": "narrative-writing"
+ },
+ {
+  "id": "p38",
+  "question": "Which of the following is a simple sentence?",
+  "options": [
+   "The cat sat on the mat.",
+   "The cat sat on the mat and the dog slept.",
+   "Because the cat sat, the dog slept.",
+   "The cat, which is black, sat."
+  ],
+  "answer": "The cat sat on the mat.",
+  "explanation": "One independent clause only.",
+  "topic": "syntax-and-sentence-structure"
+ },
+ {
+  "id": "p168",
+  "question": "Which layout is correct for a report to a school's board?",
+  "options": [
+   "A salutation, two paragraphs of opinion and 'Yours sincerely'.",
+   "A title, an introduction or terms of reference, findings under headings, and a conclusion with recommendations.",
+   "A subject line and a single paragraph.",
+   "A poster-style heading and a slogan."
+  ],
+  "answer": "A title, an introduction or terms of reference, findings under headings, and a conclusion with recommendations.",
+  "explanation": "A report is read for its findings, so it is laid out under headings and closes with recommendations. A salutation and sign-off belong to a letter; a subject line and one paragraph belong to an email; and a poster heading with a slogan belongs to an advertisement.",
+  "topic": "functional-text-formats"
+ },
+ {
+  "id": "p119",
+  "question": "Which of these is an opinion dressed as evidence?",
+  "options": [
+   "'The health inspector tested the water every month for six years.'",
+   "'Everyone knows the water is unsafe.'",
+   "'The tank holds 40 million gallons.'",
+   "'The ministry published the figures in March.'"
+  ],
+  "answer": "'Everyone knows the water is unsafe.'",
+  "explanation": "'Everyone knows' names nobody, so there is no claim anyone could check. The inspector's statement is expert opinion whose source you can check; the capacity is a figure; and the publication is a dated event.",
+  "topic": "fact-and-opinion"
+ },
+ {
+  "id": "p139",
+  "question": "You must cut a long list of examples from a draft. What must you not lose?",
+  "options": [
+   "The writer's name.",
+   "The point the examples were proving.",
+   "The order of the examples.",
+   "The writer's exact words."
+  ],
+  "answer": "The point the examples were proving.",
+  "explanation": "Examples are decoration; the point they prove is content, so it must survive the cut. The writer's name is rarely part of a summary, the order of examples stops mattering once they are cut, and the whole task is to use words other than the writer's.",
+  "topic": "condensing-and-paraphrasing"
+ },
+ {
+  "id": "p147",
+  "question": "A question says 'Explain what is meant by food security.' Which pattern is being asked for?",
+  "options": [
+   "Definition.",
+   "Process.",
+   "Classification.",
+   "Cause and effect."
+  ],
+  "answer": "Definition.",
+  "explanation": "'What is meant by' asks for a definition. A process would ask how something works or is done; classification would ask what types exist; and cause and effect would ask what makes something happen.",
+  "topic": "expository-writing"
+ },
+ {
+  "id": "p161",
+  "question": "A 'describe' task asks about a place you know well. What should the opening do?",
+  "options": [
+   "List every object in the place.",
+   "Fix the place, the time and the impression the rest of the description will build.",
+   "State your opinion of the place.",
+   "Explain why you chose it."
+  ],
+  "answer": "Fix the place, the time and the impression the rest of the description will build.",
+  "explanation": "A description needs a frame before detail, so the opening fixes place, time and impression. A list of objects has no shape and no impression; an opinion tells the reader what to think; and explaining your choice writes about the task instead of the place.",
+  "topic": "descriptive-writing"
+ },
+ {
+  "id": "p164",
+  "question": "Which sentence keeps one register from beginning to end?",
+  "options": [
+   "The committee has reviewed the proposal and recommends that it be approved.",
+   "The committee has reviewed the proposal and it's a big thumbs-up from us.",
+   "We looked at the plan and the committee recommends approval.",
+   "The committee dug into the proposal and, like, approved it."
+  ],
+  "answer": "The committee has reviewed the proposal and recommends that it be approved.",
+  "explanation": "The first stays formal throughout. The second mixes formal wording with slang; the third opens colloquially and closes formally; and the fourth mixes formal and slang inside one sentence.",
+  "topic": "language-use-and-context"
+ },
+ {
+  "id": "p123",
+  "question": "Both passages agree that the factory closed. Passage A blames foreign competition; Passage B blames poor management. What should your answer say?",
+  "options": [
+   "The passages contradict each other completely.",
+   "They agree on the fact and disagree about its cause.",
+   "One of them must be wrong.",
+   "The passages are about different factories."
+  ],
+  "answer": "They agree on the fact and disagree about its cause.",
+  "explanation": "Partial agreement is the honest reading: the same event, two explanations. Calling it a complete contradiction ignores the shared fact; 'one must be wrong' assumes two causes cannot both operate; and nothing in the passages suggests two factories.",
+  "topic": "comparing-two-texts"
+ },
+ {
+  "id": "p143",
+  "question": "Two of your summary points are opposed to each other. Which connective states the real relationship?",
+  "options": [
+   "In addition.",
+   "However.",
+   "For example.",
+   "As a result."
+  ],
+  "answer": "However.",
+  "explanation": "'However' marks a contrast, which is the relationship. 'In addition' claims the points agree; 'for example' claims one illustrates the other; and 'as a result' claims the first caused the second.",
+  "topic": "summary-structure-and-cohesion"
+ },
+ {
+  "id": "p127",
+  "question": "A question asks for the writer's purpose. Which answer is complete?",
+  "options": [
+   "To inform.",
+   "To inform readers of the new bus fares so that they can plan their travel.",
+   "To write about buses.",
+   "To persuade."
+  ],
+  "answer": "To inform readers of the new bus fares so that they can plan their travel.",
+  "explanation": "A purpose answer has to say what the reader should know or do afterwards, which the second option does. 'To inform' alone names a category and no content; 'to write about buses' names the topic, which is not the purpose; and 'to persuade' is a different purpose, unsupported by fares.",
+  "topic": "writer-purpose-and-audience"
+ },
+ {
+  "id": "p131",
+  "question": "A question asks 'Why is paragraph 3 included?' What kind of answer does it want?",
+  "options": [
+   "A summary of what paragraph 3 says.",
+   "The job paragraph 3 does in the passage.",
+   "A quotation from paragraph 3.",
+   "The number of words in paragraph 3."
+  ],
+  "answer": "The job paragraph 3 does in the passage.",
+  "explanation": "'Why is it here' asks about function, so the marks go to the job the paragraph performs. A summary answers what it says; a quotation gives evidence without a claim; and a word count is a fact about the paragraph, not a reason for it.",
+  "topic": "passage-structure"
+ },
+ {
+  "id": "p110",
+  "question": "'Nadia pulled on her coat before she opened the door.' Which of these can you infer but cannot read in the sentence?",
+  "options": [
+   "Nadia put on a coat.",
+   "Nadia opened a door.",
+   "It was cold outside.",
+   "The coat was Nadia's."
+  ],
+  "answer": "It was cold outside.",
+  "explanation": "The cold is the one thing the sentence never states: you reason from the coat to the weather. Putting on a coat, opening a door and owning the coat are all in the sentence's own words, since 'her coat' states the ownership, so they are literal.",
+  "topic": "literal-meaning"
+ },
+ {
+  "id": "p74",
+  "question": "Choose the correct form: 'Each of the students ___ a book.'",
+  "options": [
+   "has",
+   "have",
+   "were",
+   "are"
+  ],
+  "answer": "has",
+  "explanation": "'Each' is singular → 'has'.",
+  "topic": "subject-verb-agreement"
+ },
+ {
+  "id": "p56",
+  "question": "The opposite of 'transparent' is:",
+  "options": [
+   "opaque",
+   "clear",
+   "translucent",
+   "visible"
+  ],
+  "answer": "opaque",
+  "explanation": "'Opaque' means not allowing light through.",
+  "topic": "synonyms-antonyms"
+ },
+ {
+  "id": "p167",
+  "question": "A task says 'Write an article for your school magazine about the new library.' What must the article do that a letter to the principal would not?",
+  "options": [
+   "Carry a heading and address a wide readership, including readers who did not ask for it.",
+   "Begin 'Dear Sir or Madam'.",
+   "Include the sender's postal address.",
+   "End 'Yours faithfully'."
+  ],
+  "answer": "Carry a heading and address a wide readership, including readers who did not ask for it.",
+  "explanation": "An article is written for a readership rather than one named reader, so it carries a heading and catches attention. A salutation, a postal address and a formal sign-off belong to letters, and putting them in an article breaks its form.",
+  "topic": "functional-writing"
+ },
+ {
+  "id": "p85",
+  "question": "Identify the simile: 'Her smile was like sunshine.'",
+  "options": [
+   "simile",
+   "metaphor",
+   "personification",
+   "alliteration"
+  ],
+  "answer": "simile",
+  "explanation": "Uses 'like' to compare.",
+  "topic": "figurative-language"
+ },
+ {
+  "id": "p133",
+  "question": "In a passage about a drought, which sentence is decorative detail rather than a main point?",
+  "options": [
+   "Rainfall fell below half the average for three months.",
+   "The sun, a hard white coin, hung over the empty field.",
+   "Farmers lost two-thirds of their crop.",
+   "The parish opened three water points."
+  ],
+  "answer": "The sun, a hard white coin, hung over the empty field.",
+  "explanation": "The image is decoration: it creates a picture and carries no information you could summarise. The rainfall figure, the crop loss and the water points each carry a fact the passage is making a point with.",
+  "topic": "identifying-main-points"
+ },
+ {
+  "id": "p150",
+  "question": "A paragraph gives evidence and explains it, but never says what it is trying to prove. What is missing?",
+  "options": [
+   "Nothing, as long as the evidence is strong.",
+   "The claim the evidence is meant to support.",
+   "A quotation.",
+   "A conclusion for the whole essay."
+  ],
+  "answer": "The claim the evidence is meant to support.",
+  "explanation": "Evidence and explanation only earn marks once the reader knows the claim they serve, which is the point sentence. Strong evidence with no claim is unexplained; a quotation is a form of evidence, which the paragraph already has; and an essay conclusion is a different paragraph's job.",
+  "topic": "argument-structure"
+ },
+ {
+  "id": "p155",
+  "question": "What is the difference between falling action and resolution?",
+  "options": [
+   "There is none; they name the same stage.",
+   "Falling action shows the consequences of the climax; the resolution settles the story's remaining question.",
+   "Falling action opens the story; resolution is the middle.",
+   "Resolution comes before the climax."
+  ],
+  "answer": "Falling action shows the consequences of the climax; the resolution settles the story's remaining question.",
+  "explanation": "The falling action deals with what the climax has caused, and the resolution closes what is left open. They are separate stages, so the first option is wrong; the opening stage is the exposition; and the resolution follows the climax, never precedes it.",
+  "topic": "plot-structure"
+ },
+ {
+  "id": "p87",
+  "question": "Choose the correct punctuation: 'We visited Paris France and London England.'",
+  "options": [
+   "We visited Paris, France, and London, England.",
+   "We visited Paris France and London England.",
+   "We visited Paris, France and London England.",
+   "We visited Paris France, and London, England."
+  ],
+  "answer": "We visited Paris, France, and London, England.",
+  "explanation": "Commas separate city and country pairs.",
+  "topic": "punctuation-mastery"
+ },
+ {
+  "id": "p97",
+  "question": "The word 'rural' describes:",
+  "options": [
+   "the countryside",
+   "the city",
+   "the coast",
+   "the desert"
+  ],
+  "answer": "the countryside",
+  "explanation": "'Rural' relates to country areas.",
+  "topic": "diction-context"
+ },
+ {
+  "id": "p169",
+  "question": "Which closing matches a letter that opens 'Dear Sir or Madam'?",
+  "options": [
+   "Yours sincerely.",
+   "Yours faithfully.",
+   "Best wishes.",
+   "Yours truly."
+  ],
+  "answer": "Yours faithfully.",
+  "explanation": "An unnamed recipient takes 'Yours faithfully'. 'Yours sincerely' is the pair for a named recipient; 'Best wishes' is informal; and 'Yours truly' is not the standard pairing for either salutation.",
+  "topic": "functional-text-formats"
+ },
+ {
+  "id": "p113",
+  "question": "An infographic reports that 'one in four households' has no piped water. What does the figure mean?",
+  "options": [
+   "25 per cent of households.",
+   "4 per cent of households.",
+   "1 per cent of households.",
+   "Every fourth house in one named street."
+  ],
+  "answer": "25 per cent of households.",
+  "explanation": "One in four is the fraction one quarter, which is 25 per cent. Four per cent reads the ratio as a percentage; one per cent takes the numerator on its own; and the named street invents a sample the infographic never mentions.",
+  "topic": "visual-text-literacy"
+ },
+ {
+  "id": "p136",
+  "question": "A summary must be in your own words. Which substitution keeps both the meaning and the register?",
+  "options": [
+   "'pupils' becomes 'students'.",
+   "'pupils' becomes 'kids'.",
+   "'pupils' becomes 'the young'.",
+   "'pupils' becomes 'people'."
+  ],
+  "answer": "'pupils' becomes 'students'.",
+  "explanation": "'Students' keeps the school sense and the formal register. 'Kids' keeps the sense and lowers the register; 'the young' widens the group to everyone young; and 'people' loses the school entirely.",
+  "topic": "drafting-summary"
+ },
+ {
+  "id": "p152",
+  "question": "A writer gives three statistics and refers to a dated report. Which appeal is being used?",
+  "options": [
+   "Pathos.",
+   "Ethos.",
+   "Logos.",
+   "Tone."
+  ],
+  "answer": "Logos.",
+  "explanation": "Figures and a citable report persuade by reasoning, which is logos. Pathos works on feeling and there is none here; ethos works through the writer's authority, which statistics do not establish; and tone is the attitude of the writing, not an appeal.",
+  "topic": "persuasive-techniques"
+ },
+ {
+  "id": "p159",
+  "question": "Which line of dialogue is correctly punctuated?",
+  "options": [
+   "'Where are you going' she asked.",
+   "'Where are you going?' she asked.",
+   "'Where are you going?' She asked.",
+   "'Where are you going.' she asked?"
+  ],
+  "answer": "'Where are you going?' she asked.",
+  "explanation": "The question mark belongs inside the quotation marks and the reporting clause follows in lower case. The first drops the question mark; the third capitalises the reporting clause as if it were a new sentence; and the fourth puts a full stop inside the speech and a question mark outside it.",
+  "topic": "narrative-writing"
+ },
+ {
+  "id": "p80",
+  "question": "Which of the following is a complex sentence?",
+  "options": [
+   "When the bell rang, the students left.",
+   "The students left.",
+   "The students left and the bell rang.",
+   "The bell rang loudly."
+  ],
+  "answer": "When the bell rang, the students left.",
+  "explanation": "Dependent clause + independent clause.",
+  "topic": "syntax-and-sentence-structure"
+ },
+ {
+  "id": "p116",
+  "question": "A question asks 'Explain how the poet creates a feeling of loss' for four marks. Which answer shape earns the marks?",
+  "options": [
+   "One sentence naming the feeling.",
+   "Two developed points, each naming a device, the words that carry it, and the effect those words create.",
+   "A list of every adjective in the poem.",
+   "A summary of what happens in the poem."
+  ],
+  "answer": "Two developed points, each naming a device, the words that carry it, and the effect those words create.",
+  "explanation": "Marks follow device, quotation and effect, and four marks need more than one of them. Naming the feeling answers 'what', not 'how'; a list of adjectives spots features without saying what they do; and a summary of events answers a different question.",
+  "topic": "expository-and-poetic-comprehension"
+ },
+ {
+  "id": "p140",
+  "question": "Which rewrite keeps both the meaning and the register of 'The council has failed to act'?",
+  "options": [
+   "The council has done nothing.",
+   "The council has not acted.",
+   "The council has been lazy.",
+   "The council hasn't done anything."
+  ],
+  "answer": "The council has not acted.",
+  "explanation": "'Has not acted' restates the point in the same formal register. 'Has done nothing' is stronger than the original; 'has been lazy' adds a judgement about the council's character; and the contraction lowers the register.",
+  "topic": "condensing-and-paraphrasing"
+ },
+ {
+  "id": "p120",
+  "question": "The same plan is called 'a scheme' in one passage and 'a plot' in another. What does the change of noun do?",
+  "options": [
+   "It changes the facts being reported.",
+   "It carries the writer's judgement of the plan without ever stating it.",
+   "It proves the plan is dishonest.",
+   "It turns the sentence into expert opinion."
+  ],
+  "answer": "It carries the writer's judgement of the plan without ever stating it.",
+  "explanation": "A loaded noun smuggles a judgement into what looks like a description. The facts, which are the plan and what it does, are unchanged by the label; the label does not prove the plan dishonest, it only suggests it; and no expert is named, so it cannot be expert opinion.",
+  "topic": "fact-and-opinion"
+ },
+ {
+  "id": "p124",
+  "question": "One passage describes the damage a flood did; the other explains what caused the flood. Which statement is correct?",
+  "options": [
+   "They contradict each other.",
+   "They do different jobs, and both can be accurate.",
+   "The second passage must be an opinion.",
+   "The first passage must be unreliable."
+  ],
+  "answer": "They do different jobs, and both can be accurate.",
+  "explanation": "A description of damage and an explanation of a cause are different jobs, and one does not falsify the other. There is no contradiction because nothing in one denies the other; explaining a cause is not an opinion; and describing damage gives no reason to doubt the description.",
+  "topic": "comparing-two-texts"
+ },
+ {
+  "id": "p128",
+  "question": "A notice pinned in a staff room reads 'Fire drill at 10 a.m. Assemble at the rear gate.' Who is it written for, and what does it assume?",
+  "options": [
+   "The public, and it assumes they know the building.",
+   "Staff who already work in the building, and it assumes they know where the rear gate is.",
+   "Students, and it assumes they have a car.",
+   "Visitors, and it assumes they have read the fire policy."
+  ],
+  "answer": "Staff who already work in the building, and it assumes they know where the rear gate is.",
+  "explanation": "Where a notice is pinned and what it leaves unexplained both point at the people who work there. The public could not reach a staff room and would need directions; nothing in the notice mentions students or cars; and a visitor would not know the building at all.",
+  "topic": "writer-purpose-and-audience"
  }
 ]
