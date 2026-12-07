@@ -260,17 +260,17 @@
   "topic": "language-use-and-context"
  },
  {
-  "id": "q31",
-  "question": "Which statement is an OPINION?",
+  "id": "q2",
+  "question": "What is 'inferential meaning'?",
   "options": [
-   "The road was resurfaced in March.",
-   "The road is 3.2 kilometres long.",
-   "The road is a scandal.",
-   "The road has two bridges."
+   "The dictionary definition of a word.",
+   "Information explicitly stated in the text.",
+   "Information that must be deduced from clues in the text.",
+   "The title of a passage."
   ],
-  "answer": "The road is a scandal.",
-  "explanation": "'A scandal' is a judgement no record can settle. The date, the length and the bridges can each be checked, so all three are facts.",
-  "topic": "fact-and-opinion"
+  "answer": "Information that must be deduced from clues in the text.",
+  "explanation": "Inference involves using evidence to understand something not explicitly stated.",
+  "topic": "literal-meaning"
  },
  {
   "id": "q32",
