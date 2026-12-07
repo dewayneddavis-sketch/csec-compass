@@ -130,6 +130,14 @@ check(
 // lesson, and the rule binds them all with nothing excused.
 const DECLARED_EMPTY_MODULES = {
   "integrated-science": [],
+  // Principles of Business shipped the owner's TEN sections on 2026-12-05 (slice 1, the re-home)
+  // against eighteen lessons written under six older modules. Two of the ten have no live lesson:
+  // no existing lesson has contracts, business documents, logistics, transport documents or the
+  // supply chain as its subject, and the owner's ruling forbids retagging one to fill the gap. They
+  // are named here, not tolerated: the harness still fails if any OTHER module of any OTHER subject
+  // is empty, and fails again the moment one of these two stops being empty — so the slice that
+  // first fills S4 or S7 must delete that id from this list in the same PR.
+  "principles-of-business": ["pob-sec-4", "pob-sec-7"],
 };
 
 // Pure, so the red controls can drive it with synthetic data instead of mutating
