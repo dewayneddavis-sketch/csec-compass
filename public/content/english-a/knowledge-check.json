@@ -1,18 +1,5 @@
 [
  {
-  "id": "q2",
-  "question": "What is 'inferential meaning'?",
-  "options": [
-   "The dictionary definition of a word.",
-   "Information explicitly stated in the text.",
-   "Information that must be deduced from clues in the text.",
-   "The title of a passage."
-  ],
-  "answer": "Information that must be deduced from clues in the text.",
-  "explanation": "Inference involves using evidence to understand something not explicitly stated.",
-  "topic": "literal-meaning"
- },
- {
   "id": "q3",
   "question": "In summary writing, you should include:",
   "options": [
@@ -273,17 +260,17 @@
   "topic": "language-use-and-context"
  },
  {
-  "id": "q31",
-  "question": "Which statement is an OPINION?",
+  "id": "q2",
+  "question": "What is 'inferential meaning'?",
   "options": [
-   "The road was resurfaced in March.",
-   "The road is 3.2 kilometres long.",
-   "The road is a scandal.",
-   "The road has two bridges."
+   "The dictionary definition of a word.",
+   "Information explicitly stated in the text.",
+   "Information that must be deduced from clues in the text.",
+   "The title of a passage."
   ],
-  "answer": "The road is a scandal.",
-  "explanation": "'A scandal' is a judgement no record can settle. The date, the length and the bridges can each be checked, so all three are facts.",
-  "topic": "fact-and-opinion"
+  "answer": "Information that must be deduced from clues in the text.",
+  "explanation": "Inference involves using evidence to understand something not explicitly stated.",
+  "topic": "literal-meaning"
  },
  {
   "id": "q32",
@@ -323,5 +310,18 @@
   "answer": "A step that concedes something and still holds the writer's position.",
   "explanation": "'Nevertheless' concedes and continues, which is why the writer's position survives it. It does not introduce an example; a single connective cannot close a passage; and it does not list causes.",
   "topic": "passage-structure"
+ },
+ {
+  "id": "q42",
+  "question": "When you report the salient points of a speech you have read as a printed transcript, what must the report do?",
+  "options": [
+   "Give the points in the speaker's order, in your own words, and say what the speech was asking for",
+   "Quote the speaker's own sentences, so that nothing is lost",
+   "Give every sentence of the speech, in the order it appears",
+   "Give the illustrations first and the argument at the end"
+  ],
+  "answer": "Give the points in the speaker's order, in your own words, and say what the speech was asking for",
+  "explanation": "A report of the salient points shows what you made of the speech, so the points come in the speaker's order and in your own words, with the ask stated. Quoting proves only that you can copy; every sentence is a transcript, not a report; and putting the illustrations first buries the argument they were there to serve.",
+  "topic": "listening-salient-points"
  }
 ]

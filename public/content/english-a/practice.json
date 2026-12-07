@@ -65,19 +65,6 @@
   "topic": "subject-verb-agreement"
  },
  {
-  "id": "p171",
-  "question": "A passage sets out what a leaking school roof is doing to four classrooms and then describes the repair the board has approved. Which text structure is the passage using?",
-  "options": [
-   "Problem and solution",
-   "Cause and effect",
-   "Compare and contrast",
-   "Definition"
-  ],
-  "answer": "Problem and solution",
-  "explanation": "A difficulty is stated, the people it affects are named, and a remedy is put beside it, which is the problem-and-solution pattern. Cause and effect would trace why the roof leaks, and compare and contrast would weigh two roofs on the same points.",
-  "topic": "text-structures"
- },
- {
   "id": "p105",
   "question": "A Paper 02 Section B task asks for a letter to the manager of a hotel complaining about a cancelled tour. Which register does the task require?",
   "options": [
@@ -260,6 +247,19 @@
   "topic": "writer-purpose-and-audience"
  },
  {
+  "id": "p174",
+  "question": "A speaker says: 'The standpipe has been dry for fourteen months. The pipe was laid when my father was a boy - it is older than the road and older than the school. I am asking for a written date, not a promise.' Which line is a supporting detail rather than a salient point?",
+  "options": [
+   "The pipe is older than the road and the school",
+   "The standpipe has been dry for fourteen months",
+   "The speaker is asking for a written date",
+   "The speaker is asking for a date rather than a promise"
+  ],
+  "answer": "The pipe is older than the road and the school",
+  "explanation": "The pipe's age is there to show how long the district has waited, so it illustrates a point rather than making one. The fourteen months, the written date and the refusal of a promise are the claims the speech's case rests on. Take the age out and the argument loses a picture; take the fourteen months out and it loses its complaint.",
+  "topic": "listening-salient-points"
+ },
+ {
   "id": "p141",
   "question": "How should a summary open?",
   "options": [
@@ -271,19 +271,6 @@
   "answer": "With one sentence naming what is being summarised.",
   "explanation": "An opening sentence orients the reader before the points begin. Starting with the first point leaves the reader without a frame; an opinion has no place in a summary at all; and copying the passage's first sentence is neither your own words nor a frame for the points.",
   "topic": "summary-structure-and-cohesion"
- },
- {
-  "id": "p92",
-  "question": "The word 'persuade' means to:",
-  "options": [
-   "convince",
-   "confuse",
-   "prevent",
-   "permit"
-  ],
-  "answer": "convince",
-  "explanation": "'Persuade' means to convince someone.",
-  "topic": "persuasive-techniques"
  },
  {
   "id": "p103",
@@ -520,6 +507,19 @@
   "topic": "fact-and-opinion"
  },
  {
+  "id": "p175",
+  "question": "A vendor says: 'The arcade came in nineteen-ninety-something. Sorry, I should be exact: they finished it the year my daughter started high school. So - nineteen ninety-six.' What should your notes keep that a tidied-up summary would drop?",
+  "options": [
+   "That the date came from a memory the speaker then steadied",
+   "The word 'sorry'",
+   "The daughter's name",
+   "Nothing - only the date matters"
+  ],
+  "answer": "That the date came from a memory the speaker then steadied",
+  "explanation": "The correction is where the speaker changed her mind, so a note that keeps it tells you how firm the date is. Dropping it turns a remembered date into a checked one. The apology and the daughter are not facts about the market, and the bare date loses the one thing the transcript showed, which is how it was arrived at.",
+  "topic": "note-taking-from-transcripts"
+ },
+ {
   "id": "p104",
   "question": "'Do we really want our children breathing this air?' - which persuasive device is being used?",
   "options": [
@@ -544,19 +544,6 @@
   "answer": "The point of view has jumped from first person to third.",
   "explanation": "A story told by an 'I' narrator cannot report what is inside another character's head without a sign of how the narrator knows, and the second sentence does exactly that. Both sentences are clear on their own, which is why the fault is easy to miss; the past tense is used consistently; and no character is introduced twice.",
   "topic": "narrative-writing"
- },
- {
-  "id": "p32",
-  "question": "In the sentence 'The runner, who trains daily, won the race', the clause 'who trains daily' is:",
-  "options": [
-   "relative clause",
-   "adverbial clause",
-   "noun clause",
-   "main clause"
-  ],
-  "answer": "relative clause",
-  "explanation": "It starts with 'who' and modifies 'the runner'.",
-  "topic": "syntax-and-sentence-structure"
  },
  {
   "id": "p24",
@@ -780,6 +767,19 @@
   "topic": "visual-text-literacy"
  },
  {
+  "id": "p176",
+  "question": "An announcer says 'Drivers going east should use the coast road.' A moment later the same item says 'Do not load your van tonight.' What has changed between the two lines?",
+  "options": [
+   "The register: the item turns from a bulletin for everyone to an instruction for the traders",
+   "The subject: the item has started talking about something else",
+   "Nothing: both lines are in the same register",
+   "The tense: the first line is present and the second is past"
+  ],
+  "answer": "The register: the item turns from a bulletin for everyone to an instruction for the traders",
+  "explanation": "The first line reports to everyone in the impersonal voice of a bulletin, and the second speaks directly to one group and tells them to act. The subject is still the road closure and both lines are present tense, so what has changed is the register - the language chosen for a narrower audience.",
+  "topic": "tone-register-and-pausing"
+ },
+ {
   "id": "p154",
   "question": "A story's tension peaks when the heroine finally faces the man who took her land. Which stage is this?",
   "options": [
@@ -936,19 +936,6 @@
   "topic": "condensing-and-paraphrasing"
  },
  {
-  "id": "p147",
-  "question": "A question says 'Explain what is meant by food security.' Which pattern is being asked for?",
-  "options": [
-   "Definition.",
-   "Process.",
-   "Classification.",
-   "Cause and effect."
-  ],
-  "answer": "Definition.",
-  "explanation": "'What is meant by' asks for a definition. A process would ask how something works or is done; classification would ask what types exist; and cause and effect would ask what makes something happen.",
-  "topic": "expository-writing"
- },
- {
   "id": "p161",
   "question": "A 'describe' task asks about a place you know well. What should the opening do?",
   "options": [
@@ -1038,6 +1025,19 @@
   "answer": "It was cold outside.",
   "explanation": "The cold is the one thing the sentence never states: you reason from the coat to the weather. Putting on a coat, opening a door and owning the coat are all in the sentence's own words, since 'her coat' states the ownership, so they are literal.",
   "topic": "literal-meaning"
+ },
+ {
+  "id": "p177",
+  "question": "A plan for a three-to-five-minute talk has six points, each with two examples, and the script runs long. What should you cut first?",
+  "options": [
+   "A whole point, and the second example of every point that kept two",
+   "A sentence from every point, so each one is shortened a little",
+   "The opening, because it only sets the scene",
+   "The close, because the talk can simply stop"
+  ],
+  "answer": "A whole point, and the second example of every point that kept two",
+  "explanation": "Three clear points are easier to follow than six thin ones, so the first cut is a whole point, and the second is the spare example under a point that already has one. Shaving every point leaves six that are each too thin to land, and the opening and the close are where the question is named and answered, so cutting them costs the talk its shape.",
+  "topic": "planning-an-oral-presentation"
  },
  {
   "id": "p74",
@@ -1142,19 +1142,6 @@
   "answer": "We visited Paris, France, and London, England.",
   "explanation": "Commas separate city and country pairs.",
   "topic": "punctuation-mastery"
- },
- {
-  "id": "p97",
-  "question": "The word 'rural' describes:",
-  "options": [
-   "the countryside",
-   "the city",
-   "the coast",
-   "the desert"
-  ],
-  "answer": "the countryside",
-  "explanation": "'Rural' relates to country areas.",
-  "topic": "diction-context"
  },
  {
   "id": "p169",
@@ -1298,5 +1285,18 @@
   "answer": "Staff who already work in the building, and it assumes they know where the rear gate is.",
   "explanation": "Where a notice is pinned and what it leaves unexplained both point at the people who work there. The public could not reach a staff room and would need directions; nothing in the notice mentions students or cars; and a visitor would not know the building at all.",
   "topic": "writer-purpose-and-audience"
+ },
+ {
+  "id": "p178",
+  "question": "An examiner's note on a talk reads: 'The question was named in the first sentence and answered in the last, and every point carried its evidence.' Which facet of the oral presentation rubric is being marked?",
+  "options": [
+   "Structure, Comprehensibility and development of topic",
+   "Articulation",
+   "Style of presentation of delivery",
+   "Language use and vocabulary"
+  ],
+  "answer": "Structure, Comprehensibility and development of topic",
+  "explanation": "The note is about how the talk was built: the question named, the points developed with evidence, the answer at the end. That is the rubric's structure, comprehensibility and development facet. Articulation and style of delivery are about how a talk is spoken and presented, and language use is about the words chosen; the note says nothing about either.",
+  "topic": "oral-presentation-mark-scheme"
  }
 ]

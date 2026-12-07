@@ -23,9 +23,9 @@
 //      table either way.
 //   3. the knowledge check holds exactly knowledgeCheckSize() questions, on that many DISTINCT
 //      lessons, covering all 7 modules - and the lessons that go without a knowledge-check item
-//      are exactly the ones KC_EXCEPTIONS names, each with its reason. With 25 items and 28
-//      lessons three lessons must go without: that is arithmetic, not a choice the bank can
-//      avoid; naming which three, and why, is the part that has to be written down.
+//      are exactly the ones KC_EXCEPTIONS names, each with its reason. With 25 items and 33
+//      lessons eight lessons must go without: that is arithmetic, not a choice the bank can
+//      avoid; naming which eight, and why, is the part that has to be written down.
 //   4. metadata.estimatedModules equals the real module count.
 //   5. no two questions in a bank carry the same prompt text (case- and space-folded), no prompt
 //      is shared between the two banks, ids are unique, and every item is a well-formed MCQ: four
@@ -43,6 +43,10 @@
 //      bank are both exactly the promised size, so kept + re-tagged + retired = kept + re-tagged +
 //      authored, which forces retired === authored. PREVIOUS_MAX is the highest id the pass
 //      started from, and ids are never renumbered or reused, so every id above it is authored.
+//      PRIOR_RETIREMENTS is the earlier pass's record and is still read back for its reasons, but
+//      only THIS pass's RETIREMENTS enters the accounting: a cumulative total would let a stale
+//      figure decide whether the arithmetic closes, which is how the ledger came to disagree with
+//      the bank.
 //
 // What it cannot prove: that a re-tagged question is really taught by the lesson it now carries,
 // or that a newly authored question's answer is the right one. Only a reader can do that.
@@ -69,9 +73,11 @@ const SHAPE = ["id", "question", "options", "answer", "explanation", "topic"];
 const STANDARD_BANK = 100;
 const STANDARD_KC = 25;
 
-// The highest id in the bank this pass started from (practice p107, knowledge check q29). Ids are
-// never renumbered or reused, so every id above these is newly authored by this pass.
-const PREVIOUS_MAX = { practice: 107, kc: 29 };
+// The highest id in the bank this pass started from: the max id on main (8c5d7cc) when slice 9
+// branched - practice p173, knowledge check q41. Ids are never renumbered or reused, so every id
+// above these is newly authored by this pass. The earlier 107/29 pair was slice 7's starting
+// point; reading it here made 66 older questions look newly authored, and no ledger could close.
+const PREVIOUS_MAX = { practice: 173, kc: 41 };
 
 // 25 knowledge-check items cannot reach 28 lessons. Three lessons go without, and they are these
 // three, for these reasons. The list is asserted as a SET: a fourth lesson losing its item, or one
@@ -101,12 +107,54 @@ const KC_EXCEPTIONS = [
       "stages are drilled by four practice items on this lesson (p7, p29, p60, p155), so a fifth " +
       "item on a definition of the climax would spend a slot on recall.",
   },
+  {
+    lesson: "fact-and-opinion",
+    reason:
+      "Its item asked only which statement is an opinion, the definition the lesson opens with, " +
+      "while the lesson's objective is bias: loaded language, selection and omission, framing and " +
+      "the passive voice. Those are drilled by the lesson's four practice items, and the " +
+      "comprehension module still keeps nine knowledge-check items, so the slot went back to " +
+      "literal-meaning, which had lost its item to the Section 6 build.",
+  },
+  {
+    lesson: "note-taking-from-transcripts",
+    reason:
+      "The module's knowledge-check slot is spent on listening-salient-points, whose item asks " +
+      "what a report of a printed transcript must do - give the points in the speaker's order, in " +
+      "the student's own words, and say what was being asked for - which is this lesson's ground " +
+      "as well; the lesson keeps practice item p175 on what a transcript's notes must keep.",
+  },
+  {
+    lesson: "tone-register-and-pausing",
+    reason:
+      "Register is examined by the knowledge-check item q38, which asks which sentence is in " +
+      "standard English for a formal report, and this lesson keeps practice item p176, which asks " +
+      "what changes between a bulletin line and an instruction to the traders - the same " +
+      "judgement, made on a spoken text.",
+  },
+  {
+    lesson: "planning-an-oral-presentation",
+    reason:
+      "This lesson keeps practice item p177, which asks what to cut first when a three-to-five-" +
+      "minute talk with six points and two examples each runs long, and the listening-speaking " +
+      "module's one knowledge-check slot is spent on listening-salient-points, whose item tests " +
+      "the transcript work the module is built on.",
+  },
+  {
+    lesson: "oral-presentation-mark-scheme",
+    reason:
+      "This lesson keeps practice item p178, which asks which facet of the oral presentation " +
+      "rubric an examiner's comment is marking, and the rubric itself is printed in the lesson " +
+      "body, so the demand is drilled against a real comment rather than recalled; the module's " +
+      "one knowledge-check slot goes to listening-salient-points.",
+  },
 ];
 
-// The pass's written record. Every retirement carries a reason naming what keeps its content
-// alive; the harness reads this table back, so a retirement can never be dropped or added
-// silently, and a reason can never be blanked.
-const RETIREMENTS = {
+// The EARLIER pass's written record (slice 7, which took the banks to the standard 100 / 25).
+// Every retirement carries a reason naming what keeps its content alive; the harness reads this
+// table back, so a retirement can never be dropped or added silently, and a reason can never be
+// blanked. It does NOT enter the accounting - see RETIREMENTS below.
+const PRIOR_RETIREMENTS = {
   practice: {
     p27: "An idiom-meaning item filed under literal-meaning; idiom and proverb meaning is diction-context's ground and is drilled there by p60 and p75, while literal-meaning keeps three items (p108, p109, p110) on literal and inferential meaning.",
     p3: "A single-word synonym item; the synonym demand is kept by p24 ('benevolent' most nearly means 'kind') and the antonym demand by p4 and p56, so the vocabulary lesson still holds three items across its two objectives.",
@@ -191,10 +239,27 @@ const RETIREMENTS = {
   },
 };
 
+// THIS pass's written record (slice 9). Five practice questions went to make room for the five
+// Section 6 items, and one knowledge-check slot was spent on listening-salient-points - so
+// literal-meaning's item was put back and fact-and-opinion's was given up. Each entry names what
+// keeps its ground alive, and these five practice retirements are what the accounting below
+// balances against the five questions this pass authored.
+const RETIREMENTS = {
+  practice: {
+    p171: "A problem-and-solution identification item; the lesson keeps p170 (cause and effect) and the knowledge-check item q40 (problem and solution), so both structures the lesson names are still examined on a passage.",
+    p92: "A one-word gloss of 'persuade' ('convince') rather than a technique; the lesson keeps p104 (the rhetorical question), p151 (ethos) and p152 (logos), and the knowledge-check item q28 asks what pathos appeals to, so all three appeals and one device are still examined.",
+    p32: "A relative-clause identification item; the lesson keeps p38 (the simple sentence) and p80 (the complex sentence), and the knowledge-check item q18 asks for the compound sentence, so the three sentence types are still examined and the relative clause stays taught in the body.",
+    p147: "A pattern-identification item asking which expository pattern 'explain what is meant by food security' wants; the lesson keeps p144 (the process pattern), p145 (the impersonal opening) and p146 (the topic sentence), and q9 asks which task is expository.",
+    p97: "A one-word gloss of 'rural' ('the countryside'); the lesson keeps p11 (completing a sentence from its sense), p60 (a proverb) and p75 (an idiom), and the knowledge-check item q13 asks a reader to work a meaning out of a sentence, which is the lesson's own demand.",
+  },
+  kc: {
+    q31: "Its item asked only which statement is an opinion - the definition the lesson opens with - while the lesson's objective is bias: loaded language, selection and omission, framing and the passive voice. Those are drilled by the lesson's four practice items, and the comprehension module still keeps nine knowledge-check items; literal-meaning's q2 took the slot back.",
+  },
+};
+
 // Re-tagged, not retired: each of these questions already belonged to a lesson that now exists.
 const RETAGS = {
   practice: {
-    p92: { from: "argument-structure", to: "persuasive-techniques" },
     p95: { from: "plot-structure", to: "functional-text-formats" },
   },
   kc: {
@@ -214,7 +279,11 @@ function loadState() {
     metadata: JSON.parse(readText(`content/${SUBJECT}/metadata.json`)),
     practice: JSON.parse(readText(`content/${SUBJECT}/practice.json`)),
     kc: JSON.parse(readText(`content/${SUBJECT}/knowledge-check.json`)),
-    retirements: { practice: { ...RETIREMENTS.practice }, kc: { ...RETIREMENTS.kc } },
+    retirements: {
+      practice: { ...PRIOR_RETIREMENTS.practice, ...RETIREMENTS.practice },
+      kc: { ...PRIOR_RETIREMENTS.kc, ...RETIREMENTS.kc },
+    },
+    retiredThisPass: { practice: { ...RETIREMENTS.practice }, kc: { ...RETIREMENTS.kc } },
     retags: { practice: { ...RETAGS.practice }, kc: { ...RETAGS.kc } },
     mirror: {
       "practice.json": [
@@ -444,9 +513,10 @@ function runChecks(st) {
 
     const max = name === "practice" ? PREVIOUS_MAX.practice : PREVIOUS_MAX.kc;
     const authoredCount = bank.filter((q) => idNumber(q.id) > max).length;
+    const retiredThisPass = Object.keys(st.retiredThisPass[name]);
     check(
-      retiredIds.length === authoredCount,
-      `the ${name} retirements equal the authored questions - the old and new banks are both the promised size (${retiredIds.length} retired, ${authoredCount} authored)`,
+      retiredThisPass.length === authoredCount,
+      `the ${name} retirements equal the authored questions - the old and new banks are both the promised size (${retiredThisPass.length} retired, ${authoredCount} authored)`,
     );
   }
 
@@ -553,9 +623,9 @@ export const RED_CONTROLS = {
   },
   // drop one retirement from the record -> the accounting assertion must bite
   "ledger-count-broken": (st) => {
-    const ids = Object.keys(st.retirements.kc);
+    const ids = Object.keys(st.retiredThisPass.kc);
     mustFind(ids.length > 0, "a knowledge-check retirement");
-    delete st.retirements.kc[ids[0]];
+    delete st.retiredThisPass.kc[ids[0]];
   },
   // name a cohort year in newly authored copy -> the cohort assertion must bite
   "cohort-year-added": (st) => {
@@ -677,7 +747,7 @@ console.log(
     `practice ${st.practice.length} (${questionsPerPaper(practiceBankSize(SUBJECT))} per paper) · ` +
     `knowledge check ${st.kc.length} on ${new Set(st.kc.map((q) => q.topic)).size} lessons · ` +
     `${lessonIds.length} lessons drilled · ` +
-    `retired ${Object.keys(st.retirements.practice).length} practice / ${Object.keys(st.retirements.kc).length} knowledge check · ` +
+    `retired ${Object.keys(st.retiredThisPass.practice).length} practice / ${Object.keys(st.retiredThisPass.kc).length} knowledge check · ` +
     `re-tagged ${Object.keys(st.retags.practice).length} practice / ${Object.keys(st.retags.kc).length} knowledge check`,
 );
 

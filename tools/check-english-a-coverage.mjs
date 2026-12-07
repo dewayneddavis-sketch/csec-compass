@@ -10,7 +10,7 @@
 // 2026-11-27 ruling, so it appears once here.
 //
 // What it pins
-//   1. the owner's list is exactly the 13 topics the audit judged and the owner authorised, and
+//   1. the owner's list is exactly the 18 topics the audit judged and the owner authorised, and
 //      every one of them is accounted for EXACTLY ONCE: in TAUGHT, in TAUGHT_BY_MODULE, in
 //      TAUGHT_BY_BODY, or in PENDING. A topic that is dropped, invented, or declared two ways
 //      goes red. This is the check that makes the list a list.
@@ -41,11 +41,15 @@
 //            words, each holding at least one lesson, and together the halves account for the
 //            module's lessons exactly — no lesson left unnamed, none claimed twice.
 //      The reason is recorded per entry and its length asserted: a bare exception is a free pass.
-//   5. the owner's six sections, and the module that carries each. Section 6 (Listening and
-//      Speaking) has no module and no topic list: the owner has ruled HOW it is taught (printed
-//      transcripts, 2026-12-04) but has not supplied its topics, so §6 asserts the section is
-//      declared and asserts that its topic list is EMPTY. Never invent a topic name.
-//   8. TAUGHT_BY_BODY — Section 1's five topics (owner-authorised 2026-12-05). Two of the five
+//   5. the owner's six sections, and the module that carries each. Every one of the six now has a
+//      module of its own: Section 6 (Listening and Speaking) was the last to get one, in slice 9.
+//   6. Section 6 is asserted as a section with a module, a VERBATIM title and its own five topics,
+//      each carried inside that module and nowhere else. Before slice 9 this check asserted the
+//      opposite — that the section had no module and no topics — so it is not weaker now that the
+//      data exists to satisfy it: it asserts the module title, the lesson count, the one-lesson-per-
+//      topic mapping and the absence of any carrier outside the module.
+//   8. TAUGHT_BY_BODY — Section 1's five topics (owner-authorised 2026-12-05) and Section 6's five
+//      (owner-authorised 2026-12-05, built in slice 9). Two of Section 1's five
 //      cannot honestly be a lesson title: `writer-purpose-and-audience` and
 //      `comparing-two-texts` already carry their own titles and their bodies do not change, and
 //      the first and last of the five are titled with the head of the topic rather than the whole
@@ -57,9 +61,12 @@
 //        (c) the topic's HEAD WORD appears in the lesson's title or its first paragraph, so the
 //            topic is findable where a reader looks first.
 //      The class reports three readings SEPARATELY and never blends them into the assertion:
-//      taught-verbatim (the title carries every significant word of the topic), head-word-only
-//      (the head is in the title or first paragraph and the keys carry the rest) and homeless
-//      (no lesson carries the topic at all). Which rule is applied is printed with them.
+//      taught-verbatim (the title carries every significant word of the topic), head-plus-keys
+//      (the head is in the title or first paragraph and the body carries the rest, which COUNTS as
+//      covered here) and homeless (no lesson carries the topic at all). Which rule is applied is
+//      printed with them. The middle reading is deliberately NOT called "head word only": in the
+//      Principles of Business harness "head-word-only" means the opposite — NOT covered — and two
+//      harnesses using one phrase for two verdicts is how a reader stops trusting either.
 //   6. the two team-added modules (`vocabulary`, `functional-writing`) are declared as team
 //      additions OUTSIDE the owner's list, and carry none of the owner's topics. They are ours,
 //      not the owner's, and the harness says so rather than pretending otherwise.
@@ -106,7 +113,19 @@ export const OWNER_TOPICS = [
   "Text Structures: Cause and Effect, Compare and Contrast, Problem and Solution",
   "Comparing Two Accounts of the Same Event",
   "Judging a Source: Credibility, Currency and Relevance",
+  // Section 6 — Listening and Speaking. Named by the lead and AUTHORISED BY THE OWNER on
+  // 2026-12-05, each derived from a syllabus line (CXC 01/G/SYLL 25) and recorded verbatim with
+  // that line in /home/team/shared/english-a-target.md under "SECTION 6 TOPICS". Built in slice 9.
+  "Listening Comprehension: Finding the Salient Points",
+  "Note-Taking from What You Hear",
+  "Tone, Register and Pausing in a Transcript",
+  "Planning a Three-to-Five-Minute Oral Presentation",
+  "The Oral Presentation Mark Scheme",
 ];
+
+// The owner's list has 18 topics. Stated once, as a number, so that a topic silently dropped from
+// OWNER_TOPICS above cannot pass by making the count agree with itself.
+export const OWNER_TOPIC_COUNT = 18;
 
 // Taught by name in ONE lesson title. `module` is where the lesson must live.
 export const TAUGHT = [
@@ -196,6 +215,44 @@ export const TAUGHT_BY_BODY = [
     head: "source",
     keys: ["source", "credibility", "currency", "relevance"],
   },
+  // Section 6's five (slice 9). Each lesson's title IS the owner's topic name verbatim, so each of
+  // these reads as "taught verbatim in a lesson title" — the keys and the head word are asserted
+  // all the same, because a title alone is not a treatment and the next retitle must red.
+  {
+    topic: "Listening Comprehension: Finding the Salient Points",
+    lesson: "listening-salient-points",
+    module: "listening-speaking",
+    head: "salient",
+    keys: ["listening", "comprehension", "salient", "point"],
+  },
+  {
+    topic: "Note-Taking from What You Hear",
+    lesson: "note-taking-from-transcripts",
+    module: "listening-speaking",
+    head: "note",
+    keys: ["note", "taking", "hear"],
+  },
+  {
+    topic: "Tone, Register and Pausing in a Transcript",
+    lesson: "tone-register-and-pausing",
+    module: "listening-speaking",
+    head: "tone",
+    keys: ["tone", "register", "pausing", "transcript"],
+  },
+  {
+    topic: "Planning a Three-to-Five-Minute Oral Presentation",
+    lesson: "planning-an-oral-presentation",
+    module: "listening-speaking",
+    head: "planning",
+    keys: ["planning", "three", "five", "minute", "oral", "presentation"],
+  },
+  {
+    topic: "The Oral Presentation Mark Scheme",
+    lesson: "oral-presentation-mark-scheme",
+    module: "listening-speaking",
+    head: "scheme",
+    keys: ["oral", "presentation", "mark", "scheme"],
+  },
 ];
 
 // The owner's six sections (chat, 2026-11-30) and the module that carries each today.
@@ -207,16 +264,22 @@ export const SECTIONS = [
   { section: "Expository and Argumentative Writing", module: "essay-writing", title: "Expository and Argumentative Writing", teamAddition: false },
   { section: "Narrative and Descriptive Writing", module: "narrative-descriptive-writing", title: "Narrative and Descriptive Writing", teamAddition: false },
   { section: "Grammar, Mechanics and Language Use", module: "grammar-mechanics", title: "Grammar, Mechanics and Language Use", teamAddition: false },
-  { section: "Listening and Speaking", module: null, title: null, teamAddition: false },
+  { section: "Listening and Speaking", module: "listening-speaking", title: "Listening and Speaking", teamAddition: false },
 ];
 
-// Section 6 is pending at SECTION level only: the owner ruled HOW (printed transcripts) but has
-// not supplied its topics, so no topic name is invented for it.
-export const SECTION_PENDING = {
+// Section 6, declared once so that check 6 and the controls read the same five names. The topics
+// are the owner's, verbatim; the module and its title are asserted, not assumed.
+export const SECTION6 = {
   section: "Listening and Speaking",
-  slice: 6,
-  ownerRule: "printed transcripts",
-  topics: [],
+  module: "listening-speaking",
+  title: "Listening and Speaking",
+  topics: [
+    "Listening Comprehension: Finding the Salient Points",
+    "Note-Taking from What You Hear",
+    "Tone, Register and Pausing in a Transcript",
+    "Planning a Three-to-Five-Minute Oral Presentation",
+    "The Oral Presentation Mark Scheme",
+  ],
 };
 
 // The two modules the owner's list does not name. Ours, not the owner's.
@@ -278,7 +341,7 @@ function loadState() {
     byModule: TAUGHT_BY_MODULE,
     byBody: TAUGHT_BY_BODY,
     sections: SECTIONS,
-    sectionPending: SECTION_PENDING,
+    section6: SECTION6,
     teamAdditions: TEAM_ADDITIONS,
     modules,
     lessons,
@@ -302,8 +365,9 @@ export function runChecks(st) {
   const bodyTopics = st.byBody.map((e) => e.topic);
 
   // ---------------------------------------------------------------- 1. the list is the owner's
-  section("1. the owner's 13 topics are all accounted for, exactly once each");
-  check(st.topics.length === 13, `the owner's list holds 13 topics (found ${st.topics.length})`);
+  section("1. the owner's 18 topics are all accounted for, exactly once each");
+  check(st.topics.length === OWNER_TOPIC_COUNT,
+    `the owner's list holds ${OWNER_TOPIC_COUNT} topics (found ${st.topics.length})`);
   for (const t of st.topics)
     check(taughtTopics.includes(t) || pendingTopics.includes(t) || moduleTopics.includes(t) || bodyTopics.includes(t),
       `owner topic "${t}" is declared TAUGHT, TAUGHT_BY_MODULE, TAUGHT_BY_BODY or PENDING — an owner topic cannot be unaccounted for`);
@@ -405,11 +469,10 @@ export function runChecks(st) {
   section("5. the owner's six sections each name the module that carries them");
   check(st.sections.length === 6, `six owner sections are declared (found ${st.sections.length})`);
   for (const s of st.sections) {
-    if (s.module === null) {
-      check(s.section === st.sectionPending.section,
-        `the one section with no module is the pending one (${s.section})`);
-      continue;
-    }
+    // Every one of the six now has a module. The old branch that excused a module-less section is
+    // gone with Section 6's build, and its absence is asserted rather than left to silence.
+    check(s.module !== null, `section "${s.section}" names the module that carries it (found none)`);
+    if (s.module === null) continue;
     const m = moduleById[s.module];
     check(!!m, `section "${s.section}" names a real module (${s.module})`);
     check(!!m && fold(m.title) === fold(s.title),
@@ -418,15 +481,39 @@ export function runChecks(st) {
   const named = st.sections.filter((s) => s.module !== null).map((s) => s.module);
   check(new Set(named).size === named.length, "no two owner sections claim the same module");
 
-  // ---------------------------------------------------------------- 6. section 6, no invention
-  section("6. section 6 is pending at section level only — its topics are never invented");
-  const sp = st.sectionPending;
-  check(sp.section === "Listening and Speaking", `section 6 is "${sp.section}"`);
-  check(Number.isInteger(sp.slice) && sp.slice === 6, `section 6 is pending for slice ${sp.slice}`);
-  check(fold(sp.ownerRule).includes("transcript"),
-    `section 6 records the owner's ruling that it is taught from printed transcripts (found "${sp.ownerRule}")`);
-  check(Array.isArray(sp.topics) && sp.topics.length === 0,
-    `section 6's topic list is empty — the owner has not supplied its topics, so none is invented (found ${JSON.stringify(sp.topics)})`);
+  // ---------------------------------------------------------------- 6. section 6 is its own module
+  section("6. section 6 names its module and carries its five topics inside it, one per lesson");
+  const s6 = st.section6;
+  check(fold(s6.section) === "listening and speaking", `section 6 is "${s6.section}"`);
+  check(Array.isArray(s6.topics) && s6.topics.length === 5,
+    `section 6 has its five topics (found ${Array.isArray(s6.topics) ? s6.topics.length : "none"})`);
+  for (const t of s6.topics)
+    check(st.topics.includes(t),
+      `section 6's topic "${t}" is one of the owner's ${OWNER_TOPIC_COUNT} topics (never an invented name)`);
+  const m6 = moduleById[s6.module];
+  check(!!m6, `section 6 names a real module (${s6.module})`);
+  if (m6) {
+    check(fold(m6.title) === fold(s6.title),
+      `the Section 6 module ${s6.module} is titled "${s6.title}" (found "${m6.title}")`);
+    const inModule6 = moduleLessons(s6.module);
+    check(inModule6.length === s6.topics.length,
+      `the Section 6 module holds one lesson per topic, ${s6.topics.length} (found ${inModule6.length})`);
+    // one lesson per topic: every lesson in the module carries exactly one Section 6 topic...
+    const carriers6 = st.byBody.filter((e) => e.module === s6.module).map((e) => e.lesson);
+    check(new Set(carriers6).size === carriers6.length,
+      `no lesson in ${s6.module} carries two of Section 6's topics (claimed: ${carriers6.join(", ") || "none"})`);
+    const uncarried = inModule6.filter((id) => !carriers6.includes(id));
+    check(uncarried.length === 0,
+      `every lesson in ${s6.module} carries one of Section 6's topics (uncarried: ${uncarried.join(", ") || "none"})`);
+    // ...and no lesson anywhere else carries one of them
+    const outside = st.byBody.filter((e) => s6.topics.includes(e.topic) && e.module !== s6.module).map((e) => e.lesson);
+    check(outside.length === 0,
+      `no lesson outside ${s6.module} carries a Section 6 topic (found: ${outside.join(", ") || "none"})`);
+  }
+  // every Section 6 topic is carried by a lesson's own material, not merely listed as a topic
+  const bodyCarried = s6.topics.filter((t) => bodyTopics.includes(t));
+  check(bodyCarried.length === s6.topics.length,
+    `every Section 6 topic is declared TAUGHT_BY_BODY (missing: ${s6.topics.filter((t) => !bodyTopics.includes(t)).join(", ") || "none"})`);
 
   // ---------------------------------------------------------------- 7. team additions declared
   section("7. the team-added modules are declared as ours and carry none of the owner's topics");
@@ -446,7 +533,7 @@ export function runChecks(st) {
 
   // ---------------------------------------------------------------- 8. carried by a lesson's body
   section("8. every TAUGHT_BY_BODY topic is carried by ONE lesson's own material — its keys and its head word");
-  const verbatim = [], headOnly = [], homeless = [];
+  const verbatim = [], headPlusKeys = [], homeless = [];
   for (const e of st.byBody) {
     const where = `"${e.topic}"`;
     check(st.topics.includes(e.topic), `body-carried ${where} is one of the owner's topics`);
@@ -466,16 +553,17 @@ export function runChecks(st) {
       `the head word "${e.head}" of ${where} appears in the title or first paragraph of ${e.lesson}`);
     // the three readings, reported separately — never folded into the assertion above
     if (titleCarries(l.title, e.topic)) verbatim.push(e.topic);
-    else if (headHere) headOnly.push(e.topic);
+    else if (headHere) headPlusKeys.push(e.topic);
     else homeless.push(e.topic);
   }
-  check(verbatim.length + headOnly.length + homeless.length === st.byBody.length,
-    `the three readings partition the body-carried class — no topic is reported twice or dropped (found ${verbatim.length} + ${headOnly.length} + ${homeless.length} for ${st.byBody.length})`);
+  check(verbatim.length + headPlusKeys.length + homeless.length === st.byBody.length,
+    `the three readings partition the body-carried class — no topic is reported twice or dropped (found ${verbatim.length} + ${headPlusKeys.length} + ${homeless.length} for ${st.byBody.length})`);
   note(`TAUGHT_BY_BODY — the rule applied: every key appears in the ONE named lesson's own material`
     + ` (title + objectives + concepts + content), and the topic's head word appears in that lesson's`
     + ` title or first paragraph. The three readings below are reported SEPARATELY and are not the assertion.`);
   note(`  taught verbatim in a lesson title (${verbatim.length}): ${verbatim.join(" | ") || "none"}`);
-  note(`  head word only, keys carried by the body (${headOnly.length}): ${headOnly.join(" | ") || "none"}`);
+  note(`  head word in the title or first paragraph, remaining keys in the body — COUNTS as covered`
+    + ` (${headPlusKeys.length}): ${headPlusKeys.join(" | ") || "none"}`);
   note(`  homeless — no lesson carries the topic (${homeless.length}): ${homeless.join(" | ") || "none"}`);
 
   return { pass, failures };
@@ -484,6 +572,11 @@ export function runChecks(st) {
 // ---------------------------------------------------------------------------------------------
 // red controls: each mutates the loaded state and MUST be caught by a pinned assertion
 const lessonIn = (st, id) => st.lessons.find((l) => l.id === id) || null;
+/** The last lesson Section 6's body-carried entries name — derived, so the control cannot expire. */
+const section6LastLesson = () => {
+  const entries = TAUGHT_BY_BODY.filter((e) => e.module === SECTION6.module);
+  return entries.length ? entries[entries.length - 1].lesson : null;
+};
 const moveLesson = (st, id, toModule) => {
   for (const m of st.modules) m.lessons = (m.lessons || []).filter((l) => l.id !== id);
   const target = st.modules.find((m) => m.id === toModule);
@@ -562,7 +655,22 @@ export const RED_CONTROLS = {
     h.lessons = h.lessons.filter((id) => id !== "punctuation-mastery");
   },
   "main-points-wrong-host": (st) => { st.taught.find((t) => t.topic === "Main Points Identification").lesson = "drafting-summary"; },
-  "section6-invents-topic": (st) => { st.sectionPending.topics.push("Listening for Gist"); },
+  // §6 — an invented sixth topic for Section 6. It is not one of the owner's 18, so the entry that
+  // says "never an invented name" must be the one that bites.
+  "section6-invents-topic": (st) => { st.section6.topics.push("Listening for Gist"); },
+  // §6 — the module title is the section's name verbatim; drift it and the title assertion bites.
+  "section6-module-retitled": (st) => {
+    const m = st.modules.find((x) => x.id === SECTION6.module);
+    if (!m) throw new Error(`no ${SECTION6.module} module`);
+    m.title = "Listening";
+  },
+  // §6 — one lesson per topic, and every lesson inside the module. Move one out and the
+  // module-membership assertion in §8 must catch it.
+  "section6-lesson-moved-out": (st) => {
+    const last = section6LastLesson();
+    if (!last) throw new Error("no Section 6 lesson to move — the control has gone stale");
+    moveLesson(st, last, "grammar-mechanics");
+  },
   "team-module-claims-owner-topic": (st) => { lessonIn(st, "synonyms-antonyms").title = "Language Use And Context"; },
   "section-module-title-drifts": (st) => {
     const m = st.modules.find((x) => x.id === "essay-writing");
@@ -577,6 +685,12 @@ export const RED_CONTROLS = {
   "text-structure-key-dropped": (st) => stripKey(st, "text-structures", "text structure"),
   "account-key-dropped": (st) => stripKey(st, "comparing-two-texts", "account"),
   "currency-key-dropped": (st) => stripKey(st, "judging-sources", "currency"),
+  // §8(b) — one per Section 6 entry, each deleting ONE key from the lesson's own material.
+  "salient-key-dropped": (st) => stripKey(st, "listening-salient-points", "salient"),
+  "note-key-dropped": (st) => stripKey(st, "note-taking-from-transcripts", "note"),
+  "register-key-dropped": (st) => stripKey(st, "tone-register-and-pausing", "register"),
+  "presentation-key-dropped": (st) => stripKey(st, "planning-an-oral-presentation", "presentation"),
+  "scheme-key-dropped": (st) => stripKey(st, "oral-presentation-mark-scheme", "scheme"),
   // §8(c) on its own: the head word removed from the title AND the first paragraph, while the
   // keys survive in the later paragraphs — so only the head assertion can catch it.
   "head-word-dropped": (st) => {
@@ -605,7 +719,7 @@ export const RED_EXPECT = {
   "condensing-moved-module": ["condensing-and-paraphrasing sits in module summary-writing (found essay-writing)"],
   // §3's live half: a pending topic that becomes taught must move out of PENDING.
   "pending-topic-now-taught": ['"Expository Writing" is still untaught by name, so it stays PENDING'],
-  "owner-topic-lost": ["the owner's list holds 13 topics (found 12)"],
+  "owner-topic-lost": [`the owner's list holds ${OWNER_TOPIC_COUNT} topics (found ${OWNER_TOPIC_COUNT - 1})`],
   "topic-double-counted": ['"Condensing And Paraphrasing" is declared both TAUGHT and PENDING'],
   "pending-without-slice": ['pending "Expository Writing" names the slice that will teach it (found 0)'],
   // §4(a) the module-title assertion: the entry rests on that exact title.
@@ -618,7 +732,9 @@ export const RED_EXPECT = {
   "module-topic-carrier-dropped": ['every lesson in grammar-mechanics is named as a carrier of "Grammar, Mechanics and Language Use" (unnamed: punctuation-mastery)'],
   // §2's by-name test against a host that does not name the topic.
   "main-points-wrong-host": ['"Main Points Identification" is taught by name in the title of drafting-summary'],
-  "section6-invents-topic": ["section 6's topic list is empty"],
+  "section6-invents-topic": [`section 6's topic "Listening for Gist" is one of the owner's ${OWNER_TOPIC_COUNT} topics`],
+  "section6-module-retitled": [`the Section 6 module ${SECTION6.module} is titled "${SECTION6.title}"`],
+  "section6-lesson-moved-out": [`${section6LastLesson()} sits in module ${SECTION6.module} (found grammar-mechanics)`],
   // §7's "a team module carries no owner topic" — the topic is invented into OUR module.
   "team-module-claims-owner-topic": ["no lesson in the team-added module vocabulary carries an owner topic"],
   "section-module-title-drifts": ['module essay-writing is titled "Expository and Argumentative Writing"'],
@@ -628,6 +744,13 @@ export const RED_EXPECT = {
   "text-structure-key-dropped": ['every key of "Text Structures: Cause and Effect, Compare and Contrast, Problem and Solution" appears in the own material of text-structures (missing: text structure)'],
   "account-key-dropped": ['every key of "Comparing Two Accounts of the Same Event" appears in the own material of comparing-two-texts (missing: account)'],
   "currency-key-dropped": ['every key of "Judging a Source: Credibility, Currency and Relevance" appears in the own material of judging-sources (missing: currency)'],
+  // §8(b) — Section 6, one pin per entry. The strip removes every word on the key's stem, so the
+  // pinned message names every key the strip took out, in the order the entry lists them.
+  "salient-key-dropped": ['every key of "Listening Comprehension: Finding the Salient Points" appears in the own material of listening-salient-points (missing: salient)'],
+  "note-key-dropped": ['every key of "Note-Taking from What You Hear" appears in the own material of note-taking-from-transcripts (missing: note, taking)'],
+  "register-key-dropped": ['every key of "Tone, Register and Pausing in a Transcript" appears in the own material of tone-register-and-pausing (missing: register)'],
+  "presentation-key-dropped": ['every key of "Planning a Three-to-Five-Minute Oral Presentation" appears in the own material of planning-an-oral-presentation (missing: presentation)'],
+  "scheme-key-dropped": ['every key of "The Oral Presentation Mark Scheme" appears in the own material of oral-presentation-mark-scheme (missing: scheme)'],
   // §8(c) — the head word, and nothing else.
   "head-word-dropped": ['the head word "source" of "Judging a Source: Credibility, Currency and Relevance" appears in the title or first paragraph of judging-sources'],
 };
