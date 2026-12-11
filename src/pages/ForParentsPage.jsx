@@ -46,7 +46,7 @@ export default function ForParentsPage() {
           CSEC Compass is online exam preparation your child works through at their own pace. They
           pick a subject, work through its lessons and practice activities, and finish with a
           knowledge check that shows what they have understood — without waiting for a teacher to be
-          free.
+          free. It is written for the 2027 CSEC examinations.
         </p>
         <div className="fp-cta-row">
           <Link to="/" className="fp-btn">Browse the subjects</Link>
