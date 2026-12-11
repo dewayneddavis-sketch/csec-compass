@@ -31,9 +31,14 @@
 //      is shared between the two banks, ids are unique, and every item is a well-formed MCQ: four
 //      distinct options, the answer among them, a real explanation, a real lesson tag, and exactly
 //      the six fields every question carries in their order.
-//   6. no NEWLY AUTHORED item carries a year - the owner ruled the cohorts are 2026 AND 2027, so
-//      a question, option or explanation that names a year claims a cohort it cannot know. Items
-//      that were already in the bank before this pass are out of scope: the rule is on new copy.
+//   6. the cohort is the 2027 examinations and no other sitting. The owner's ruling of 2026-12-07,
+//      verbatim "exam year 2027", answers the question this header used to misreport as a
+//      2026-AND-2027 ruling - there was never such a ruling; the comment asserted an open question.
+//      So, in this order of strictness: (a) no NEWLY AUTHORED item names a year other than
+//      COHORT_YEAR - 2026, 2025 and 2028 all fail; (b) no item in EITHER bank claims both sittings
+//      ("2026 and 2027", "both sittings", "either cohort"); (c) items that were already in the bank
+//      before this pass are out of scope for the year rule alone, and nothing else in the tree is
+//      loosened - 2027 is allowed in the copy this ruling names, and nowhere else by default.
 //   7. content/ and public/content/ are byte-identical for both files.
 //   8. the ledger closes. RETIREMENTS and RETAGS are the pass's written record, kept here so they
 //      cannot drift from the bank: every retirement carries a written reason, no retired id is
@@ -78,6 +83,21 @@ const STANDARD_KC = 25;
 // above these is newly authored by this pass. The earlier 107/29 pair was slice 7's starting
 // point; reading it here made 66 older questions look newly authored, and no ledger could close.
 const PREVIOUS_MAX = { practice: 173, kc: 41 };
+
+// The cohort the owner ruled for on 2026-12-07, verbatim "exam year 2027". Copy may name this year;
+// copy may never name 2026, 2025, 2028 or a second sitting beside it, and may never claim anything
+// about CXC's own plans, dates or syllabus changes - only which sitting we prepare for. The year is
+// written down ONCE, here: the assertion and every red control read this constant, so no control is
+// keyed to a literal that expires the day the ruling changes.
+export const COHORT_YEAR = 2027;
+const YEAR = /\b(?:19|20)\d{2}\b/g;
+// "both sittings", "either cohort", "2026 and 2027". Deliberately NOT a bare "both": p176 asks what
+// changes between a bulletin line and an instruction to the traders, and its answer uses the
+// ordinary English word. A rule keyed to a common word would fire on honest copy, so this bites on
+// the words that actually claim a cohort, and on any item that names two years at once - which is
+// what "2026 and 2027" is.
+const BOTH_SITTINGS =
+  /\bboth\s+(?:sittings?|cohorts?|exam\s+years?|years?)\b|\beither\s+(?:sitting|cohort|year)\b|\b(?:19|20)\d{2}\s*(?:and|&|\/|,)\s*(?:19|20)\d{2}\b/i;
 
 // 25 knowledge-check items cannot reach 28 lessons. Three lessons go without, and they are these
 // three, for these reasons. The list is asserted as a SET: a fourth lesson losing its item, or one
@@ -466,15 +486,24 @@ function runChecks(st) {
   checkBank(st.practice, "practice", kcPrompts);
   checkBank(st.kc, "knowledge-check", practicePrompts);
 
-  // 6. the cohort rule, on the copy this pass wrote
+  // 6. the cohort rule: we prepare for COHORT_YEAR and no other sitting
   const authored = (bank, max) => bank.filter((q) => idNumber(q.id) > max);
   const newPractice = authored(st.practice, PREVIOUS_MAX.practice);
   const newKc = authored(st.kc, PREVIOUS_MAX.kc);
-  const yearIn = (q) => /\b(?:19|20)\d{2}\b/.test([q.question, ...q.options, q.explanation].join(" "));
-  const dated = [...newPractice, ...newKc].filter(yearIn).map((q) => q.id);
+  const textOf = (q) => [q.question, ...q.options, q.explanation].join(" ");
+  // 6a. a year in newly authored copy is allowed only when it IS the cohort year
+  const wrongYear = [...newPractice, ...newKc]
+    .filter((q) => (textOf(q).match(YEAR) || []).some((y) => Number(y) !== COHORT_YEAR))
+    .map((q) => q.id);
   check(
-    dated.length === 0,
-    `no newly authored item names a year - the cohorts are 2026 AND 2027 (dated: ${dated.join(", ") || "none"})`,
+    wrongYear.length === 0,
+    `no newly authored item names a year other than ${COHORT_YEAR} (dated: ${wrongYear.join(", ") || "none"})`,
+  );
+  // 6b. no item anywhere in either bank claims a second sitting beside the cohort year
+  const bothSittings = [...st.practice, ...st.kc].filter((q) => BOTH_SITTINGS.test(textOf(q))).map((q) => q.id);
+  check(
+    bothSittings.length === 0,
+    `no item claims both sittings - the cohort is the ${COHORT_YEAR} examinations (both-sittings: ${bothSittings.join(", ") || "none"})`,
   );
 
   // 7. the mirrors
@@ -534,6 +563,15 @@ const mustFind = (cond, what) => {
 };
 
 const fewest = (entries) => entries.slice().sort((a, b) => a[1].length - b[1].length)[0];
+
+// Every cohort control doctors the same kind of item - a newly authored practice question, found by
+// the same rule the assertion uses - so the target cannot drift out from under them. A missing
+// target throws -> BROKEN, never "caught".
+const appendToNewlyAuthored = (st, text) => {
+  const i = st.practice.findIndex((q) => idNumber(q.id) > PREVIOUS_MAX.practice);
+  mustFind(i >= 0, "a newly authored practice question");
+  st.practice[i] = { ...st.practice[i], question: st.practice[i].question + text };
+};
 
 export const RED_CONTROLS = {
   // strip every question from the least-drilled lesson -> the drill assertion must bite
@@ -627,12 +665,22 @@ export const RED_CONTROLS = {
     mustFind(ids.length > 0, "a knowledge-check retirement");
     delete st.retiredThisPass.kc[ids[0]];
   },
-  // name a cohort year in newly authored copy -> the cohort assertion must bite
+  // name the year we no longer prepare for -> the year assertion must bite. NOT repointed to a year
+  // the rule allows: this control exists precisely to prove that 2026 still fails.
   "cohort-year-added": (st) => {
-    const max = PREVIOUS_MAX.practice;
-    const i = st.practice.findIndex((q) => idNumber(q.id) > max);
-    mustFind(i >= 0, "a newly authored practice question");
-    st.practice[i] = { ...st.practice[i], question: st.practice[i].question + " (2026 paper)" };
+    appendToNewlyAuthored(st, " (2026 paper)");
+  },
+  // claim BOTH sittings -> the both-sittings assertion must bite on its own words. The injected text
+  // also names 2026, so the year rule fires beside it; RED_EXPECT pins ONLY the both-sittings
+  // message, so deleting that clause turns this control into a WRONG ASSERTION failure rather than
+  // letting the year rule stand in for it.
+  "cohort-both-sittings": (st) => {
+    appendToNewlyAuthored(st, " (2026 and 2027 papers)");
+  },
+  // name a year the rule does not allow -> the "only COHORT_YEAR" half must bite too. Derived from
+  // the constant, so the control follows the ruling instead of expiring with it.
+  "cohort-year-not-allowed": (st) => {
+    appendToNewlyAuthored(st, ` (${COHORT_YEAR + 1} paper)`);
   },
   // promise a different bank size than the bank holds -> the size assertion must bite
   "bank-size-drifted": (st) => {
@@ -694,7 +742,9 @@ export const RED_EXPECT = {
   "retired-still-shipped": ["a retired practice question is not still in the bank"],
   "retag-not-applied": (st) => [`re-tagged practice ${Object.keys(st.retags.practice)[0]} carries its new topic`],
   "ledger-count-broken": ["the kc retirements equal the authored questions"],
-  "cohort-year-added": ["no newly authored item names a year"],
+  "cohort-year-added": () => [`no newly authored item names a year other than ${COHORT_YEAR}`],
+  "cohort-both-sittings": () => ["no item claims both sittings"],
+  "cohort-year-not-allowed": () => [`no newly authored item names a year other than ${COHORT_YEAR}`],
   "bank-size-drifted": ["practice holds exactly the promised"],
   "paper-module-uncovered": (st) => [`practice paper 1 spans all ${st.modules.length} modules`],
 };

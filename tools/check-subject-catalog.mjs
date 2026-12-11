@@ -353,14 +353,16 @@ control(`giving ${strictSubject} an empty module reds the run`, "holds no lesson
   const mods = clone(strictModules);
   const victim = mods.find((m) => Array.isArray(m.lessons) && m.lessons.length > 0);
   victim.lessons = [];
-  // No subject but Integrated Science may declare an empty module.
+  // The strict subject may declare nothing empty. Two subjects carry a declared-empty
+  // list today (Integrated Science and Principles of Business); this control hands in
+  // an empty one for the subject under test, so the module it empties has nowhere to hide.
   return moduleShapeProblems(mods, []);
 });
 
-// The tree no longer declares any module empty, so this control SYNTHESISES the
-// state it needs: it empties a real module and declares it, then writes a lesson
-// into it. A control that read "the first declared-empty module" of an empty list
-// would test nothing at all.
+// Integrated Science's declared-empty set has ended at zero, so this control
+// SYNTHESISES the state it needs: it empties a real module and declares it, then
+// writes a lesson into it. A control that read "the first declared-empty module"
+// of an empty list would test nothing at all.
 control("writing a lesson into a declared-empty Integrated Science module reds the run", "now holds lessons", () => {
   const mods = clone(isModules);
   const revived = mods.find((m) => Array.isArray(m.lessons) && m.lessons.length > 0);
