@@ -3173,6 +3173,450 @@ export const lessonSets = {
         { id: "p6", target: "Shows the skills of the people involved and the premises and equipment required", label: "Owners and resources" },
       ],
     },
+    "pob-s7-1":     {
+      "title": "Logistics Chain Sorter",
+      "subtitle": "Sort each activity into the part of the chain it belongs to.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "in",
+          "label": "Inbound logistics"
+        },
+        {
+          "id": "store",
+          "label": "Storage and stock control"
+        },
+        {
+          "id": "out",
+          "label": "Outbound logistics"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Buying peppers and escallion from farms in St Elizabeth",
+          "category": "in"
+        },
+        {
+          "id": "i2",
+          "label": "Checking cartons against the order when the supplier's truck arrives",
+          "category": "in"
+        },
+        {
+          "id": "i3",
+          "label": "Holding finished cases in the warehouse until they are ordered",
+          "category": "store"
+        },
+        {
+          "id": "i4",
+          "label": "Recording on the stock card what came in and what went out",
+          "category": "store"
+        },
+        {
+          "id": "i5",
+          "label": "Picking and packing a supermarket chain's order",
+          "category": "out"
+        },
+        {
+          "id": "i6",
+          "label": "Delivering cases to branches in Montego Bay and Mandeville",
+          "category": "out"
+        }
+      ]
+    },
+    "pob-s7-2":     {
+      "title": "Channel Builder",
+      "subtitle": "Arrange the links of the chain of distribution in the order a product travels them.",
+      "kind": "order",
+      "items": [
+        {
+          "id": "o1",
+          "label": "The producer makes the goods",
+          "order": 1
+        },
+        {
+          "id": "o2",
+          "label": "An agent or broker negotiates the sale without owning the goods",
+          "order": 2
+        },
+        {
+          "id": "o3",
+          "label": "A wholesaler buys in bulk, breaks it and stores it",
+          "order": 3
+        },
+        {
+          "id": "o4",
+          "label": "A retailer sells single units to the public",
+          "order": 4
+        },
+        {
+          "id": "o5",
+          "label": "The final consumer uses the product",
+          "order": 5
+        }
+      ]
+    },
+    "pob-s7-3":     {
+      "title": "Mode Mixer",
+      "subtitle": "Drag each transport term to the meaning that matches it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "One operator takes a single contract for a journey that uses two or more modes of transport",
+          "label": "Multimodal transport"
+        },
+        {
+          "id": "p2",
+          "target": "Goods stay in the same container while they are moved between modes, each carrier answering for its own leg",
+          "label": "Intermodal transport"
+        },
+        {
+          "id": "p3",
+          "target": "Packing goods once into a standard steel box that is lifted from truck to ship to train",
+          "label": "Containerisation"
+        },
+        {
+          "id": "p4",
+          "target": "Lifting a box off one ship and loading it onto another that serves a smaller island",
+          "label": "Transhipment"
+        },
+        {
+          "id": "p5",
+          "target": "A vessel that carries boxes between a large hub port and smaller ports nearby",
+          "label": "Feeder vessel"
+        },
+        {
+          "id": "p6",
+          "target": "The unit that measures a 20-foot container",
+          "label": "TEU"
+        }
+      ]
+    },
+    "pob-s7-4":     {
+      "title": "Document Desk",
+      "subtitle": "Drag each transport document to the job it does.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "A receipt, evidence of the contract and a document of title that releases the goods",
+          "label": "Bill of lading"
+        },
+        {
+          "id": "p2",
+          "target": "A sea carriage document that is a receipt and a contract but is not a document of title",
+          "label": "Sea waybill"
+        },
+        {
+          "id": "p3",
+          "target": "The non-negotiable consignment note used for goods sent by plane",
+          "label": "Air waybill"
+        },
+        {
+          "id": "p4",
+          "target": "States what is sold, the price, the currency and the terms of sale",
+          "label": "Commercial invoice"
+        },
+        {
+          "id": "p5",
+          "target": "Shows what is inside each carton, with weights and measurements",
+          "label": "Packing list"
+        },
+        {
+          "id": "p6",
+          "target": "Proves where the goods were made, which decides whether a CARICOM rate applies",
+          "label": "Certificate of origin"
+        },
+        {
+          "id": "p7",
+          "target": "The importer's formal statement of what is being brought in and the duty offered",
+          "label": "Customs declaration"
+        }
+      ]
+    },
+    "pob-s7-5":     {
+      "title": "Delivery Promise",
+      "subtitle": "Drag each transport quality to the effect it has on the marketing offer.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "The element of the marketing mix that transport makes real: the product is where the customer can buy it",
+          "label": "Place"
+        },
+        {
+          "id": "p2",
+          "target": "The promised delivery date is kept, so the buyer can plan",
+          "label": "Delivery reliability"
+        },
+        {
+          "id": "p3",
+          "target": "The time between the customer placing an order and receiving the goods",
+          "label": "Order cycle time"
+        },
+        {
+          "id": "p4",
+          "target": "Why tomatoes sent to market must arrive before dawn and cannot wait for a better day",
+          "label": "Perishability"
+        },
+        {
+          "id": "p5",
+          "target": "The carriage cost that becomes part of the price the customer pays",
+          "label": "Freight cost"
+        },
+        {
+          "id": "p6",
+          "target": "How fast and how reliably a business chooses to deliver, for the price its market will pay",
+          "label": "Service level"
+        }
+      ]
+    },
+    "pob-s7-6":     {
+      "title": "Chain Balance",
+      "subtitle": "Sort each statement: is it an advantage of a managed supply chain or a challenge it must survive?",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "adv",
+          "label": "Advantage"
+        },
+        {
+          "id": "chal",
+          "label": "Challenge"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Consolidating small orders into full loads lowers the cost of each case",
+          "category": "adv"
+        },
+        {
+          "id": "i2",
+          "label": "Frequent, predictable deliveries mean less stock is held and more cash is free",
+          "category": "adv"
+        },
+        {
+          "id": "i3",
+          "label": "Each link specialises in the job it does best",
+          "category": "adv"
+        },
+        {
+          "id": "i4",
+          "label": "Relying on one supplier or one carrier, so a strike or a fire stops the line",
+          "category": "chal"
+        },
+        {
+          "id": "i5",
+          "label": "The bullwhip effect, where a small rise in demand becomes a big swing in orders upstream",
+          "category": "chal"
+        },
+        {
+          "id": "i6",
+          "label": "Hurricane season closing a port or blocking a road",
+          "category": "chal"
+        },
+        {
+          "id": "i7",
+          "label": "Freight rates and surcharges moving with fuel prices and exchange rates",
+          "category": "chal"
+        },
+        {
+          "id": "i8",
+          "label": "Infrequent shipping services to the smaller islands",
+          "category": "chal"
+        }
+      ]
+    },
+    "pob-s7-7":     {
+      "title": "Competitive Edge",
+      "subtitle": "Drag each logistics strength to the way it makes a business harder to beat.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "What a product really costs once freight, insurance, duty, port charges and handling are added",
+          "label": "Landed cost"
+        },
+        {
+          "id": "p2",
+          "target": "The share of ordered items actually supplied, so the customer finds the item in stock",
+          "label": "Fill rate"
+        },
+        {
+          "id": "p3",
+          "target": "The share of deliveries made on the promised date, which builds loyalty",
+          "label": "On-time delivery"
+        },
+        {
+          "id": "p4",
+          "target": "Being chosen because the service is better, not because the price is lower",
+          "label": "Differentiation"
+        },
+        {
+          "id": "p5",
+          "target": "Supplying an urgent order or restocking a fast seller in days, faster than a rival can",
+          "label": "Responsiveness"
+        },
+        {
+          "id": "p6",
+          "target": "The share of a market a business holds, which good delivery wins and poor delivery loses",
+          "label": "Market share"
+        }
+      ]
+    },
+    "pob-s7-8":     {
+      "title": "Trouble Spots",
+      "subtitle": "Sort each distribution problem: is it a problem of the network, or of the product and the records?",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "net",
+          "label": "Problem of the network"
+        },
+        {
+          "id": "prod",
+          "label": "Problem of the product or the records"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Roads in poor condition that slow every vehicle",
+          "category": "net"
+        },
+        {
+          "id": "i2",
+          "label": "Small order sizes that cost as much to deliver as a full van",
+          "category": "net"
+        },
+        {
+          "id": "i3",
+          "label": "Port congestion and customs clearance taking days",
+          "category": "net"
+        },
+        {
+          "id": "i4",
+          "label": "Storage charges on a container left waiting at the port",
+          "category": "net"
+        },
+        {
+          "id": "i5",
+          "label": "Spoilage of perishables in tropical heat",
+          "category": "prod"
+        },
+        {
+          "id": "i6",
+          "label": "Pilferage of goods of value in transit and in the warehouse",
+          "category": "prod"
+        },
+        {
+          "id": "i7",
+          "label": "A stockout caused by stock records that do not match the shelf",
+          "category": "prod"
+        },
+        {
+          "id": "i8",
+          "label": "Overstocking that ties up cash in goods that will not sell in time",
+          "category": "prod"
+        }
+      ]
+    },
+    "pob-s7-9":     {
+      "title": "Fix It",
+      "subtitle": "Drag each distribution problem to the remedy that reduces it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Hold buffer stock of the few critical items with a long lead time",
+          "label": "Stockouts"
+        },
+        {
+          "id": "p2",
+          "target": "Set a minimum order value and deliver a distant district on one fixed day",
+          "label": "High cost per small drop"
+        },
+        {
+          "id": "p3",
+          "target": "Fill the empty return journey with returns or supplies collected on the way",
+          "label": "Vehicles running home empty"
+        },
+        {
+          "id": "p4",
+          "target": "Use stronger packaging, pallets and insurance, and write liability into the carrier's contract",
+          "label": "Goods damaged in transit"
+        },
+        {
+          "id": "p5",
+          "target": "Scan a barcode at goods-in and again at dispatch",
+          "label": "Stock records that do not match the shelf"
+        },
+        {
+          "id": "p6",
+          "target": "Capture a signature and a time when the goods are handed over",
+          "label": "Disputes about whether goods arrived"
+        },
+        {
+          "id": "p7",
+          "target": "Use a provider that already owns the vehicles, warehouses and tracking systems",
+          "label": "No delivery fleet of its own"
+        },
+        {
+          "id": "p8",
+          "target": "Rank products and customers by what they contribute, and serve the rest more simply",
+          "label": "Not knowing where the money goes"
+        }
+      ]
+    },
+    "pob-s7-10":     {
+      "title": "Systems Desk",
+      "subtitle": "Drag each logistics technology to the job it does in the chain.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Records where every item is kept, directs the picker and keeps the stock count accurate",
+          "label": "Warehouse management system"
+        },
+        {
+          "id": "p2",
+          "target": "Plans loads and routes and records the cost of each trip",
+          "label": "Transport management system"
+        },
+        {
+          "id": "p3",
+          "target": "One database joining purchasing, stock, sales, production and accounts",
+          "label": "Enterprise resource planning"
+        },
+        {
+          "id": "p4",
+          "target": "Sends orders, invoices and shipping notices from one business's system to another's without retyping",
+          "label": "Electronic data interchange"
+        },
+        {
+          "id": "p5",
+          "target": "A printed code on every case, read by a scanner at goods-in and at dispatch",
+          "label": "Barcode"
+        },
+        {
+          "id": "p6",
+          "target": "A tag that can be read without line of sight, so a whole pallet is checked at once",
+          "label": "RFID"
+        },
+        {
+          "id": "p7",
+          "target": "Shows where each truck is and when it will actually arrive",
+          "label": "GPS tracking"
+        },
+        {
+          "id": "p8",
+          "target": "The business and its customer both seeing where a shipment is now, not where the schedule says it should be",
+          "label": "Real-time visibility"
+        }
+      ]
+    }
   },
   // --------------------------------------------------------------------------
   "edpm": {

@@ -94,7 +94,9 @@ export const EXPECTED_PER_SECTION = { 1: 12, 2: 18, 3: 13, 4: 8, 5: 13, 6: 11, 7
 // The eighteen lesson ids that existed before the re-home, and the section each one now lives in
 // (the lead's re-home table of 2026-12-04, unchanged). Lesson ids are identity: none of these is
 // renamed, re-keyed or split by the re-home, and this table is how that is asserted rather than
-// assumed. S4 and S7 have no lesson at all — the honest result, not a gap to paper over.
+// assumed. S4 still has no lesson at all — the honest result, not a gap to paper over. S7 was empty
+// too until slice 2 built its ten lessons; those are new ids, so they are on record in
+// BUILT_AFTER_REHOME below rather than in this table, which stays exactly the pre-slice eighteen.
 export const HOME = {
   "pob-l1-1": 1, "pob-l1-2": 1, "pob-l1-3": 1,
   "pob-l5-1": 2, "pob-l5-2": 2, "pob-l5-3": 2,
@@ -104,6 +106,16 @@ export const HOME = {
   "pob-l2-1": 8, "pob-l2-2": 8, "pob-l2-3": 8,
   "pob-l6-1": 9,
   "pob-l4-3": 10, "pob-l6-2": 10,
+};
+
+// The lesson ids BUILT after the re-home, and the section each one was built for. These are new
+// identity - one lesson built for one owner topic - so they are not added to HOME, which stays the
+// pre-slice eighteen. Check 3 asserts over HOME and this table together, in both directions, so an
+// invented id or a lesson sitting in the wrong section still fails; the report reads this table to
+// say which topics have a lesson built for them rather than riding on a pre-slice multi-topic one.
+export const BUILT_AFTER_REHOME = {
+  "pob-s7-1": 7, "pob-s7-2": 7, "pob-s7-3": 7, "pob-s7-4": 7, "pob-s7-5": 7,
+  "pob-s7-6": 7, "pob-s7-7": 7, "pob-s7-8": 7, "pob-s7-9": 7, "pob-s7-10": 7,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -132,34 +144,44 @@ export const ZERO_BY_NAME_PIN = [
 export const TAUGHT_BY_NAME_PIN = [
   "Business Careers",
   "Business Stakeholders",
+  "Chain of Distribution Links",
   "Direct and Indirect Taxes",
+  "Distribution Problems",
   "Education and Economic Development",
   "Effective Communication",
   "Environmental Protection Policy",
   "Factors for Business Location",
   "Factors of Production",
   "Human Resource Planning",
+  "Impact on Business Competitiveness",
   "Information Sources for Research",
+  "Information Technology in Logistics",
   "Job Description and Person Specification",
   "Leadership Styles",
+  "Logistics and Supply Chain Operations",
   "Management Responsibilities",
   "Management and Staff Relations",
   "Market and Marketing Concepts",
   "Marketing Activities",
+  "Mitigating Distribution Problems",
+  "Multimodal and Intermodal Transport",
   "Planning and Business Operations",
   "Private and Public Sectors",
   "Purpose of a Business Plan",
   "Purposes of Taxation",
   "Recruitment and Selection",
+  "Role of Transport in Marketing",
   "Sales Promotion Methods",
   "Short and Long-Term Financing",
   "Social Services",
   "Staff Induction and Succession Planning",
+  "Supply Chain Advantages and Challenges",
   "Teamwork",
   "Terms of Sale",
   "The Entrepreneur",
   "The Marketing Mix",
   "Training and Development",
+  "Transport Documents",
   "Types of Capital",
   "Types of Financial Institutions",
 ];
@@ -336,14 +358,16 @@ function runChecks(st) {
     list.push(moduleId);
     seenIds.set(lesson.id, list);
   }
-  for (const [id, section] of Object.entries(HOME)) {
+  for (const [id, section] of Object.entries({ ...HOME, ...BUILT_AFTER_REHOME })) {
     const where = seenIds.get(id) || [];
     ok(where.length === 1, `${id} appears exactly once across the ten sections (found ${where.length}: ${where.join(", ") || "nowhere"})`);
     if (where.length !== 1) continue;
     ok(where[0] === `pob-sec-${section}`, `${id} sits in pob-sec-${section} — the re-home table's home for it (found ${where[0]})`);
   }
-  ok(seenIds.size === Object.keys(HOME).length,
-    `the tree holds exactly the ${Object.keys(HOME).length} pre-slice lesson ids and no invented one (found ${seenIds.size}: ${[...seenIds.keys()].filter((k) => !(k in HOME)).join(", ") || "none invented"})`);
+  ok(seenIds.size === Object.keys(HOME).length + Object.keys(BUILT_AFTER_REHOME).length,
+    `the tree holds exactly the ${Object.keys(HOME).length + Object.keys(BUILT_AFTER_REHOME).length} lesson ids on record`
+    + ` (${Object.keys(HOME).length} pre-slice + ${Object.keys(BUILT_AFTER_REHOME).length} built since) and no invented one`
+    + ` (found ${seenIds.size}: ${[...seenIds.keys()].filter((k) => !(k in HOME) && !(k in BUILT_AFTER_REHOME)).join(", ") || "none invented"})`);
 
   // 4 — no owner topic carried by lessons of two different sections.
   const { rows, perSection } = analyse(st);
