@@ -3330,7 +3330,7 @@ export const lessonSets = {
         },
         {
           "id": "p7",
-          "target": "The importer's formal statement of what is being brought in and the duty offered",
+          "target": "The importer's formal statement of what is being imported and of the duty and taxes claimed or payable on it",
           "label": "Customs declaration"
         }
       ]
