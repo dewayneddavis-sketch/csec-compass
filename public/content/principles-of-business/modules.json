@@ -967,6 +967,298 @@
           "type": "trade-sim",
           "description": "Trade Sim: Set tariffs and specialisation for two islands and see how the balance of trade and output change."
         }
+      },
+      {
+        "id": "pob-s10-1",
+        "title": "Business Technology Concept",
+        "content": "Technology is the application of organised knowledge to practical tasks - the tools, machines, methods and systems people use to get work done. Business technology is the part of that which a firm buys, builds or adopts in order to turn its inputs into goods and services and to run its own administration. It is wider than machinery: a baker's computerised oven is technology, and so is the barcode scanner at the cash desk, the accounting package that produces the wage sheet, the card machine that takes payment, and the mobile phone the owner uses to answer a customer. That is the Business Technology Concept in one line - the equipment, the programs and the working methods a firm uses, taken together and judged by what they do for the business.\n\nThe concept splits into two kinds. Hardware is the equipment you can touch: computers, point-of-sale terminals, printers, card readers, production machinery, vehicles and the cabling behind them. Software is the set of instructions that makes the equipment useful: word processing and spreadsheet packages, accounting and payroll programs, stock systems, booking systems, and the operating systems underneath. A firm that buys hardware and no software, or software and no trained staff, has bought nothing that works.\n\nBusiness technology also divides by how it is used in production. A labour-intensive method relies mainly on people, as when a small garment maker in Kingston cuts and sews with a handful of machinists. A capital-intensive method relies mainly on machinery and equipment per worker, as when a bottling plant in Trinidad runs a filling line. Moving from one to the other raises output per worker and consistency, but it needs capital, reliable power, maintenance, spare parts and staff who can operate and repair the equipment.\n\nTwo ideas finish the concept. Innovation is putting a new idea, product or method into use - a firm that starts taking orders by phone is innovating even if the phone itself is not new. Technological change is the steady replacement of old methods by new ones, and it brings obsolescence: equipment that still works but can no longer do the job at a cost the buyer will accept. That is why a business judges technology by what it does for cost, quality, speed and reach rather than by how modern the equipment looks. A St Lucian hotel that moves its guest records from paper ledgers to a property-management system can answer a booking, bill a room and report occupancy without a clerk walking to a filing cabinet.",
+        "objectives": [
+          "Define technology and explain what business technology means",
+          "Identify the main kinds of technology a business uses",
+          "Distinguish labour-intensive from capital-intensive ways of working",
+          "Explain how technology changes what a business can produce and how it is run"
+        ],
+        "concepts": [
+          "Technology",
+          "Business technology",
+          "Hardware",
+          "Software",
+          "Automation",
+          "Innovation",
+          "Capital-intensive",
+          "Labour-intensive",
+          "Technological change",
+          "Obsolescence"
+        ],
+        "experiment": {
+          "type": "tech-sorter",
+          "description": "Technology Sorter: Sort each item into hardware, software or a way of working, and see where the technology sits in the business."
+        }
+      },
+      {
+        "id": "pob-s10-2",
+        "title": "Role and Types of ICT",
+        "content": "Information and communication technology, shortened to ICT, means the equipment, software and networks a business uses to capture, store, process, retrieve and send information. The letters put two halves together: information technology handles the data, and communication technology moves it from one place to another. A supermarket till that reads a barcode, a phone that receives a customer's message and a laptop that prints a wage sheet are three parts of the same system. This is what the Role and Types of ICT covers: the equipment and programs that handle information, the networks that carry it, and the part each one plays in the business.\n\nThe types of ICT a business uses fall into groups. Hardware covers computers, laptops, tablets, phones, printers, scanners, card readers, point-of-sale terminals and the servers and cabling behind them. Software covers operating systems, word processing, spreadsheets, databases, accounting, payroll, stock and booking programs, and the applications written for phones. Networks cover the local network inside one office, the wider network joining branches, and the internet; cloud computing rents storage and programs over that internet instead of building a server room. Communication services cover email, messaging, voice calls over the internet and video conferencing. Electronic payment covers card machines, online card payment and mobile money.\n\nThe role of ICT in a business is to get the right information to the right person in time to act on it. At the counter it records the sale and reduces the stock figure; in the office it produces the invoice, the wage sheet and the accounts; in the manager's hands it turns those records into a report on what sold, what it cost and what is running out. It carries orders to suppliers and confirmations back, takes bookings, answers routine customer questions and lets staff in two places work on the same records. It also keeps what happened, so a dispute about a delivery or a payment can be settled from the system rather than from memory.\n\nThe limit is that ICT works only as well as the data put into it and the people trained to use it. A database full of wrong stock counts produces wrong reorder decisions faster than a paper ledger ever could. A firm in Barbados that gives every sales clerk a tablet gains nothing unless the clerks are shown how to use it, the network reaches the counter and one person is responsible for the records. So the role is real but conditional: ICT supplies speed, accuracy and reach, and management supplies the discipline that makes them worth having.",
+        "objectives": [
+          "Define information and communication technology",
+          "Identify the main types of ICT hardware, software, networks and payment systems a business uses",
+          "Describe the role ICT plays in the daily running of a business",
+          "Explain why ICT without accurate data and trained staff achieves nothing"
+        ],
+        "concepts": [
+          "Information and communication technology",
+          "Hardware",
+          "Software",
+          "Network",
+          "Internet",
+          "Cloud computing",
+          "Point-of-sale terminal",
+          "Electronic payment",
+          "Database",
+          "Data"
+        ],
+        "experiment": {
+          "type": "ict-desk",
+          "description": "ICT Desk: Match each part of an ICT system to the job it does in a business."
+        }
+      },
+      {
+        "id": "pob-s10-3",
+        "title": "E-commerce and E-business Distinction",
+        "content": "E-commerce is the buying and selling of goods and services over electronic networks - a customer paying for an item on a website or a phone, a business ordering stock through a supplier's portal, a person selling a used item to another person on an online platform. The transaction, and the payment that goes with it, happen electronically. E-commerce is therefore about the sale. The E-commerce and E-business Distinction is the difference between that sale and the whole set of processes a firm runs electronically.\n\nE-business is the wider idea: a firm that runs its processes electronically, of which the sale is only one part. An e-business takes orders online, but it also buys stock electronically, keeps its accounts and payroll in software, holds its customer records in one database, plans output from live sales figures, advertises and answers enquiries through digital channels, and lets staff in different places work on the same records. E-commerce is a subset of e-business: every online sale is e-business activity, but a firm can be an e-business without selling a single item through a website.\n\nE-commerce itself takes several forms, named by who stands on each side. Business to consumer is a shop selling to the public. Business to business is one firm selling to or buying from another, which is often the larger share of trade by value. Consumer to consumer is one member of the public selling to another through a platform. Mobile commerce is the same trade done through a phone application. Electronic payment - cards, online banking, mobile money - is what makes any of them settle.\n\nThe distinction matters to a Caribbean firm because the two jobs cost different things. A craft producer in Jamaica who lists her work on an international online platform has added e-commerce and can reach buyers she would never meet in person, yet she still runs the rest of the business on paper. Turning the whole firm into an e-business - stock, orders, accounts and customer records in one system - is the larger step, and it is the one that changes cost and speed across the business instead of only at the point of sale.",
+        "objectives": [
+          "Define e-commerce and define e-business",
+          "Distinguish e-commerce from e-business and explain which one contains the other",
+          "Identify the forms of e-commerce by who is on each side of the transaction",
+          "Explain what an e-business does beyond selling online"
+        ],
+        "concepts": [
+          "E-commerce",
+          "E-business",
+          "Business to consumer",
+          "Business to business",
+          "Consumer to consumer",
+          "Mobile commerce",
+          "Electronic payment",
+          "Online platform"
+        ],
+        "experiment": {
+          "type": "ecommerce-sort",
+          "description": "Sale or Process: Sort each activity into e-commerce (a sale made electronically) or the wider e-business process around it."
+        }
+      },
+      {
+        "id": "pob-s10-4",
+        "title": "ICT for Business Efficiency",
+        "content": "Efficiency is getting more output from the inputs a business uses, or the same output from fewer inputs - less waste, less time and less rework for each unit made or sold. ICT raises efficiency wherever information is handled by hand, because the same record is then entered once, checked by the system and made available to everyone who needs it. ICT for Business Efficiency is therefore not a list of devices; it is a claim that a particular device saves a particular cost, and a claim that has to be checked.\n\nIn stock control an electronic point-of-sale system reads each item at the counter and reduces the stock figure as it sells, so the owner can see what is running low before a customer asks for it. In administration, accounting and payroll software posts each transaction once and produces the statements from the same records, which removes the copying between books that causes most arithmetic errors. In communication, email and messaging replace postage and long telephone calls, and a supplier's confirmation arrives in writing. In payment, card and mobile money transfers settle at once and leave a record of their own.\n\nEfficiency is not free. A system costs money to buy, install, connect and keep working; staff must be trained and lose output while they learn; equipment breaks down, and a business that cannot trade while the till is down has made itself fragile; hardware and software become obsolete and must be replaced; and records must be backed up, or a failure destroys the history the business depends on. A firm that buys the software and not the training, or the equipment and not the backup, has taken the cost without the gain.\n\nThe test is a comparison, not an opinion. An ICT investment pays when the saving in time, wages, errors, stock losses and lost sales over the life of the equipment is greater than the purchase, installation, training, maintenance and replacement cost added together. A hardware store in Mandeville that cannot say how many bags of cement it holds without sending someone to count them has a measurable loss to point at; a firm that wants a new system only because a rival firm has one has nothing to measure. Write the expected saving down before buying, and check it afterwards.",
+        "objectives": [
+          "Define efficiency",
+          "Explain how ICT raises efficiency in stock control, administration, communication and payment",
+          "Identify the costs and risks that come with introducing ICT",
+          "Evaluate when an ICT investment is worth making"
+        ],
+        "concepts": [
+          "Efficiency",
+          "Electronic point of sale",
+          "Stock control",
+          "Accounting software",
+          "Data backup",
+          "Downtime",
+          "Training cost",
+          "Obsolescence"
+        ],
+        "experiment": {
+          "type": "efficiency-desk",
+          "description": "Efficiency Desk: Match each gain in speed or accuracy to the ICT that delivers it."
+        }
+      },
+      {
+        "id": "pob-s10-5",
+        "title": "Ethical Implications of ICT",
+        "content": "Ethics is about what is right and wrong in conduct, beyond what the law can force. ICT raises ethical questions quickly, because it makes information cheap to copy, easy to move and hard to keep private, and because it puts power over other people's information in the hands of whoever runs the system. A business that can read its customers' details, watch its staff's screens and copy a rival's design has to decide what it will and will not do. That is what the Ethical Implications of ICT asks of a firm: not only whether a use is lawful, but whether it is fair to the people whose information and work it touches.\n\nPrivacy and personal data are the central case. A firm collects names, addresses, telephone numbers, card details, salary records and sometimes health information. Ethics says it should collect only what it needs, tell people what it is collected for, keep it secure and accurate, use it only for the stated purpose, and not pass it on without permission. Jamaica's Data Protection Act places duties on how personal data may be collected, used, stored and shared, and gives people rights over their own information; a business that ignores those duties risks both a legal penalty and the loss of its customers' trust.\n\nEmployee monitoring is a second case. An employer can log keystrokes, read email, track vehicles and watch cameras. Some monitoring is justified - security, safety, quality of work - but ethics asks whether staff were told, whether the watching is proportionate to that purpose, and whether the records are used for the stated purpose rather than to build a case against someone. Automation raises a third question: replacing workers with machines may raise output and lower cost, yet the firm still owes those workers notice, retraining where it is possible, and honest dealing; what happens to the wider community is a question a business cannot answer by pointing at its own accounts.\n\nOther issues follow the same pattern: honesty about what a system can actually do, respect for intellectual property rather than copying software or another firm's content, fair access so that customers or staff without a smartphone are not shut out, careful handling of data so that a breach does not expose customers, and disposal of electronic waste without dumping it or its hazards on someone else. Ethics is not a separate subject from business sense here: a firm known to sell its customers' details loses those customers, and a firm that dismisses staff by text message finds the story travels faster than any advertisement.",
+        "objectives": [
+          "Define ethics in the use of ICT",
+          "Identify the main ethical issues that ICT raises in a business",
+          "Explain the duties a business owes when it holds personal data",
+          "Evaluate the ethical and unethical use of employee monitoring and of automation"
+        ],
+        "concepts": [
+          "Ethics",
+          "Privacy",
+          "Personal data",
+          "Consent",
+          "Employee monitoring",
+          "Data security",
+          "Intellectual property",
+          "Automation",
+          "Electronic waste"
+        ],
+        "experiment": {
+          "type": "ethics-check",
+          "description": "Right or Wrong Use: Sort each use of ICT in a business into ethical use or unethical use, and see what the firm owes the people whose information it holds."
+        }
+      },
+      {
+        "id": "pob-s10-6",
+        "title": "Standard of Living and Quality of Life",
+        "content": "Standard of living is the level of material goods and services a person, a household or a country can command. It is measured in things that can be counted: real income per head, how much is spent on food, housing and clothing, how many households own a refrigerator, a washing machine or a vehicle, how many homes have piped water and electricity, and how much a family can buy with its money. Because it is about material command, standard of living is read from income and consumption, and it rises when people can buy more. The Standard of Living and Quality of Life are two different measurements of the same community, and the rest of this lesson keeps them apart.\n\nQuality of life is wider. It includes the material standard of living but adds the things money does not measure directly: health and life expectancy, education and literacy, the state of the air and water, safety from crime, the amount of leisure and how it can be used, working conditions, freedom to speak and to move, and the strength of family and community life. A country can report rising income per head and still offer a falling quality of life if the extra income came with traffic congestion, polluted air, longer hours and higher crime.\n\nThe measures follow that difference. Standard of living is read from income and consumption figures: real income per head, spending patterns, and ownership of durable goods. Quality of life is read from non-income indicators: life expectancy and infant mortality, literacy and years of schooling, access to clean water and sanitation, crime rates, unemployment, hours of work and measures of pollution. The Human Development Index published by the United Nations Development Programme combines income with health and education precisely because income alone says nothing about how long people live or how well they are schooled.\n\nThe distinction has a practical use in the Caribbean. Tourism earnings, remittances and commodity exports can lift income per head quickly, and a community can be better off in what it can buy while worse off in what it can enjoy: crowded roads, beaches lost to erosion, water shortages in the dry season, and young people leaving to work abroad. Income distribution matters too, because an average can rise while most households stand still or fall behind. An average hides that, which is why a government or a business that reports only the income figure is telling half the story.",
+        "objectives": [
+          "Define standard of living and define quality of life",
+          "Distinguish income measures from non-income measures of well-being",
+          "Identify the indicators used to measure each",
+          "Explain why a rise in income need not raise quality of life"
+        ],
+        "concepts": [
+          "Standard of living",
+          "Quality of life",
+          "Real income per head",
+          "Consumption",
+          "Life expectancy",
+          "Literacy",
+          "Human Development Index",
+          "Income distribution",
+          "Pollution",
+          "Leisure"
+        ],
+        "experiment": {
+          "type": "living-sort",
+          "description": "Income or Well-being: Sort each measure into standard of living (what money buys) or quality of life (what life is like)."
+        }
+      },
+      {
+        "id": "pob-s10-7",
+        "title": "National Income Concepts",
+        "content": "National income is the total value of the goods and services produced by an economy over a period, usually a year, together with the incomes earned in producing them. It is the sum a country's output adds up to, and it is measured in money so that a bag of cement and a haircut can be added together. Three concepts do most of the work in this topic: gross domestic product, gross national product and per capita income, and each answers a different question. The National Income Concepts that follow - gross domestic product, gross national product, per capita income, and real against nominal - are the vocabulary the rest of the topic is built from.\n\nGross domestic product, GDP, is the market value of all final goods and services produced inside a country's borders in a period, whoever owns the factory that produced them. Gross national product, GNP, is the value produced by a country's residents wherever they are: it starts from GDP, adds the income residents earn from abroad, such as profit sent home by a firm owned overseas and wages sent home by nationals working abroad, and subtracts the income foreigners earn inside the country. GNP is also called gross national income. In a Caribbean country with many nationals working abroad and many foreign-owned hotels at home, the two figures can be far apart, and which one is the larger depends on which flow is bigger.\n\nPer capita income is national income divided by the population. It is an average, useful for comparing countries of very different size and for following one country over time, but it hides distribution: a country can have a high figure per head while most of its people earn far less than that average. Real and nominal are the next distinction. Nominal, or money, figures are measured at the prices of the year they describe; real figures are adjusted for inflation so that they are measured at the prices of a chosen base year. Only real figures can be compared across years: if money income rises by a tenth while prices rise by a fifth, real income has fallen.\n\nTwo rules keep the total honest. Count only final goods and services, or count the value added at each stage, or the same flour is counted again in the bread; and leave out what is not production at all - transfer payments such as pensions and grants, second-hand sales of goods made in an earlier year, and paper transactions such as buying shares. A tourism economy shows why the distinctions matter: a strong season raises GDP in the islands where the hotels stand, while much of the profit leaves as income earned by foreign owners, so the figure that stays with residents is the one to watch.",
+        "objectives": [
+          "Define national income",
+          "Distinguish gross domestic product from gross national product",
+          "Explain per capita income and what it hides",
+          "Distinguish real from nominal figures",
+          "Explain why transfer payments and second-hand sales are left out of the total"
+        ],
+        "concepts": [
+          "National income",
+          "Gross domestic product",
+          "Gross national product",
+          "Per capita income",
+          "Nominal values",
+          "Real values",
+          "Inflation",
+          "Value added",
+          "Transfer payments",
+          "Base year"
+        ],
+        "experiment": {
+          "type": "national-income-desk",
+          "description": "National Income Desk: Match each concept to its exact definition, and see which figure answers which question."
+        }
+      },
+      {
+        "id": "pob-s10-8",
+        "title": "Reasons for International Trade",
+        "content": "International trade is the exchange of goods and services across national borders: a country imports what it buys from abroad and exports what it sells abroad. No country produces everything its people need at a price they can pay, and the reasons it trades are worth stating one by one, because each reason leads to a different conclusion about what a country should do. The Reasons for International Trade are worth learning one at a time, because each one points to a different policy.\n\nThe first reason is difference in what countries are given. Climate, land, minerals, coastline, skills and capital differ, so Jamaica can grow yams and coffee that Canada cannot, and Canada can supply machinery that the Caribbean does not make. Economists call this a difference in factor endowment. The second reason is specialisation, which follows from it: a country that concentrates on what it does comparatively well produces more per worker and trades the surplus for the rest. Absolute advantage means producing something with fewer resources than another country can; comparative advantage is the stronger idea, that a country gains by specialising where its disadvantage is smallest, even if a neighbour is better at everything.\n\nThe third reason is cost. Producing for a large market allows economies of scale, so a factory making for export spreads its fixed costs over more units and sells at a lower price per unit than one making only for a small home market. Trade also gives consumers variety, gives firms access to cheaper or better inputs, brings technology and ideas in with the goods, and earns the foreign exchange a country needs to pay for its imports. Regional arrangements such as the CARICOM Single Market and Economy exist to make this easier among neighbours by reducing the barriers between them.\n\nThe risks are real. Specialising in one or two products leaves a country exposed when the price of that product falls or a hurricane damages the crop, and a narrow range of exports means a narrow source of foreign exchange. Cheap imports can undercut local producers, and a country can become dependent on imported food and fuel. The Caribbean's own record shows both sides: sugar and bananas once earned much of the region's foreign exchange and then lost their preferential markets, while tourism and services later took their place. Trade is worth having, but a country that trades on one product is betting its income on one price.",
+        "objectives": [
+          "Define international trade",
+          "Explain the reasons countries trade with one another",
+          "Distinguish absolute advantage from comparative advantage",
+          "Explain the benefits and the risks of specialisation for a Caribbean economy"
+        ],
+        "concepts": [
+          "International trade",
+          "Imports",
+          "Exports",
+          "Absolute advantage",
+          "Comparative advantage",
+          "Specialisation",
+          "Factor endowment",
+          "Economies of scale",
+          "Foreign exchange"
+        ],
+        "experiment": {
+          "type": "trade-reasons",
+          "description": "Why Trade: Match each reason for international trade to the Caribbean example that shows it."
+        }
+      },
+      {
+        "id": "pob-s10-9",
+        "title": "Major Economic Institutions and Impact",
+        "content": "A business in the Caribbean does not trade in a vacuum. Several institutions set the rules it works under, lend to its government, supply credit for development or manage the money it uses, and each has an impact that reaches the shop counter. The major economic institutions fall into two groups: the regional ones the Caribbean built for itself, and the global ones it belongs to. The Major Economic Institutions and Impact are best learned by asking of each one what it actually does, and then what that does to a firm in the region.\n\nCARICOM, the Caribbean Community, is the regional grouping of Caribbean states. It provides a framework for cooperation and for trade among its members, and its Single Market and Economy is meant to let goods, services, capital and skilled people move among participating members with fewer barriers. The Caribbean Development Bank, based in Barbados, lends to member countries and to development projects, with a stated purpose of reducing poverty and promoting economic development. The Eastern Caribbean Central Bank is the central bank for the group of states that share the Eastern Caribbean dollar: it issues that currency and sets monetary policy for the currency union. The Bank of Jamaica is Jamaica's central bank: it issues the Jamaican dollar, manages monetary policy and watches over the stability of the financial system.\n\nThe global institutions are the World Trade Organization, the International Monetary Fund and the World Bank. The World Trade Organization administers the agreements that set the rules of trade between countries, gives members a forum in which to negotiate and settles disputes between them. The International Monetary Fund lends to countries in balance-of-payments difficulty, watches the economies of its members and gives technical advice. The World Bank lends for development - infrastructure, education, health, agriculture - and gives technical assistance, on concessional terms for its poorer members. Each of these has an impact on the Caribbean through the rules it sets, the conditions attached to its support and the cost of the money it lends.\n\nThat impact is not one-sided. These institutions bring credit at a cost a small state may not find elsewhere, technical help, a rule-based way to settle trade disputes and a voice in negotiations a small country could not hold alone; the regional ones add a shared currency, a development lender and a market larger than any single island. Against that, membership carries obligations: loans come with conditions about policy, rules limit what a government may do for its own producers, and the region's dependence on decisions taken outside it is real. A business owner in Montego Bay feels this through interest rates, through the rules for exporting, and through the taxes and incentives that follow from a lending agreement.",
+        "objectives": [
+          "Identify the major economic institutions that affect Caribbean business",
+          "Describe what each institution actually does",
+          "Explain the impact of these institutions on Caribbean firms and governments",
+          "Evaluate the benefits and the limits of regional institutions"
+        ],
+        "concepts": [
+          "CARICOM",
+          "CARICOM Single Market and Economy",
+          "Caribbean Development Bank",
+          "Eastern Caribbean Central Bank",
+          "Bank of Jamaica",
+          "World Trade Organization",
+          "International Monetary Fund",
+          "World Bank",
+          "Regional integration",
+          "Conditionality"
+        ],
+        "experiment": {
+          "type": "institution-desk",
+          "description": "Institution Desk: Match each regional and global institution to what it actually does."
+        }
+      },
+      {
+        "id": "pob-s10-10",
+        "title": "Caribbean Economic Problems and Solutions",
+        "content": "The Caribbean's economic problems follow largely from size and location. Domestic markets are small, so a firm cannot spread its fixed costs over many customers and still sell cheaply at home; a single island's population is often smaller than one city elsewhere. That smallness is made worse by narrow production: many economies depend on a few exports - tourism, one or two crops, minerals, or remittances - so a fall in the price of one product or one bad season moves the whole economy. The Caribbean Economic Problems and Solutions set out below are connected to each other, so a solution aimed at one usually touches another.\n\nLocation brings natural hazard. Hurricanes, storms, flooding, drought and volcanic risk damage infrastructure, crops and hotels, and one bad season can undo years of growth; climate change raises sea levels and bleaches the reefs that protect beaches and fisheries. Add high import dependence: most Caribbean countries import a large share of their food, fuel and manufactured goods, so the import bill is large and rises with world prices. The result is a set of connected problems - unemployment, especially among young people, high public debt, the emigration of skilled people, crime, and expensive or unreliable energy.\n\nThe solutions fall into two groups. The first is what a country can do for itself: diversify away from a single export into agro-processing, services, creative industries and digital work; support small firms with credit, training and simpler procedures; invest in education and technical skills so that workers can do the jobs the new sectors need; develop renewable energy to cut the fuel bill; strengthen food production for the home market; and prepare for disasters with building codes, early warning and insurance. The second is what a country must do with others: regional integration through CARICOM and its Single Market and Economy to reach a larger market, joint negotiation on trade and finance, regional disaster risk insurance, and shared institutions such as the Caribbean Development Bank.\n\nNeither group is a complete answer. Diversification needs capital and skills that a small economy may not have, and a new sector can be undercut by a larger producer elsewhere; regional integration helps only as far as members carry out what they agreed; and borrowing to fix a problem adds to the debt that is itself a problem. The honest position is that a small state controls some of its difficulties and not others, and the useful question for a firm or a government is which of its problems it can actually move - energy cost, skills, credit, procedures - and which it can only prepare for.",
+        "objectives": [
+          "Identify the main economic problems facing Caribbean economies",
+          "Explain how each problem reaches the level of the individual business",
+          "Describe the solutions available to governments and to firms",
+          "Evaluate which solutions lie within a small state's own control"
+        ],
+        "concepts": [
+          "Small market size",
+          "Export dependence",
+          "Natural disasters",
+          "Import dependence",
+          "Unemployment",
+          "Public debt",
+          "Emigration of skilled people",
+          "Diversification",
+          "Regional integration",
+          "Renewable energy",
+          "Climate change"
+        ],
+        "experiment": {
+          "type": "problem-solution",
+          "description": "Problem Desk: Match each Caribbean economic problem to the solution that actually reduces it."
+        }
+      },
+      {
+        "id": "pob-s10-11",
+        "title": "Role and Impact of Foreign Investment",
+        "content": "Foreign investment is money from outside a country put into productive activity inside it, and it comes in two forms that behave very differently. Foreign direct investment is made by a firm that builds, buys or expands a business in another country and then runs it - a hotel group developing a resort, a manufacturer building a plant, a call centre opening an office. Portfolio investment is the purchase of shares, bonds or other paper claims, made through a market and easy to sell again. The Role and Impact of Foreign Investment depends on which of those two forms a country is receiving, because they behave in opposite ways when trouble comes.\n\nThe role of foreign direct investment in a developing economy is to bring in what the country is short of. It supplies capital that domestic savings cannot provide, and with it equipment, technology and management methods; it creates employment, both directly and in the firms that supply it; it earns foreign exchange when the output is exported or sold to visitors; and it links local firms into supply chains they could not enter alone, through contracts for produce, transport, laundry, building and repairs.\n\nThe impact is not all gain. Profit and dividends are repatriated, so part of the value created leaves the country; a multinational company may bring its own suppliers, leaving few local linkages; transfer pricing - the prices a company sets on dealings between its own subsidiaries - can move profit to a low-tax country; a large investor may negotiate incentives that reduce the tax the country collects; and a project may take land, water or coastline and leave environmental damage behind. Portfolio investment adds a further risk, because it can leave as quickly as it arrived and take the exchange rate with it.\n\nWhat a government does with the investment decides most of the difference. Requiring local content and local employment, insisting on training that raises local skills, negotiating tax terms openly, enforcing environmental conditions, and building the roads, power and ports a project needs all shift the balance towards the host country. The Caribbean record is mixed in a way that makes the lesson concrete: tourism investment has built hotels, airports and jobs, and it has also produced resorts that import what they serve and send the profit home. Foreign investment is neither a cure nor a danger by itself; it is a bargain, and the terms of the bargain are what a country lives with.",
+        "objectives": [
+          "Define foreign direct investment and distinguish it from portfolio investment",
+          "Explain the role foreign investment plays in a developing economy",
+          "Assess the positive and negative impact of foreign investment on a Caribbean country",
+          "Evaluate what a government can do to increase the benefit it keeps"
+        ],
+        "concepts": [
+          "Foreign direct investment",
+          "Portfolio investment",
+          "Multinational company",
+          "Repatriation of profits",
+          "Transfer pricing",
+          "Employment",
+          "Local linkages",
+          "Foreign exchange",
+          "Incentives"
+        ],
+        "experiment": {
+          "type": "investment-balance",
+          "description": "Gain or Cost: Sort each effect of foreign investment into a gain to the host country or a cost it carries."
+        }
       }
     ]
   }

@@ -3998,6 +3998,607 @@ export const lessonSets = {
         }
       ]
     },
+    "pob-s10-1":     {
+      "title": "Technology Sorter",
+      "subtitle": "Sort each item into hardware, software or a way of working, and see where the technology sits in the business.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "hw",
+          "label": "Hardware"
+        },
+        {
+          "id": "sw",
+          "label": "Software"
+        },
+        {
+          "id": "method",
+          "label": "Way of working"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "A point-of-sale terminal on the shop counter",
+          "category": "hw"
+        },
+        {
+          "id": "i2",
+          "label": "A barcode scanner at the cash desk",
+          "category": "hw"
+        },
+        {
+          "id": "i3",
+          "label": "An accounting package that produces the wage sheet",
+          "category": "sw"
+        },
+        {
+          "id": "i4",
+          "label": "A stock program that counts what is left on the shelf",
+          "category": "sw"
+        },
+        {
+          "id": "i5",
+          "label": "A booking system for a guest house",
+          "category": "sw"
+        },
+        {
+          "id": "i6",
+          "label": "A garment workshop where a handful of machinists cut and sew",
+          "category": "method"
+        },
+        {
+          "id": "i7",
+          "label": "A bottling line that runs mainly on machinery per worker",
+          "category": "method"
+        },
+        {
+          "id": "i8",
+          "label": "Automation that replaces a repeated hand operation",
+          "category": "method"
+        },
+        {
+          "id": "i9",
+          "label": "A card reader that takes payment at the counter",
+          "category": "hw"
+        }
+      ]
+    },
+    "pob-s10-2":     {
+      "title": "ICT Desk",
+      "subtitle": "Match each part of an ICT system to the job it does in a business.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Reads each item at the counter and reduces the stock figure as it sells",
+          "label": "Point-of-sale terminal"
+        },
+        {
+          "id": "p2",
+          "target": "Rents storage and programs over the internet instead of building a server room",
+          "label": "Cloud computing"
+        },
+        {
+          "id": "p3",
+          "target": "Joins the computers inside one office so they share printers and files",
+          "label": "Local network"
+        },
+        {
+          "id": "p4",
+          "target": "Holds customer, stock and wage records so one entry serves everyone",
+          "label": "Database"
+        },
+        {
+          "id": "p5",
+          "target": "Lets a supplier in another island see and speak to the buyer at the same time",
+          "label": "Video conferencing"
+        },
+        {
+          "id": "p6",
+          "target": "Takes the payment from a customer's bank card and records the sale",
+          "label": "Card reader"
+        },
+        {
+          "id": "p7",
+          "target": "Adds up a column of figures and recalculates them when one number changes",
+          "label": "Spreadsheet"
+        },
+        {
+          "id": "p8",
+          "target": "Sends money from a phone to pay a supplier or a delivery driver",
+          "label": "Mobile money"
+        }
+      ]
+    },
+    "pob-s10-3":     {
+      "title": "Sale or Process",
+      "subtitle": "Sort each activity into e-commerce (a sale made electronically) or the wider e-business process around it.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "ec",
+          "label": "E-commerce: a sale"
+        },
+        {
+          "id": "eb",
+          "label": "E-business: a process"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "A customer pays by card for a bag on the firm's website",
+          "category": "ec"
+        },
+        {
+          "id": "i2",
+          "label": "A shop orders stock through its supplier's online portal",
+          "category": "ec"
+        },
+        {
+          "id": "i3",
+          "label": "A hotel takes a room booking on its own website",
+          "category": "ec"
+        },
+        {
+          "id": "i4",
+          "label": "A phone application sells a phone case to a walk-in buyer",
+          "category": "ec"
+        },
+        {
+          "id": "i5",
+          "label": "The fortnightly payroll is run from the hours stored in the system",
+          "category": "eb"
+        },
+        {
+          "id": "i6",
+          "label": "Customer records sit in one database that every branch can read",
+          "category": "eb"
+        },
+        {
+          "id": "i7",
+          "label": "Output is planned from live sales figures rather than last month's books",
+          "category": "eb"
+        },
+        {
+          "id": "i8",
+          "label": "An enquiry is answered by email before the office opens",
+          "category": "eb"
+        },
+        {
+          "id": "i9",
+          "label": "Two offices work on the same set of accounts at once",
+          "category": "eb"
+        }
+      ]
+    },
+    "pob-s10-4":     {
+      "title": "Efficiency Desk",
+      "subtitle": "Match each gain in speed or accuracy to the ICT that delivers it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "The owner sees an item running low before a customer asks for it",
+          "label": "Electronic point of sale with barcode stock control"
+        },
+        {
+          "id": "p2",
+          "target": "The statement is prepared without anyone re-entering the figures",
+          "label": "Accounting software"
+        },
+        {
+          "id": "p3",
+          "target": "The supplier's confirmation arrives in writing the same day",
+          "label": "Email"
+        },
+        {
+          "id": "p4",
+          "target": "The payment settles at once and leaves a record of its own",
+          "label": "Card terminal and mobile money"
+        },
+        {
+          "id": "p5",
+          "target": "The records survive a stolen laptop",
+          "label": "Data backup"
+        },
+        {
+          "id": "p6",
+          "target": "Two branches can see the same stock figure",
+          "label": "Networked database"
+        },
+        {
+          "id": "p7",
+          "target": "The wage sheet is produced each fortnight from stored hours",
+          "label": "Payroll software"
+        },
+        {
+          "id": "p8",
+          "target": "A customer's routine question is answered outside opening hours",
+          "label": "Website and messaging"
+        }
+      ]
+    },
+    "pob-s10-5":     {
+      "title": "Right or Wrong Use",
+      "subtitle": "Sort each use of ICT in a business into ethical use or unethical use, and see what the firm owes the people whose information it holds.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "ok",
+          "label": "Ethical use"
+        },
+        {
+          "id": "bad",
+          "label": "Unethical use"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Telling customers what their details will be used for",
+          "category": "ok"
+        },
+        {
+          "id": "i2",
+          "label": "Collecting only the details the order actually needs",
+          "category": "ok"
+        },
+        {
+          "id": "i3",
+          "label": "Telling staff what is monitored and why",
+          "category": "ok"
+        },
+        {
+          "id": "i4",
+          "label": "Correcting a customer's record when they show it is wrong",
+          "category": "ok"
+        },
+        {
+          "id": "i5",
+          "label": "Reading staff email with no notice and no stated reason",
+          "category": "bad"
+        },
+        {
+          "id": "i6",
+          "label": "Selling a customer list to another firm without permission",
+          "category": "bad"
+        },
+        {
+          "id": "i7",
+          "label": "Copying software instead of buying the licences",
+          "category": "bad"
+        },
+        {
+          "id": "i8",
+          "label": "Dumping old computers and monitors in a gully",
+          "category": "bad"
+        },
+        {
+          "id": "i9",
+          "label": "Using a customer's card details for a purchase they did not authorise",
+          "category": "bad"
+        }
+      ]
+    },
+    "pob-s10-6":     {
+      "title": "Income or Well-being",
+      "subtitle": "Sort each measure into standard of living (what money buys) or quality of life (what life is like).",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "sol",
+          "label": "Standard of living"
+        },
+        {
+          "id": "qol",
+          "label": "Quality of life"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Real income per head",
+          "category": "sol"
+        },
+        {
+          "id": "i2",
+          "label": "How many households own a refrigerator",
+          "category": "sol"
+        },
+        {
+          "id": "i3",
+          "label": "How much a family spends on food and housing",
+          "category": "sol"
+        },
+        {
+          "id": "i4",
+          "label": "The number of vehicles per household",
+          "category": "sol"
+        },
+        {
+          "id": "i5",
+          "label": "Life expectancy at birth",
+          "category": "qol"
+        },
+        {
+          "id": "i6",
+          "label": "The literacy rate",
+          "category": "qol"
+        },
+        {
+          "id": "i7",
+          "label": "The number of hours worked each week",
+          "category": "qol"
+        },
+        {
+          "id": "i8",
+          "label": "Levels of air and water pollution",
+          "category": "qol"
+        },
+        {
+          "id": "i9",
+          "label": "The infant mortality rate",
+          "category": "qol"
+        }
+      ]
+    },
+    "pob-s10-7":     {
+      "title": "National Income Desk",
+      "subtitle": "Match each concept to its exact definition, and see which figure answers which question.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "The market value of final goods and services produced inside a country's borders in a period, whoever owns the producer",
+          "label": "Gross domestic product"
+        },
+        {
+          "id": "p2",
+          "target": "GDP adjusted for income residents earn abroad and income foreigners earn inside the country",
+          "label": "Gross national product"
+        },
+        {
+          "id": "p3",
+          "target": "National income divided by the population, which hides how the income is shared",
+          "label": "Per capita income"
+        },
+        {
+          "id": "p4",
+          "target": "A figure measured at the prices of the year it describes",
+          "label": "Nominal value"
+        },
+        {
+          "id": "p5",
+          "target": "A figure adjusted for inflation so it can be compared with other years",
+          "label": "Real value"
+        },
+        {
+          "id": "p6",
+          "target": "A pension or a grant, which moves income but produces no good or service",
+          "label": "Transfer payment"
+        },
+        {
+          "id": "p7",
+          "target": "The extra worth a firm adds to its inputs before selling the output",
+          "label": "Value added"
+        },
+        {
+          "id": "p8",
+          "target": "The year whose prices are used to turn money figures into real ones",
+          "label": "Base year"
+        }
+      ]
+    },
+    "pob-s10-8":     {
+      "title": "Why Trade",
+      "subtitle": "Match each reason for international trade to the Caribbean example that shows it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Jamaica grows yams and coffee that Canada cannot, and Canada supplies machinery the Caribbean does not make",
+          "label": "Difference in factor endowment"
+        },
+        {
+          "id": "p2",
+          "target": "A country gains by concentrating where its disadvantage is smallest, even if a neighbour is better at everything",
+          "label": "Comparative advantage"
+        },
+        {
+          "id": "p3",
+          "target": "A factory making for export spreads its fixed costs over more units and sells each one cheaper",
+          "label": "Economies of scale"
+        },
+        {
+          "id": "p4",
+          "target": "A hotel buys imported fittings and linen because they cost less or last longer than the local product",
+          "label": "Cheaper or better inputs"
+        },
+        {
+          "id": "p5",
+          "target": "Shoppers can choose between local produce and imported brands",
+          "label": "Consumer variety"
+        },
+        {
+          "id": "p6",
+          "target": "Selling abroad earns the money a country needs to pay for what it buys abroad",
+          "label": "Foreign exchange earnings"
+        },
+        {
+          "id": "p7",
+          "target": "New machines arrive with the methods and ideas needed to run them",
+          "label": "Technology transfer"
+        },
+        {
+          "id": "p8",
+          "target": "Neighbouring states reduce the barriers between them so trade is easier",
+          "label": "Regional integration"
+        }
+      ]
+    },
+    "pob-s10-9":     {
+      "title": "Institution Desk",
+      "subtitle": "Match each regional and global institution to what it actually does.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "The regional grouping of Caribbean states that provides a framework for cooperation and trade among its members",
+          "label": "CARICOM"
+        },
+        {
+          "id": "p2",
+          "target": "The arrangement meant to let goods, services, capital and skilled people move among participating members",
+          "label": "CARICOM Single Market and Economy"
+        },
+        {
+          "id": "p3",
+          "target": "The regional development lender, based in Barbados, that lends to member countries and projects",
+          "label": "Caribbean Development Bank"
+        },
+        {
+          "id": "p4",
+          "target": "The central bank for the states that share the Eastern Caribbean dollar",
+          "label": "Eastern Caribbean Central Bank"
+        },
+        {
+          "id": "p5",
+          "target": "Jamaica's central bank, which issues the Jamaican dollar and manages monetary policy",
+          "label": "Bank of Jamaica"
+        },
+        {
+          "id": "p6",
+          "target": "Administers the rules of trade between countries, hosts negotiations and settles disputes",
+          "label": "World Trade Organization"
+        },
+        {
+          "id": "p7",
+          "target": "Lends to countries in balance-of-payments difficulty and watches members' economies",
+          "label": "International Monetary Fund"
+        },
+        {
+          "id": "p8",
+          "target": "Lends for infrastructure, education, health and agriculture, on concessional terms for poorer members",
+          "label": "World Bank"
+        }
+      ]
+    },
+    "pob-s10-10":     {
+      "title": "Problem Desk",
+      "subtitle": "Match each Caribbean economic problem to the solution that actually reduces it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Diversify into agro-processing, services, creative industries and digital work",
+          "label": "Dependence on one or two exports"
+        },
+        {
+          "id": "p2",
+          "target": "Develop renewable energy so the fuel import bill falls",
+          "label": "An expensive imported fuel bill"
+        },
+        {
+          "id": "p3",
+          "target": "Trade through CARICOM and its Single Market and Economy to reach more customers",
+          "label": "A home market too small for the firm"
+        },
+        {
+          "id": "p4",
+          "target": "Building codes, early warning and disaster risk insurance",
+          "label": "Damage from hurricanes and storms"
+        },
+        {
+          "id": "p5",
+          "target": "Training in the skills the new sectors need",
+          "label": "Unemployment, especially among young people"
+        },
+        {
+          "id": "p6",
+          "target": "Strengthen local food production for the home market",
+          "label": "A large imported food bill"
+        },
+        {
+          "id": "p7",
+          "target": "Credit schemes and development lending for small firms",
+          "label": "Costly credit for small businesses"
+        },
+        {
+          "id": "p8",
+          "target": "Better pay, conditions and opportunities so trained people stay",
+          "label": "Skilled people leaving to work abroad"
+        }
+      ]
+    },
+    "pob-s10-11":     {
+      "title": "Gain or Cost",
+      "subtitle": "Sort each effect of foreign investment into a gain to the host country or a cost it carries.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "gain",
+          "label": "Gain to the host country"
+        },
+        {
+          "id": "cost",
+          "label": "Cost to the host country"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Capital that domestic savings cannot supply",
+          "category": "gain"
+        },
+        {
+          "id": "i2",
+          "label": "Jobs in the hotel and in the firms that supply it",
+          "category": "gain"
+        },
+        {
+          "id": "i3",
+          "label": "Equipment, technology and management methods brought in with the money",
+          "category": "gain"
+        },
+        {
+          "id": "i4",
+          "label": "Foreign exchange earned when the output is exported or sold to visitors",
+          "category": "gain"
+        },
+        {
+          "id": "i5",
+          "label": "Training that raises the skills of local staff",
+          "category": "gain"
+        },
+        {
+          "id": "i6",
+          "label": "Profit and dividends sent home to the parent company",
+          "category": "cost"
+        },
+        {
+          "id": "i7",
+          "label": "The investor brings its own suppliers, so local firms get few contracts",
+          "category": "cost"
+        },
+        {
+          "id": "i8",
+          "label": "Profit moved to a low-tax country through transfer pricing",
+          "category": "cost"
+        },
+        {
+          "id": "i9",
+          "label": "Tax incentives that cut the revenue the country collects",
+          "category": "cost"
+        },
+        {
+          "id": "i10",
+          "label": "Land, water or coastline taken with environmental damage left behind",
+          "category": "cost"
+        }
+      ]
+    },
   },
   // --------------------------------------------------------------------------
   "edpm": {
