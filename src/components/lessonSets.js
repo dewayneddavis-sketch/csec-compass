@@ -3330,7 +3330,7 @@ export const lessonSets = {
         },
         {
           "id": "p7",
-          "target": "The importer's formal statement of what is being brought in and the duty offered",
+          "target": "The importer's formal statement of what is being imported and of the duty and taxes claimed or payable on it",
           "label": "Customs declaration"
         }
       ]
@@ -3616,7 +3616,388 @@ export const lessonSets = {
           "label": "Real-time visibility"
         }
       ]
-    }
+    },
+    "pob-s4-1": {
+      "title": "Contract Elements Desk",
+      "subtitle": "Drag each requirement of a valid contract, and each type, to what it means.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "One party puts a definite proposal to the other",
+          "label": "Offer"
+        },
+        {
+          "id": "p2",
+          "target": "The other party agrees to the proposal as it stands",
+          "label": "Acceptance"
+        },
+        {
+          "id": "p3",
+          "target": "Something of value passes each way, usually money for goods",
+          "label": "Consideration"
+        },
+        {
+          "id": "p4",
+          "target": "Both parties mean the agreement to be legally binding, not a favour",
+          "label": "Intention to create legal relations"
+        },
+        {
+          "id": "p5",
+          "target": "Each party is legally able to contract, and is not a minor acting beyond necessaries",
+          "label": "Capacity"
+        },
+        {
+          "id": "p6",
+          "target": "Written, signed and witnessed as a deed, and needing no proof of consideration",
+          "label": "Specialty contract"
+        },
+        {
+          "id": "p7",
+          "target": "It was never a contract at all, so neither party can enforce it",
+          "label": "Void"
+        },
+        {
+          "id": "p8",
+          "target": "It exists, but one party may choose to set it aside",
+          "label": "Voidable"
+        }
+      ]
+    },
+    "pob-s4-2": {
+      "title": "Simple Contract Check",
+      "subtitle": "Sort each statement into a characteristic of a simple contract or a rule about communicating the offer and acceptance.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "char",
+          "label": "Characteristic of a simple contract"
+        },
+        {
+          "id": "comm",
+          "label": "Rule of communication"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "It is not made as a deed, and it may be spoken or written",
+          "category": "char"
+        },
+        {
+          "id": "i2",
+          "label": "A minor must still pay a reasonable price for necessaries",
+          "category": "char"
+        },
+        {
+          "id": "i3",
+          "label": "Consent obtained by misrepresentation or duress can be set aside",
+          "category": "char"
+        },
+        {
+          "id": "i4",
+          "label": "A price list on a shelf is an invitation to treat, not an offer",
+          "category": "comm"
+        },
+        {
+          "id": "i5",
+          "label": "Silence is never acceptance, so a supplier who hears nothing has no order",
+          "category": "comm"
+        },
+        {
+          "id": "i6",
+          "label": "A counter-offer kills the original offer and puts a new one in its place",
+          "category": "comm"
+        },
+        {
+          "id": "i7",
+          "label": "An offer may be revoked at any time before it is accepted",
+          "category": "comm"
+        },
+        {
+          "id": "i8",
+          "label": "A posted acceptance takes effect when the letter is posted",
+          "category": "comm"
+        }
+      ]
+    },
+    "pob-s4-3": {
+      "title": "Deed or Simple",
+      "subtitle": "Sort each feature into the specialty contract (a deed) or the simple contract.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "deed",
+          "label": "Specialty contract (deed)"
+        },
+        {
+          "id": "simple",
+          "label": "Simple contract"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Must be in writing, signed, witnessed and delivered",
+          "category": "deed"
+        },
+        {
+          "id": "i2",
+          "label": "Consideration does not have to be proved, because the seal supplies it",
+          "category": "deed"
+        },
+        {
+          "id": "i3",
+          "label": "A claim on it may be brought within twelve years",
+          "category": "deed"
+        },
+        {
+          "id": "i4",
+          "label": "Used to transfer land, to mortgage property and to appoint a trustee",
+          "category": "deed"
+        },
+        {
+          "id": "i5",
+          "label": "May be made by word of mouth or implied by conduct",
+          "category": "simple"
+        },
+        {
+          "id": "i6",
+          "label": "Consideration must be shown, or the promise is not enforceable",
+          "category": "simple"
+        },
+        {
+          "id": "i7",
+          "label": "A claim on it must be brought within six years",
+          "category": "simple"
+        },
+        {
+          "id": "i8",
+          "label": "Used for the ordinary sale of goods across a counter",
+          "category": "simple"
+        }
+      ]
+    },
+    "pob-s4-4": {
+      "title": "End of the Road",
+      "subtitle": "Drag each way a contract can end to the business situation that shows it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "The goods are delivered and paid for, and nothing is left to do",
+          "label": "Performance"
+        },
+        {
+          "id": "p2",
+          "target": "Both parties sign a variation replacing the old terms with new ones",
+          "label": "Agreement"
+        },
+        {
+          "id": "p3",
+          "target": "The supplier delivers three weeks late and the buyer cancels and claims",
+          "label": "Breach"
+        },
+        {
+          "id": "p4",
+          "target": "A hurricane destroys the hall booked for the function",
+          "label": "Frustration"
+        },
+        {
+          "id": "p5",
+          "target": "A one-year supply agreement reaches its last day",
+          "label": "Lapse of time"
+        },
+        {
+          "id": "p6",
+          "target": "The painter engaged by name dies before the work is finished",
+          "label": "Operation of law"
+        }
+      ]
+    },
+    "pob-s4-5": {
+      "title": "Why Keep Records",
+      "subtitle": "Sort each reason for business documentation into what the law demands or what the business itself needs.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "law",
+          "label": "Required by law"
+        },
+        {
+          "id": "need",
+          "label": "Needed to run the business"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "A company must keep proper accounting records",
+          "category": "law"
+        },
+        {
+          "id": "i2",
+          "label": "Records must support every General Consumption Tax return",
+          "category": "law"
+        },
+        {
+          "id": "i3",
+          "label": "Payroll records must be kept for income tax and National Insurance Scheme contributions",
+          "category": "law"
+        },
+        {
+          "id": "i4",
+          "label": "A written record proves the debt when the customer denies it",
+          "category": "need"
+        },
+        {
+          "id": "i5",
+          "label": "A bank lends against three years of written figures, not assurances",
+          "category": "need"
+        },
+        {
+          "id": "i6",
+          "label": "The stock list and purchase invoices are what an insurer pays on",
+          "category": "need"
+        },
+        {
+          "id": "i7",
+          "label": "Only written figures show which of two shops actually makes money",
+          "category": "need"
+        },
+        {
+          "id": "i8",
+          "label": "The records keep the business running when the person who kept them leaves",
+          "category": "need"
+        }
+      ]
+    },
+    "pob-s4-6": {
+      "title": "Document Trail",
+      "subtitle": "Arrange the documents of a sale in the order a business prepares them.",
+      "kind": "order",
+      "items": [
+        {
+          "id": "o1",
+          "label": "The seller quotes a price and the terms it will offer",
+          "order": 1
+        },
+        {
+          "id": "o2",
+          "label": "The customer sends an order to buy on those terms",
+          "order": 2
+        },
+        {
+          "id": "o3",
+          "label": "A note travels with the goods and is signed by the person receiving them",
+          "order": 3
+        },
+        {
+          "id": "o4",
+          "label": "The seller claims the money, with the tax shown as a separate line",
+          "order": 4
+        },
+        {
+          "id": "o5",
+          "label": "The customer pays and is given an acknowledgement of the money",
+          "order": 5
+        },
+        {
+          "id": "o6",
+          "label": "At month end the seller lists the invoices, the payments and the balance",
+          "order": 6
+        }
+      ]
+    },
+    "pob-s4-7": {
+      "title": "Claim Desk",
+      "subtitle": "Drag each principle of insurance to the claim situation it decides.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "The shopkeeper may insure her own stock but not her neighbour's shop",
+          "label": "Insurable interest"
+        },
+        {
+          "id": "p2",
+          "target": "Hiding that the building stores paint lets the insurer avoid the policy",
+          "label": "Utmost good faith"
+        },
+        {
+          "id": "p3",
+          "target": "The claim puts the policyholder back where she was, never better off",
+          "label": "Indemnity"
+        },
+        {
+          "id": "p4",
+          "target": "Two policies cover the same fire, so the insurers share the payment",
+          "label": "Contribution"
+        },
+        {
+          "id": "p5",
+          "target": "Having paid, the insurer takes over the right to recover from the person at fault",
+          "label": "Subrogation"
+        },
+        {
+          "id": "p6",
+          "target": "The nearest effective cause decides whether the policy responds",
+          "label": "Proximate cause"
+        },
+        {
+          "id": "p7",
+          "target": "The policyholder moves the surviving stock under cover instead of leaving it",
+          "label": "Mitigation of loss"
+        }
+      ]
+    },
+    "pob-s4-8": {
+      "title": "Policy Picker",
+      "subtitle": "Drag each type of cover, and each term of sale, to the risk it deals with.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Covers the profit and fixed costs lost while the business is shut after a fire",
+          "label": "Consequential loss"
+        },
+        {
+          "id": "p2",
+          "target": "Covers goods in transit by sea, air or road",
+          "label": "Marine cargo"
+        },
+        {
+          "id": "p3",
+          "target": "Covers injury or damage suffered by customers and visitors on the premises",
+          "label": "Public liability"
+        },
+        {
+          "id": "p4",
+          "target": "Covers loss caused by an employee who handles cash or stock dishonestly",
+          "label": "Fidelity guarantee"
+        },
+        {
+          "id": "p5",
+          "target": "Covers a foreign buyer who takes the goods and does not pay",
+          "label": "Export credit insurance"
+        },
+        {
+          "id": "p6",
+          "target": "The seller arranges and pays for the cover to the port of destination",
+          "label": "CIF"
+        },
+        {
+          "id": "p7",
+          "target": "The seller's responsibility ends on board, and the buyer insures from there",
+          "label": "FOB"
+        },
+        {
+          "id": "p8",
+          "target": "Travels with the shipping documents, and the bank will not release them without it",
+          "label": "Certificate of insurance"
+        }
+      ]
+    },
   },
   // --------------------------------------------------------------------------
   "edpm": {

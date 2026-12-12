@@ -212,7 +212,237 @@
   {
     "id": "pob-sec-4",
     "title": "Legal Aspects of Business",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "pob-s4-1",
+        "title": "Concept and Types of Contract",
+        "content": "A contract is an agreement between two or more parties that the law will enforce. A promise is not a contract by itself. To become one, an agreement must contain an offer made by one party, an acceptance of that offer by the other, and consideration - something of value passing each way, usually goods, a service or money. The parties must also intend to create a legal relationship rather than a social one, each must have the capacity to contract, and the purpose must be lawful. Take any one of those away and the agreement may still be a promise, a favour or a family arrangement, but it is not a contract a court will enforce.\n\nA Jamaican example makes the difference plain. A higgler in Coronation Market in Kingston agrees with a farmer in St Elizabeth to buy forty cases of tomatoes at an agreed price a case, to be delivered on Friday, and pays a deposit. There is an offer, an acceptance, consideration in the deposit and the promise of the balance, an intention to be bound because both of them trade for a living, capacity, and nothing unlawful. If the farmer fails to deliver, the higgler can claim. If instead the same higgler tells a friend she will bring her some mangoes next week, there is no consideration and no intention to be legally bound, so nothing can be enforced when the mangoes do not arrive.\n\nThe concept of a contract divides into types in three ways, and that is what Concept and Types of Contract asks you to know. By form there are three types: the simple contract, which may be oral, written or implied by conduct and needs consideration; the specialty contract, which is made as a deed under seal; and the contract of record, which is an order of a court rather than an agreement of the parties. By validity, a contract is valid when everything is in order, void when it was never a contract at all, voidable when one party may set it aside, for example because of misrepresentation or duress, and unenforceable when it is good between the parties but the court will not help because of a technical fault such as the absence of a written memorandum where one is required. By formation, contracts are express where the terms are stated, implied where they come from the parties' conduct, for example a customer handing money across a counter, and quasi-contract where the law imposes an obligation to prevent one party being unjustly enriched.\n\nFor a business the practical point is that every order, hire, lease and supply agreement is built from these same elements, and the type decides what can be proved. A verbal simple contract is perfectly valid, but a dispute about its terms comes down to one person's word against another's. That is why a small firm in Montego Bay that sells on credit writes the terms down even though the law does not force it to: the writing does not make the contract, but it decides who wins the argument about it.",
+        "objectives": [
+          "Define a contract and distinguish it from a mere promise",
+          "Identify the elements required for a valid contract",
+          "Explain the types of contract by form, by validity and by formation",
+          "Apply the types to a business transaction and say what can be enforced"
+        ],
+        "concepts": [
+          "Contract",
+          "Offer",
+          "Acceptance",
+          "Consideration",
+          "Intention to create legal relations",
+          "Capacity",
+          "Simple contract",
+          "Specialty contract",
+          "Contract of record",
+          "Void",
+          "Voidable",
+          "Unenforceable",
+          "Express and implied contract"
+        ],
+        "experiment": {
+          "type": "contract-elements",
+          "description": "Contract Elements Desk: Match each requirement of a valid contract, and each type, to what it means."
+        }
+      },
+      {
+        "id": "pob-s4-2",
+        "title": "Simple Contract Characteristics and Communication",
+        "content": "A simple contract is every contract that is not made as a deed. It may be spoken, written, or made partly in words and partly by conduct, and it is the form of contract that carries nearly all of a business's daily trade: the order placed by telephone, the goods taken across the counter, the job accepted by a text message. Its name does not mean it is unimportant or informal in effect. It means only that it was not executed under seal, and it is fully enforceable in the courts once its elements are present.\n\nThe characteristics that must be present are the offer, the acceptance, consideration, the intention to create legal relations, the capacity of each party, genuine consent and legality of purpose. Capacity matters in practice: a person under eighteen does not have full capacity, so a shop that gives a minor long credit may find the debt cannot be recovered, although a minor must still pay a reasonable price for necessaries such as food, clothing and transport. Genuine consent matters too, because a signature obtained by misrepresentation, duress or undue influence can be set aside. Each of these is a characteristic of the simple contract in the same way that a roof is part of a house: leave one out and the structure does not stand.\n\nSimple Contract Characteristics and Communication belong together, because a contract is made by the exchange of the parties' words. An offer has no effect until it reaches the person it is made to: a price list on a shelf or an advertisement is normally an invitation to treat, not an offer, so the shop may refuse to sell. Acceptance must be communicated to the person who made the offer, and silence is never acceptance, so a supplier who hears nothing has no order. A counter-offer kills the original offer and puts a new one in its place. The offer may be revoked at any time before it is accepted, provided the revocation is communicated. Where the parties deal by post, an acceptance takes effect when the letter is posted; where they deal by telephone, text or email, it takes effect when it is received, so a message that never arrives is no acceptance at all.\n\nConsider what this means for a hardware store in May Pen. The store sends a contractor a WhatsApp message quoting forty bags of cement at a stated price for delivery on Tuesday. The contractor replies that he will take them. That is the acceptance, and the store now owes him the cement at that price; selling it to a walk-in customer instead is a breach. If instead the store had said nothing and the contractor had simply turned up with a truck, there would be no contract to enforce. The lesson a business draws is to state the price, the quantity, the delivery date and the payment terms in one message, to get a clear reply, and to keep the reply, because the whole contract exists in that exchange of communication.",
+        "objectives": [
+          "Define a simple contract and state how it differs from one under seal",
+          "Explain the characteristics a simple contract must have to be enforceable",
+          "Describe how an offer and an acceptance are communicated, and when they take effect",
+          "Apply the rules of communication to a business order and identify the point of no return"
+        ],
+        "concepts": [
+          "Simple contract",
+          "Invitation to treat",
+          "Counter-offer",
+          "Revocation",
+          "Silence is not acceptance",
+          "Postal rule",
+          "Capacity",
+          "Minor",
+          "Necessaries",
+          "Genuine consent"
+        ],
+        "experiment": {
+          "type": "simple-contract-check",
+          "description": "Simple Contract Check: Sort each statement into a characteristic of a simple contract or a rule about how offer and acceptance must be communicated."
+        }
+      },
+      {
+        "id": "pob-s4-3",
+        "title": "Specialty Contract Characteristics",
+        "content": "A specialty contract is a contract made under seal, which is called a deed. It is the most formal kind of agreement the law recognises, and it exists for the promises that must be certain: the transfer of land, a mortgage, a long lease, the appointment of a trustee, a power of attorney and a deed of gift. A simple contract is proved by showing offer, acceptance and consideration. A deed is proved by showing that it was executed in the proper form, and the law treats that form as sufficient evidence that the parties meant what they signed. Specialty Contract Characteristics are simply that formality spelled out.\n\nThe characteristics of a specialty contract follow from its form. It must be in writing, on paper, and it must be signed by the party who is to be bound. The signature must be attested, which in Jamaica normally means signed in the presence of a witness such as a Justice of the Peace or an attorney, and the deed must be delivered, meaning that the party puts it into effect rather than keeping it as a draft. Because the deed is sealed, consideration does not have to be proved: the seal itself is taken as the consideration, which is why a deed can make a binding promise to give something for nothing, a thing a simple contract cannot do. A party who has executed a deed is also estopped from denying the statements in it, so a later claim that the document does not mean what it says is very hard to run.\n\nThe consequences of the form are real for a business. A specialty contract carries a longer limitation period: in Jamaica a claim on a simple contract must be brought within six years, while a claim on a contract under seal may be brought within twelve. It is also harder to attack, which is exactly why banks, building societies and attorneys insist on a deed for a mortgage or a transfer. The cost is in the formality. A deed must be drawn up properly, signed and witnessed, and where land is involved it must be stamped and registered before it can be relied on, so a deed costs more and takes longer than a written simple contract and is never used for an ordinary sale of goods.\n\nPicture a family in Brown's Town, St Ann, where the parents are transferring a house lot to their son. An attorney draws up the instrument, the parents sign before a Justice of the Peace, the document is stamped and lodged for registration, and the son's title is recorded. If the parents later change their minds and say the transfer was a gift that was never completed, the deed answers them: it was written, signed, witnessed, delivered and registered. That is the trade a business makes when it chooses a specialty contract - more formality and more cost up front, in exchange for a promise that is very difficult to dispute later.",
+        "objectives": [
+          "Define a specialty contract and distinguish it from a simple contract",
+          "Describe the formal characteristics a deed must satisfy",
+          "Explain why consideration need not be proved on a deed",
+          "State when a business should use a specialty contract and what it costs"
+        ],
+        "concepts": [
+          "Specialty contract",
+          "Deed",
+          "Seal",
+          "Execution",
+          "Attestation",
+          "Delivery",
+          "Estoppel",
+          "Consideration",
+          "Limitation period",
+          "Registration of title"
+        ],
+        "experiment": {
+          "type": "deed-or-simple",
+          "description": "Deed or Simple: Sort each feature into the specialty contract (a deed) or the simple contract."
+        }
+      },
+      {
+        "id": "pob-s4-4",
+        "title": "Contract Termination and Application",
+        "content": "Contract Termination and Application begins with a simple idea: a contract ends when the parties are discharged from their obligations, and the law recognises a fixed set of ways in which that happens. The first and most common is performance: both sides do what they promised, the goods are delivered and paid for, and the contract is at an end. The second is agreement: the parties may agree to release each other, or to replace the old contract with a new one, which is why a signed variation is worth having. The third is breach, where one party fails to perform and the other is entitled to treat the contract as at an end and to claim for the loss. The fourth is frustration, the fifth is lapse of time, and the sixth is operation of law, which covers death where the contract depended on the personal skill of the person who died, and insolvency, where a trustee or liquidator steps into the contract.\n\nFrustration deserves care because it is narrower than most people assume. A contract is frustrated when an event outside the control of both parties, and not provided for in the contract, makes performance impossible or turns it into something radically different from what was agreed. A hurricane that destroys the hall booked for a function, a change in the law that makes the goods illegal to export, or the death of the only person who could paint a portrait will frustrate a contract. A rise in the price of materials, a delay that costs more, or a customer who no longer wants the goods will not: those are the ordinary risks a business takes, and the contract stands. Lapse of time ends a contract that was made for a fixed period, such as a one-year lease or a supply agreement for twelve months, which simply runs out.\n\nWhen a contract is terminated by breach, the innocent party has remedies, and the purpose of the remedies is compensation rather than punishment. Damages are the usual remedy: the court awards the sum that puts the innocent party in the position they would have been in had the contract been performed, limited to losses that were foreseeable when the contract was made, and reduced by anything the innocent party could reasonably have done to keep the loss down. Specific performance is an order to do what was promised, granted where money would not be enough, as with a contract for land or for a unique item. An injunction restrains a party from breaking a negative promise. Rescission puts the parties back where they started, and quantum meruit pays for work actually done where the contract has ended before completion.\n\nThe application of these rules is where the marks are won, because a real dispute usually mixes two or three of them. A Kingston contractor is engaged to build an extension for a hotel and, halfway through, a government order closes the site for six months; the contract may be frustrated, and the contractor can recover for the work already done. A supplier of kitchen equipment delivers three weeks late and the hotel loses a booked function; that is a breach, and the hotel can claim the profit it lost, provided the loss was foreseeable and it took reasonable steps to find another supplier. A shop lease simply reaches its last day and the tenant must leave; that is lapse of time, and no one has broken anything. Reading the facts to decide which of these is happening, and then which remedy follows, is the skill the topic asks for.",
+        "objectives": [
+          "Identify the ways in which a contract may be terminated or discharged",
+          "Explain frustration and distinguish it from ordinary commercial risk",
+          "Describe the remedies available for breach of contract",
+          "Apply the rules of termination to a stated business dispute and name the remedy"
+        ],
+        "concepts": [
+          "Discharge of contract",
+          "Performance",
+          "Agreement",
+          "Breach",
+          "Frustration",
+          "Lapse of time",
+          "Operation of law",
+          "Damages",
+          "Mitigation of loss",
+          "Specific performance",
+          "Injunction",
+          "Rescission",
+          "Quantum meruit"
+        ],
+        "experiment": {
+          "type": "contract-ending",
+          "description": "End of the Road: Match each way a contract can end to the business situation that shows it."
+        }
+      },
+      {
+        "id": "pob-s4-5",
+        "title": "Necessity of Business Documentation",
+        "content": "Business documentation is the written record of what a business does: what it bought, from whom, at what price, what it sold, to whom, when it was paid and what is still owed. The Necessity of Business Documentation is not a matter of tidiness or of appearing professional. A business that cannot produce the documents cannot prove its own transactions, and in a dispute, a tax enquiry, an insurance claim or a loan application the document is the only thing that counts. Memory fades, staff leave, and a customer who was a friend in March can be a stranger in court in November.\n\nDocumentation is necessary for five separate reasons. It is required by law: a company must keep proper accounting records, every business registered for General Consumption Tax must keep records that support its returns and produce them to Tax Administration Jamaica, and employers must keep payroll records for income tax and National Insurance Scheme contributions. It is necessary as evidence, because a written record is what proves a debt or a delivery when the other party denies it. It is necessary for credit, because a bank or a supplier lends against records and not against assurances. It is necessary for control, because a business cannot know its stock, its cost per item or which of its activities makes money without written figures. And it is necessary for continuity and for insurance, because a policyholder who has lost stock in a fire or a hurricane must be able to show what was there.\n\nTake a small firm in Ocho Rios that sells craft work to visitors and supplies two hotels. Suppose it keeps nothing but a notebook of totals. It cannot show the input tax it paid on materials, so it overpays GST or is assessed for more. It cannot prove the balance a hotel owes it, so the debt is written off. It cannot show a bank three years of sales, so the loan to buy a second shop is refused. When a storm takes the roof off the store, the insurer asks for a stock list and purchase invoices, and without them the claim is settled at a fraction or refused. And it cannot tell whether the shop or the hotel trade is the part that pays, because it has never separated them.\n\nThe cost of the absence shows up at the worst moment. A higgler who supplies a hotel on credit with no invoice has nothing to take to court and nothing to show the tax authority. A business whose records are missing is exposed to an assessment based on the tax authority's estimate rather than its own figures. Set against that, the cost of documentation is small: a pre-printed invoice book, a file for purchase invoices, a cash book and a bank statement reconciled every month will carry a small firm a long way, and the necessity of the habit is proved the first time someone disputes a payment.",
+        "objectives": [
+          "Define business documentation and state what it records",
+          "Explain the legal reasons why a business must keep records",
+          "Describe how documentation supports credit, control, insurance and continuity",
+          "Assess what a stated small business loses by keeping no records"
+        ],
+        "concepts": [
+          "Business documentation",
+          "Accounting records",
+          "General Consumption Tax",
+          "Tax Administration Jamaica",
+          "National Insurance Scheme",
+          "Evidence of debt",
+          "Input tax",
+          "Stock record",
+          "Audit trail",
+          "Reconciliation"
+        ],
+        "experiment": {
+          "type": "why-keep-records",
+          "description": "Why Keep Records: Sort each reason for business documentation into what the law demands or what the business itself needs to run."
+        }
+      },
+      {
+        "id": "pob-s4-6",
+        "title": "Preparation of Business Documents",
+        "content": "The Preparation of Business Documents follows the order in which a sale actually happens, and each document has one job. It begins with a quotation, which states the price and the terms the business is willing to offer. The customer then sends a purchase order, which is the customer's offer to buy on those terms. When the goods leave, a delivery note travels with them and is signed by the person who receives them, which proves what was delivered and when. The invoice then claims the money: it sets out what was sold, the quantity, the unit price, the total, any General Consumption Tax charged separately, the terms of payment and the date by which payment is due. A receipt acknowledges the money when it is paid, and a statement of account, sent at the end of each month, lists the invoices, the payments and the balance still owed.\n\nTwo more documents exist to correct and to claim. A credit note is issued by the seller when the customer has been overcharged, has returned goods or has been allowed a discount; it reduces the amount owed and must never be replaced by altering the original invoice. A debit note is issued when a customer has been undercharged or when additional charges such as transport are due. A business also prepares documents for itself rather than for the customer: the petty cash voucher for small payments, the stock card for goods in and out, the wage sheet, and the bank reconciliation that proves the cash book agrees with the bank statement.\n\nThe rules for preparation are simple and a business ignores them at its own cost. Every document must be complete and accurate, with the correct name and address of both parties, the date, a full description of the goods or service, the quantity, the unit price and the extended total. Documents should be pre-numbered and used in sequence, so that a missing number is visible and nothing can be slipped in or removed. Each one must be signed or initialled by a person with authority to do so. A copy must be kept for the seller and one given to the customer, and the copies must be filed so that any document can be found by its number, its date or the customer's name. Errors are corrected by credit note or debit note, with a reason recorded, and never by writing over the original.\n\nA hardware store in Mandeville shows how the chain works in one month. The store quotes a contractor for fifty sheets of plywood. The contractor sends a purchase order for forty. The supplier's delivery note is signed at the loading bay, and two sheets are found damaged, so a credit note is issued for them. The invoice then charges for thirty-eight sheets with the GST shown as a separate line, because a business customer needs that figure to claim the tax. At month end the statement of account shows the contractor the invoice, the credit note and the balance. If the store had altered the original invoice instead of issuing a credit note, the contractor's books and the store's books would never agree, and the argument would end in front of an auditor or a judge.",
+        "objectives": [
+          "List the business documents in the order in which a sale produces them",
+          "State the purpose of each document and the information it must carry",
+          "Explain the rules for preparing, numbering, correcting and filing documents",
+          "Apply the rules to a stated transaction and identify which document answers which question"
+        ],
+        "concepts": [
+          "Quotation",
+          "Purchase order",
+          "Delivery note",
+          "Invoice",
+          "Receipt",
+          "Statement of account",
+          "Credit note",
+          "Debit note",
+          "Pre-numbering",
+          "General Consumption Tax",
+          "Petty cash voucher",
+          "Bank reconciliation"
+        ],
+        "experiment": {
+          "type": "document-trail",
+          "description": "Document Trail: Put the documents of a sale in the order a business prepares them, from the quotation to the statement of account."
+        }
+      },
+      {
+        "id": "pob-s4-7",
+        "title": "Principles of Insurance",
+        "content": "Insurance is a way of spreading risk. Many people each pay a small sum, the premium, into a common fund, and the few who suffer a loss are paid out of that fund. The insurer holds and manages the fund, and its profit comes from collecting more in premiums than it pays in claims and expenses. The arrangement works because the losses of the many are predictable in total even though no one can say whose shop will burn. A business buys insurance not because it expects to claim, but because one uninsured fire or hurricane could end it, and the premium turns an unknown and possibly fatal loss into a known and affordable cost.\n\nThe Principles of Insurance are the rules that decide whether a claim is paid. Insurable interest means the policyholder must stand to lose money if the event happens: a shopkeeper can insure her own stock, and cannot insure her neighbour's shop, because she would gain from its loss. Utmost good faith requires both sides to disclose every material fact, and a policyholder who hides that the building is used to store paint may find the policy avoided. Indemnity means a fire or motor policy puts the policyholder back in the financial position they were in before the loss, no better and no worse, so a claim cannot be a source of profit; life and personal accident policies are the exception, because a life cannot be valued and those policies pay the sum insured. Contribution applies where two policies cover the same loss, and the insurers share it between them. Subrogation means that once the insurer has paid, it takes over the policyholder's right to recover from the person who caused the loss. Proximate cause means the nearest effective cause decides whether the policy responds, so a loss caused by a storm is judged as a storm even if the goods were also badly packed. And mitigation requires the policyholder to take reasonable steps to limit the loss rather than stand and watch it grow.\n\nA policyholder in Portland after a hurricane shows how the principles work together. The storm takes the roof off her shop. She telephones her broker the same day and gives notice of the claim. She moves the stock that survived into a dry room and covers what is left, because she must mitigate the loss. She does not throw away the damaged stock, because the loss adjuster will want to see it. She produces the stock list, the purchase invoices and the policy schedule. The adjuster applies indemnity, valuing the stock at what it would cost to replace less the wear already on it, checks that the storm was the proximate cause of the damage rather than, say, a leaking pipe, and deducts the excess stated in the schedule. If the sum insured had been set at half the real value of the stock, the principle of average would apply and she would bear half of every loss herself, which is why under-insuring to save premium is a false economy.\n\nTwo practical lessons follow for a business. The first is that the policy is only as good as the facts disclosed on the proposal form, so every question must be answered fully and any change in the risk, such as a new line of stock or a new vehicle, must be reported to the insurer. The second is that the principles favour the business that keeps records: an insurer pays on evidence, and the policyholder who can produce invoices, a stock list and photographs is paid far faster than one who can only describe what used to be on the shelf.",
+        "objectives": [
+          "Explain how insurance spreads risk and why a business buys it",
+          "State and explain the principles of insurance",
+          "Apply the principles to a claim made after a hurricane",
+          "Explain why under-insurance and non-disclosure reduce or defeat a claim"
+        ],
+        "concepts": [
+          "Insurance",
+          "Premium",
+          "Risk pooling",
+          "Insurable interest",
+          "Utmost good faith",
+          "Indemnity",
+          "Contribution",
+          "Subrogation",
+          "Proximate cause",
+          "Mitigation of loss",
+          "Excess",
+          "Average",
+          "Sum insured"
+        ],
+        "experiment": {
+          "type": "claim-principles",
+          "description": "Claim Desk: Match each principle of insurance to the claim situation it decides."
+        }
+      },
+      {
+        "id": "pob-s4-8",
+        "title": "Insurance Policies and Trade Facilitation",
+        "content": "The insurance policy is the written contract of insurance, and it is built from a few parts. The proposal form records what the policyholder told the insurer. The cover note is temporary proof of cover while the policy is being prepared. The schedule sets out the policyholder's name, the property or liability insured, the sum insured, the premium, the period of cover and the excess. The conditions state what the policyholder must do, such as giving notice of a loss and keeping records. The exclusions state what is not covered, for example war, ordinary wear and tear, or goods left in an unlocked vehicle. The policy is only as wide as those clauses, which is why a business reads the exclusions before it signs rather than after a loss. Insurance Policies and Trade Facilitation is therefore two things at once: the document a business buys, and the cover that lets its goods cross a border.\n\nA business chooses among several types of policy. Fire insurance covers damage to buildings, stock and equipment, and a consequential loss policy covers the profit and the fixed costs lost while the business is out of action. Marine cargo insurance covers goods in transit by sea, air or road. Motor insurance is compulsory for third-party injury and damage in Jamaica, and a trader who delivers by van needs cover for the goods as well as the vehicle. Public liability covers injury or damage suffered by customers and visitors on the premises. Employers' liability covers claims by employees injured at work. Fidelity guarantee covers loss caused by the dishonesty of an employee who handles cash or stock, and export credit insurance covers a foreign buyer who fails to pay.\n\nInsurance is also one of the things that makes trade possible, and that is what trade facilitation means in practice. A buyer in another country will not send money to a seller he has never met unless the goods are insured, because the sea voyage is long and the loss would fall on someone. The terms of sale decide who arranges the cover. Under CIF, cost, insurance and freight, the seller arranges and pays for the insurance to the port of destination, and the buyer takes over from there. Under FOB, free on board, the seller's responsibility ends when the goods are on board the vessel and the buyer insures from that point. The policy or the certificate of insurance travels with the shipping documents, and the bank that finances the shipment will not release the documents without it. Insurance is therefore part of the paperwork that lets a Jamaican exporter be paid, and part of what lets a bank lend against goods it never sees.\n\nA Blue Mountain coffee exporter shipping to Miami shows the whole chain. The exporter sells under CIF, so it takes out a marine cargo policy naming the consignment, the voyage, the sum insured at the invoice value plus freight and a margin, the risks covered and the excess. The certificate of insurance is passed to the bank with the bill of lading and the invoice. When a pallet is dropped at the wharf and the cases are crushed, the exporter notifies the insurer, a surveyor inspects the damage, and the claim is paid on the surveyor's report. Had the goods been sold FOB, the buyer would have arranged the cover and the claim would have been the buyer's. Either way, the trade went ahead because someone had insured the goods, and the same principle carries goods across CARICOM as surely as it carries them across the Caribbean Sea.",
+        "objectives": [
+          "Identify the parts of an insurance policy and explain what each does",
+          "Describe the types of policy a business may need and the risk each covers",
+          "Explain how insurance and the terms of sale facilitate local and overseas trade",
+          "Apply the CIF and FOB terms of sale to a stated shipment and say who insures"
+        ],
+        "concepts": [
+          "Insurance policy",
+          "Schedule",
+          "Exclusions",
+          "Consequential loss",
+          "Marine cargo insurance",
+          "Public liability",
+          "Fidelity guarantee",
+          "Export credit insurance",
+          "CIF",
+          "FOB",
+          "Certificate of insurance",
+          "Trade facilitation"
+        ],
+        "experiment": {
+          "type": "policy-picker",
+          "description": "Policy Picker: Match each type of insurance policy to the risk it covers, and each term of sale to who arranges the cover."
+        }
+      }
+    ]
   },
   {
     "id": "pob-sec-5",
@@ -404,7 +634,7 @@
       {
         "id": "pob-s7-4",
         "title": "Transport Documents",
-        "content": "Transport Documents do three jobs at once. They are a receipt, because the carrier signs to say the goods have been received in the stated condition and quantity. They are evidence of the contract of carriage, setting out where the goods are going, who is paying the freight and what the carrier has agreed to do. And some of them are documents of title, which means whoever holds the document can claim the goods - which is what allows goods to be bought and sold while they are still at sea. Without the right papers a consignment cannot be loaded, insured, paid for or cleared, however good the goods themselves may be.\n\nAt sea the central document is the bill of lading. It is issued by the shipping line, it names the shipper, the consignee, the port of loading and discharge, the number of packages and their marks, and it can be negotiable, so that the holder can endorse it to a buyer. A bill of lading marked clean states that the goods were received in apparent good order; one carrying a clause noting torn cartons or wet cases is described as dirty or claused, and a bank may refuse to pay against it. A sea waybill does the same job of receipt and contract but is not a document of title, so it is used when the goods are going to a known consignee and no payment against documents is needed. For air freight the equivalent is the air waybill, which is a non-negotiable consignment note rather than a title document.\n\nThe other documents complete the set. The commercial invoice states what is sold, the price, the currency and the terms of sale, and it is the basis on which customs values the goods. The packing list shows what is inside each carton, with weights and measurements, so that a case can be found without unpacking the whole container. The certificate of origin proves where the goods were made, which decides whether a CARICOM preferential rate applies. The freight manifest lists everything on the vessel; the delivery note proves what was handed over; the insurance certificate shows the goods are covered; and the customs declaration is the importer's formal statement of what is being brought in and what duty is offered. Plants, meat and other controlled goods also need a permit or a health certificate.\n\nConsider an importer in Kingston bringing in a container of household goods from Miami. The shipping line releases the container against the bill of lading, which is why the original must be surrendered and why a lost original is a serious difficulty. A customs broker lodges the declaration with the commercial invoice and the packing list, and the invoice value, the freight and the insurance together make up the customs value on which duty and general consumption tax are charged. If the description on the invoice does not match the packing list, or the weights are wrong, the container is held, and the importer pays storage charges for every day it sits at the port. The lesson is plain: a transport document is not paperwork, it is the key that lets the goods move.",
+        "content": "Transport Documents do three jobs at once. They are a receipt, because the carrier signs to say the goods have been received in the stated condition and quantity. They are evidence of the contract of carriage, setting out where the goods are going, who is paying the freight and what the carrier has agreed to do. And some of them are documents of title, which means whoever holds the document can claim the goods - which is what allows goods to be bought and sold while they are still at sea. Without the right papers a consignment cannot be loaded, insured, paid for or cleared, however good the goods themselves may be.\n\nAt sea the central document is the bill of lading. It is issued by the shipping line, it names the shipper, the consignee, the port of loading and discharge, the number of packages and their marks, and it can be negotiable, so that the holder can endorse it to a buyer. A bill of lading marked clean states that the goods were received in apparent good order; one carrying a clause noting torn cartons or wet cases is described as dirty or claused, and a bank may refuse to pay against it. A sea waybill does the same job of receipt and contract but is not a document of title, so it is used when the goods are going to a known consignee and no payment against documents is needed. For air freight the equivalent is the air waybill, which is a non-negotiable consignment note rather than a title document.\n\nThe other documents complete the set. The commercial invoice states what is sold, the price, the currency and the terms of sale, and it is the basis on which customs values the goods. The packing list shows what is inside each carton, with weights and measurements, so that a case can be found without unpacking the whole container. The certificate of origin proves where the goods were made, which decides whether a CARICOM preferential rate applies. The freight manifest lists everything on the vessel; the delivery note proves what was handed over; the insurance certificate shows the goods are covered; and the customs declaration is the importer's formal statement of what is being imported and of the duty and taxes claimed or payable on it. Plants, meat and other controlled goods also need a permit or a health certificate.\n\nConsider an importer in Kingston bringing in a container of household goods from Miami. The shipping line releases the container against the bill of lading, which is why the original must be surrendered and why a lost original is a serious difficulty. A customs broker lodges the declaration with the commercial invoice and the packing list, and the invoice value, the freight and the insurance together make up the customs value on which duty and general consumption tax are charged. If the description on the invoice does not match the packing list, or the weights are wrong, the container is held, and the importer pays storage charges for every day it sits at the port. The lesson is plain: a transport document is not paperwork, it is the key that lets the goods move.",
         "objectives": [
           "State the purpose of each document used in moving goods",
           "Distinguish a bill of lading from a sea waybill and an air waybill",
@@ -554,7 +784,7 @@
       {
         "id": "pob-s7-10",
         "title": "Information Technology in Logistics",
-        "content": "Information Technology in Logistics turns the paperwork and the guesswork of a supply chain into shared, timely data. Every movement of goods produces a fact - what was ordered, what arrived, where a truck is, what is left on the shelf - and information technology is what records that fact once and makes it visible to everyone who needs it. Without it a business runs on telephone calls, paper delivery notes and a stock count at the end of the month, and it learns about a shortage when a customer asks for something it does not have.\n\nThe systems are usually described by what they manage. A warehouse management system records where every item is kept, directs the picker along the shortest route, and keeps the stock count accurate as goods come in and go out. A transport management system plans loads and routes, records the cost of each trip and tracks delivery against the promise. An enterprise resource planning system joins purchasing, stock, sales, production and accounts in one database, so that a sale reduces stock and raises an invoice in the same moment. Electronic data interchange, and the application programming interfaces that have largely replaced it, send orders, invoices and shipping notices from one business's system to another's without anyone retyping them.\n\nThe devices at the sharp end matter just as much. A barcode on every case, read by a scanner at goods-in and again at dispatch, tells the system what has arrived and what has left, and it is the cheapest way for a small firm to stop relying on memory. An RFID tag carries the same information and can be read without line of sight, so a whole pallet can be checked at once as it passes a reader. GPS tracking and telematics in the vehicles show where each truck is, how it is being driven and when it will actually arrive, and a mobile app lets the driver capture a signature as proof of delivery. Point-of-sale data feeds straight back into replenishment, so what sold on Saturday is ordered on Sunday.\n\nThe benefits are fewer stockouts, less overstocking, faster order processing, lower paperwork and error rates, real-time visibility of a shipment for both the business and its customer, and the data on which decisions about routes, suppliers and stock levels are made. In the Caribbean the gains are practical: a Jamaican distributor scanning cases at goods-in and again at dispatch knows within the hour what is short, and a small firm can begin with a barcode scanner and a laptop before it ever buys an ERP system. The difficulties are real too. The systems cost money and staff must be trained to use them, electricity and internet connections are not always reliable, customer and business data must be protected, and a business that depends entirely on a system that fails has no way to trade - which is why backups, security and a manual fallback are part of the plan and not an afterthought.",
+        "content": "Information Technology in Logistics turns the paperwork and the guesswork of a supply chain into shared, timely data. Every movement of goods produces a fact - what was ordered, what arrived, where a truck is, what is left on the shelf - and information technology is what records that fact once and makes it visible to everyone who needs it. Without it a business runs on telephone calls, paper delivery notes and a stock count at the end of the month, and it learns about a shortage when a customer asks for something it does not have.\n\nThe systems are usually described by what they manage. A warehouse management system records where every item is kept, directs the picker along the shortest route, and keeps the stock count accurate as goods come in and go out. A transport management system plans loads and routes, records the cost of each trip and tracks delivery against the promise. An enterprise resource planning system joins purchasing, stock, sales, production and accounts in one database, so that a sale reduces stock and raises an invoice in the same moment. Electronic data interchange and application programming interfaces are two parallel routes for the same job: sending orders, invoices and shipping notices from one business's system to another's without anyone retyping them. EDI remains the standard for ocean freight, customs and retail replenishment, while an API is the newer route a business uses when it wants its own system to read and write another's data directly.\n\nThe devices at the sharp end matter just as much. A barcode on every case, read by a scanner at goods-in and again at dispatch, tells the system what has arrived and what has left, and it is the cheapest way for a small firm to stop relying on memory. An RFID tag carries the same information and can be read without line of sight, so a whole pallet can be checked at once as it passes a reader. GPS tracking and telematics in the vehicles show where each truck is, how it is being driven and when it will actually arrive, and a mobile app lets the driver capture a signature as proof of delivery. Point-of-sale data feeds straight back into replenishment, so what sold on Saturday is ordered on Sunday.\n\nThe benefits are fewer stockouts, less overstocking, faster order processing, lower paperwork and error rates, real-time visibility of a shipment for both the business and its customer, and the data on which decisions about routes, suppliers and stock levels are made. In the Caribbean the gains are practical: a Jamaican distributor scanning cases at goods-in and again at dispatch knows within the hour what is short, and a small firm can begin with a barcode scanner and a laptop before it ever buys an ERP system. The difficulties are real too. The systems cost money and staff must be trained to use them, electricity and internet connections are not always reliable, customer and business data must be protected, and a business that depends entirely on a system that fails has no way to trade - which is why backups, security and a manual fallback are part of the plan and not an afterthought.",
         "objectives": [
           "Explain how information technology supports logistics",
           "Describe the main systems used to manage stock, transport and orders",

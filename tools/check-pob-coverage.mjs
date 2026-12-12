@@ -14,8 +14,9 @@
 //      the derived data reds here. The double-count check is separate from the total: a total can
 //      agree with itself while one topic sits in the list twice.
 //   2. the shipped modules are the owner's ten sections: ids `pob-sec-1` … `pob-sec-10` in the
-//      owner's order, titles VERBATIM from the owner's headings. An empty section is still a
-//      section — S4 and S7 ship with no lesson and are asserted to be present, not skipped.
+//      owner's order, titles VERBATIM from the owner's headings. Every section is asserted to be
+//      present, not skipped. S4 and S7 shipped with no lesson until slices 2 and 3 filled them, and
+//      every one of the ten now holds at least one.
 //   3. every one of the eighteen pre-slice lesson ids appears EXACTLY ONCE across the ten sections,
 //      and sits in the section the re-home table names for it. A deleted lesson and a lesson moved
 //      to the wrong section are two different defects and are caught by two different assertions.
@@ -94,9 +95,10 @@ export const EXPECTED_PER_SECTION = { 1: 12, 2: 18, 3: 13, 4: 8, 5: 13, 6: 11, 7
 // The eighteen lesson ids that existed before the re-home, and the section each one now lives in
 // (the lead's re-home table of 2026-12-04, unchanged). Lesson ids are identity: none of these is
 // renamed, re-keyed or split by the re-home, and this table is how that is asserted rather than
-// assumed. S4 still has no lesson at all — the honest result, not a gap to paper over. S7 was empty
-// too until slice 2 built its ten lessons; those are new ids, so they are on record in
-// BUILT_AFTER_REHOME below rather than in this table, which stays exactly the pre-slice eighteen.
+// assumed. S4 and S7 shipped with no lesson at all, which was the honest result and not a gap to
+// paper over; slice 2 built S7's ten lessons and slice 3 built S4's eight, and those are new ids,
+// so they are on record in BUILT_AFTER_REHOME below rather than in this table, which stays exactly
+// the pre-slice eighteen.
 export const HOME = {
   "pob-l1-1": 1, "pob-l1-2": 1, "pob-l1-3": 1,
   "pob-l5-1": 2, "pob-l5-2": 2, "pob-l5-3": 2,
@@ -116,6 +118,10 @@ export const HOME = {
 export const BUILT_AFTER_REHOME = {
   "pob-s7-1": 7, "pob-s7-2": 7, "pob-s7-3": 7, "pob-s7-4": 7, "pob-s7-5": 7,
   "pob-s7-6": 7, "pob-s7-7": 7, "pob-s7-8": 7, "pob-s7-9": 7, "pob-s7-10": 7,
+  // Slice 3, Section 4 Legal Aspects of Business: eight lessons, one per owner topic, in the
+  // owner's order. New identity, never renamed, re-keyed or split.
+  "pob-s4-1": 4, "pob-s4-2": 4, "pob-s4-3": 4, "pob-s4-4": 4,
+  "pob-s4-5": 4, "pob-s4-6": 4, "pob-s4-7": 4, "pob-s4-8": 4,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -145,6 +151,8 @@ export const TAUGHT_BY_NAME_PIN = [
   "Business Careers",
   "Business Stakeholders",
   "Chain of Distribution Links",
+  "Concept and Types of Contract",
+  "Contract Termination and Application",
   "Direct and Indirect Taxes",
   "Distribution Problems",
   "Education and Economic Development",
@@ -156,6 +164,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Impact on Business Competitiveness",
   "Information Sources for Research",
   "Information Technology in Logistics",
+  "Insurance Policies and Trade Facilitation",
   "Job Description and Person Specification",
   "Leadership Styles",
   "Logistics and Supply Chain Operations",
@@ -165,7 +174,10 @@ export const TAUGHT_BY_NAME_PIN = [
   "Marketing Activities",
   "Mitigating Distribution Problems",
   "Multimodal and Intermodal Transport",
+  "Necessity of Business Documentation",
   "Planning and Business Operations",
+  "Preparation of Business Documents",
+  "Principles of Insurance",
   "Private and Public Sectors",
   "Purpose of a Business Plan",
   "Purposes of Taxation",
@@ -173,7 +185,9 @@ export const TAUGHT_BY_NAME_PIN = [
   "Role of Transport in Marketing",
   "Sales Promotion Methods",
   "Short and Long-Term Financing",
+  "Simple Contract Characteristics and Communication",
   "Social Services",
+  "Specialty Contract Characteristics",
   "Staff Induction and Succession Planning",
   "Supply Chain Advantages and Challenges",
   "Teamwork",
@@ -469,8 +483,14 @@ const lastHomedLesson = () => {
   return ids.filter((id) => HOME[id] === maxSection)[0];
 };
 const firstHomedLesson = () => Object.keys(HOME).find((id) => HOME[id] === 1);
-/** A section that holds no lesson — the derived target for the "move it somewhere wrong" control. */
-const emptySectionId = (st) => (st.modules.find((m) => lessonsOf(m).length === 0) || {}).id;
+/**
+ * A section that is NOT the lesson's own home — the derived target for the "move it somewhere
+ * wrong" control. It used to be "a section holding no lesson", which expired the moment the last
+ * empty section (S4) was filled by slice 3; the assertion the control is aimed at is unchanged, so
+ * the target is re-derived rather than the control retired.
+ */
+const otherSectionId = (st, homeModuleId) =>
+  (st.modules.find((m) => m.id !== homeModuleId && lessonsOf(m).length > 0) || {}).id;
 
 export const RED_CONTROLS = {
   // A lesson deleted: the "exactly once" assertion, and nothing else, must bite.
@@ -490,8 +510,8 @@ export const RED_CONTROLS = {
     const id = lastHomedLesson();
     const lesson = lessonIn(st, id);
     if (!lesson) throw new Error(`no lesson ${id} — the control has gone stale`);
-    const target = emptySectionId(st);
-    if (!target) throw new Error("no empty section to move a lesson into — the control has gone stale");
+    const target = otherSectionId(st, `pob-sec-${HOME[id]}`);
+    if (!target) throw new Error(`no other section to move ${id} into — the control has gone stale`);
     for (const m of st.modules) m.lessons = lessonsOf(m).filter((l) => l.id !== id);
     moduleOf(st, target).lessons.push(lesson);
   },
