@@ -325,7 +325,258 @@
   {
     "id": "pob-sec-7",
     "title": "Logistics and Supply Chain",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "pob-s7-1",
+        "title": "Logistics and Supply Chain Operations",
+        "content": "Logistics is the part of a business that plans, moves and stores goods so that they reach the customer in the right quantity, at the right place, at the right time and at a reasonable cost. It covers the inbound movement of raw materials and bought-in goods into the business, everything held or handled inside it, and the outbound movement of finished goods to the customer. A supply chain is wider than logistics: it is the whole network of suppliers, carriers, warehouses and shops through which a product passes from its raw state to the final consumer, together with the information and the money that flow in the opposite direction. Logistics and Supply Chain Operations is therefore the day-to-day work of running that network - ordering, receiving, storing, picking, packing, dispatching, tracking and taking back returns.\n\nTake a Jamaican manufacturer of pepper sauces in Kingston. Peppers and escallion come from farms in St Elizabeth and Clarendon, bottles from a glass supplier, labels from a printer and cartons from a packaging firm. Procurement, or purchasing, decides how much of each to order and when, so that production never stops but cash is not tied up in a warehouse full of stock. Goods are received, checked against the order and stored. Finished cases are picked against customers' orders, packed, loaded and carried by truck to a supermarket chain's branches in Montego Bay, Ocho Rios and Mandeville, or delivered to the port for export. Every one of those steps costs money and takes time, and the customer judges the whole chain by the final delivery.\n\nThe operations of the chain are easier to see when they are listed. Inbound logistics brings materials in; warehousing holds them in a known place; stock control records what is there; production support makes sure the line has materials when it needs them; order processing turns a customer's request into a picking list; outbound logistics delivers it; and reverse logistics handles damaged goods, returns and empty containers. Alongside the goods run two other flows. Information flows backwards from the customer as orders, forecasts and complaints, and forwards as stock levels, dispatch notices and delivery times. Money flows the other way as payment for suppliers and payment from customers, which is why credit terms agreed with a supplier are part of the logistics plan and not only an accounting matter.\n\nA business measures its logistics so that it can improve it. Order cycle time is the time from the customer's order being received to the goods arriving, and on-time delivery records how often the promised date was kept. The fill rate is the share of ordered items actually supplied, and stock accuracy compares the records with what is really on the shelf. Damage rate, the cost of carrying stock, and the cost per case delivered complete the picture. A high fill rate with a slow order cycle, or a low cost with frequent stockouts, shows where the chain is weak. Good Logistics and Supply Chain Operations balance service against cost rather than buying one with the other, because a delivery that is cheap but late loses the customer just as surely as one that is never made.",
+        "objectives": [
+          "Define logistics and the supply chain and distinguish the two",
+          "Describe the operations that move goods from a supplier to a customer",
+          "Identify the information and money flows that run alongside the goods",
+          "Explain the measures a business uses to judge its logistics performance"
+        ],
+        "concepts": [
+          "Logistics",
+          "Supply chain",
+          "Inbound logistics",
+          "Outbound logistics",
+          "Procurement",
+          "Warehousing",
+          "Stock control",
+          "Order cycle time"
+        ],
+        "experiment": {
+          "type": "logistics-flow",
+          "description": "Logistics Chain Sorter: Sort each activity into inbound logistics, storage or outbound logistics and see which link of the chain it belongs to."
+        }
+      },
+      {
+        "id": "pob-s7-2",
+        "title": "Chain of Distribution Links",
+        "content": "The Chain of Distribution Links is the route a product travels from the producer to the final consumer, and each link in it is an intermediary that performs a job the producer would otherwise have to do. The chain may be short or long. In a direct, or zero-level, channel the producer sells straight to the consumer - at the factory gate, at a market stall, through a shop the producer owns or through its own website. In a one-level channel a retailer stands between them. A two-level channel adds a wholesaler, and a longer chain may also use an agent or broker who negotiates sales without ever owning the goods. The number of links is the length of the channel, and each link takes a trade margin for the work it does.\n\nEach intermediary performs a function that has to be performed by somebody. A wholesaler buys in bulk, breaks the bulk into the smaller quantities a shop can afford, stores the stock, delivers it, often gives credit, and passes back information about what is selling and what customers are asking for. A retailer holds a range of goods in one place, displays them, advises the customer, sells in single units and takes the risk that the goods may not sell. An agent or broker brings buyer and seller together, negotiates the price and the terms and earns a commission, but does not take title to the goods, so it carries less risk than a wholesaler.\n\nA Jamaican example shows how one producer can use several chains at once. A manufacturer of sweet potato chips in Manchester sells direct to two supermarket chains, which is a one-level channel, because those buyers are large enough to deal with the factory themselves. It sells through a wholesaler to the small rural shops that could never order a full pallet, and it sells direct to customers who order online, which is a zero-level channel, and to Jamaicans abroad who buy by the case. The same product, the same factory, three different chains - each chosen because of the size of the order, the distance and the service the buyer needs.\n\nChoosing a chain is a decision about cost, coverage and control. Intermediaries give the producer wider coverage at a lower selling cost per unit, because the producer deals with a few buyers instead of hundreds of shops, and they can hold stock the producer cannot afford to hold. The price of that help is a smaller share of the final retail price and less control over how the product is displayed, priced and promoted at the point of sale. A perishable good, a technically complex product that needs demonstrating, or a luxury item often suits a short, selective chain, while a cheap convenience good that must be everywhere suits a long one. Whatever the choice, every link in the chain must be paid for out of the price the consumer pays, so a longer chain usually means a higher final price.",
+        "objectives": [
+          "Describe the chain of distribution and the links that make it up",
+          "Explain the functions performed by wholesalers, retailers and agents",
+          "Compare a direct channel with channels that use one or more intermediaries",
+          "Recommend a channel of distribution for a stated product, with reasons"
+        ],
+        "concepts": [
+          "Chain of distribution",
+          "Intermediary",
+          "Wholesaler",
+          "Retailer",
+          "Agent",
+          "Direct channel",
+          "Two-level channel",
+          "Trade margin"
+        ],
+        "experiment": {
+          "type": "channel-builder",
+          "description": "Channel Builder: Put the links of a distribution chain in the order a product travels them, from producer to final consumer."
+        }
+      },
+      {
+        "id": "pob-s7-3",
+        "title": "Multimodal and Intermodal Transport",
+        "content": "Multimodal and Intermodal Transport both mean that a consignment is carried on more than one mode of transport in a single journey - by sea and then by road, for example, or by air and then by rail. The difference between the two lies in who is responsible for the goods and how the contract is written. In multimodal transport one operator, the multimodal transport operator, takes a single contract for the whole journey and answers to the shipper for the goods from the first pickup to the final delivery, even though it uses sub-contractors for individual legs. In intermodal transport the goods are carried in the same loading unit, usually a container, and are moved from one mode to another without the contents being unloaded, but each carrier may hold its own contract and its own liability for its own leg of the journey.\n\nThe modes each have a character of their own. Sea transport carries the greatest volume at the lowest cost per tonne-kilometre, but it is slow and depends on ports and sailing schedules. Road transport is flexible, reaches the customer's door and suits short and medium distances and small deliveries, but it costs more per tonne-kilometre over long distances. Rail is cheap for heavy bulk cargo overland where a rail network exists, and air is the fastest and by far the most expensive, so it is used for perishables, urgent spares and high-value goods. Containerisation is what makes combining modes practical: goods are packed once into a standard steel box, most often of 20 feet or 40 feet, measured in TEU (twenty-foot equivalent units), and that box is lifted by crane from truck to ship to train without anyone touching the goods inside.\n\nKingston shows the system at work. A container of Jamaican coffee is packed at the factory, carried by truck to the Kingston port, loaded onto a ship for Miami, and there moved by rail to a distribution centre inland and finally by truck to the shops that will sell it - three modes, one journey, one box that was never opened. Kingston also acts as a transhipment point, where boxes travelling between larger ports are lifted off one ship and loaded onto feeder vessels that serve the smaller islands, so a firm in Antigua can buy from a supplier in Panama without either of them chartering a ship. Air freight moves cut flowers, fish and urgent spare parts out of the Norman Manley and Sangster airports, usually paired with road transport at both ends.\n\nCombining modes has real advantages. The cheapest mode can carry the long ocean leg while road does the short, awkward leg to the customer's door, so total cost falls without the service suffering. Goods are handled fewer times, which reduces damage and pilferage, and one container reference makes the consignment easier to track. The difficulties are just as real. Responsibility for loss or damage can be split between carriers, so the shipper needs a clear contract and adequate insurance; the paperwork has to satisfy every country and every carrier; a delay in one leg holds up the whole journey; and transfer between modes takes time and depends on port equipment and congestion. A freight forwarder is often employed to arrange the legs, prepare the papers and take the booking from a single point.",
+        "objectives": [
+          "Define multimodal transport and intermodal transport and distinguish them",
+          "Describe the modes of transport used in a combined journey",
+          "Explain containerisation and transhipment in a Caribbean setting",
+          "Assess the advantages and the difficulties of combining modes"
+        ],
+        "concepts": [
+          "Multimodal transport",
+          "Intermodal transport",
+          "Containerisation",
+          "Transhipment",
+          "Mode of transport",
+          "Freight forwarder",
+          "TEU",
+          "Feeder vessel"
+        ],
+        "experiment": {
+          "type": "multimodal-route",
+          "description": "Mode Mixer: Match each transport term to what it means, then see which mode suits a stated consignment."
+        }
+      },
+      {
+        "id": "pob-s7-4",
+        "title": "Transport Documents",
+        "content": "Transport Documents do three jobs at once. They are a receipt, because the carrier signs to say the goods have been received in the stated condition and quantity. They are evidence of the contract of carriage, setting out where the goods are going, who is paying the freight and what the carrier has agreed to do. And some of them are documents of title, which means whoever holds the document can claim the goods - which is what allows goods to be bought and sold while they are still at sea. Without the right papers a consignment cannot be loaded, insured, paid for or cleared, however good the goods themselves may be.\n\nAt sea the central document is the bill of lading. It is issued by the shipping line, it names the shipper, the consignee, the port of loading and discharge, the number of packages and their marks, and it can be negotiable, so that the holder can endorse it to a buyer. A bill of lading marked clean states that the goods were received in apparent good order; one carrying a clause noting torn cartons or wet cases is described as dirty or claused, and a bank may refuse to pay against it. A sea waybill does the same job of receipt and contract but is not a document of title, so it is used when the goods are going to a known consignee and no payment against documents is needed. For air freight the equivalent is the air waybill, which is a non-negotiable consignment note rather than a title document.\n\nThe other documents complete the set. The commercial invoice states what is sold, the price, the currency and the terms of sale, and it is the basis on which customs values the goods. The packing list shows what is inside each carton, with weights and measurements, so that a case can be found without unpacking the whole container. The certificate of origin proves where the goods were made, which decides whether a CARICOM preferential rate applies. The freight manifest lists everything on the vessel; the delivery note proves what was handed over; the insurance certificate shows the goods are covered; and the customs declaration is the importer's formal statement of what is being brought in and what duty is offered. Plants, meat and other controlled goods also need a permit or a health certificate.\n\nConsider an importer in Kingston bringing in a container of household goods from Miami. The shipping line releases the container against the bill of lading, which is why the original must be surrendered and why a lost original is a serious difficulty. A customs broker lodges the declaration with the commercial invoice and the packing list, and the invoice value, the freight and the insurance together make up the customs value on which duty and general consumption tax are charged. If the description on the invoice does not match the packing list, or the weights are wrong, the container is held, and the importer pays storage charges for every day it sits at the port. The lesson is plain: a transport document is not paperwork, it is the key that lets the goods move.",
+        "objectives": [
+          "State the purpose of each document used in moving goods",
+          "Distinguish a bill of lading from a sea waybill and an air waybill",
+          "Describe the documents needed to clear goods through customs",
+          "Explain the cost of an error in a transport document"
+        ],
+        "concepts": [
+          "Bill of lading",
+          "Sea waybill",
+          "Air waybill",
+          "Commercial invoice",
+          "Packing list",
+          "Certificate of origin",
+          "Customs declaration",
+          "Freight manifest"
+        ],
+        "experiment": {
+          "type": "transport-docs",
+          "description": "Document Desk: Match each transport document to the job it does in a shipment."
+        }
+      },
+      {
+        "id": "pob-s7-5",
+        "title": "Role of Transport in Marketing",
+        "content": "The Role of Transport in Marketing begins with place, one of the four elements of the marketing mix. A product is only really available when it is where the customer can buy it, in the condition the customer expects, at the time the customer wants it, and it is transport that puts it there. The same loaf of bread, tin of paint or pair of shoes is worth nothing to a customer sitting in a shop two islands away. Transport therefore does not sit outside marketing as a separate technical matter; it decides whether the promises made by the product, the price and the promotion can actually be kept. Physical distribution - the transport, storage, stock control and order processing that carry the goods - is the machinery behind every delivery promise a business makes.\n\nCustomers judge transport by a small number of qualities. Availability and coverage ask whether the product reaches the outlets or the districts the business claims to serve. Speed is measured by the order cycle time, the gap between placing an order and receiving it. Delivery reliability is whether the promised date is kept, and it matters more than speed to most business buyers, because a customer can plan around a slow but dependable supplier and cannot plan around an unreliable one. Care in transit covers damage, breakage, pilferage and, for food and medicine, temperature control. Flexibility is the willingness to make a small urgent delivery when a customer is caught short. Each of these qualities costs money, and freight cost itself becomes part of the price the customer pays.\n\nIn the Caribbean these qualities are not abstract. A farmer in St Elizabeth sending tomatoes to the Coronation Market in Kingston must have them arrive before dawn; if the truck breaks down and they arrive at midday they are soft, the price has collapsed and the whole crop's value is lost, because perishability is the whole nature of a tomato and it cannot wait for a better day. A hotel in Negril that promises fresh fish and produce on its menu needs a supplier whose truck arrives every morning in season, and it will pay more for that certainty than for the cheapest quote. A supermarket chain that keeps the same brand on the shelf every week earns a reputation for reliability that advertising alone could not buy, and a shop that is always out of the item sends the customer to a rival.\n\nThe marketing decision is therefore a trade-off. Faster, more frequent and more careful transport raises cost, and that cost has to be recovered in the price or absorbed in a smaller margin. A business must decide the service level its target market will pay for: next-day delivery of a high-value or perishable good may justify air freight, while a cheap, bulky, non-perishable good is better served by slow sea freight and a longer, honestly stated delivery time. What marketing cannot do is promise a service the transport cannot deliver. A promotion that fills the order book while the trucks cannot cope damages the brand more than the extra sales help, and the reverse journey matters too, because a business that collects returns and faulty goods quickly keeps the goodwill that a slow refund loses.",
+        "objectives": [
+          "Explain how transport supports the place element of the marketing mix",
+          "Describe the service qualities a customer judges transport by",
+          "Explain the trade-off between transport cost and delivery service",
+          "Assess the effect of transport on the price and availability of a product"
+        ],
+        "concepts": [
+          "Place",
+          "Physical distribution",
+          "Delivery reliability",
+          "Order cycle time",
+          "Service level",
+          "Perishability",
+          "Freight cost",
+          "Customer service"
+        ],
+        "experiment": {
+          "type": "transport-marketing",
+          "description": "Delivery Promise: Match each transport quality to the effect it has on the customer and the marketing offer."
+        }
+      },
+      {
+        "id": "pob-s7-6",
+        "title": "Supply Chain Advantages and Challenges",
+        "content": "The Supply Chain Advantages and Challenges a business meets are two sides of the same arrangement, and both have to be understood before either can be managed. A managed supply chain gives a business advantages that a firm doing everything for itself cannot match. Specialisation lets each link do what it does best, so a Jamaican food processor can concentrate on making sauces while a specialist carrier handles the trucks and a cold-store operator handles the freezer space. Consolidation of many small orders into full loads lowers the cost of each case carried. Because deliveries are frequent and predictable, the business can hold less stock, which frees cash and reduces the risk of writing off goods that spoil or go out of fashion. Risk is shared with partners rather than carried alone, the business gains access to markets and to suppliers' technical knowledge, and the customer sees a shorter, more reliable order cycle.\n\nThe challenges are just as real. A business that buys from one supplier, or ships through one carrier, becomes dependent on it: a strike, a fire, a bankruptcy or a single missed sailing stops the line. Lead times are long and they vary, so a delivery promised in four weeks may take seven. Freight costs move with fuel prices and exchange rates, and in a region of islands every extra leg and every port charge is added to the landed cost. Port congestion, customs delays, damage, pilferage and theft all cost money and time. The bullwhip effect makes matters worse: a small rise in consumer demand is read by a retailer as a reason to order a little more, the wholesaler orders more again, and the factory, seeing a surge, builds capacity it does not need - then the whole chain is left holding stock when demand settles back.\n\nCaribbean businesses meet these challenges in a particularly sharp form. Almost everything manufactured here depends on imported materials, packaging or machinery, so a container shortage or a jump in ocean freight rates on the world's routes is felt in a Kingston warehouse within weeks. Hurricane season can close a port, block a road or flatten a warehouse, and a single storm can break a chain that took years to build. Small island economies also have thin local supplier bases, so there may be no second local supplier to turn to when the first fails, and shipping services to the smaller islands are infrequent, which lengthens every lead time.\n\nThe answer is not to remove risk, which is impossible, but to build resilience, and to do it at a cost the business can carry. Dual sourcing means qualifying a second supplier even when the first is cheaper. Risk pooling means holding buffer stock of the few critical items, in one central place, rather than a little of everything everywhere. Visibility means knowing where a shipment actually is, not where the schedule says it should be, and written contracts with delivery dates, penalties and clear liability make a carrier's failure a matter of compensation rather than argument. Insurance transfers the losses that cannot be prevented, and local substitutes, longer notice to customers and honest delivery promises keep goodwill when a chain does break.",
+        "objectives": [
+          "Explain the advantages a well-managed supply chain gives a business",
+          "Describe the main challenges and risks in a supply chain",
+          "Explain the bullwhip effect and supplier dependence",
+          "Recommend ways of making a supply chain more resilient"
+        ],
+        "concepts": [
+          "Lead time",
+          "Bullwhip effect",
+          "Risk pooling",
+          "Dual sourcing",
+          "Supply chain disruption",
+          "Consolidation",
+          "Supplier dependence",
+          "Resilience"
+        ],
+        "experiment": {
+          "type": "supply-chain-balance",
+          "description": "Chain Balance: Sort each statement into an advantage of a managed supply chain or a challenge it has to survive."
+        }
+      },
+      {
+        "id": "pob-s7-7",
+        "title": "Impact on Business Competitiveness",
+        "content": "Competitiveness is a business's ability to win customers from its rivals and to keep them, and logistics affects it through four doors: cost, quality, speed and choice. The Impact on Business Competitiveness is easiest to see in price. Landed cost is what a product really costs once freight, insurance, duty, port charges and handling are added to the purchase price, and two firms selling the same imported item at the same shelf price can make very different profits if one has a cheaper, better-planned route to market. A firm with a lower landed cost can cut its price and still survive a price war, or hold the price and earn a bigger margin to spend on promotion.\n\nCompetitiveness is not only price. Reliable delivery is a form of differentiation: a supplier that is always on time becomes the one a buyer stops shopping around for, and that loyalty is worth more than a small discount elsewhere. A high fill rate means the customer finds the item in stock and does not leave for a rival, which matters most for convenience goods where the sale is decided in the aisle. Responsiveness - the ability to supply an urgent order, to substitute a line quickly, or to restock a fast-selling item within days - lets a business serve customers that a slower rival simply cannot. Consistency of quality on arrival, with few damaged or short deliveries, keeps returns and complaints down, and returns are expensive twice over: the cost of the return itself, and the customer lost.\n\nA Caribbean example makes the point. A small Jamaican manufacturer of snacks competes on the same shelf as imported brands that are cheaper because they are made at a far greater scale. Its advantage cannot be price, so it is freshness, local taste and speed of replenishment: it can restock a Kingston supermarket in two days while an imported brand takes six weeks to arrive and reorder, so it is never out of stock and the imported brand often is. A hardware retailer that keeps a contractor's regular items in stock wins the whole account, because the contractor cannot afford a morning lost looking for one fitting. A bakery that delivers to the supermarkets at five each morning keeps the shelf, and the shelf keeps the brand.\n\nThe other direction matters just as much. Poor logistics destroys competitiveness: a business that misses delivery dates, delivers damaged goods or runs out of stock teaches its customers to buy elsewhere, and winning them back costs far more than keeping them. Competitiveness is therefore measured rather than assumed. A business compares its on-time delivery rate, its fill rate, its order cycle time, its damage rate and its logistics cost as a share of sales against the standards of its market, and against its closest rivals where it can learn them. At national level the same logic holds: efficient ports, roads and customs systems lower landed cost for every firm in the country and make the whole economy more competitive, which is why governments watch their logistics performance as closely as their tax rates.",
+        "objectives": [
+          "Explain what competitiveness means for a business",
+          "Describe how logistics affects cost, quality and responsiveness",
+          "Assess how supply chain performance affects market share and loyalty",
+          "Compare a business's delivery performance with that of its rivals"
+        ],
+        "concepts": [
+          "Competitiveness",
+          "Cost advantage",
+          "Differentiation",
+          "Fill rate",
+          "On-time delivery",
+          "Responsiveness",
+          "Market share",
+          "Landed cost"
+        ],
+        "experiment": {
+          "type": "competitiveness-link",
+          "description": "Competitive Edge: Match each logistics strength to the way it makes a business harder to beat."
+        }
+      },
+      {
+        "id": "pob-s7-8",
+        "title": "Distribution Problems",
+        "content": "A distribution problem is anything that stops goods moving from the producer to the customer as cheaply, as quickly or as safely as the business intended. The effects are always the same three: cost rises, sales are lost and goodwill is damaged. Distribution Problems are worth studying one at a time, because each has a different cause and therefore a different cure, and because a business that cannot name its problem usually treats the symptom - cutting the delivery budget, for instance, when the real fault is that the routes were never planned.\n\nThe first group of problems belongs to the network. Roads in poor condition slow every vehicle and wear it out faster. Traffic congestion in town makes a two-hour delivery round take five. Long distances and customers scattered across a wide area raise the cost of each drop. Small order sizes are expensive to serve, because the cost of the trip is the same whether the van carries one case or fifty. Warehousing may be too small, too far from the market or without cold storage. At the ports there is congestion, limited berths and equipment, and customs clearance that can take days if a document is wrong, while storage charges and demurrage run up on every container left waiting. Freight rates and surcharges move with fuel and with world shipping conditions, and services to the smaller islands are infrequent.\n\nThe second group belongs to the product and the records. Spoilage is the constant risk of perishable goods in tropical heat if they are not moved quickly and kept cool. Fragile goods break, and goods of value are exposed to pilferage in transit and in the warehouse. Stock records that do not match the shelf produce stockouts, where a customer asks for an item the business believes it has, and overstocking, where cash is tied up in goods that will not sell before they spoil or go out of date. Wrong quantities and wrong documents cause short deliveries and disputes. Returns and damaged goods are often not collected at all. Seasonal peaks, at Christmas and in the tourist season, overrun a delivery capacity that was sized for an ordinary week, so the busiest and most valuable weeks are the ones the business serves worst.\n\nA Jamaican distributor shows how these problems combine. A single small order to a shop in St Thomas can cost more in fuel and driver time than the margin on the goods, so the shop waits and buys from whoever delivers. A container held at the port because a certificate is missing sits and earns storage charges that wipe out the profit on the whole shipment. Produce sent from the country to a Kingston market arrives after the buyers have gone and is sold for less than it cost to grow. Frozen goods left on the dock when the cold-store door is open are written off. None of these is unusual and none of them is a mystery once it is named - which is exactly why the next step is to measure which routes, which products and which failures cost the most, and then to act on those.",
+        "objectives": [
+          "Identify the main problems a business meets in distributing its goods",
+          "Explain the causes of those problems in a Caribbean setting",
+          "Describe the effect of each problem on cost, sales and customer goodwill",
+          "Distinguish problems of the network from problems of the product and the records"
+        ],
+        "concepts": [
+          "Distribution problem",
+          "Pilferage",
+          "Spoilage",
+          "Stockout",
+          "Overstocking",
+          "Port congestion",
+          "Storage charges",
+          "Order size"
+        ],
+        "experiment": {
+          "type": "distribution-trouble",
+          "description": "Trouble Spots: Match each distribution problem to its usual cause and the damage it does."
+        }
+      },
+      {
+        "id": "pob-s7-9",
+        "title": "Mitigating Distribution Problems",
+        "content": "Mitigating Distribution Problems means reducing their effect, not pretending they have gone away. Some problems can be removed - a bad route can be replanned - but many can only be managed: a hurricane season will come again and a port will be congested again. The starting point is measurement. ABC analysis sorts products and customers by how much they contribute, so that the few lines that earn most of the profit get the care and the stock, and the many that earn little get a cheaper, simpler service. Cost per delivery by route, the number of late drops, the number of damaged cases and the number of stockouts are the figures that tell a business where its money is actually going.\n\nThe remedies fall into a few families. Route planning clusters customers by area and day, so one van serves one district on one run instead of crossing the city twice. Consolidation turns many small orders into fewer full loads, using a minimum order value or a fixed delivery day for distant areas. Backhauling fills the empty return journey with returns, empty containers or supplies collected on the way. A third-party logistics provider brings vehicles, warehouses, drivers and tracking systems that the business would otherwise have to buy. A central or regional distribution centre lets one stock serve many branches. Safety stock of critical items covers a long or unreliable lead time, better forecasting reduces overstocking, barcodes make stock records accurate, and proof of delivery with a signature and a time stops disputes about whether goods arrived.\n\nProtecting the goods is part of the answer too. Stronger packaging, pallets, corner boards and shrink wrap reduce damage; refrigeration and insulated boxes protect perishables; and insurance plus a written contract with the carrier make a loss recoverable. Where documents cause delays, a customs broker can pre-clear shipments before the vessel berths, and a checklist for each consignment catches the missing certificate before it costs a week. In the Caribbean these measures are often small and practical. A Kingston distributor sets a minimum order value for its rural routes and serves St Thomas twice a week on one planned run. A supermarket chain uses a central warehouse in Kingston to supply its branches rather than delivering to each from every supplier. A farmers' group consolidates its produce into one truck so that each box carries a share of one trip rather than the cost of a whole one.\n\nThe last step is to judge whether the cure was worth it. Every mitigation carries its own cost: a safety stock ties up cash, a third-party provider charges a fee, a minimum order value may lose the smallest customers. A remedy that costs more than the loss it prevents is not an improvement, so the business sets a service level it intends to reach - on-time delivery, fill rate, damage rate - measures those numbers before and after the change, and keeps the ones that pay. What must not happen is the reverse: cutting the delivery budget to save money and calling the result a solution, when the stockouts, late deliveries and lost customers that follow cost far more than the saving.",
+        "objectives": [
+          "Explain what is meant by mitigating a distribution problem",
+          "Describe the methods a business can use to reduce distribution problems",
+          "Select a suitable remedy for a stated distribution problem, with reasons",
+          "Evaluate whether a remedy is worth the cost it carries"
+        ],
+        "concepts": [
+          "Mitigation",
+          "Route planning",
+          "Consolidation",
+          "Backhauling",
+          "Third-party logistics",
+          "Safety stock",
+          "ABC analysis",
+          "Proof of delivery"
+        ],
+        "experiment": {
+          "type": "distribution-fix",
+          "description": "Fix It: Match each distribution problem to the remedy that reduces it, then check the cost of the cure against the loss."
+        }
+      },
+      {
+        "id": "pob-s7-10",
+        "title": "Information Technology in Logistics",
+        "content": "Information Technology in Logistics turns the paperwork and the guesswork of a supply chain into shared, timely data. Every movement of goods produces a fact - what was ordered, what arrived, where a truck is, what is left on the shelf - and information technology is what records that fact once and makes it visible to everyone who needs it. Without it a business runs on telephone calls, paper delivery notes and a stock count at the end of the month, and it learns about a shortage when a customer asks for something it does not have.\n\nThe systems are usually described by what they manage. A warehouse management system records where every item is kept, directs the picker along the shortest route, and keeps the stock count accurate as goods come in and go out. A transport management system plans loads and routes, records the cost of each trip and tracks delivery against the promise. An enterprise resource planning system joins purchasing, stock, sales, production and accounts in one database, so that a sale reduces stock and raises an invoice in the same moment. Electronic data interchange, and the application programming interfaces that have largely replaced it, send orders, invoices and shipping notices from one business's system to another's without anyone retyping them.\n\nThe devices at the sharp end matter just as much. A barcode on every case, read by a scanner at goods-in and again at dispatch, tells the system what has arrived and what has left, and it is the cheapest way for a small firm to stop relying on memory. An RFID tag carries the same information and can be read without line of sight, so a whole pallet can be checked at once as it passes a reader. GPS tracking and telematics in the vehicles show where each truck is, how it is being driven and when it will actually arrive, and a mobile app lets the driver capture a signature as proof of delivery. Point-of-sale data feeds straight back into replenishment, so what sold on Saturday is ordered on Sunday.\n\nThe benefits are fewer stockouts, less overstocking, faster order processing, lower paperwork and error rates, real-time visibility of a shipment for both the business and its customer, and the data on which decisions about routes, suppliers and stock levels are made. In the Caribbean the gains are practical: a Jamaican distributor scanning cases at goods-in and again at dispatch knows within the hour what is short, and a small firm can begin with a barcode scanner and a laptop before it ever buys an ERP system. The difficulties are real too. The systems cost money and staff must be trained to use them, electricity and internet connections are not always reliable, customer and business data must be protected, and a business that depends entirely on a system that fails has no way to trade - which is why backups, security and a manual fallback are part of the plan and not an afterthought.",
+        "objectives": [
+          "Explain how information technology supports logistics",
+          "Describe the main systems used to manage stock, transport and orders",
+          "Explain how barcodes, RFID and GPS tracking improve visibility",
+          "Assess the benefits and the difficulties of introducing these systems"
+        ],
+        "concepts": [
+          "Warehouse management system",
+          "Transport management system",
+          "Enterprise resource planning",
+          "Electronic data interchange",
+          "Barcode",
+          "RFID",
+          "GPS tracking",
+          "Real-time visibility"
+        ],
+        "experiment": {
+          "type": "logistics-tech",
+          "description": "Systems Desk: Match each logistics technology to the job it does in the chain."
+        }
+      }
+    ]
   },
   {
     "id": "pob-sec-8",
