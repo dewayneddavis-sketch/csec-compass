@@ -133,12 +133,13 @@ const DECLARED_EMPTY_MODULES = {
   // Principles of Business shipped the owner's TEN sections on 2026-12-05 (slice 1, the re-home)
   // against eighteen lessons written under six older modules. S7 (Logistics and Supply Chain) was
   // filled by slice 2 on 2026-12-07 with ten lessons, one per owner topic, and came off this list
-  // in that PR. S4 has no live lesson: no existing lesson has contracts, business documents or
-  // insurance as its subject, and the owner's ruling forbids retagging one to fill the gap. It is
-  // named here, not tolerated: the harness still fails if any OTHER module of any OTHER subject is
-  // empty, and fails again the moment S4 stops being empty - so the slice that fills it must delete
-  // that id from this list in the same PR.
-  "principles-of-business": ["pob-sec-4"],
+  // in that PR. S4 (Legal Aspects of Business) was the last one: it had no live lesson, because no
+  // existing lesson has contracts, business documents or insurance as its subject and the owner's
+  // ruling forbids retagging one to fill the gap. Slice 3 built its eight lessons on 2026-12-12, one
+  // per owner topic, and S4 came off this list in that PR. THE LIST IS NOW EMPTY FOR THIS SUBJECT:
+  // all ten sections hold lessons, and any module of any subject that goes empty fails the check
+  // again — an empty section is no longer a declared state here, it is a defect.
+  "principles-of-business": [],
 };
 
 // Pure, so the red controls can drive it with synthetic data instead of mutating
