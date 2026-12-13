@@ -6,7 +6,7 @@
       {
         "id": "pob-l1-1",
         "title": "The Nature and Purpose of Business",
-        "content": "A business is an organised effort to produce and sell goods or services in order to satisfy needs and wants and, in most cases, to make a profit. A need is something a person must have to survive - food, shelter, clothing, health care, transport to work; a want is something that improves life or gives pleasure but is not essential - a phone upgrade, branded shoes, a holiday. Because resources are limited and wants are unlimited, every individual, business and government must choose how to use scarce resources, and every choice has an opportunity cost: the value of the next best alternative given up. Economics studies those choices; business applies them.\n\nBusiness activity is divided into three sectors. The primary sector extracts raw materials from nature - farming, fishing, mining, forestry - and in the Caribbean includes sugar, bananas, cocoa, coffee, bauxite and oil. The secondary sector processes and manufactures: sugar refining, food processing, garment making, furniture, building and craft production. The tertiary (service) sector provides services rather than goods: retailing, tourism and hospitality, transport, banking, insurance, hairdressing, repairs, education, health and information technology. Many Caribbean economies depend heavily on tertiary services, especially tourism and financial services, and the three sectors are linked - the tourism sector buys agricultural produce, and manufacturing sells to hotels.\n\nBusinesses exist to create and satisfy customers, and their functions reflect that: production, purchasing, marketing, distribution, finance and accounting, and human resource management. Businesses are classified in other ways too: by size (small, medium or large, judged by employees, capital, sales or market share), by ownership (private sector, public sector or mixed), and by objective (profit-making businesses versus non-profit organisations such as charities, churches, cooperatives and sporting bodies, which still need efficient management but use any surplus for their stated purpose rather than distributing it to owners). Profit is what remains when the total revenue of a business exceeds its total cost, and it is the reward for risk, effort and enterprise; losses are the price of poor decisions or unfavourable conditions.",
+        "content": "A business is an organised effort to produce and sell goods or services in order to satisfy needs and wants and, in most cases, to make a profit. A need is something a person must have to survive - food, shelter, clothing, medical treatment, transport to work; a want is something that improves life or gives pleasure but is not essential - a phone upgrade, branded shoes, a holiday. Because resources are limited and wants are unlimited, every individual, business and government must choose how to use scarce resources, and every choice has an opportunity cost: the value of the next best alternative given up. Economics studies those choices; business applies them.\n\nBusiness activity is divided into three sectors. The primary sector extracts raw materials from nature - farming, fishing, mining, forestry - and in the Caribbean includes sugar, bananas, cocoa, coffee, bauxite and oil. The secondary sector processes and manufactures: sugar refining, food processing, garment making, furniture, building and craft production. The tertiary (service) sector provides services rather than goods: retailing, tourism and hospitality, transport, banking, insurance, hairdressing, repairs, education, health and information technology. Many Caribbean economies depend heavily on tertiary services, especially tourism and financial services, and the three sectors are linked - the tourism sector buys agricultural produce, and manufacturing sells to hotels.\n\nBusinesses exist to create and satisfy customers, and their functions reflect that: production, purchasing, marketing, distribution, finance and accounting, and human resource management. Businesses are classified in other ways too: by size (small, medium or large, judged by employees, capital, sales or market share), by ownership (private and public sectors, or a mixture of both - the private sector is owned and run by individuals and companies seeking profit, and the public sector is owned by government to provide a service such as schools, roads or public health), and by objective (profit-making businesses versus non-profit organisations such as charities, churches, cooperatives and sporting bodies, which still need efficient management but use any surplus for their stated purpose rather than distributing it to owners). Profit is what remains when the total revenue of a business exceeds its total cost, and it is the reward for risk, effort and enterprise; losses are the price of poor decisions or unfavourable conditions.",
         "objectives": [
           "Define needs, wants, scarcity, opportunity cost, goods and services",
           "Describe the primary, secondary and tertiary sectors with Caribbean examples",
@@ -73,6 +73,222 @@
         "experiment": {
           "type": "stakeholder-map",
           "description": "Stakeholder Map: Place each group around a business and decide how a stated decision affects it."
+        }
+      },
+      {
+        "id": "pob-s1-1",
+        "title": "Barter",
+        "content": "Barter is the direct exchange of goods and services for other goods and services, with no money used at all: a farmer trades a bag of yams for a pair of shoes, a fisherman swaps part of his catch for a sack of rice, or a carpenter builds a table in return for a month of vegetables. It is the oldest form of trade and it needs no bank, no currency and no record. For barter to work, four things must be true at the same time: the two traders must each want what the other has - the double coincidence of wants - they must agree a rate of exchange, both must be able to hand over their goods at the same moment, and each must be able to judge the quality of what he is being given. When all four hold, barter is simple and costs nothing to run. When any one of them fails the trade does not happen, and that is why barter has been replaced almost everywhere by payment in money.\n\nBarter's weaknesses follow from those four conditions. The double coincidence of wants is hard to find: a shoemaker may need rice, but the rice farmer may already have all the shoes he needs, so the shoemaker must hunt for a third trader who wants shoes and has rice, and a trade that would have taken minutes with money takes days. There is no common measure of value, so every price has to be bargained from scratch - how many yams equal one goat? - and the answer changes with the season, the size of the animal and the mood of the traders. Many goods are indivisible: a farmer cannot hand over a quarter of a live cow for a sack of corn, and a pair of shoes cannot be split to buy half a bag of nails. There is no store of value, because yams rot, fruit flies and animals die, so nobody can save the value of today's work for next year. Deferred payment is almost impossible, since a promise to pay in goats next season depends on the goats still being alive and on both sides agreeing what a goat will then be worth. Bulky goods are expensive to carry to the meeting place, quality is hard to prove, and bargaining itself takes time that could have been spent producing.\n\nBarter has not disappeared. It survives wherever money is scarce or distrusted: between neighbours in remote rural districts, where a mechanic repairs a farmer's pump in exchange for produce, and between firms that have goods to move but little cash. Businesses short of cash sometimes use a barter exchange, trading unsold stock or unused services through a broker that keeps the score in trade credits. At the level of international trade, countries short of foreign currency agree countertrade, in which a sale is settled wholly or partly in goods rather than in cash. Barter works best in a small community where everyone knows everyone, where a narrow range of goods is traded, where custom fixes the rates of exchange and where the two sides meet face to face. In a modern economy, with thousands of products, strangers as trading partners and debts that must be settled months later, barter cannot cope - and what solved each of its problems is money, which the next lesson takes up.",
+        "objectives": [
+          "Explain what barter is and the four conditions it needs to work",
+          "Explain the double coincidence of wants and the other weaknesses of barter",
+          "Describe where barter and countertrade still survive and why"
+        ],
+        "concepts": [
+          "Barter",
+          "Double coincidence of wants",
+          "Rate of exchange",
+          "Indivisibility",
+          "Store of value",
+          "Deferred payment",
+          "Countertrade",
+          "Trade credits"
+        ],
+        "experiment": {
+          "type": "barter-problems",
+          "description": "Barter Problems: Sort each trading situation into the weakness of barter it shows."
+        }
+      },
+      {
+        "id": "pob-s1-2",
+        "title": "Role of Money",
+        "content": "Money is anything that people will accept in payment for goods and services and in settlement of a debt, without asking who the payer is or what he produces. It is a social convention backed by law and by habit, not a natural object: cowrie shells, salt, tobacco, cocoa beans and gold have all served as money, and the Jamaican dollar serves today. Money's role is to make exchange easy, and each of its functions answers a specific weakness of barter. As a medium of exchange it separates the two halves of a trade, so the shoemaker can sell shoes for money to anyone and then use that money to buy rice from anyone, and the double coincidence of wants is no longer needed. As a measure of value, or unit of account, it puts one yardstick on every good and service, so a price list can be written and accounts can be added up; a business can compare the cost of two suppliers without weighing goats against yams. As a store of value it lets the reward for today's work be kept for later, because money does not rot, though inflation slowly eats away what it will buy. As a standard for deferred payment it makes credit and contracts possible: a loan, a wage, a rent and an insurance premium can all be stated in the same unit and paid in the same unit months later. Finally, it transfers purchasing power across distance, which is what a remittance from a relative abroad does.\n\nFor money to perform those roles it must have certain qualities. It must be generally acceptable - everyone in the country must be willing to take it. It must be portable, so that a week's wages can be carried in a pocket. It must be durable, able to survive years of handling without wearing out. It must be divisible, so that small purchases can be paid for exactly. It must be uniform, so that one note or coin is identical to another and nobody has to inspect it. It must be scarce but not too scarce: supply must be limited enough to hold its value, and controlled so that it does not lose value quickly. It must be recognisable and hard to counterfeit. And it must be stable in value, because money that loses purchasing power every month stops being a store of value and people stop lending it. Notes and coins that the law declares legal tender must be accepted in settlement of a debt; a country's law, its central bank and its mint are what turn a convenient token into money.\n\nIn Jamaica the money is the Jamaican dollar, written J$ and divided into 100 cents, and the notes and coins are issued by the Bank of Jamaica, the country's central bank. The Bank of Jamaica does not print whatever the government asks for: it sets monetary policy to keep inflation low and the currency reasonably stable, because the value of money is not the number printed on it but what that number will buy. Most money in a modern economy is not cash at all but bank money - the balance in a current or savings account - and most large payments, wages, rent, supplier bills and taxes, move by transfer between accounts rather than by hand. A business therefore watches three things about money at once: how much it has, how fast it comes in, and what it will be worth when it is spent. When prices rise faster than the interest a bank pays, money held idle loses value, which is why firms keep cash for transactions and put the rest to work.",
+        "objectives": [
+          "Explain what money is and why it replaced barter",
+          "Describe the functions of money and the quality each one needs",
+          "Explain the qualities of good money using the Jamaican dollar as the example"
+        ],
+        "concepts": [
+          "Money",
+          "Medium of exchange",
+          "Measure of value",
+          "Unit of account",
+          "Store of value",
+          "Standard for deferred payment",
+          "Legal tender",
+          "Bank money"
+        ],
+        "experiment": {
+          "type": "money-role",
+          "description": "Money Check: Sort each statement into a function of money or a quality of good money."
+        }
+      },
+      {
+        "id": "pob-s1-3",
+        "title": "Instruments of Exchange",
+        "content": "An instrument of exchange is the particular thing a buyer hands over, or the instruction a buyer gives, in order to settle what is owed. Money is the unit in which a debt is measured; the instrument is the vehicle that carries the payment from the buyer to the seller. A customer who owes a shop J$4,000 may settle with four notes, a cheque, a debit card, a credit card, a bank transfer or a mobile wallet, and the shop ends up with the same J$4,000 in every case - but at a different speed, cost and risk. The instruments used in Caribbean business fall into a few families: currency, paper orders drawn on a bank, cards, electronic transfers, and the documentary instruments of trade.\n\nCurrency - notes and coins - settles a payment on the spot, needs no account and leaves no record unless a receipt is written, which is why it suits small payments and why it is risky to carry. A cheque is a written order from the drawer to his bank to pay a stated sum to the payee or bearer, and it is only as good as the balance behind it: it can be returned unpaid for insufficient funds, it takes days to clear, and a crossed cheque, marked with two parallel lines, must be paid into a bank account rather than cashed. A bank draft is a cheque the bank draws on itself, so the money is already set aside and the payee can trust it for a large or distant payment. A money order or postal order is bought for a fixed sum and cashed at a post office, and it is the paper instrument for people who hold no bank account. A debit card takes the money from the holder's own account at the moment of the sale; a credit card is the issuer paying the merchant while the holder repays the issuer later, up to a credit limit and with interest on whatever is not cleared. Electronic funds transfer moves money between accounts through the banking system - salaries, bills, supplier payments, remittances - and a mobile wallet holds money against a phone number and sends it by phone, which reaches people that bank branches never did. In trade, a bill of exchange is a written order from the seller, the drawer, to the buyer, the drawee, to pay a stated sum on a stated date to a named payee, and the seller can sell it to a bank before that date and be paid at once. A letter of credit is a bank's undertaking to pay an exporter once the shipping documents are presented, which is how a seller in one country can trust a buyer in another.\n\nThe choice between them is a business decision about size, speed, distance, cost, safety and record. Cash is immediate but leaves no audit trail and cannot be sent far. A cheque leaves a record and can be posted, but it can be returned unpaid and it slows the seller's cash flow. A card is fast and gives both sides a record, but the seller pays a fee to the card company and the buyer can dispute the charge. A transfer is the cheapest way to move a large sum and the easiest to reconcile, but both parties must be inside the banking system and the payment depends on a network and on a record that someone keeps. Two rules sit behind all of this. Notes and coins are legal tender: offered in the right amount they settle a debt, and a creditor cannot insist on some other instrument for a debt already owed. A cheque, a card or a transfer is not legal tender; the seller accepts it because the parties agreed to it, and a business is free to state which instruments it will take. Every instrument also carries its own fraud risk - a forged cheque, a skimmed card, a message asking for a transfer to a new account - so a firm separates the duty of receiving money from the duty of recording it.",
+        "objectives": [
+          "Explain what an instrument of exchange is and how it differs from money itself",
+          "Describe the main instruments of exchange and the payment each one suits",
+          "Choose a suitable instrument for a stated payment and give reasons"
+        ],
+        "concepts": [
+          "Instrument of exchange",
+          "Cheque",
+          "Crossed cheque",
+          "Bank draft",
+          "Money order",
+          "Debit card",
+          "Bill of exchange",
+          "Letter of credit"
+        ],
+        "experiment": {
+          "type": "payment-instrument",
+          "description": "Payment Desk: Match each way of paying to the instrument it actually is."
+        }
+      },
+      {
+        "id": "pob-s1-4",
+        "title": "Economic Systems",
+        "content": "An economic system is the way a country organises the production and distribution of goods and services: who owns the land, labour, capital and enterprise, who decides what shall be produced, how it shall be produced and who shall get it, and by what mechanism those decisions are coordinated. Every society faces the same three questions - what to produce, how to produce it, and for whom - because resources are scarce while wants are not, so choosing one use for a field or a factory means giving up another. What differs between countries is not the questions but who answers them. In a traditional economy the answers come from custom; in a free-market economy they come from prices; in a planned economy they come from a central plan; and in a mixed economy they come from a working combination of markets and government.\n\nIn a traditional economy production is organised as it has always been: families fish, farm and keep livestock, occupations pass from parent to child, and custom decides how the harvest is shared. It needs little capital and holds a community together, but it produces little surplus, cannot take up new methods quickly and leaves people exposed to a bad season. In a free-market, or capitalist, economy the resources are privately owned and the price mechanism does the coordinating: rising prices attract producers and discourage buyers, falling prices do the reverse, and the profit motive directs effort to what consumers will pay for. Its strengths are choice, competition, efficiency and a strong incentive to invent; its weaknesses are that it serves those who can pay, neglects goods nobody can profit from, allows monopolies, widens inequality and lets firms push costs such as pollution onto the public. In a planned, or command, economy the state owns the means of production and a central plan sets targets, prices and wages. It can direct resources to schools, hospitals, housing or defence and it can hold down inequality, but without prices to signal scarcity it produces shortages and surpluses, poor quality, slow adjustment and little consumer choice.\n\nNo large economy is purely one or the other. A mixed economy has a private sector that produces most goods and services in response to prices, and a public sector that provides what markets do not - roads, water, drains, police, public health, schools - regulates competition, protects consumers and the environment, and taxes and redistributes income. Most Caribbean states are mixed economies, and the balance has moved over time: governments built and ran utilities, ports and some industries after independence, then sold many of them to private owners from the 1980s onwards while keeping regulators to oversee price and service. Because these economies are small and open, the prices of their exports and imports are set on world markets that no island can influence, so governments also use taxes, subsidies, price controls on a short list of basic items and import rules to soften the effect on households. The system a business operates in decides what it must watch: under a market system it watches prices, costs and competitors; under a planned system it watches the plan and the ministry; and under a mixed system it watches both, which is why a Caribbean manager reads the budget speech as closely as the price list.",
+        "objectives": [
+          "Explain what an economic system is and the three questions every one must answer",
+          "Compare the traditional, free-market, planned and mixed systems and give the strengths and weaknesses of each",
+          "Describe where Caribbean economies sit and what that means for a business"
+        ],
+        "concepts": [
+          "Economic system",
+          "Traditional economy",
+          "Free-market economy",
+          "Planned economy",
+          "Mixed economy",
+          "Price mechanism",
+          "Profit motive",
+          "Public sector"
+        ],
+        "experiment": {
+          "type": "economic-system-sorter",
+          "description": "System Sorter: Sort each feature into a free-market, planned or traditional economy."
+        }
+      },
+      {
+        "id": "pob-s1-5",
+        "title": "Functional Areas of Business",
+        "content": "A functional area of business is a part of the organisation grouped around one kind of work, with its own manager, staff, budget and targets. No single person can watch everything a growing firm does, so the work is divided: the people who make the product, the people who sell it, the people who keep the money straight and the people who hire and pay the staff are separated into departments, each responsible for its own results. The division brings specialisation, so each area builds expertise and can be trained, supervised and measured on one thing; it allows economies of scale in buying, production and record-keeping; and it gives owners and managers a clear place to look when something goes wrong. Its cost is that each area can chase its own target at the expense of the whole: marketing promises a delivery date that production cannot meet, purchasing buys cheap material that quality control must reject, and sales sells on credit that finance must then collect.\n\nThe main functional areas are recognisable in almost every business. Production, or operations, makes the goods or delivers the service: it schedules the work, controls quality, maintains the plant and answers for health and safety. Purchasing, or procurement, buys the inputs - raw materials, stock, equipment and services - and negotiates price, quality, delivery and credit terms with suppliers. Marketing and sales researches what customers want, decides the product, its price, where it is sold and how it is promoted, and then sells it and looks after the customer relationship. Finance and accounting keeps the records, prepares the final accounts, budgets, controls cash, pays wages and suppliers, raises capital and reports to owners, lenders and the tax authority. Human resources, or personnel, recruits and selects, trains, appraises, pays, disciplines, handles industrial relations and keeps the staff records. Distribution and logistics stores the goods, controls stock, arranges transport and gets the order to the customer. Larger firms add research and development, which improves products and processes, and administration and information technology, which keep the records, systems and offices running and see that the firm meets its legal duties.\n\nThe areas are not independent, and the marks in an examination usually go to the answer that shows the links. A supplier delivers late, so production stops, so the order ships late, so the customer withholds payment, so finance is short of cash to pay wages - four areas, one cause. Coordination is therefore a management job: a plan and a budget that every area works to, regular meetings, a single set of records that all areas post to, and information systems that let a salesperson see stock and a buyer see the production schedule. In a small business the areas are not separate departments at all: the owner is the purchasing officer in the morning, the salesperson at midday and the bookkeeper at night, and the same functions still have to be done. Growth is exactly the point at which they are handed to different people and the business needs its first managers.",
+        "objectives": [
+          "Explain what a functional area of business is and why firms divide their work into them",
+          "Describe the work of each main functional area and who it serves",
+          "Explain how the areas depend on each other, using a chain of causes from one late delivery"
+        ],
+        "concepts": [
+          "Functional area",
+          "Production",
+          "Purchasing",
+          "Marketing and sales",
+          "Finance and accounting",
+          "Human resources",
+          "Distribution and logistics",
+          "Research and development"
+        ],
+        "experiment": {
+          "type": "function-desk",
+          "description": "Department Desk: Match each task to the functional area that does it."
+        }
+      },
+      {
+        "id": "pob-s1-6",
+        "title": "Ethical and Legal Issues",
+        "content": "Ethical and legal issues are two different tests of the same business decision. The law is the set of rules the state makes and enforces, with penalties attached: it says what a business must do and must not do, and a court can punish a breach. Ethics is the standard of right and wrong that a business applies beyond the law: it says what a business should do because it is honest, fair and respectful, even where no statute compels it. The law is therefore the floor, not the ceiling. An action can be legal and still unethical - a supplier paid on the last day the contract allows, every time, or a wage set at the legal minimum while shifts are arranged so that nobody can keep the job and a family. An action can be unethical and illegal at once, such as a bribe to win a contract or waste tipped into a river. And some conduct is ethical without being legally required, which is where voluntary codes and corporate social responsibility sit. A business that asks only whether something is legal has answered a narrower question than its customers, staff and community are asking.\n\nThe issues cluster in a handful of areas. In advertising and labelling the question is whether claims are true and complete: an ingredient list, a weight, a \"no added sugar\" claim, a price comparison that was never actually charged. In pricing it is whether a price misleads, whether rivals have agreed prices instead of competing, and whether a customer in sudden need is being exploited. In product safety it is whether goods meet the standard, whether a fault is recalled or hidden, and whether a guarantee is honoured. In employment it covers child labour, forced labour, discrimination, unsafe conditions, hours, wages, unfair dismissal and the treatment of staff with dignity. In the environment it covers pollution of air, water and land, waste disposal, noise and the use of scarce water. In information it covers the privacy of customer and employee records and the honesty of what is reported to owners, lenders and the tax authority. In contracts it covers honouring agreed terms, fair small print and paying suppliers on time. In competition and influence it covers bribery, gifts to buyers, conflicts of interest and the use of inside knowledge.\n\nThe legal side of the same areas is enforced through a country's own machinery, and a manager is expected to know which rules apply to the business rather than to wait to be told. In Jamaica that means registering the business and holding the licences its trade requires, making the statutory deductions from wages - income tax under PAYE, National Insurance, National Housing Trust contributions and Education Tax - and paying them over, meeting the labour, public health, food safety and environmental standards that apply, and trading within consumer and competition law. The bodies that enforce it include the Fair Trading Commission for competition, the Consumer Affairs Commission for consumer complaints, the Bureau of Standards Jamaica for product standards, and the ministries responsible for labour and health. The detail of contracts, insurance, consumer protection and the legal forms of business belongs to the legal aspects of business, which are taught in their own section; what belongs here is the relationship between the two tests. Obeying the law is the condition of staying in business, but it is not the whole of good conduct: reputation, repeat custom and the willingness of good staff to stay are earned by the decisions a firm makes where the law says nothing at all.",
+        "objectives": [
+          "Distinguish an ethical issue from a legal issue and explain why the law is the floor and not the ceiling",
+          "Identify the areas of business where ethical and legal issues arise, with an example of each",
+          "Describe the legal duties a Jamaican business must meet and who enforces them"
+        ],
+        "concepts": [
+          "Business ethics",
+          "Legal issue",
+          "Ethical issue",
+          "Consumer protection",
+          "Statutory deductions",
+          "Fair Trading Commission",
+          "Conflict of interest",
+          "Corporate social responsibility"
+        ],
+        "experiment": {
+          "type": "ethics-legal-desk",
+          "description": "Ethics and Law Desk: Match each issue to the area of business it belongs to."
+        }
+      },
+      {
+        "id": "pob-s1-7",
+        "title": "Principles for Business Operations",
+        "content": "Principles for business operations are the standing rules a business adopts about how it will conduct itself - how it treats customers, employees, suppliers, competitors, the government and the community - and applies to the small decisions made every day. A principle is not a slogan. It is a rule that settles a case before the case arises: whether a faulty batch is recalled or quietly discounted, whether a supplier is paid on time when cash is tight, whether a buyer may accept a gift from a firm bidding for a contract, whether a sale is recorded on the day it is made. Firms write their principles down in a code of conduct or ethics policy for three reasons: so that staff in different branches behave the same way, so that customers and suppliers know what to expect, and so that a manager under pressure has something to point at. The principles are set by the owners and the board, and they are real only if senior managers are seen to follow them.\n\nThe principles that appear in almost every serious code are these. Integrity: tell the truth in what is sold, advertised, recorded and reported, and keep records that show what actually happened. Legality: obey the law of every country in which the business trades, and do not use a foreign branch or a middleman to do what the law at home forbids. Fair dealing: charge what was agreed, honour guarantees, describe goods honestly, pay suppliers on the agreed date and do not use size to squeeze a smaller firm. Respect for people: pay fairly for the work, provide safe conditions, treat staff with dignity, refuse discrimination and harassment, and hear a person before punishing them. Accountability: give owners and lenders accounts that are true, and submit them to audit. Confidentiality: protect customer, supplier and employee information and use it only for the purpose it was given. Avoidance of conflicts of interest and of bribery: a person who decides a purchase must not benefit from it, and a gift that is really a payment is refused. Stewardship: take responsibility for the firm's effect on the environment and on the community that supplies its workers and customers. And competition on merit: win business by being better, never by agreeing prices with a rival.\n\nA principle that is not built into the day's work does not survive a busy week, so each one is turned into an operating rule. Integrity becomes a rule that every sale is entered on the day it is made and that no one person both orders goods and approves the payment for them. Fair dealing becomes a payment run on fixed dates and a written complaints procedure. Respect for people becomes a published pay scale, safety training and a disciplinary procedure with a right of hearing. Accountability becomes an annual audit and a report to owners. Confidentiality becomes a rule about who may see customer records. Bribery becomes a register of gifts and a rule that a buyer must declare an interest in a supplier. Stewardship becomes a licensed waste contractor and a record of what was sent. Firms also give staff a way to raise a concern without fear - a complaints route inside the firm and a whistleblowing route that protects the person who uses it - and they test a hard decision by asking whether they could explain it openly to a customer, a regulator and their own staff. The operating principles that keep the money honest - separation of duties, stock and cash counts, quality checks, proper authorisation - belong to the same discipline, because most unethical conduct is easier to hide in a firm that keeps poor records.",
+        "objectives": [
+          "Explain what a principle for business operations is and why firms write one down",
+          "State the main principles that govern how a business treats each of its stakeholders",
+          "Turn a stated principle into an operating rule a member of staff can follow"
+        ],
+        "concepts": [
+          "Code of conduct",
+          "Integrity",
+          "Fair dealing",
+          "Accountability",
+          "Confidentiality",
+          "Conflict of interest",
+          "Whistleblowing",
+          "Separation of duties"
+        ],
+        "experiment": {
+          "type": "principle-check",
+          "description": "Principle Check: Match each operating principle to the rule it produces in daily work."
+        }
+      },
+      {
+        "id": "pob-s1-8",
+        "title": "Consequences of Unethical Practices",
+        "content": "Unethical practices in business cover a wide range: false or misleading advertising, goods that are unsafe or not what they claim to be, bribes paid to win contracts, wages and hours that break the labour law, waste tipped where nobody is watching, prices agreed with a rival instead of competed for, customer records sold or left exposed, and accounts dressed up to look better than they are. Each of these can be a crime or a breach of a regulation, but the consequences do not stop at the courthouse. They fall on four groups - the business itself, the individuals who took the decision, the stakeholders who depend on it, and the wider economy - and they usually arrive in that order, which is precisely why the temptation works.\n\nFor the business, the consequences include fines and damages, the cost of a recall, compensation to injured customers, legal fees, the loss of a licence or of a place on the list of approved government suppliers and, for a company whose shares are traded, a collapse in the share price. Insurers raise premiums, banks charge more for loans or refuse them, and auditors and customers demand more proof. Reputation is the heaviest cost: customers leave, suppliers insist on cash before delivery, good staff resign and recruitment becomes harder, and in a small Caribbean market where business news travels by word of mouth the damage outlives the fine. For the individuals who took the decision, the consequences include dismissal, a fine, in serious cases imprisonment, disqualification from acting as a director, and action by a professional body that can end a livelihood. For stakeholders, employees lose jobs and sometimes pensions, customers are injured or cheated, shareholders and small investors lose their savings, creditors go unpaid, and the community loses an employer together with the wages and taxes that came with it. Honest competitors lose sales to the firm that cut the corner, which rewards the wrong behaviour until the truth comes out.\n\nThe difficulty is timing. The gain from a cut corner is immediate and certain; the consequence is late and uncertain, and the person who took the decision may have moved on before it arrives. That is why consequences are usually discovered by somebody else - an auditor, a whistleblower, a regulator, a journalist, or a customer who complains - and why they arrive all at once. The record is full of firms that saved a little and lost everything. Enron, an American energy company, collapsed in 2001 after years of concealed debts and inflated profits, taking with it the savings of its shareholders, the jobs of thousands of employees and the accounting firm that had audited it. Volkswagen admitted in 2015 that it had fitted diesel cars with software designed to detect and defeat emissions tests, and paid out in fines, recalls and compensation on a scale that dwarfed any saving the software made. The lesson for a business is not only that wrongdoing can be punished but that the punishment is out of all proportion to the gain, which is why the calculation a manager makes in the moment is almost always wrong.",
+        "objectives": [
+          "Identify the main forms of unethical business practice",
+          "Explain the consequences of unethical practice for the business, the individuals, the stakeholders and the economy",
+          "Explain why the gain from an unethical decision is immediate while its cost is delayed"
+        ],
+        "concepts": [
+          "Unethical practice",
+          "Reputation",
+          "Fine and damages",
+          "Product recall",
+          "Director disqualification",
+          "Whistleblower",
+          "Loss of licence",
+          "Investor confidence"
+        ],
+        "experiment": {
+          "type": "unethical-consequences",
+          "description": "Consequence Desk: Sort each consequence into the one the business bears and the one people outside it bear."
+        }
+      },
+      {
+        "id": "pob-s1-9",
+        "title": "Business Careers",
+        "content": "A business career is a working life spent in commerce - in the office, the factory, the shop, the warehouse, the bank or the market - and it is usually a progression: a first job that teaches the basics, then a job with more responsibility, then one with more still, either inside one firm or by moving between firms. A career is not the same thing as a job. A job is what you are paid to do this month; a career is the sequence of jobs and the training between them, planned so that each one adds a skill the next one needs. Most employment in the Caribbean is in business, in firms of every size from the one-person shop to the bank and the hotel chain, so the range of business careers is wider than the range in almost any other field: the same island economy needs people to count, sell, buy, store, move, hire, advertise, keep records and run the whole enterprise.\n\nThe main business careers follow the functional areas. Accounting and auditing runs from accounts clerk to accounting technician to accountant to finance manager or auditor, and the professional route is open to a school leaver, because examinations with a professional body such as ACCA, and membership of the Institute of Chartered Accountants of Jamaica, can be taken while working. Banking, insurance and credit unions run from teller to loans officer to branch or operations manager. Marketing and sales runs from sales representative to brand or product manager to marketing manager, and it is one of the few fields where results show in numbers from an early stage. Human resource management runs from assistant to officer and manager, and logistics and supply chain from warehouse or purchasing clerk to supply chain manager. Production and operations runs from supervisor to production or operations manager, administration from administrative assistant to office manager to general manager, and information technology and customer service are now careers in their own right in every sizeable firm. Public sector careers - the civil service, statutory bodies, teaching and health administration - use the same skills. Owning a business is a career choice too: the entrepreneur carries the risk and takes the profit. Entry to all of them follows the same ladder: CSEC subjects, especially Mathematics, English A and subjects such as Principles of Business, Principles of Accounts, Office Administration and Information Technology; then CAPE, a community college associate degree, a diploma or a degree; then a professional qualification; with work experience at every stage.\n\nCareer planning is a practical exercise, not a wish. It starts with an honest look at what you are good at and what you would do without being paid, then research into the field itself: what the job actually involves in a normal week, what qualifications it demands, how many openings exist and what they pay. From that come a target and a plan with dates - the subjects to pass, the qualification to earn, the first job to apply for, the training to take next - and the plan is revised as the first job teaches you what you did not know. Experience counts as much as certificates: work experience, a holiday job, volunteering, a school enterprise club or a Junior Achievement programme all give an employer something to check and give you something to talk about. Employers hiring a school leaver look for the same short list: numeracy, clear written and spoken English, comfortable use of computers, the ability to deal politely with a customer, teamwork, punctuality and reliability, honesty with money and with information, and a willingness to learn. The fields that are growing in the Caribbean - tourism and hospitality, business process outsourcing and customer service, logistics, digital payments and e-commerce, and data - reward those skills, and the jobs most at risk from automation are the routine ones, which is why judgement, dealing with people and continued training are the safest investment a young worker can make.",
+        "objectives": [
+          "Explain what a business career is and how a career differs from a job",
+          "Describe the main business careers, the path inside each one and how to enter it",
+          "Plan a route into a chosen business career and state the skills an employer will look for"
+        ],
+        "concepts": [
+          "Career",
+          "Career path",
+          "Career planning",
+          "Professional qualification",
+          "ACCA",
+          "Institute of Chartered Accountants of Jamaica",
+          "Entrepreneurship",
+          "Work experience"
+        ],
+        "experiment": {
+          "type": "career-desk",
+          "description": "Careers Desk: Match each business job to what the work mainly involves."
         }
       }
     ]

@@ -120,6 +120,18 @@ export const HOME = {
 // invented id or a lesson sitting in the wrong section still fails; the report reads this table to
 // say which topics have a lesson built for them rather than riding on a pre-slice multi-topic one.
 export const BUILT_AFTER_REHOME = {
+  // Slice 7, Section 1 The Nature of Business: nine lessons, one per owner topic the three
+  // pre-existing lessons do not teach, in the owner's order. Three topics of the section ride the
+  // pre-slice lessons and get no lesson of their own: Private and Public Sectors (named and taught
+  // in pob-l1-1's ownership paragraph), Forms of Business Organizations (pob-l1-2's whole subject)
+  // and Business Stakeholders (pob-l1-3's whole subject).
+  // "Business Careers" is in this table and its lesson is pob-s1-9, but the per-topic report still
+  // names pob-l1-1 as its carrier: that lesson used to say "health care", and the matcher's
+  // four-letter prefix rule read "care" as "career". The word is now "medical treatment", so the
+  // false credit is gone and pob-s1-9 is the carrier. Nothing here excuses a topic: the pin below
+  // is asserted in both directions.
+  "pob-s1-1": 1, "pob-s1-2": 1, "pob-s1-3": 1, "pob-s1-4": 1, "pob-s1-5": 1,
+  "pob-s1-6": 1, "pob-s1-7": 1, "pob-s1-8": 1, "pob-s1-9": 1,
   "pob-s7-1": 7, "pob-s7-2": 7, "pob-s7-3": 7, "pob-s7-4": 7, "pob-s7-5": 7,
   "pob-s7-6": 7, "pob-s7-7": 7, "pob-s7-8": 7, "pob-s7-9": 7, "pob-s7-10": 7,
   // Slice 3, Section 4 Legal Aspects of Business: eight lessons, one per owner topic, in the
@@ -166,6 +178,7 @@ export const ZERO_BY_NAME_PIN = [
 // moves a number, never by hand-editing the matcher.
 export const TAUGHT_BY_NAME_PIN = [
   "Advantages and Disadvantages of Small Business",
+  "Barter",
   "Business Careers",
   "Business Stakeholders",
   "Business Technology Concept",
@@ -176,19 +189,23 @@ export const TAUGHT_BY_NAME_PIN = [
   "Concept and Types of Contract",
   "Conflict Resolution Strategies",
   "Conflict Strategies",
+  "Consequences of Unethical Practices",
   "Contract Termination and Application",
   "Direct and Indirect Taxes",
   "Distribution Problems",
   "E-commerce and E-business Distinction",
+  "Economic Systems",
   "Education and Economic Development",
   "Effective Communication",
   "Effects of Business Growth",
   "Environmental Protection Policy",
+  "Ethical and Legal Issues",
   "Ethical Implications of ICT",
   "Factors for Business Location",
   "Factors of Production",
   "Financial Records for Sole Traders",
   "Forms of Business Organizations",
+  "Functional Areas of Business",
   "Functions of Small Businesses",
   "Human Resource Planning",
   "ICT for Business Efficiency",
@@ -196,6 +213,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Importance of Productivity",
   "Information Sources for Research",
   "Information Technology in Logistics",
+  "Instruments of Exchange",
   "Insurance Policies and Trade Facilitation",
   "Internal and External Business Growth",
   "Job Description and Person Specification",
@@ -213,6 +231,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Necessity of Business Documentation",
   "Planning and Business Operations",
   "Preparation of Business Documents",
+  "Principles for Business Operations",
   "Principles of Insurance",
   "Private and Public Sectors",
   "Production and Productivity Defined",
@@ -223,6 +242,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Role and Impact of Foreign Investment",
   "Role and Types of ICT",
   "Role of Capital in Production",
+  "Role of Money",
   "Role of Transport in Marketing",
   "Sales Promotion Methods",
   "Short and Long-Term Financing",

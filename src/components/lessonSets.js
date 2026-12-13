@@ -5086,6 +5086,497 @@ export const lessonSets = {
         }
       ]
     },
+    // PoB slice 7 — Section 1 The Nature of Business: one Play-tab lab per new lesson.
+    "pob-s1-1":     {
+      "title": "Barter Problems",
+      "subtitle": "Sort each trading situation into the weakness of barter it shows.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "wants",
+          "label": "Double coincidence of wants"
+        },
+        {
+          "id": "value",
+          "label": "No common measure of value"
+        },
+        {
+          "id": "split",
+          "label": "Goods cannot be divided"
+        },
+        {
+          "id": "keep",
+          "label": "No store of value"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "A shoemaker needs rice, but the rice farmer already has all the shoes he needs",
+          "category": "wants"
+        },
+        {
+          "id": "i2",
+          "label": "A trader must work out how many bags of yams equal one goat",
+          "category": "value"
+        },
+        {
+          "id": "i3",
+          "label": "A customer wants nails worth half the price of a goat",
+          "category": "split"
+        },
+        {
+          "id": "i4",
+          "label": "A fisherman's surplus fish rot before he finds anyone with plantains",
+          "category": "keep"
+        },
+        {
+          "id": "i5",
+          "label": "A carpenter wants bread, but the baker wants a plumber, not a table",
+          "category": "wants"
+        },
+        {
+          "id": "i6",
+          "label": "Two farmers argue over whether a bunch of bananas is worth three or five breadfruits",
+          "category": "value"
+        },
+        {
+          "id": "i7",
+          "label": "A farmer cannot hand over a quarter of a live cow for a sack of corn",
+          "category": "split"
+        },
+        {
+          "id": "i8",
+          "label": "A cane cutter cannot save this week's work to buy a bicycle next year",
+          "category": "keep"
+        }
+      ]
+    },
+    "pob-s1-2":     {
+      "title": "Money Check",
+      "subtitle": "Sort each statement into a function of money or a quality of good money.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "function",
+          "label": "A function of money"
+        },
+        {
+          "id": "quality",
+          "label": "A quality of good money"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "It is accepted everywhere in the country",
+          "category": "quality"
+        },
+        {
+          "id": "i2",
+          "label": "It lets a buyer and a seller trade without each wanting the other's goods",
+          "category": "function"
+        },
+        {
+          "id": "i3",
+          "label": "It does not rot, rust or wear out quickly",
+          "category": "quality"
+        },
+        {
+          "id": "i4",
+          "label": "It allows a price to be put on every good and service",
+          "category": "function"
+        },
+        {
+          "id": "i5",
+          "label": "It can be divided into small amounts to pay an exact price",
+          "category": "quality"
+        },
+        {
+          "id": "i6",
+          "label": "It lets a family keep its savings for a later purchase",
+          "category": "function"
+        },
+        {
+          "id": "i7",
+          "label": "It is light enough to carry to market",
+          "category": "quality"
+        },
+        {
+          "id": "i8",
+          "label": "It lets a loan be repaid in the same unit it was borrowed in",
+          "category": "function"
+        }
+      ]
+    },
+    "pob-s1-3":     {
+      "title": "Payment Desk",
+      "subtitle": "Match each way of paying to the instrument it actually is.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "A written order telling a bank to pay J$15,000 from the drawer's account",
+          "label": "Cheque"
+        },
+        {
+          "id": "p2",
+          "target": "The holder's own account is reduced the moment the card is used at the till",
+          "label": "Debit card"
+        },
+        {
+          "id": "p3",
+          "target": "The issuer pays the shop now and the holder repays later, with interest if unpaid",
+          "label": "Credit card"
+        },
+        {
+          "id": "p4",
+          "target": "Bought for a fixed sum at a post office by someone with no bank account",
+          "label": "Money order"
+        },
+        {
+          "id": "p5",
+          "target": "The bank draws it on itself, so the money is already set aside for a large payment",
+          "label": "Bank draft"
+        },
+        {
+          "id": "p6",
+          "target": "A seller orders a buyer to pay a stated sum on a stated date, and a bank may buy it before then",
+          "label": "Bill of exchange"
+        },
+        {
+          "id": "p7",
+          "target": "A bank promises an exporter payment once the shipping documents are presented",
+          "label": "Letter of credit"
+        },
+        {
+          "id": "p8",
+          "target": "Money held against a phone number and sent by phone",
+          "label": "Mobile wallet"
+        }
+      ]
+    },
+    "pob-s1-4":     {
+      "title": "System Sorter",
+      "subtitle": "Sort each feature into a free-market, planned or traditional economy.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "market",
+          "label": "Free-market economy"
+        },
+        {
+          "id": "planned",
+          "label": "Planned economy"
+        },
+        {
+          "id": "traditional",
+          "label": "Traditional economy"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Prices decide what is produced, because buyers and sellers agree them",
+          "category": "market"
+        },
+        {
+          "id": "i2",
+          "label": "A government plan sets an output target for each industry",
+          "category": "planned"
+        },
+        {
+          "id": "i3",
+          "label": "A family fishes and farms what its grandparents fished and farmed",
+          "category": "traditional"
+        },
+        {
+          "id": "i4",
+          "label": "Private owners keep the profit and carry the loss",
+          "category": "market"
+        },
+        {
+          "id": "i5",
+          "label": "The state owns the factories and decides which goods are made first",
+          "category": "planned"
+        },
+        {
+          "id": "i6",
+          "label": "Occupations pass from parent to child",
+          "category": "traditional"
+        },
+        {
+          "id": "i7",
+          "label": "Competition between firms keeps prices low and quality up",
+          "category": "market"
+        },
+        {
+          "id": "i8",
+          "label": "Queues and shortages appear when the plan sets a price too low",
+          "category": "planned"
+        },
+        {
+          "id": "i9",
+          "label": "Custom decides how the harvest is shared among the village",
+          "category": "traditional"
+        }
+      ]
+    },
+    "pob-s1-5":     {
+      "title": "Department Desk",
+      "subtitle": "Match each task to the functional area that does it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Recruits a cashier and arranges her training",
+          "label": "Human resources"
+        },
+        {
+          "id": "p2",
+          "target": "Agrees a price and a delivery date with the flour supplier",
+          "label": "Purchasing"
+        },
+        {
+          "id": "p3",
+          "target": "Prepares the monthly accounts and the cash-flow forecast",
+          "label": "Finance and accounting"
+        },
+        {
+          "id": "p4",
+          "target": "Sets the price of the new line and plans the radio advert",
+          "label": "Marketing and sales"
+        },
+        {
+          "id": "p5",
+          "target": "Schedules the shifts so the order is filled by Friday",
+          "label": "Production"
+        },
+        {
+          "id": "p6",
+          "target": "Stores the goods and books the van that will deliver them",
+          "label": "Distribution and logistics"
+        },
+        {
+          "id": "p7",
+          "target": "Tests a cheaper recipe that keeps the same taste",
+          "label": "Research and development"
+        },
+        {
+          "id": "p8",
+          "target": "Keeps the computer network and the customer records running",
+          "label": "Administration and IT"
+        }
+      ]
+    },
+    "pob-s1-6":     {
+      "title": "Ethics and Law Desk",
+      "subtitle": "Match each issue to the area of business it belongs to.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "A label claims \"no added sugar\" while the product contains added syrup",
+          "label": "Advertising and labelling"
+        },
+        {
+          "id": "p2",
+          "target": "A fifteen-year-old is hired to work night shifts in a factory",
+          "label": "Employment"
+        },
+        {
+          "id": "p3",
+          "target": "Waste oil is poured into a drain that runs to the sea",
+          "label": "The environment"
+        },
+        {
+          "id": "p4",
+          "target": "Two rivals agree to keep their prices at the same level",
+          "label": "Competition"
+        },
+        {
+          "id": "p5",
+          "target": "A manager sells a customer list to another company without asking",
+          "label": "Customer information"
+        },
+        {
+          "id": "p6",
+          "target": "A supplier is paid ninety days late although the contract says thirty",
+          "label": "Contracts and suppliers"
+        },
+        {
+          "id": "p7",
+          "target": "A clerk changes the sales figures before the accounts are filed",
+          "label": "Accounts and tax"
+        },
+        {
+          "id": "p8",
+          "target": "A buyer accepts a gift from a supplier bidding for the contract",
+          "label": "Bribery and conflicts of interest"
+        }
+      ]
+    },
+    "pob-s1-7":     {
+      "title": "Principle Check",
+      "subtitle": "Match each operating principle to the rule it produces in daily work.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Every sale is entered in the books on the day it is made",
+          "label": "Integrity in the records"
+        },
+        {
+          "id": "p2",
+          "target": "Bills are paid on the agreed date, not when it suits the buyer",
+          "label": "Fair dealing with suppliers"
+        },
+        {
+          "id": "p3",
+          "target": "The same rate of pay applies to the same job whoever does it",
+          "label": "Respect for employees"
+        },
+        {
+          "id": "p4",
+          "target": "The year's accounts are audited before they are published",
+          "label": "Accountability to owners"
+        },
+        {
+          "id": "p5",
+          "target": "Customer records are not shared outside the firm",
+          "label": "Confidentiality"
+        },
+        {
+          "id": "p6",
+          "target": "A buyer may not own shares in a company bidding for the contract",
+          "label": "No conflict of interest"
+        },
+        {
+          "id": "p7",
+          "target": "Waste is separated and sent to a licensed handler",
+          "label": "Stewardship of the environment"
+        },
+        {
+          "id": "p8",
+          "target": "Prices are set from our own costs, never agreed with a rival",
+          "label": "Competing on merit"
+        }
+      ]
+    },
+    "pob-s1-8":     {
+      "title": "Consequence Desk",
+      "subtitle": "Sort each consequence into the one the business bears and the one people outside it bear.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "business",
+          "label": "Borne by the business"
+        },
+        {
+          "id": "outside",
+          "label": "Borne by people outside it"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "A fine, a court order and legal costs",
+          "category": "business"
+        },
+        {
+          "id": "i2",
+          "label": "Workers lose their jobs when the firm closes",
+          "category": "outside"
+        },
+        {
+          "id": "i3",
+          "label": "Insurance premiums rise at the next renewal",
+          "category": "business"
+        },
+        {
+          "id": "i4",
+          "label": "Customers are made ill by the unsafe product",
+          "category": "outside"
+        },
+        {
+          "id": "i5",
+          "label": "The firm is struck off the list of approved government suppliers",
+          "category": "business"
+        },
+        {
+          "id": "i6",
+          "label": "Small investors lose the money they put into the company",
+          "category": "outside"
+        },
+        {
+          "id": "i7",
+          "label": "Skilled staff leave and recruitment becomes harder",
+          "category": "business"
+        },
+        {
+          "id": "i8",
+          "label": "The community loses a local employer and the taxes it paid",
+          "category": "outside"
+        },
+        {
+          "id": "i9",
+          "label": "Honest rivals lose sales to the firm that cut the corner",
+          "category": "outside"
+        },
+        {
+          "id": "i10",
+          "label": "Banks charge more for a loan because the accounts are not trusted",
+          "category": "business"
+        }
+      ]
+    },
+    "pob-s1-9":     {
+      "title": "Careers Desk",
+      "subtitle": "Match each business job to what the work mainly involves.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Recording sales, purchases and payments in the books",
+          "label": "Accounts clerk"
+        },
+        {
+          "id": "p2",
+          "target": "Checking another firm's accounts against its records",
+          "label": "Auditor"
+        },
+        {
+          "id": "p3",
+          "target": "Visiting shops to take orders for a company's products",
+          "label": "Sales representative"
+        },
+        {
+          "id": "p4",
+          "target": "Recruiting staff and keeping their records and training",
+          "label": "Human resource officer"
+        },
+        {
+          "id": "p5",
+          "target": "Following an order from the supplier to the customer's door",
+          "label": "Supply chain officer"
+        },
+        {
+          "id": "p6",
+          "target": "Running a shift so the output target is met safely",
+          "label": "Production supervisor"
+        },
+        {
+          "id": "p7",
+          "target": "Answering customers' calls and solving their problems",
+          "label": "Customer service agent"
+        },
+        {
+          "id": "p8",
+          "target": "Owning the business and carrying its risk",
+          "label": "Entrepreneur"
+        }
+      ]
+    },
   },
   // --------------------------------------------------------------------------
   "edpm": {
