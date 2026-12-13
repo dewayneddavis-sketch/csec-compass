@@ -37,6 +37,10 @@
 //      topics is PINNED, asserted in both directions, and cannot grow — a slice that lets one more
 //      lesson go idle reds, and one that fixes a lesson reds until the pin shrinks in that PR.
 //      There is no waiver list: nothing is excused from an assertion, the number is simply locked.
+//      The slice-5 wording pass took three of the four — `pob-l1-2` now says "Forms of Business
+//      Organizations", `pob-l2-2` says "a sole trader's financial records", `pob-l5-3` says
+//      "management and staff relations" and "conflict resolution strategies" — so the pin is down to
+//      `pob-l4-3` alone, and it shrank in the PR that did the work rather than being widened here.
 //   6. `metadata.json`'s `estimatedModules` equals the number of modules actually shipped. Nothing
 //      reads that field, which is exactly why it drifted to 6 while six modules became ten.
 //   7. the set of topics taught by name today is EXACTLY the pinned starting line. Both directions
@@ -135,17 +139,14 @@ export const BUILT_AFTER_REHOME = {
 // directions, so it can only shrink, and shrinking it is the whole point of the slices that follow —
 // each entry names the owner topic the lesson nearly carries and the one word its prose never says.
 export const ZERO_BY_NAME_PIN = [
-  // pob-l1-2 "Forms of Business Ownership" teaches the types of ownership, but never says the
-  // owner's word "Organizations"; the topic it nearly carries is "Forms of Business Organizations".
-  "pob-l1-2",
-  // pob-l5-3 "Industrial Relations, Labour Law and Employee Rights" never says "management"; it
-  // nearly carries "Management and Staff Relations" through "relations".
-  "pob-l5-3",
-  // pob-l2-2 "Financial Records, Budgets and Cash Flow" never says "sole"; it nearly carries
-  // "Financial Records for Sole Traders" through "financial" and "records".
-  "pob-l2-2",
+  // The last one standing. The slice-5 wording pass took the other three by making each lesson say
+  // what it already taught: pob-l1-2 is now titled "Forms of Business Organizations" and says the
+  // phrase in its opening and objective 1, pob-l2-2 names "a sole trader's financial records", and
+  // pob-l5-3 names "management and staff relations" and "conflict resolution strategies".
   // pob-l4-3 "Quality, Technology and Sustainable Operations" never says "concept"; it nearly
-  // carries "Business Technology Concept" through "business" and "technology".
+  // carries "Business Technology Concept" through "business" and "technology". Judged, not pending:
+  // its technology third is a survey by business function, while the Section 10 lessons that landed
+  // in slice 4 are definitional and analytical, so no wording edit is owed here.
   "pob-l4-3",
 ];
 
@@ -160,6 +161,8 @@ export const TAUGHT_BY_NAME_PIN = [
   "Caribbean Economic Problems and Solutions",
   "Chain of Distribution Links",
   "Concept and Types of Contract",
+  "Conflict Resolution Strategies",
+  "Conflict Strategies",
   "Contract Termination and Application",
   "Direct and Indirect Taxes",
   "Distribution Problems",
@@ -170,6 +173,8 @@ export const TAUGHT_BY_NAME_PIN = [
   "Ethical Implications of ICT",
   "Factors for Business Location",
   "Factors of Production",
+  "Financial Records for Sole Traders",
+  "Forms of Business Organizations",
   "Human Resource Planning",
   "ICT for Business Efficiency",
   "Impact on Business Competitiveness",

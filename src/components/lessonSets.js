@@ -2929,7 +2929,7 @@ export const lessonSets = {
       ],
     },
     "pob-l1-2": {
-      title: "Forms of Business Ownership",
+      title: "Forms of Business Organizations",
       subtitle: "Drag each form of ownership to the feature that describes it.",
       kind: "match",
       pairs: [
