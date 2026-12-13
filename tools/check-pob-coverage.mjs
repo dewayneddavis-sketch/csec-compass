@@ -125,11 +125,11 @@ export const BUILT_AFTER_REHOME = {
   // pre-slice lessons and get no lesson of their own: Private and Public Sectors (named and taught
   // in pob-l1-1's ownership paragraph), Forms of Business Organizations (pob-l1-2's whole subject)
   // and Business Stakeholders (pob-l1-3's whole subject).
-  // "Business Careers" is in this table and its lesson is pob-s1-9, but the per-topic report still
-  // names pob-l1-1 as its carrier: that lesson used to say "health care", and the matcher's
-  // four-letter prefix rule read "care" as "career". The word is now "medical treatment", so the
-  // false credit is gone and pob-s1-9 is the carrier. Nothing here excuses a topic: the pin below
-  // is asserted in both directions.
+  // "Business Careers" used to be credited falsely: pob-l1-1 said "health care" and sameWord's
+  // prefix rule (both words four letters or more, one the start of the other) read "care" as
+  // "career". That word is now "medical treatment", so the false credit is gone, pob-s1-9 is the
+  // carrier the report names, and the topic is taught by a lesson of its own. Nothing here excuses
+  // a topic: the pin below is asserted in both directions.
   "pob-s1-1": 1, "pob-s1-2": 1, "pob-s1-3": 1, "pob-s1-4": 1, "pob-s1-5": 1,
   "pob-s1-6": 1, "pob-s1-7": 1, "pob-s1-8": 1, "pob-s1-9": 1,
   "pob-s7-1": 7, "pob-s7-2": 7, "pob-s7-3": 7, "pob-s7-4": 7, "pob-s7-5": 7,
