@@ -451,10 +451,10 @@
       {
         "id": "pob-l4-1",
         "title": "Production, Productivity and Economies of Scale",
-        "content": "Production is the creation of goods and services by combining the factors of production: land and other natural resources, labour, capital (money, machinery, buildings) and enterprise, the risk-taking and decision-making that organises the rest. Production is measured as output, and productivity measures how efficiently that output is produced - output per worker, per hour or per unit of capital. Raising productivity means producing more or better output from the same inputs, through better training, equipment, organisation, technology, motivation or layout, and it is the only sustainable way to raise wages and reduce costs; simply working harder without changing methods has strict limits.\n\nThere are three types of production. Primary production extracts raw materials from nature. Secondary production manufactures and constructs, and is divided into the construction industry (buildings, roads, dams, ships) and the manufacturing industry, which includes the analytical process (breaking a material into parts, as in oil refining or sugar boiling), the synthetic process (combining materials into a new product, as in baking, cement making or soap production), the processing and assembly processes (making and joining components), and the extractive industries treated as primary. Tertiary production provides services - commerce, transport, banking, insurance, tourism, education, health, communication and government - and it is the sector with commercial and direct services: commercial services help goods move and trade, direct services serve people personally.\n\nProduction methods are chosen by volume and variety. Job production makes one unique item to the customer's specification, using skilled labour, and suits custom furniture, wedding cakes, tailoring and costume making; it is flexible but expensive per unit. Batch production makes a set quantity of identical items, then switches to another batch, and suits bakeries, garment runs, furniture ranges and paint production; machinery is shared and costs fall, but stock and changeover time rise. Flow or mass production makes large volumes continuously with specialised machinery and division of labour, and suits bottled drinks, sugar, cement and packaged foods; unit costs are lowest but machinery is expensive and the method is inflexible. Economies of scale are the cost savings that come with size: internal economies include technical, purchasing (bulk discounts), financial, managerial, marketing and risk-bearing economies; external economies come from the industry or location, such as skilled labour pools, specialised suppliers and better infrastructure. Diseconomies of scale are the costs of being too large: coordination problems, slower decisions, poor communication, low morale and industrial unrest. Small Caribbean producers must therefore compete on flexibility, niche quality, design and service rather than on volume against much larger foreign manufacturers.",
+        "content": "Production is the creation of goods and services by combining the factors of production: land and other natural resources, labour, capital (the produced means of production - fixed capital such as machinery, buildings and vehicles, used again and again, and working capital such as raw materials, stock and the cash that pays wages, used up and replaced each cycle) and enterprise, the risk-taking and decision-making that organises the rest. Production is measured as output, and productivity measures how efficiently that output is produced - output per worker, per hour or per unit of capital. Raising productivity means producing more or better output from the same inputs, through better training, equipment, organisation, technology, motivation or layout, and it is the only sustainable way to raise wages and reduce costs; simply working harder without changing methods has strict limits.\n\nThere are three types of production. Primary production extracts raw materials from nature. Secondary production manufactures and constructs, and is divided into the construction industry (buildings, roads, dams, ships) and the manufacturing industry, which includes the analytical process (breaking a material into parts, as in oil refining or sugar boiling), the synthetic process (combining materials into a new product, as in baking, cement making or soap production), the processing and assembly processes (making and joining components), and the extractive industries treated as primary. Tertiary production provides services - commerce, transport, banking, insurance, tourism, education, health, communication and government - and it is the sector with commercial and direct services: commercial services help goods move and trade, direct services serve people personally.\n\nProduction methods are chosen by volume and variety. Job production makes one unique item to the customer's specification, using skilled labour, and suits custom furniture, wedding cakes, tailoring and costume making; it is flexible but expensive per unit. Batch production makes a set quantity of identical items, then switches to another batch, and suits bakeries, garment runs, furniture ranges and paint production; machinery is shared and costs fall, but stock and changeover time rise. Flow or mass production makes large volumes continuously with specialised machinery and division of labour, and suits bottled drinks, sugar, cement and packaged foods; unit costs are lowest but machinery is expensive and the method is inflexible. Economies of scale are the cost savings that come with size: internal economies include technical, purchasing (bulk discounts), financial, managerial, marketing and risk-bearing economies; external economies come from the industry or location, such as skilled labour pools, specialised suppliers and better infrastructure. Diseconomies of scale are the costs of being too large: coordination problems, slower decisions, poor communication, low morale and industrial unrest. Small Caribbean producers must therefore compete on flexibility, niche quality, design and service rather than on volume against much larger foreign manufacturers.",
         "objectives": [
-          "Distinguish the factors of production and explain productivity",
-          "Describe job, batch and flow production and recommend one for a stated product",
+          "Define production and productivity, and distinguish the factors of production",
+          "Describe the types and levels of production - primary, secondary and tertiary - and the job, batch and flow methods",
           "Explain internal and external economies and diseconomies of scale"
         ],
         "concepts": [
@@ -470,6 +470,224 @@
         "experiment": {
           "type": "factory-line",
           "description": "Factory Line: Choose the product and the volume, test each production method and compare unit cost and flexibility."
+        }
+      },
+      {
+        "id": "pob-s5-1",
+        "title": "Caribbean Resource-Based Industries",
+        "content": "A resource-based industry is built on a natural resource the country actually possesses - its land, climate, minerals, sea or scenery - and turns that resource into a saleable product, at first with very little processing. In the Caribbean the resource base is narrow. The climate and the soil give sugar cane, bananas, cocoa, coffee, citrus, nutmeg, pimento and root crops; the ground gives bauxite in Jamaica and Guyana, oil and natural gas in Trinidad and Tobago, asphalt at the Pitch Lake, sand, gravel and limestone; the sea gives fish, conch and lobster; the forest gives timber in Guyana, Suriname and Belize; and the same sun, sea and sand give tourism, which is a resource-based industry too. Because most islands hold only one or two of these in commercial quantity, resource-based production has been the foundation of almost every Caribbean economy and is still the base of their exports.\n\nThese industries share recognisable characteristics. They depend on what nature gave the place and cannot move to a cheaper location; output is seasonal and at the mercy of weather; much of the output has traditionally been sold unprocessed - green cane, raw bauxite, green bananas, cocoa beans - so most of the value is added abroad; prices are set on world markets that a small island cannot influence; one crop or mineral can dominate exports, so a single bad season or price fall reaches the whole economy; and the industries are large employers in rural districts, so their health decides whether people stay in the countryside or move to town. Investment is lumpy - a refinery, a port, a hotel - and much of the capital, insurance and shipping has historically come from outside the region.\n\nThe problems are competition from larger and lower-cost producers, the erosion of the trade preferences Caribbean exports once enjoyed in Europe, hurricanes and drought, pests and disease, worn-out soils, scarce land, high energy and credit costs and, for minerals, the fact that a mine eventually runs out. The response that matters is to add value before export: refining alumina rather than shipping raw bauxite, milling, roasting and branding coffee rather than selling beans, turning cocoa into chocolate and fruit into jams, sauces and juices, and building the supply arrangements that let hotels buy local food and craft instead of buying both from abroad. Certification for organic and fair-trade markets, premium niches, cooperatives that share machinery and marketing costs, and crop diversification spread the risk. A resource-based industry is not a trap; exporting the raw resource and buying it back processed is.",
+        "objectives": [
+          "Explain what makes an industry resource-based, using Caribbean examples",
+          "Describe the characteristics and problems of the Caribbean's resource-based industries",
+          "Recommend ways the Caribbean can earn more from the resources it already has"
+        ],
+        "concepts": [
+          "Resource-based industry",
+          "Value added",
+          "Bauxite and alumina",
+          "Agro-processing",
+          "Trade preference",
+          "Diversification",
+          "Pitch Lake asphalt",
+          "Tourism as a resource industry"
+        ],
+        "experiment": {
+          "type": "resource-desk",
+          "description": "Caribbean Resource Desk: Match each Caribbean resource-based product to the industry that produces it."
+        }
+      },
+      {
+        "id": "pob-s5-2",
+        "title": "Importance of Productivity",
+        "content": "Productivity matters to a firm because it decides its unit cost. Wages, rent, power, insurance, supervision and the interest on a loan are largely fixed once a business is set up, so if each worker turns out more units in the same paid hour, those fixed costs are spread over more units and the cost of each one falls. That fall is what lets a firm hold its price while costs rise, undercut an imported rival, pay better wages and still show a profit. A firm whose productivity stays flat while wages, fuel and freight rise has only three ways out - raise prices and lose customers, cut staff, or close - which is why productivity is the one improvement that can be repeated without harming anyone.\n\nTo the worker it matters because real wages cannot rise for long faster than output per worker. If pay rises without productivity, the extra money chases the same goods and prices rise, so the wage gain is taken back by inflation; if productivity rises, the same wage buys more and hours can fall. To the country it matters because national output per head is the base of the standard of living: productivity pays for schools, hospitals and roads without raising taxes, it makes exports competitive at a realistic exchange rate, it lets the economy absorb higher energy and transport costs instead of losing industries to them, and it decides whether a Caribbean producer can meet the price of goods made where labour is cheaper.\n\nLow productivity is expensive and it has causes that can be named: skills gaps and little training, high absenteeism, outdated equipment kept going past its useful life, unreliable power and water, small scale that spreads fixed costs over too few units, weak supervision and poor layout, and firms too small or too informal to borrow for better equipment. Measuring output per worker and per hour over time, and against other firms in the same line, is what turns those causes from opinion into a list of jobs to do. The point of the measure is not the number: it is that a business which cannot say where its hours go cannot tell which of its costs is a habit.",
+        "objectives": [
+          "Explain why a fall in unit cost follows from higher productivity, and what it lets a firm do",
+          "Explain why real wages and the standard of living depend on productivity",
+          "Identify the causes of low productivity and how measuring output per worker exposes them"
+        ],
+        "concepts": [
+          "Unit cost",
+          "Output per worker",
+          "Real wages",
+          "Competitiveness",
+          "Standard of living",
+          "Absenteeism",
+          "Skills gap",
+          "Capital equipment"
+        ],
+        "experiment": {
+          "type": "productivity-check",
+          "description": "Productivity Check: Sort each situation into productivity rising or productivity falling, and see which input changed."
+        }
+      },
+      {
+        "id": "pob-s5-3",
+        "title": "Role of Capital in Production",
+        "content": "Capital is the produced means of production: the tools, machines, vehicles, buildings, equipment and infrastructure a business uses to make and sell goods. Money is not capital until it is turned into one of those things - a loan sitting in a bank account produces nothing, while the same money spent on a refrigerated van does. Capital's role is to do what land and labour cannot do alone. It raises output per worker, because a machine works faster and more evenly than hands; it does work that labour cannot do at all, such as chilling fish, pumping water, milling cane, lifting a vehicle or computing a payroll; it makes output consistent, so every unit meets the same specification; and it lets a business produce at a volume and speed that would need an impossible number of workers. It also changes what a firm can promise a customer - volume, reliability, delivery on a date - and that promise is often the reason the customer buys.\n\nCapital has to be created before it can be used. Saving means giving up consumption now; investment means spending those savings on capital goods; and the process by which an economy builds up its stock of machines, buildings and infrastructure is called capital formation. A firm finances it from ownership capital - the owners' savings, share capital and retained profit, which is paid last and carries the risk - or from loan capital - bank loans, debentures, leasing and hire purchase, which must be repaid on a date and carries interest whether or not the firm makes a profit - while governments provide the overhead capital - roads, ports, power, water - that no single firm can build for itself. Once in place, capital wears out: it must be depreciated, maintained, insured and kept busy, because a machine standing idle is a cost with no benefit. Working capital is the other half of the picture - the raw materials, fuel, stock and cash that keep the machine fed and the wages paid while goods are being made and sold.\n\nThe real decision is how much capital to use and how much labour. Capital-intensive production - an automated bottling line, a computer-controlled mill - raises output and consistency but needs scarce foreign exchange, spare parts, reliable power, skilled maintenance and a market large enough to spread the cost; where power and parts are unreliable, a stopped machine loses more than a slow worker. Labour-intensive production uses more people and less equipment, suits small markets, custom work, tourism and services, and is the realistic choice where unemployment is high and capital is dear. The test for a Caribbean business is the cost per unit at the volume it can actually sell, remembering that capital bought with borrowed money has to earn more than the interest it costs before it earns anything for the owner.",
+        "objectives": [
+          "Explain what capital does in production that land and labour cannot do alone",
+          "Describe capital formation and where the money for capital goods comes from",
+          "Weigh a capital-intensive choice against a labour-intensive one for a Caribbean business"
+        ],
+        "concepts": [
+          "Capital goods",
+          "Capital formation",
+          "Working capital",
+          "Depreciation",
+          "Investment",
+          "Capital-intensive production",
+          "Labour-intensive production",
+          "Overhead capital"
+        ],
+        "experiment": {
+          "type": "machine-role",
+          "description": "What the Machine Does: Match each item of capital to the job it does in production that labour alone cannot do."
+        }
+      },
+      {
+        "id": "pob-s5-4",
+        "title": "Characteristics of Cottage Industries",
+        "content": "A cottage industry is small-scale production carried on in the producer's home, or in a small workshop beside it, usually by members of the family, using simple tools and local materials, with the output sold locally or to visitors. The word cottage is meant literally: production grew up inside the household and it still keeps the household's rhythm, so work stops for school, harvest, weather and family duty, and it is often part-time or seasonal alongside farming or a wage job. In the Caribbean the form survives in straw work and basketry, pottery, wood carving, batik and tie-dye, dressmaking and embroidery, jewellery made from seeds, shell and metal, food processing such as pepper sauce, jams, preserves and spice blends, and the making of fish pots, mats and brooms.\n\nThe characteristics follow from that setting. Production is home-based and small in volume; the family supplies most of the labour, and skills pass down inside families and communities rather than through formal training; capital is small and the equipment simple - a hand loom, a kiln, a sewing machine; raw materials are local and often cheap or gathered; each piece is individual, so quality varies with the maker and the day; the business keeps few or no formal records; marketing is by word of mouth, a roadside stall, market day or a hotel gift shop; and the enterprise is usually unregistered and outside the formal credit and tax system, which is why it is called informal.\n\nIts importance is out of proportion to its size. It employs people the formal economy does not hire - women working at home, older people, rural families - it earns cash in districts with few other jobs, it keeps craft skills and local design alive, it earns foreign exchange through souvenirs and craft exports, and it gives local buyers an alternative to imported goods. Its problems mirror its characteristics: little access to finance because there is no security and no record, irregular and weak marketing, inconsistent quality and packaging, no bargaining power against buyers, competition from mass-produced imports sold cheaper in the same gift shops, and exposure to a bad tourist season. What helps is collective rather than heroic - cooperatives and craft associations that buy materials and market together, training in design, costing and packaging, small grants and group lending, guaranteed outlets in hotels and airports, and certification of origin - help that builds on the household scale instead of destroying it.",
+        "objectives": [
+          "Describe the characteristics that make an industry a cottage industry",
+          "Explain the part cottage industries play in Caribbean employment, craft and tourism",
+          "Assess the problems cottage producers face and what would help them grow"
+        ],
+        "concepts": [
+          "Cottage industry",
+          "Family labour",
+          "Craft skill",
+          "Local raw materials",
+          "Informal sector",
+          "Cooperative",
+          "Seasonality",
+          "Souvenir market"
+        ],
+        "experiment": {
+          "type": "cottage-or-factory",
+          "description": "Cottage or Factory: Sort each feature of production into a cottage industry or a factory."
+        }
+      },
+      {
+        "id": "pob-s5-5",
+        "title": "Functions of Small Businesses",
+        "content": "A function here means a job small firms do for the economy that would not be done otherwise. The first is employment and income. Small businesses are the majority of firms and the largest single source of jobs in the Caribbean - the shop, the taxi, the bakery, the repair garage, the hairdresser, the farm, the guest house - and they hire people with little formal training, hire locally, and pay wages that are spent in the same district. The second is supply in places and quantities that a large firm cannot serve profitably: the rural shop, the village mechanic, the plumber who comes on a Saturday, the producer who will bake twenty cakes rather than twenty thousand.\n\nThe third function is to connect larger industry to the local economy. Small firms take on subcontracted work for bigger firms - garment assembly, catering, cleaning, security, transport, printing - they supply those firms with inputs, such as farmers selling vegetables to hotels, packaging to food processors and parts to manufacturers, and they distribute what larger firms produce to the final customer. This decides how much of a dollar stays in the economy: a hotel that buys vegetables from nearby farmers and linen from a local laundry keeps money circulating at home, while a hotel that buys everything from abroad sends it out at once. Small firms also fill niches too narrow for a large firm - custom furniture, wedding cakes, repairs of one brand, island tours - and they make locally what used to be bought from abroad.\n\nThe fourth function is innovation and improvement, because an owner who can decide in a week can try a new product, a new market or a new method without a committee. To these add foreign exchange earned in tourism and craft exports, taxes and licence fees paid to government, and support for the community - the village cricket team, the church fair, the school - and, finally, the training of entrepreneurs: most large Caribbean businesses began as one person's small trade, and costing, selling, employing and keeping records are learned there. The honest qualification is that a small firm performs these functions only while it survives, and the same features that make it useful - personal service, local knowledge, flexibility - are carried by a firm with thin capital and no cushion.",
+        "objectives": [
+          "State the functions small businesses perform for the Caribbean economy",
+          "Explain how small firms connect larger industries to local suppliers and customers",
+          "Judge which of those functions a stated small firm actually performs"
+        ],
+        "concepts": [
+          "Employment creation",
+          "Subcontracting",
+          "Local supply",
+          "Import substitution",
+          "Niche market",
+          "Local purchasing",
+          "Entrepreneurial training",
+          "Community support"
+        ],
+        "experiment": {
+          "type": "small-firm-functions",
+          "description": "Who Does What: Match each small Caribbean firm to the function it performs for the economy."
+        }
+      },
+      {
+        "id": "pob-s5-6",
+        "title": "Advantages and Disadvantages of Small Business",
+        "content": "The advantages begin with the owner's freedom. Decisions are made quickly, without a board or a head office, the owner keeps the profit and the satisfaction of the enterprise, and starting is cheap - a shop, a stall, a van, a sewing machine - so it can be financed from savings, family help or a small loan. That is why small business is the realistic entry point for people without capital or connections. The small firm is also close to its customers: it knows them by name, gives credit, delivers, repairs and opens when they need it, and it can change a product, a price or a service in a week. It serves niches too small to interest a chain, and the owner learns the whole business - buying, selling, employing, keeping accounts - in a way an employee in a large firm never does.\n\nThe disadvantages are structural, not accidental. Capital is limited, because banks see little security and no track record, so the firm grows only as fast as it can save. Costs per unit are high: it buys in small quantities, cannot afford specialised machinery, and spreads rent, power and supervision over few sales, so it gets no economies of scale. The owner must be accountant, buyer, salesperson and manager at once, is usually strong in one and weak in the others, has no specialist to consult and no cover when ill. A sole trader's liability is unlimited, so business debts can be recovered from personal property. Long hours, thin margins, one large customer who can dictate terms, and exposure to a price rise, a robbery, a hurricane or a new competitor all press on the same small firm, and staff who could earn more elsewhere are hard to keep.\n\nThe balance is not automatic. A small firm survives on the advantages it can actually deliver - personal service, speed, local knowledge, quality and reliability in a niche - and it reduces the disadvantages deliberately: keeping proper records so that a loan can be justified, joining a buying group or cooperative for bulk prices, choosing a market the large firms ignore, protecting cash flow by invoicing promptly and controlling credit, insuring premises and stock, registering the business and, where the risk justifies it, incorporating as a limited company so that liability stops at the company. A small firm that decides to compete on price alone with a much larger rival has chosen the one ground on which its disadvantages are decisive.",
+        "objectives": [
+          "State the advantages of a small business, to the owner and to the customer",
+          "State the disadvantages small businesses face and why so many close",
+          "Recommend how a stated small firm can reduce its disadvantages"
+        ],
+        "concepts": [
+          "Independence",
+          "Low start-up cost",
+          "Personal service",
+          "Unlimited liability",
+          "Economies of scale",
+          "Cash flow",
+          "Niche market",
+          "Incorporation"
+        ],
+        "experiment": {
+          "type": "small-firm-balance",
+          "description": "Advantage or Disadvantage: Sort each fact about a small firm into an advantage it enjoys or a disadvantage it carries."
+        }
+      },
+      {
+        "id": "pob-s5-7",
+        "title": "Internal and External Business Growth",
+        "content": "A business grows internally - also called organic growth - when it increases its own size from inside: opening a second branch, taking on more staff, buying more machinery, adding a product line, entering a new district or exporting, and paying for it out of retained profit or borrowing. Internal growth is slow but controlled. The firm keeps its own management, its own way of working and its own quality standards, nothing is bought that it does not already understand, and the growth can be stopped or slowed if trade turns down. It suits a business whose strength is a method that can be repeated, such as a bakery opening a second shop or a tour operator adding a second island.\n\nExternal growth is growth by joining with or buying another business, so the increase in size happens at once: mergers, where two firms agree to become one; takeovers or acquisitions, where one firm buys enough shares to control another, sometimes against its will; joint ventures, where two firms set up and share a new operation, as hotel groups and energy projects often do; franchising, where a firm expands on other people's capital under its own brand; and strategic alliances. The form depends on where the partner sits in the chain. Horizontal integration joins two firms at the same stage doing the same thing - two supermarkets, two bakeries, two banks - which removes a competitor and raises market share. Vertical integration joins a firm to its supplier (backward) or to its customer (forward): a bakery that buys a flour mill is integrating backward, one that buys a chain of shops is integrating forward, and a sugar producer that buys the distillery turning its molasses into rum is adding value forward. Conglomerate or lateral integration joins firms in unrelated lines, which spreads risk across markets that do not rise and fall together.\n\nThe choice turns on speed, money, risk and control. External growth is fast and can bring a market, a brand, technology, trained staff and finance in a single transaction, which is why Caribbean banks, telecommunications firms and manufacturers have often grown across the region by acquisition rather than by opening branches one at a time. But it means paying for goodwill, taking on another firm's debts, staff and problems, and giving up some control to new shareholders and managers whose way of working may not fit. Internal growth keeps control but is slower, and may be too slow to reach the scale a market now demands. The question to ask is what the business actually lacks - a market, a product, a skill, capital or time - because that, and not ambition, decides whether to build it, buy it or partner for it.",
+        "objectives": [
+          "Distinguish internal growth from external growth and say what each involves",
+          "Describe horizontal, vertical and conglomerate integration and identify each in a Caribbean example",
+          "Recommend a growth route for a stated business and justify it"
+        ],
+        "concepts": [
+          "Internal growth",
+          "Organic growth",
+          "External growth",
+          "Merger",
+          "Takeover",
+          "Horizontal integration",
+          "Backward vertical integration",
+          "Forward vertical integration",
+          "Conglomerate integration",
+          "Joint venture"
+        ],
+        "experiment": {
+          "type": "growth-route",
+          "description": "Growth Route Sorter: Sort each expansion into internal growth, horizontal integration or vertical integration."
+        }
+      },
+      {
+        "id": "pob-s5-8",
+        "title": "Linkage Industries",
+        "content": "A linkage industry exists because of another industry: it either supplies that industry with inputs or uses its output, so the two rise and fall together. The main industry is the anchor - a sugar factory, a bauxite mine, a hotel, an oil and gas complex - and the linkage industries grow up around it. A backward linkage supplies the anchor: the cane farmers, the haulage contractors, the makers of boxes, bottles and labels, the workshop that repairs the machinery, the bank that finances the crop. A forward linkage takes the anchor's output further: molasses into rum, raw sugar into confectionery, alumina into aluminium, cocoa into chocolate, fish into fillets and fish oil.\n\nThe Caribbean's clearest chains are mineral and agricultural. Jamaica mines and refines bauxite into alumina, and Guyana mines and processes bauxite; oil and gas in Trinidad and Tobago feed methanol, ammonia and other petrochemicals; cane becomes sugar, molasses and rum; cocoa becomes chocolate and cocoa products; coconut becomes oil, soap and craft; citrus becomes juice and peel; and the catch becomes fillets, ice and cold storage. Tourism is the largest linkage opportunity of all, because a hotel consumes almost everything: vegetables, fruit, fish, meat, furniture, linen, laundry, transport, entertainment, craft and construction. Every one of those bought locally is a backward linkage to a local producer, and every visitor who buys a straw hat or a bottle of pepper sauce from a village maker is a forward linkage from tourism to that producer.\n\nLinkages decide how much of a dollar stays in the economy. When the anchor imports its inputs the money leaves at once - the import leakage - and the industry adds few jobs beyond its own. When it buys locally the money is spent again by the supplier, who buys from someone else: the multiplier effect. Linkages also add value before export, create jobs in the districts where the anchor sits, give small firms a steady customer, and reduce dependence on a single product. They stay weak in the Caribbean where the quality, quantity or reliability cannot be met locally, where local suppliers cannot get credit or certification, where transport between islands is poor, and where importing is simply easier. They strengthen through deliberate local sourcing by the anchor, such as hotel groups contracting farmers' cooperatives, through standards and training that let local suppliers meet hotel and export requirements, through incentives for agro-processing, and through clusters where suppliers, processors, research and transport sit close enough together to serve each other cheaply.",
+        "objectives": [
+          "Define backward and forward linkage and identify each in a Caribbean industry",
+          "Explain how linkages keep value and jobs inside the local economy",
+          "Explain why some Caribbean industries have weak linkages and what strengthens them"
+        ],
+        "concepts": [
+          "Backward linkage",
+          "Forward linkage",
+          "Value added",
+          "Import leakage",
+          "Multiplier effect",
+          "Cluster",
+          "Agro-processing",
+          "Local sourcing"
+        ],
+        "experiment": {
+          "type": "linkage-sorter",
+          "description": "Linkage Sorter: Sort each supporting activity into a backward linkage or a forward linkage of the main industry."
+        }
+      },
+      {
+        "id": "pob-s5-9",
+        "title": "Effects of Business Growth",
+        "content": "Growth changes the business itself first. It brings more output, more customers and a larger market share, and where the scale is genuinely larger it lowers unit cost - buying in bulk, running machinery at capacity, employing specialists, borrowing on better terms. Growth into different products or markets spreads risk, it opens export markets, and it brings finance that a small firm cannot raise. For the owners, growth usually means higher profit and a more valuable business, but not always for the same owners: growth financed by selling shares dilutes control, growth by takeover brings new shareholders and managers, and growth financed by heavy borrowing leaves the firm exposed the moment sales fall.\n\nFor workers, growth can mean more jobs, better pay, training, promotion and safer premises, but also redundancy when two merged firms no longer need two accounts departments or two sets of drivers; specialisation that narrows each job; and a workforce too large and too distant for the old personal relations to survive, which is where industrial relations problems begin. For customers, growth normally brings lower prices, more choice, better quality and more reliable supply - until the growth removes the competition. A firm large enough to dominate its market can raise prices, narrow choice, slow innovation and squeeze its suppliers, which is why competition authorities exist and why large mergers attract scrutiny. For competitors, growth means a rival with lower costs and deeper pockets, and the growth can itself raise barriers to entry, since a new entrant must now match the scale, the brand and the distribution of the leader.\n\nFor the economy, growth means employment, tax revenue, exports, foreign exchange, and the spread of skills and technology to suppliers through the linkage effect. The costs are equally real: diseconomies of scale as co-ordination, communication and decision-making slow down; the loss of the personal service and local knowledge that made the firm successful; a town or an island left over-dependent on one large employer; environmental pressure from a bigger operation; and, where growth is by takeover, less competition. Growth can also fail on its own terms - a firm that expands faster than its working capital can carry runs out of cash with a full order book, and a firm that borrows heavily to grow can be destroyed by one bad year. Growth is a means, not a verdict: the same expansion that gives one firm its scale gives another its diseconomies.",
+        "objectives": [
+          "Explain the effects of growth on the business, its owners, its workers and its customers",
+          "Explain the effects of growth on competitors, government and the wider economy",
+          "Judge whether a stated growth is a gain or a cost, and to whom"
+        ],
+        "concepts": [
+          "Market share",
+          "Bargaining power",
+          "Risk spreading",
+          "Redundancy",
+          "Diseconomies of scale",
+          "Barriers to entry",
+          "Tax revenue",
+          "Cash-flow strain"
+        ],
+        "experiment": {
+          "type": "growth-effects",
+          "description": "Gain or Cost: Sort each effect of business growth into a gain or a cost, and see who carries it."
         }
       }
     ]

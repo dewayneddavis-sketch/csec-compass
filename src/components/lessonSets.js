@@ -4599,6 +4599,493 @@ export const lessonSets = {
         }
       ]
     },
+    "pob-s5-1":     {
+      "title": "Caribbean Resource Desk",
+      "subtitle": "Match each Caribbean resource-based product to the industry that produces it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Bauxite mined, refined into alumina and shipped abroad",
+          "label": "Mineral industry"
+        },
+        {
+          "id": "p2",
+          "target": "Bananas grown on volcanic slopes and sold green to Europe",
+          "label": "Banana industry"
+        },
+        {
+          "id": "p3",
+          "target": "Oil and gas piped ashore and turned into methanol and ammonia",
+          "label": "Petroleum industry"
+        },
+        {
+          "id": "p4",
+          "target": "Cane cut, milled into sugar and boiled down to molasses",
+          "label": "Sugar industry"
+        },
+        {
+          "id": "p5",
+          "target": "Sun, sea and sand sold to visitors through hotels and tours",
+          "label": "Tourism"
+        },
+        {
+          "id": "p6",
+          "target": "Timber felled in tropical forest and sawn into lumber",
+          "label": "Forestry industry"
+        },
+        {
+          "id": "p7",
+          "target": "Fish and conch landed and sold fresh or on ice",
+          "label": "Fishing industry"
+        },
+        {
+          "id": "p8",
+          "target": "Nutmeg, mace and cocoa grown on volcanic soil",
+          "label": "Spice and cocoa industry"
+        }
+      ]
+    },
+    "pob-s5-2":     {
+      "title": "Productivity Check",
+      "subtitle": "Sort each situation into productivity rising or productivity falling, and see which input changed.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "rise",
+          "label": "Productivity rises"
+        },
+        {
+          "id": "fall",
+          "label": "Productivity falls"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "The same eight staff pack a fifth more boxes in a shift",
+          "category": "rise"
+        },
+        {
+          "id": "i2",
+          "label": "Two machines are bought but one stands idle for want of spare parts",
+          "category": "fall"
+        },
+        {
+          "id": "i3",
+          "label": "A cashier trained on the till serves twice as many customers an hour",
+          "category": "rise"
+        },
+        {
+          "id": "i4",
+          "label": "Three extra labourers are hired to do work one machine used to do",
+          "category": "fall"
+        },
+        {
+          "id": "i5",
+          "label": "Power cuts stop the line for two hours every day",
+          "category": "fall"
+        },
+        {
+          "id": "i6",
+          "label": "A new layout cuts the distance goods travel across the factory floor",
+          "category": "rise"
+        },
+        {
+          "id": "i7",
+          "label": "Absenteeism doubles, so the same output costs more overtime",
+          "category": "fall"
+        },
+        {
+          "id": "i8",
+          "label": "A bigger order book spreads the same rent and supervision over more units",
+          "category": "rise"
+        }
+      ]
+    },
+    "pob-s5-3":     {
+      "title": "What the Machine Does",
+      "subtitle": "Match each item of capital to the job it does in production that labour alone cannot do.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Keeps fish cold from boat to market so nothing spoils",
+          "label": "Cold storage"
+        },
+        {
+          "id": "p2",
+          "target": "Lifts a vehicle so the mechanic can work underneath it",
+          "label": "Vehicle hoist"
+        },
+        {
+          "id": "p3",
+          "target": "Crushes cane at a rate no gang of workers could match by hand",
+          "label": "Sugar mill"
+        },
+        {
+          "id": "p4",
+          "target": "Moves a container from wharf to shop in a single trip",
+          "label": "Delivery truck"
+        },
+        {
+          "id": "p5",
+          "target": "Keeps the accounts and stock records in minutes instead of days",
+          "label": "Computer and accounting software"
+        },
+        {
+          "id": "p6",
+          "target": "Bakes four hundred loaves an hour at an even temperature",
+          "label": "Deck oven"
+        },
+        {
+          "id": "p7",
+          "target": "Pumps water to the fields instead of carrying it in buckets",
+          "label": "Irrigation pump"
+        },
+        {
+          "id": "p8",
+          "target": "Cuts cane rows far faster than a crew with cutlasses",
+          "label": "Mechanical harvester"
+        }
+      ]
+    },
+    "pob-s5-4":     {
+      "title": "Cottage or Factory",
+      "subtitle": "Sort each feature of production into a cottage industry or a factory.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "cottage",
+          "label": "Cottage industry"
+        },
+        {
+          "id": "factory",
+          "label": "Factory"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Work done at home by members of one family",
+          "category": "cottage"
+        },
+        {
+          "id": "i2",
+          "label": "Hundreds of identical units coming off a powered line",
+          "category": "factory"
+        },
+        {
+          "id": "i3",
+          "label": "Simple hand tools and a small kiln in the yard",
+          "category": "cottage"
+        },
+        {
+          "id": "i4",
+          "label": "Inspectors checking output against a written specification",
+          "category": "factory"
+        },
+        {
+          "id": "i5",
+          "label": "Skills passed down from mother to daughter",
+          "category": "cottage"
+        },
+        {
+          "id": "i6",
+          "label": "Raw materials bought in bulk on a supply contract",
+          "category": "factory"
+        },
+        {
+          "id": "i7",
+          "label": "Goods sold on market day and to hotel gift shops",
+          "category": "cottage"
+        },
+        {
+          "id": "i8",
+          "label": "Each job timed and paid by the hour against a target",
+          "category": "factory"
+        }
+      ]
+    },
+    "pob-s5-5":     {
+      "title": "Who Does What",
+      "subtitle": "Match each small Caribbean firm to the function it performs for the economy.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Supplies hotels with vegetables grown a mile away",
+          "label": "Local farmer"
+        },
+        {
+          "id": "p2",
+          "target": "Repairs the delivery vans of a large distributor",
+          "label": "Village garage"
+        },
+        {
+          "id": "p3",
+          "target": "Takes on garment assembly subcontracted by an exporter",
+          "label": "Small sewing shop"
+        },
+        {
+          "id": "p4",
+          "target": "Sells goods on credit to households in the district",
+          "label": "Rural shop"
+        },
+        {
+          "id": "p5",
+          "target": "Runs island tours the big hotels do not organise",
+          "label": "Tour guide"
+        },
+        {
+          "id": "p6",
+          "target": "Bakes bread for a village the supermarket chain does not serve",
+          "label": "Bakery"
+        },
+        {
+          "id": "p7",
+          "target": "Turns local fruit into jam and pepper sauce for gift shops",
+          "label": "Food processor"
+        },
+        {
+          "id": "p8",
+          "target": "Cleans and launders linen for the hotels on the strip",
+          "label": "Laundry service"
+        }
+      ]
+    },
+    "pob-s5-6":     {
+      "title": "Advantage or Disadvantage",
+      "subtitle": "Sort each fact about a small firm into an advantage it enjoys or a disadvantage it carries.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "adv",
+          "label": "Advantage"
+        },
+        {
+          "id": "dis",
+          "label": "Disadvantage"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "The owner decides and acts on the same day",
+          "category": "adv"
+        },
+        {
+          "id": "i2",
+          "label": "Banks ask for security the owner does not have",
+          "category": "dis"
+        },
+        {
+          "id": "i3",
+          "label": "Customers are known by name and given credit",
+          "category": "adv"
+        },
+        {
+          "id": "i4",
+          "label": "Bulk discounts are out of reach at small order sizes",
+          "category": "dis"
+        },
+        {
+          "id": "i5",
+          "label": "Start-up money can come from savings and family",
+          "category": "adv"
+        },
+        {
+          "id": "i6",
+          "label": "The owner must be buyer, accountant and salesperson at once",
+          "category": "dis"
+        },
+        {
+          "id": "i7",
+          "label": "A sole trader's own property stands behind business debts",
+          "category": "dis"
+        },
+        {
+          "id": "i8",
+          "label": "A niche too small for a chain can be served profitably",
+          "category": "adv"
+        }
+      ]
+    },
+    "pob-s5-7":     {
+      "title": "Growth Route Sorter",
+      "subtitle": "Sort each expansion into internal growth, horizontal integration or vertical integration.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "internal",
+          "label": "Internal growth"
+        },
+        {
+          "id": "horizontal",
+          "label": "Horizontal integration"
+        },
+        {
+          "id": "vertical",
+          "label": "Vertical integration"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "A bakery opens a second shop in the next town",
+          "category": "internal"
+        },
+        {
+          "id": "i2",
+          "label": "Two supermarkets on the same street become one company",
+          "category": "horizontal"
+        },
+        {
+          "id": "i3",
+          "label": "A sugar producer buys the distillery that turns its molasses into rum",
+          "category": "vertical"
+        },
+        {
+          "id": "i4",
+          "label": "A hotel group builds a new wing out of retained profit",
+          "category": "internal"
+        },
+        {
+          "id": "i5",
+          "label": "Two bakeries serving the same district merge",
+          "category": "horizontal"
+        },
+        {
+          "id": "i6",
+          "label": "A food processor buys the farm that supplies its fruit",
+          "category": "vertical"
+        },
+        {
+          "id": "i7",
+          "label": "A tour operator adds a second island using a bank loan",
+          "category": "internal"
+        },
+        {
+          "id": "i8",
+          "label": "A hardware chain buys the importer that supplies it",
+          "category": "vertical"
+        }
+      ]
+    },
+    "pob-s5-8":     {
+      "title": "Linkage Sorter",
+      "subtitle": "Sort each supporting activity into a backward linkage or a forward linkage of the main industry.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "back",
+          "label": "Backward linkage"
+        },
+        {
+          "id": "fwd",
+          "label": "Forward linkage"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Farmers cut cane and deliver it to the sugar factory",
+          "category": "back"
+        },
+        {
+          "id": "i2",
+          "label": "The factory's molasses is distilled into rum",
+          "category": "fwd"
+        },
+        {
+          "id": "i3",
+          "label": "A workshop repairs the factory's machinery",
+          "category": "back"
+        },
+        {
+          "id": "i4",
+          "label": "Bagasse left from the cane is burned to generate electricity",
+          "category": "fwd"
+        },
+        {
+          "id": "i5",
+          "label": "A box factory supplies cartons for the packaged sugar",
+          "category": "back"
+        },
+        {
+          "id": "i6",
+          "label": "Alumina from the refinery is smelted into aluminium",
+          "category": "fwd"
+        },
+        {
+          "id": "i7",
+          "label": "A laundry washes linen for the hotels on the coast",
+          "category": "back"
+        },
+        {
+          "id": "i8",
+          "label": "A visitor buys a straw hat from a village weaver",
+          "category": "fwd"
+        }
+      ]
+    },
+    "pob-s5-9":     {
+      "title": "Gain or Cost",
+      "subtitle": "Sort each effect of business growth into a gain or a cost, and see who carries it.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "gain",
+          "label": "Gain"
+        },
+        {
+          "id": "cost",
+          "label": "Cost"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Unit costs fall as machinery is used at full capacity",
+          "category": "gain"
+        },
+        {
+          "id": "i2",
+          "label": "Decisions slow down through many layers of management",
+          "category": "cost"
+        },
+        {
+          "id": "i3",
+          "label": "Two merged accounts departments become one and staff are made redundant",
+          "category": "cost"
+        },
+        {
+          "id": "i4",
+          "label": "A larger order book wins bulk discounts from suppliers",
+          "category": "gain"
+        },
+        {
+          "id": "i5",
+          "label": "The firm now dominates its market and raises its prices",
+          "category": "cost"
+        },
+        {
+          "id": "i6",
+          "label": "More tax revenue and more jobs in the district",
+          "category": "gain"
+        },
+        {
+          "id": "i7",
+          "label": "The owner no longer knows customers by name",
+          "category": "cost"
+        },
+        {
+          "id": "i8",
+          "label": "Growth into new products spreads the risk of one market failing",
+          "category": "gain"
+        }
+      ]
+    },
   },
   // --------------------------------------------------------------------------
   "edpm": {

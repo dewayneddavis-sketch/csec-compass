@@ -132,6 +132,16 @@ export const BUILT_AFTER_REHOME = {
   "pob-s10-1": 10, "pob-s10-2": 10, "pob-s10-3": 10, "pob-s10-4": 10, "pob-s10-5": 10,
   "pob-s10-6": 10, "pob-s10-7": 10, "pob-s10-8": 10, "pob-s10-9": 10, "pob-s10-10": 10,
   "pob-s10-11": 10,
+  // Slice 6, Section 5 Production: nine lessons, one per owner topic that was not already taught by
+  // name, in the owner's order. Four topics of the section ride pob-l4-1 and get no lesson of their
+  // own: Factors of Production, Production and Productivity Defined, Types and Levels of Production
+  // (all three named in its objectives, all three taught in its body) and Types of Capital, whose
+  // distinction is taught in the same lesson's factor list because "types" and "capital" are the
+  // words that carry "Types and Levels of Production" there and pob-l4-1 is its carrier. That
+  // lesson is first in the section, so a separate Types of Capital lesson could never be the
+  // carrier of its own topic and would enter this harness as an idle lesson — a pin that grew.
+  "pob-s5-1": 5, "pob-s5-2": 5, "pob-s5-3": 5, "pob-s5-4": 5, "pob-s5-5": 5,
+  "pob-s5-6": 5, "pob-s5-7": 5, "pob-s5-8": 5, "pob-s5-9": 5,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -155,11 +165,14 @@ export const ZERO_BY_NAME_PIN = [
 // loudly in both directions. Filled from this harness's own first run; updated by the slice that
 // moves a number, never by hand-editing the matcher.
 export const TAUGHT_BY_NAME_PIN = [
+  "Advantages and Disadvantages of Small Business",
   "Business Careers",
   "Business Stakeholders",
   "Business Technology Concept",
   "Caribbean Economic Problems and Solutions",
+  "Caribbean Resource-Based Industries",
   "Chain of Distribution Links",
+  "Characteristics of Cottage Industries",
   "Concept and Types of Contract",
   "Conflict Resolution Strategies",
   "Conflict Strategies",
@@ -169,20 +182,25 @@ export const TAUGHT_BY_NAME_PIN = [
   "E-commerce and E-business Distinction",
   "Education and Economic Development",
   "Effective Communication",
+  "Effects of Business Growth",
   "Environmental Protection Policy",
   "Ethical Implications of ICT",
   "Factors for Business Location",
   "Factors of Production",
   "Financial Records for Sole Traders",
   "Forms of Business Organizations",
+  "Functions of Small Businesses",
   "Human Resource Planning",
   "ICT for Business Efficiency",
   "Impact on Business Competitiveness",
+  "Importance of Productivity",
   "Information Sources for Research",
   "Information Technology in Logistics",
   "Insurance Policies and Trade Facilitation",
+  "Internal and External Business Growth",
   "Job Description and Person Specification",
   "Leadership Styles",
+  "Linkage Industries",
   "Logistics and Supply Chain Operations",
   "Major Economic Institutions and Impact",
   "Management and Staff Relations",
@@ -197,12 +215,14 @@ export const TAUGHT_BY_NAME_PIN = [
   "Preparation of Business Documents",
   "Principles of Insurance",
   "Private and Public Sectors",
+  "Production and Productivity Defined",
   "Purpose of a Business Plan",
   "Purposes of Taxation",
   "Reasons for International Trade",
   "Recruitment and Selection",
   "Role and Impact of Foreign Investment",
   "Role and Types of ICT",
+  "Role of Capital in Production",
   "Role of Transport in Marketing",
   "Sales Promotion Methods",
   "Short and Long-Term Financing",
@@ -218,6 +238,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "The Marketing Mix",
   "Training and Development",
   "Transport Documents",
+  "Types and Levels of Production",
   "Types of Capital",
   "Types of Financial Institutions",
 ];
