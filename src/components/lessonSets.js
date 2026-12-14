@@ -3044,6 +3044,54 @@ export const lessonSets = {
         { id: "p6", target: "Selling straight to the consumer with no wholesaler or retailer in between", label: "Direct distribution" },
       ],
     },
+    // Slice 10, Section 6 Marketing: one content-shaped lab per lesson built for an owner topic.
+    // Each answer is the lesson's own content - the order the sales process runs in, the body that
+    // actually does each consumer job, and the protection that fits the thing a business owns.
+    "pob-s6-1": {
+      title: "The Sales Process in Order",
+      subtitle: "Arrange the stages of a sale in the order a salesperson works through them.",
+      kind: "order",
+      items: [
+        { id: "o1", label: "Approach the customer and find out what they actually need", order: 1 },
+        { id: "o2", label: "Present the benefits of the product and demonstrate it", order: 2 },
+        { id: "o3", label: "Answer the customer's objections with evidence", order: 3 },
+        { id: "o4", label: "Close the sale by asking for the decision", order: 4 },
+        { id: "o5", label: "Follow up after the sale so the customer comes back", order: 5 },
+      ],
+    },
+    "pob-s6-2": {
+      title: "Who Do You Call?",
+      subtitle: "Sort each job into the consumer organization that actually does it.",
+      kind: "sort",
+      categories: [
+        { id: "cac", label: "Consumer Affairs Commission" },
+        { id: "bsj", label: "Bureau of Standards Jamaica" },
+        { id: "ftc", label: "Fair Trading Commission" },
+      ],
+      items: [
+        { id: "i1", label: "Investigates a shopper's complaint against a trader and tries to settle it", category: "cac" },
+        { id: "i2", label: "Tests and compares products and publishes the findings", category: "cac" },
+        { id: "i3", label: "Runs consumer education on what the law requires of a seller", category: "cac" },
+        { id: "i4", label: "Prepares the national standards for quality, safety and labelling", category: "bsj" },
+        { id: "i5", label: "Certifies a product against a published standard and allows a standards mark", category: "bsj" },
+        { id: "i6", label: "Rules on price fixing and resale price maintenance", category: "ftc" },
+        { id: "i7", label: "Examines a merger that would reduce competition", category: "ftc" },
+        { id: "i8", label: "Protects competition in the market rather than one unhappy buyer", category: "ftc" },
+      ],
+    },
+    "pob-s6-3": {
+      title: "Which Protection?",
+      subtitle: "Drag each thing a business owns to the intellectual property right that protects it.",
+      kind: "match",
+      pairs: [
+        { id: "p1", target: "A song and its lyrics, once they are written or recorded", label: "Copyright" },
+        { id: "p2", target: "The name and the logo a business trades under", label: "Trade mark" },
+        { id: "p3", target: "A new pump that is new, involves an inventive step and can be used in industry", label: "Patent" },
+        { id: "p4", target: "The shape and the pattern of a bottle, as distinct from the way it works", label: "Industrial design" },
+        { id: "p5", target: "The office that examines the applications and keeps the registers", label: "Jamaica Intellectual Property Office" },
+        { id: "p6", target: "Permission to record, publish or play a work in return for a fee", label: "Licence" },
+      ],
+    },
     "pob-l4-1": {
       title: "Economies and Diseconomies of Scale",
       subtitle: "Sort each situation into Economy of scale or Diseconomy of scale.",

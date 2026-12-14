@@ -186,6 +186,20 @@ export const BUILT_AFTER_REHOME = {
   // pob-s2-4 taught those qualities in full, so the two lessons do not say the same thing twice.
   "pob-s2-1": 2, "pob-s2-2": 2, "pob-s2-3": 2,
   "pob-s2-4": 2, "pob-s2-5": 2, "pob-s2-6": 2,
+  // Slice 10, Section 6 Marketing: THREE lessons, not six. The six uncovered topics were judged
+  // from pob-l3-1..pob-l3-3's bodies first, and three of them were already taught there and only
+  // unnamed - Consumer Behavior Factors (pob-l3-1 already lists the demographic and psychographic
+  // factors a household's buying is shaped by), Packaging and Presentation Factors (pob-l3-2
+  // already gives packaging its protective, informative and promotional jobs as a product
+  // decision) and Customer Service Role and Forms (pob-l3-3 is the section's customer-service
+  // lesson and already judges service quality) - so each is named in that lesson's own prose and
+  // no lesson was built over it. The other three had no carrier and got one lesson each, in the
+  // owner's order: Selling Techniques, Consumer Organizations and Intellectual Property Rights.
+  // Appended, not interleaved: none of the three topics' key sets is a subset of another section-6
+  // topic's, so the first carrier in module order is the lesson built for it and no new lesson can
+  // be idled by an earlier one. No id was renamed, re-keyed or split, and the pre-existing three
+  // keep their order.
+  "pob-s6-1": 6, "pob-s6-2": 6, "pob-s6-3": 6,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -223,7 +237,10 @@ export const TAUGHT_BY_NAME_PIN = [
   "Conflict Resolution Strategies",
   "Conflict Strategies",
   "Consequences of Unethical Practices",
+  "Consumer Behavior Factors",
+  "Consumer Organizations",
   "Contract Termination and Application",
+  "Customer Service Role and Forms",
   "Direct and Indirect Taxes",
   "Distribution Problems",
   "E-commerce and E-business Distinction",
@@ -255,6 +272,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Information Technology in Logistics",
   "Instruments of Exchange",
   "Insurance Policies and Trade Facilitation",
+  "Intellectual Property Rights",
   "Internal and External Business Growth",
   "Job Description and Person Specification",
   "Leadership Styles",
@@ -272,6 +290,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Necessity of Business Documentation",
   "Organisational Chart Construction",
   "Organisational Chart Interpretation",
+  "Packaging and Presentation Factors",
   "Planning and Business Operations",
   "Preparation of Business Documents",
   "Principles for Business Operations",
@@ -290,6 +309,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Role of Money",
   "Role of Transport in Marketing",
   "Sales Promotion Methods",
+  "Selling Techniques",
   "Short and Long-Term Financing",
   "Simple Contract Characteristics and Communication",
   "Social Services",
