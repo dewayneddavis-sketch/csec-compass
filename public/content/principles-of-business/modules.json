@@ -298,6 +298,30 @@
     "title": "Internal Organisational Environment",
     "lessons": [
       {
+        "id": "pob-s2-1",
+        "title": "The Functions of Management",
+        "content": "Management is the work of getting things done through other people, and the functions of management are the kinds of work a manager does to make that happen. The five usually named are planning, organising, directing, controlling and coordinating. Planning fixes the objective and decides in advance how to reach it: a sales target, a budget for the year, a policy on credit, a timetable for a stock take. Organising arranges the resources to carry the plan out - grouping the work into departments and posts, deciding how many people each part needs, giving every post the authority it needs to act, and delegating to the holder the right to decide within limits. Directing, also called leading or commanding, is the day-to-day work of instructing, supervising, guiding and encouraging staff so that the plan is actually carried out. Controlling compares what is happening with what was planned - stock counted against the stock record, spending against the budget, output against the target, a worker's performance against the standard - and then corrects the difference. Coordinating makes the parts fit together, so that a sale is not lost because the accounts office has not yet opened the customer's account.\n\nThe functions are not a sequence performed once and finished. A manager plans on Monday, controls on Tuesday, replans on Wednesday because the control showed that the forecast was wrong, and directs throughout. Control is what keeps planning honest, because a plan nobody measures is a wish. Nor are these functions the private property of senior officers: the owner of a small hardware shop plans the month's stock, organises the shelf space, directs the two assistants, controls the cash-up at six o'clock and coordinates the deliveries with the counter. What changes with the level of the job is the balance. Senior managers spend most of their time on planning and organising for the year ahead; middle managers translate that plan into the work of one department; supervisors spend nearly all of their time directing and controlling today's work. Delegation is how one manager multiplies themselves, handing a task and the authority to do it to somebody who can carry it, while keeping the answer for the result.\n\nTwo failures follow from skipping a function. A manager who plans and directs but never controls learns about the shortfall when the customer complains. A manager who controls and never plans spends the year reacting, and the staff learn that nothing is decided until it is urgent. An examination question usually asks you to match an activity to the function it belongs to - writing the year's budget is planning, setting out who reports to whom is organising, a supervisor's morning briefing is directing, counting stock against the record is controlling - so read the activity for what it produces, not for the title of the person who does it.",
+        "objectives": [
+          "Name the functions of management and say what each one does",
+          "Explain how the functions depend on each other rather than running in a straight line",
+          "Distinguish what a senior manager, a middle manager and a supervisor spend their time on"
+        ],
+        "concepts": [
+          "Planning",
+          "Organising",
+          "Directing",
+          "Controlling",
+          "Coordinating",
+          "Delegation",
+          "Levels of management",
+          "Management by objectives"
+        ],
+        "experiment": {
+          "type": "function-sorter",
+          "description": "Function Sorter: Sort each thing a manager does into the function of management it belongs to."
+        }
+      },
+      {
         "id": "pob-l5-1",
         "title": "Human Resource Planning, Recruitment and Training",
         "content": "Human resource management covers everything to do with the people a business employs: planning how many and what kind of staff are needed, recruiting and selecting them, training and developing them, paying and motivating them, dealing with discipline and grievances, and meeting the legal duties of an employer. Human resource planning forecasts the number and skills of workers required to meet production and sales plans, then compares that demand with the staff available. It produces a plan to recruit new staff, redeploy or retrain existing ones, reduce staff through natural wastage, voluntary redundancy or, as a last resort, compulsory redundancy, and it identifies skills the business will need in future. Planning avoids the twin costs of overstaffing (wages for work that does not exist) and understaffing (lost orders, overtime, exhausted staff and poor service).\n\nRecruitment attracts candidates; selection chooses from among them. The process begins with a job analysis to establish the tasks of the post, from which a job description (duties, responsibilities, conditions) and a person specification (qualifications, experience, skills, attributes) are written. The vacancy is advertised internally or externally - through notices, the organisation's website, newspapers, employment agencies, job centres, schools and colleges, social media and word of mouth - and applicants apply by letter, application form or curriculum vitae. Selection then uses short listing against the person specification, interviews (individual, panel or group), tests of skills or aptitude, references and, for some posts, medical checks, presentations, practical tests and probation. Fair selection means basing decisions on the requirements of the job, asking consistent questions of every candidate, keeping records and avoiding unlawful discrimination on grounds of sex, race, age, religion, marital status or disability; it protects the business from legal claims and from losing good candidates to prejudice.\n\nTraining develops employees so that they can do their work well and take on more. Induction introduces a new employee to the organisation, its rules, safety, colleagues and culture. Off-the-job training - courses, college study, workshops, conferences and simulations - gives broad knowledge away from the pressure of work; on-the-job training - demonstration, coaching, job rotation, mentoring and projects - is practical, cheap and immediately relevant. Apprenticeships and national vocational training agencies combine both, and professional courses and qualifications support promotion. Training benefits the business through higher productivity, better quality, fewer accidents, lower staff turnover and greater flexibility; it benefits employees through skills, confidence, pay and promotion prospects. It costs money, time and lost output, and trained staff may leave for competitors, which is why businesses plan succession and career paths rather than treating training as a one-off. In a small Caribbean business, training is often the difference between a staff member who can run the operation and one who can only follow instructions.",
@@ -322,9 +346,81 @@
         }
       },
       {
+        "id": "pob-s2-2",
+        "title": "Drawing an Organisational Chart",
+        "content": "An organisational chart is a diagram of the structure of a business: each box is a post or a department, each line joins a post to the one it reports to, and the place of a box on the page shows its level. Construction is a set of decisions taken before anything is drawn. First, list the work to be done and group it into departments or functions - sales, accounts, production, stores. Second, decide the posts in each and who each post reports to, so that every box has exactly one line going up except the box at the top. Third, decide how many people each manager will supervise, which fixes the span of control and therefore how many levels the chart will have. Fourth, mark which posts hold line authority - the right to give orders down the chain that carries out the main work - and which hold staff authority, such as the accountant or the safety officer, who advise and cannot order the sales staff. Then draw it: the owner or chief executive at the top, the departments on the next level, the sections beneath them, straight lines joining each post to its immediate superior, and posts of the same level drawn across the same row.\n\nThe shape you choose is a decision about how the business will be run, not a decoration. A line structure has one chain from top to bottom, which suits a small firm where the owner decides and everyone else carries out. A line-and-staff structure keeps that chain and adds advisers beside it. A functional structure groups the work by specialism - marketing, finance, production, personnel - so that each head is expert in that field, at the risk of departments pulling against one another. A matrix structure sets a project or product manager across the functions, so that one engineer answers both to a project leader and to a functional head; it puts specialist attention on a project quickly, and it produces two bosses and confused priorities. A flat structure removes levels, giving a wide span of control and short lines of communication, which suits a small or a highly skilled group and overloads the one manager left with thirty people reporting to them.\n\nTwo rules keep a chart honest. Every post appears once, and every line means \"reports to\"; a line does not mean \"works with\", which is how a careless chart comes to suggest that the storekeeper reports to the sales manager when the two merely talk every day. And the chart describes one moment in the life of the business, so it is redrawn when a department is added, a post is split or a level is removed. In an examination you are usually given the posts and who reports to whom, and asked to draw the chart or to place a new post on one. Work from the top down, give each post exactly one line upward, and put posts of the same level in the same row, because a chart that cannot be read at a glance has not been constructed properly.",
+        "objectives": [
+          "Draw a simple organisational chart from a description of who reports to whom",
+          "Set out levels, boxes and lines of authority so that the chart can be read at a glance",
+          "Choose the structure that fits a stated business: line, line-and-staff, functional, matrix or flat"
+        ],
+        "concepts": [
+          "Organisational chart",
+          "Span of control",
+          "Chain of command",
+          "Line authority",
+          "Staff authority",
+          "Functional structure",
+          "Matrix structure",
+          "Flat structure"
+        ],
+        "experiment": {
+          "type": "structure-sorter",
+          "description": "Structure Sorter: Sort each feature of a business into the structure whose chart would show it."
+        }
+      },
+      {
+        "id": "pob-s2-3",
+        "title": "Reading an Organisational Chart",
+        "content": "Interpretation of an organisational chart is answering questions from the picture: who reports to whom, how many levels the business has, how many people each manager supervises, and which posts sit at the same level. Start at the top box and follow the lines down. The chain of command is the unbroken line of authority from the chief executive to the newest recruit, and every box between them is a level of hierarchy. Then count the boxes immediately below each manager: that number is the span of control. A narrow span means few people to each manager, many levels, close supervision, and a tall and slow structure; a wide span means many people to each manager, few levels, and a supervisor who cannot watch everyone. Where two posts at the same level supervise very different numbers of people, ask why - it may be deliberate, because those workers are experienced, or it may be a post that has quietly grown without anybody redrawing the chart.\n\nA chart is also an argument about how the business should be run, so reading it tells you where decisions will be slow, where messages will be distorted and whether the structure matches the work. Every extra level is another place where a request waits and another place where a message is reworded, which is why a business with many levels between the owner and the counter often has staff who have heard the policy third-hand. A business with posts for production and stores but none for selling is not organised to sell, whatever its sales targets say. Delayering - removing a level of management - shows on a redrawn chart as a manager's span widening and the levels between the top and the bottom disappearing; the same chart then explains both the quicker communication the business is hoping for and the supervision it is giving up.\n\nWhat a chart cannot show matters as much as what it can. It does not show the informal organisation: who actually asks whom for help, which supervisor people trust, where influence really sits. It does not show how much authority a post carries in practice, only where the post is drawn. It says nothing about the person in the box, and a narrow span under a weak supervisor is worse for a business than a wide span under a strong one. It does not show the work that crosses the lines, such as a customer's order that passes through three departments and belongs to none of them. And it is a snapshot, not a law. When a question gives you a chart, answer from the boxes and the lines: name the post, give its level, count the subordinates. When it asks whether the structure suits the business, judge it against the work the business actually does.",
+        "objectives": [
+          "Read reporting lines, levels and span of control off a chart",
+          "Say what a chart shows and what it cannot show",
+          "Use a chart to spot a structural problem and propose the fix"
+        ],
+        "concepts": [
+          "Chain of command",
+          "Levels of hierarchy",
+          "Span of control",
+          "Wide span",
+          "Narrow span",
+          "Delayering",
+          "Informal organisation",
+          "Reporting line"
+        ],
+        "experiment": {
+          "type": "chart-reader",
+          "description": "Chart Reader: Sort each statement into what the chart shows and what it cannot show."
+        }
+      },
+      {
+        "id": "pob-s2-4",
+        "title": "Essential Leadership Characteristics",
+        "content": "A leadership characteristic is a quality that makes a person able to lead, and the essential ones fall into two kinds: traits a person brings, and behaviours a person practises. The traits are integrity, confidence, resilience, empathy and a willingness to take decisions. The behaviours are setting a clear direction, setting the example, listening, delegating, coaching, giving credit and holding people to account. The distinction matters in an examination answer, because a trait is something a person has and a behaviour is something a person does and can be seen doing, and only the behaviour can be observed in a case study. A manager who is personally shy but who listens, decides and keeps their word is leading; a confident talker who blames the workers when the order is late is not, whatever the personality.\n\nTake each essential characteristic by what it produces in a workplace. Integrity - honesty about the figures, about the promise and about the mistake - is what makes people believe what they are told, and one cover-up destroys more of it than a year of straight dealing builds. A clear direction is the ability to say what the business is trying to become in words the newest recruit can repeat. Decisiveness is not haste: it is choosing with the information available and owning the result. Empathy is finding out why a worker is late before judging them. Resilience is carrying the group through a bad month without passing the fear down. Consistency is treating two people in the same position in the same way, which is what makes a rule feel like a rule rather than a mood. Delegation and coaching multiply what one person can get done, and giving credit is what makes people willing to take the next risk.\n\nLeaders are made more than they are born, and each characteristic can be worked on. Integrity is kept by writing the standard down and holding to it - what the business will do and what it will not do. Decisiveness improves with a clear rule for how much evidence is enough, and with the habit of reviewing the outcome instead of agonising beforehand. Empathy is practised by asking questions and by walking the floor. Resilience comes from planning for the bad month before it arrives. In a small Caribbean business the owner's characteristics set the tone for everybody, because there is no distant head office to dilute them: the way the owner handles one supplier's error becomes the way the whole firm handles error, and the way the owner answers a complaint becomes the way the counter answers one.",
+        "objectives": [
+          "Separate the traits a leader has from the behaviour a leader shows",
+          "Explain what each essential characteristic looks like in a workplace",
+          "Say how a leader can develop a characteristic they do not start with"
+        ],
+        "concepts": [
+          "Trait",
+          "Integrity",
+          "Vision",
+          "Decisiveness",
+          "Empathy",
+          "Resilience",
+          "Consistency",
+          "Coaching"
+        ],
+        "experiment": {
+          "type": "leadership-trait-desk",
+          "description": "Characteristic Desk: Match each characteristic to the workplace behaviour that shows it."
+        }
+      },
+      {
         "id": "pob-l5-2",
         "title": "Motivation, Leadership and Communication",
-        "content": "Motivation is the reason people behave as they do at work, and a motivated workforce produces more, better and more safely. Early theories assumed money was the main motivator: Taylor's scientific management broke work into simple tasks and paid by results, which raises output in the short term but ignores the human needs that follow. Mayo's Hawthorne studies showed that attention, group norms and informal relationships affect output as much as pay. Maslow's hierarchy arranges needs from physiological and safety needs, through social and esteem needs, to self-actualisation, and suggests that managers must satisfy each level before the next will motivate. Herzberg distinguished hygiene factors, whose absence causes dissatisfaction but whose presence does not motivate - pay, conditions, supervision, job security, company policy - from motivators, which do raise satisfaction: achievement, recognition, responsibility, advancement and the work itself. McGregor's Theory X assumes workers dislike work and need control, while Theory Y assumes they seek responsibility and can be self-directed; the assumption a manager holds shapes how they manage. In practice, businesses use a mixture of financial rewards (wages and salaries, commission, bonuses, piece rates, profit sharing, fringe benefits) and non-financial rewards (job enrichment and enlargement, rotation, teamwork, praise, responsibility, training, flexible hours, recognition schemes and clear promotion paths), because what motivates differs between people and changes over a career.\n\nLeadership is the process of influencing others to work towards shared goals, and management is the wider task of planning, organising, directing and controlling resources. Leadership styles range from autocratic (decisions made at the top, useful in emergencies and with inexperienced staff but resented by skilled staff), democratic (staff consulted, better decisions and morale but slower), laissez-faire (staff free to decide, suitable for experts but risky without self-discipline), bureaucratic (rule-bound, consistent but rigid) and paternalistic (leader decides in the staff's best interest). The best style depends on the task, the experience of the staff, the time available and the culture of the organisation, and effective leaders adapt - communicating a clear vision, setting an example, delegating, coaching, taking decisions, treating people consistently and giving credit.\n\nCommunication is the business's nervous system. Formal communication flows downward (instructions, policies, feedback), upward (reports, suggestions, grievances) and horizontally (between departments); informal communication spreads through the grapevine and can carry both information and rumour. Methods include meetings, memoranda, reports, notices, manuals, telephone, email, messaging apps, video calls, presentations, consultation committees, newsletters and suggestion schemes. Effective communication needs a clear message, a suitable channel, an appropriate time, an audience the sender understands and, crucially, feedback that confirms the message was received as intended. Barriers include technical language, poor listening, status differences, noise and physical distance, cultural and language differences, selective perception, information overload and the withholding of bad news; too many layers of management distort messages, which is one reason delayering (removing levels of management) reduces cost and improves communication. A business in which staff hear about problems from the grapevine and never from management has a communication failure that will surface as grievance, turnover or poor customer service.",
+        "content": "Motivation is the reason people behave as they do at work, and a motivated workforce produces more, better and more safely. Early theories assumed money was the main motivator: Taylor's scientific management broke work into simple tasks and paid by results, which raises output in the short term but ignores the human needs that follow. Mayo's Hawthorne studies showed that attention, group norms and informal relationships affect output as much as pay. Maslow's hierarchy arranges needs from physiological and safety needs, through social and esteem needs, to self-actualisation, and suggests that managers must satisfy each level before the next will motivate. Herzberg distinguished hygiene factors, whose absence causes dissatisfaction but whose presence does not motivate - pay, conditions, supervision, job security, company policy - from motivators, which do raise satisfaction: achievement, recognition, responsibility, advancement and the work itself. McGregor's Theory X assumes workers dislike work and need control, while Theory Y assumes they seek responsibility and can be self-directed; the assumption a manager holds shapes how they manage. In practice, businesses use a mixture of financial rewards (wages and salaries, commission, bonuses, piece rates, profit sharing, fringe benefits) and non-financial rewards (job enrichment and enlargement, rotation, teamwork, praise, responsibility, training, flexible hours, recognition schemes and clear promotion paths), because what motivates differs between people and changes over a career. Taken together these are the employee motivation strategies a manager actually chooses between - pay and incentives, recognition, enrichment of the job, a share in decisions, training, a visible promotion path and decent working conditions - and the test of any one of them is which need it meets, not what it costs.\n\nLeadership is the process of influencing others to work towards shared goals, and management is the wider task of planning, organising, directing and controlling resources. Leadership styles range from autocratic (decisions made at the top, useful in emergencies and with inexperienced staff but resented by skilled staff), democratic (staff consulted, better decisions and morale but slower), laissez-faire (staff free to decide, suitable for experts but risky without self-discipline), bureaucratic (rule-bound, consistent but rigid) and paternalistic (leader decides in the staff's best interest). The best style depends on the task, the experience of the staff, the time available and the culture of the organisation, and a good leader adapts the approach to the situation. The qualities that make a leader worth following, as distinct from the approach they choose, are set out in a lesson of their own.\n\nCommunication is the business's nervous system. Formal communication flows downward (instructions, policies, feedback), upward (reports, suggestions, grievances) and horizontally (between departments); informal communication spreads through the grapevine and can carry both information and rumour. Methods include meetings, memoranda, reports, notices, manuals, telephone, email, messaging apps, video calls, presentations, consultation committees, newsletters and suggestion schemes. Effective communication needs a clear message, a suitable channel, an appropriate time, an audience the sender understands and, crucially, feedback that confirms the message was received as intended. Barriers include technical language, poor listening, status differences, noise and physical distance, cultural and language differences, selective perception, information overload and the withholding of bad news; too many layers of management distort messages, which is one reason delayering (removing levels of management) reduces cost and improves communication. A business in which staff hear about problems from the grapevine and never from management has a communication failure that will surface as grievance, turnover or poor customer service.",
         "objectives": [
           "Compare motivation theories and apply them to a workplace",
           "Describe leadership styles and choose one for a stated situation",
@@ -343,6 +439,54 @@
         "experiment": {
           "type": "motivate-me",
           "description": "Motivate Me: Build a reward package for a stated employee and check which needs are met and which are ignored."
+        }
+      },
+      {
+        "id": "pob-s2-5",
+        "title": "Where Conflict Comes From",
+        "content": "Conflict is disagreement between people or groups whose interests, aims or understanding pull apart, and the sources of conflict in a business are few and recognisable. Scarce resources: two departments want the same delivery van, the same bonus pool, the same overtime. Conflicting goals: sales wants to promise delivery in a week while production wants a month, and each is doing its own work properly. Poor communication: a change was announced to one shift and not to the other, so two groups are working to two different instructions. Unclear roles: two people believe the same task is theirs, or nobody believes it is theirs. Treatment that is unfair, or that looks unfair: a promotion, a rota or a reprimand that reads as favouritism. Differences in background, values or generation, and the clash of personality, where the disagreement is about the person rather than about the work. And change itself: a new system, a redundancy, a move of premises or a merger creates winners and losers inside the same building.\n\nNaming the source decides what can be done about it, which is why the question is asked. A dispute over a scarce resource can be settled by a rule or a budget. A conflict of goals can be settled only by somebody senior deciding which goal wins. A conflict caused by poor communication is settled by communicating. A clash of personality is not settled by a memorandum and may need separation, mediation or a change of group. Two people arguing in a stockroom may be showing a resource dispute with a personal surface, and a supervisor who treats every dispute as a personality problem will keep meeting the same dispute in different people.\n\nSome conflict is useful. A group that never disagrees is usually a group where bad news is not travelling; an argument over a plan, conducted on the evidence, produces a better plan, which is why businesses put more than one person on a decision. The cost begins when the disagreement moves from the issue to the person: when the argument is won by whoever is loudest, when people stop raising problems, or when a quarrel between two supervisors splits a whole department. A manager's first job is therefore diagnosis - find what is actually in dispute, decide whether this conflict is doing useful work or doing damage, and only then choose how to handle it. In a Caribbean small business the commonest origins are a family tie among the workers, an owner who gives instructions to everybody directly, and pay that is not transparent; each of those is a structural cause, not a bad attitude, and each of them can be designed out.",
+        "objectives": [
+          "Identify the sources of conflict in a workplace",
+          "Distinguish a conflict of interest from a clash of personality",
+          "Predict which source a stated situation will produce"
+        ],
+        "concepts": [
+          "Conflict",
+          "Scarce resources",
+          "Conflicting goals",
+          "Role ambiguity",
+          "Poor communication",
+          "Personality clash",
+          "Organisational change",
+          "Perceived unfairness"
+        ],
+        "experiment": {
+          "type": "conflict-cause-desk",
+          "description": "Cause Desk: Match each workplace situation to the source of the disagreement it shows."
+        }
+      },
+      {
+        "id": "pob-s2-6",
+        "title": "Handling Conflict: Five Strategies",
+        "content": "When people disagree there are five strategies for handling it, and they differ on two questions: how hard you press for your own outcome, and how far you go to satisfy the other side. Competing presses hard and concedes nothing. It is right when the issue is a safety rule, a legal duty or an emergency that leaves no time to consult, and it costs the relationship and the other person's willingness to raise the next problem. Collaborating presses for both sides' concerns and looks for an answer that meets both. It is right when there is time, when the issue matters to both sides and when the other side holds information you need, and it costs the most time and goodwill to reach. Compromising splits the difference, each side giving something up. It is quick and workable for a rota, a shared van or a price, and it costs the better answer that nobody stopped to look for. Avoiding postpones the issue or steps away from it. It is right when the matter is trivial, when feelings are too high for a useful conversation, or when somebody else should settle it, and it costs the problem itself, which grows while it waits. Accommodating gives way to the other side. It is right when the relationship matters more than the point, when you were wrong, or when the other side is the expert, and it costs your own position and, if it is repeated, your credibility.\n\nNone of the five is correct in itself; the situation chooses. Two workers arguing over who takes the Saturday shift call for a compromise, or for a rota rule that removes the argument. A technician refusing to wear protective equipment calls for competing, because the standard is not negotiable. A supplier's small overcharge may be worth avoiding until the next order is settled. A new supervisor who is unsure of a procedure may accommodate an experienced operator and learn from it. A plan that two departments must both deliver is worth the time that collaborating takes. The test is what the decision is worth, how much time there is, how much the relationship will be needed afterwards, and who holds the information.\n\nThe cost is the part candidates forget. Competing wins the point and stores up resistance. Accommodating keeps the peace and teaches people that you will move if they press. Avoiding is a decision to let the problem run. Compromising can leave both sides half-satisfied and the real cause untouched. Collaborating takes skill and time, and cannot be used for everything or a manager will do nothing else. The formal procedures for a dispute that has left the workplace altogether - negotiation, conciliation, mediation and arbitration - belong with employment law rather than with these five. These five are what a supervisor actually does, in the corridor, in the meeting and at the counter, and choosing one deliberately is what separates handling a disagreement from being run by it.",
+        "objectives": [
+          "Describe the five strategies for handling conflict and when each one is right",
+          "Say what each strategy costs the person who uses it",
+          "Choose a strategy for a stated workplace dispute and justify the choice"
+        ],
+        "concepts": [
+          "Competing",
+          "Collaborating",
+          "Compromising",
+          "Avoiding",
+          "Accommodating",
+          "Assertiveness",
+          "Cooperativeness",
+          "Win-win outcome"
+        ],
+        "experiment": {
+          "type": "conflict-choice-desk",
+          "description": "Choice Desk: Match each workplace disagreement to the strategy that fits it and the cost it carries."
         }
       },
       {
