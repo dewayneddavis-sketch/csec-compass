@@ -166,6 +166,26 @@ export const BUILT_AFTER_REHOME = {
   // stock control, to pob-l6-3, which teaches what the plan is for — so the section still has
   // exactly one carrier per topic.
   "pob-s3-1": 3, "pob-s3-2": 3, "pob-s3-3": 3, "pob-s3-4": 3,
+  // Slice 9, Section 2 Internal Organisational Environment: SIX lessons, not seven. The seven
+  // uncovered topics were judged from pob-l5-1..pob-l5-3's bodies first. Employee Motivation
+  // Strategies was already taught there in substance - pob-l5-2's closing paragraph is a list of
+  // the strategies that follow from the theories - so it is named in that lesson's own prose and
+  // no lesson was built over it. The other six had no carrier and got one lesson each, in the
+  // owner's order: Management Functions, Organisational Chart Construction, Organisational Chart
+  // Interpretation, Essential Leadership Characteristics, Sources of Conflict and Conflict
+  // Strategies - the last of which used to be credited falsely, because both its words sat inside
+  // "conflict resolution strategies" in pob-l5-3 while the lesson never taught it.
+  // Two consequences worth recording. (a) The section's lessons are now in the owner's topic
+  // order, not appended: "Conflict Strategies" keys are a SUBSET of "Conflict Resolution
+  // Strategies" keys, so any lesson carrying the resolution topic also matches the strategies
+  // topic, and the carrier this harness credits is the first in module order. Appending pob-s2-6
+  // would have left it with no topic of its own and entered it as an idle lesson; placing it
+  // before pob-l5-3 is what makes the credit honest rather than re-labelled. No id was renamed,
+  // re-keyed or split, and the pre-existing three keep their relative order.
+  // (b) pob-l5-2's leader-behaviour clause became a pointer in the reader's words once
+  // pob-s2-4 taught those qualities in full, so the two lessons do not say the same thing twice.
+  "pob-s2-1": 2, "pob-s2-2": 2, "pob-s2-3": 2,
+  "pob-s2-4": 2, "pob-s2-5": 2, "pob-s2-6": 2,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -212,9 +232,11 @@ export const TAUGHT_BY_NAME_PIN = [
   "Effective Communication",
   "Effects of Business Growth",
   "Elements of a Business Plan",
+  "Employee Motivation Strategies",
   "Entrepreneurial Functions and Traits",
   "Entrepreneurial Role and Economic Impact",
   "Environmental Protection Policy",
+  "Essential Leadership Characteristics",
   "Essential Steps for Business Creation",
   "Ethical and Legal Issues",
   "Ethical Implications of ICT",
@@ -240,6 +262,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Logistics and Supply Chain Operations",
   "Major Economic Institutions and Impact",
   "Management and Staff Relations",
+  "Management Functions",
   "Management Responsibilities",
   "Market and Marketing Concepts",
   "Marketing Activities",
@@ -247,6 +270,8 @@ export const TAUGHT_BY_NAME_PIN = [
   "Multimodal and Intermodal Transport",
   "National Income Concepts",
   "Necessity of Business Documentation",
+  "Organisational Chart Construction",
+  "Organisational Chart Interpretation",
   "Planning and Business Operations",
   "Preparation of Business Documents",
   "Principles for Business Operations",
@@ -268,6 +293,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Short and Long-Term Financing",
   "Simple Contract Characteristics and Communication",
   "Social Services",
+  "Sources of Conflict",
   "Specialty Contract Characteristics",
   "Staff Induction and Succession Planning",
   "Standard of Living and Quality of Life",
