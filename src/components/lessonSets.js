@@ -5577,6 +5577,220 @@ export const lessonSets = {
         }
       ]
     },
+    "pob-s3-1":     {
+      "title": "Motive Sorter",
+      "subtitle": "Sort each reason for starting a business into the kind of motive it is.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "pull",
+          "label": "A pull: an opportunity the owner can see"
+        },
+        {
+          "id": "push",
+          "label": "A push: no job, or too little pay"
+        },
+        {
+          "id": "family",
+          "label": "Family tradition or service to a community"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "A trained chef leaves a hotel kitchen to cook for weddings on her own account",
+          "category": "pull"
+        },
+        {
+          "id": "i2",
+          "label": "A machine operator is made redundant when the factory closes",
+          "category": "push"
+        },
+        {
+          "id": "i3",
+          "label": "A district has no laundry near its hotels, and a resident opens one",
+          "category": "pull"
+        },
+        {
+          "id": "i4",
+          "label": "A father's hardware shop passes to his daughter",
+          "category": "family"
+        },
+        {
+          "id": "i5",
+          "label": "A teacher sells snacks at break because the salary will not carry the household",
+          "category": "push"
+        },
+        {
+          "id": "i6",
+          "label": "A youth group starts a homework centre for children with nowhere quiet to study",
+          "category": "family"
+        }
+      ]
+    },
+    "pob-s3-2":     {
+      "title": "Feasibility Gate",
+      "subtitle": "Sort each test of the idea into the part of the study it belongs to.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "market",
+          "label": "Market feasibility"
+        },
+        {
+          "id": "technical",
+          "label": "Technical and operational feasibility"
+        },
+        {
+          "id": "financial",
+          "label": "Financial feasibility"
+        },
+        {
+          "id": "people",
+          "label": "The people and the permissions"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "Counting the customers who pass the shop between four and six in the evening",
+          "category": "market"
+        },
+        {
+          "id": "i2",
+          "label": "Asking thirty households what they pay now for the same service",
+          "category": "market"
+        },
+        {
+          "id": "i3",
+          "label": "Checking that one oven can bake the loaves four hotels order each week",
+          "category": "technical"
+        },
+        {
+          "id": "i4",
+          "label": "Written quotations from two suppliers of flour and the delivery days they promise",
+          "category": "technical"
+        },
+        {
+          "id": "i5",
+          "label": "Working out the sales needed each month to cover rent and wages",
+          "category": "financial"
+        },
+        {
+          "id": "i6",
+          "label": "Testing the figures again as if sales reach only half the forecast",
+          "category": "financial"
+        },
+        {
+          "id": "i7",
+          "label": "Confirming a food handler's permit can be had for the premises",
+          "category": "people"
+        },
+        {
+          "id": "i8",
+          "label": "Deciding who will run the business and what they know",
+          "category": "people"
+        }
+      ]
+    },
+    "pob-s3-3":     {
+      "title": "Compliance Desk",
+      "subtitle": "Match each step of setting up legally to the office that issues it.",
+      "kind": "match",
+      "pairs": [
+        {
+          "id": "p1",
+          "target": "Registers a business name or incorporates a company, and receives its annual return",
+          "label": "Companies Office of Jamaica"
+        },
+        {
+          "id": "p2",
+          "target": "Issues the Tax Registration Number, registers income tax and, past the threshold, GCT",
+          "label": "Tax Administration Jamaica"
+        },
+        {
+          "id": "p3",
+          "target": "Registers an employer for NIS, NHT and HEART and receives the monthly payments",
+          "label": "Ministry of Labour and Social Security and the statutory funds"
+        },
+        {
+          "id": "p4",
+          "target": "Issues the trade licence for the kind of business and approves its sign",
+          "label": "The parish council"
+        },
+        {
+          "id": "p5",
+          "target": "Issues the food handler's permit and inspects the kitchen",
+          "label": "The parish health authority"
+        },
+        {
+          "id": "p6",
+          "target": "Licenses tourist accommodation",
+          "label": "Jamaica Tourist Board"
+        }
+      ]
+    },
+    "pob-s3-4":     {
+      "title": "Security Desk",
+      "subtitle": "Sort each way of getting money into what a lender takes, a source that needs less, or the price paid for it.",
+      "kind": "sort",
+      "categories": [
+        {
+          "id": "security",
+          "label": "What a lender takes as security"
+        },
+        {
+          "id": "less",
+          "label": "A source that needs less security"
+        },
+        {
+          "id": "price",
+          "label": "The price of money with weaker security"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "label": "A house with a registered title, charged to the bank",
+          "category": "security"
+        },
+        {
+          "id": "i2",
+          "label": "A third person who signs to repay if the borrower does not",
+          "category": "security"
+        },
+        {
+          "id": "i3",
+          "label": "A deposit held at the same institution that is lending",
+          "category": "security"
+        },
+        {
+          "id": "i4",
+          "label": "A credit union lending a member against her shares",
+          "category": "less"
+        },
+        {
+          "id": "i5",
+          "label": "A supplier who delivers goods now and is paid in ninety days",
+          "category": "less"
+        },
+        {
+          "id": "i6",
+          "label": "An outside owner who puts in equity and takes a share of the profit",
+          "category": "less"
+        },
+        {
+          "id": "i7",
+          "label": "A higher rate because there is no title to pledge",
+          "category": "price"
+        },
+        {
+          "id": "i8",
+          "label": "Repayment over fewer years because the security is thin",
+          "category": "price"
+        }
+      ]
+    },
   },
   // --------------------------------------------------------------------------
   "edpm": {

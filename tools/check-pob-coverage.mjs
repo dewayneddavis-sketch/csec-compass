@@ -154,6 +154,18 @@ export const BUILT_AFTER_REHOME = {
   // carrier of its own topic and would enter this harness as an idle lesson — a pin that grew.
   "pob-s5-1": 5, "pob-s5-2": 5, "pob-s5-3": 5, "pob-s5-4": 5, "pob-s5-5": 5,
   "pob-s5-6": 5, "pob-s5-7": 5, "pob-s5-8": 5, "pob-s5-9": 5,
+  // Slice 8, Section 3 Establishing a Business: FOUR lessons, not eight. The eight uncovered
+  // topics were judged from pob-l6-3's body first, and four of them were already taught there and
+  // only unnamed — Entrepreneurial Functions and Traits, Entrepreneurial Role and Economic Impact,
+  // Essential Steps for Business Creation and Elements of a Business Plan were named in that
+  // lesson's own prose, which is why a lesson built over any of them would have entered this
+  // harness as an idle lesson. The other four had no carrier and got one lesson each, in the
+  // owner's order: Reasons to Establish a Business, Feasibility Study, Regulatory Practices,
+  // Collateral and Accessing Capital. Purpose of a Business Plan moved from pob-l4-2, which
+  // carried it only because "purpose", "business" and "plan" happened to share a lesson about
+  // stock control, to pob-l6-3, which teaches what the plan is for — so the section still has
+  // exactly one carrier per topic.
+  "pob-s3-1": 3, "pob-s3-2": 3, "pob-s3-3": 3, "pob-s3-4": 3,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -186,6 +198,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Caribbean Resource-Based Industries",
   "Chain of Distribution Links",
   "Characteristics of Cottage Industries",
+  "Collateral and Accessing Capital",
   "Concept and Types of Contract",
   "Conflict Resolution Strategies",
   "Conflict Strategies",
@@ -198,11 +211,16 @@ export const TAUGHT_BY_NAME_PIN = [
   "Education and Economic Development",
   "Effective Communication",
   "Effects of Business Growth",
+  "Elements of a Business Plan",
+  "Entrepreneurial Functions and Traits",
+  "Entrepreneurial Role and Economic Impact",
   "Environmental Protection Policy",
+  "Essential Steps for Business Creation",
   "Ethical and Legal Issues",
   "Ethical Implications of ICT",
   "Factors for Business Location",
   "Factors of Production",
+  "Feasibility Study",
   "Financial Records for Sole Traders",
   "Forms of Business Organizations",
   "Functional Areas of Business",
@@ -238,7 +256,9 @@ export const TAUGHT_BY_NAME_PIN = [
   "Purpose of a Business Plan",
   "Purposes of Taxation",
   "Reasons for International Trade",
+  "Reasons to Establish a Business",
   "Recruitment and Selection",
+  "Regulatory Practices",
   "Role and Impact of Foreign Investment",
   "Role and Types of ICT",
   "Role of Capital in Production",
