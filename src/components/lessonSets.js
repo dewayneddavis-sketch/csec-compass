@@ -5945,7 +5945,100 @@ export const lessonSets = {
         }
       ]
     },
-  },
+    "pob-s8-1": {
+      title: "Regulator Desk",
+      subtitle: "Sort each job into the body whose remit it actually is.",
+      kind: "sort",
+      categories: [
+        { id: "boj", label: "Bank of Jamaica" },
+        { id: "fsc", label: "Financial Services Commission" },
+        { id: "jdic", label: "Jamaica Deposit Insurance Corporation" },
+        { id: "our", label: "Office of Utilities Regulation" },
+      ],
+      items: [
+        { id: "i1", label: "Sets monetary policy and issues the currency", category: "boj" },
+        { id: "i2", label: "Supervises the commercial banks, merchant banks and building societies that take deposits", category: "boj" },
+        { id: "i3", label: "Licenses insurance companies and supervises the securities industry and pension funds", category: "fsc" },
+        { id: "i4", label: "Protects a small depositor when a deposit-taking institution fails", category: "jdic" },
+        { id: "i5", label: "Insures deposits up to a limit it publishes and reviews", category: "jdic" },
+        { id: "i6", label: "Reviews the rates and standards of the electricity and water providers", category: "our" },
+        { id: "i7", label: "Requires a bank to hold enough capital and liquid assets to pay what it owes", category: "boj" },
+        { id: "i8", label: "Belongs in an answer about a wrong utility bill, not about a bank account", category: "our" },
+      ],
+    },
+    "pob-s8-2": {
+      title: "Supervision Ledger",
+      subtitle: "Sort each item into what the business must send, what supervision costs and what it gets back.",
+      kind: "sort",
+      categories: [
+        { id: "send", label: "What it must send or allow" },
+        { id: "cost", label: "What it costs the business" },
+        { id: "gain", label: "What it gets back" },
+      ],
+      items: [
+        { id: "i1", label: "Periodic returns on deposits, loans, capital and liquid assets", category: "send" },
+        { id: "i2", label: "Records the supervisor can inspect, and examiners admitted on site", category: "send" },
+        { id: "i3", label: "Notice of a change of directors or of ownership", category: "send" },
+        { id: "i4", label: "Compliance staff and systems, and an annual audit", category: "cost" },
+        { id: "i5", label: "Capital that must be held and therefore cannot be lent out", category: "cost" },
+        { id: "i6", label: "A licence it can trade on, and the confidence of depositors", category: "gain" },
+        { id: "i7", label: "Access to the payments system and cheaper funds", category: "gain" },
+        { id: "i8", label: "Penalties for a return that is late or wrong", category: "cost" },
+      ],
+    },
+    "pob-s8-3": {
+      title: "Paycheck Plan",
+      subtitle: "Sort a month's calls on the money into needs, wants and saving.",
+      kind: "sort",
+      categories: [
+        { id: "need", label: "Need - cannot be postponed" },
+        { id: "want", label: "Want - can be postponed" },
+        { id: "save", label: "Saving - paid first" },
+      ],
+      items: [
+        { id: "i1", label: "Rent for the month", category: "need" },
+        { id: "i2", label: "Food for the household", category: "need" },
+        { id: "i3", label: "Transport to work and school fees", category: "need" },
+        { id: "i4", label: "Medicines for a sick child", category: "need" },
+        { id: "i5", label: "A night out at the movies", category: "want" },
+        { id: "i6", label: "The newer phone", category: "want" },
+        { id: "i7", label: "Money put into the emergency fund", category: "save" },
+        { id: "i8", label: "A deposit into the credit union account", category: "save" },
+      ],
+    },
+    "pob-s8-4": {
+      title: "Save or Invest",
+      subtitle: "Sort each instrument into saving or investing, and check what it costs to get the money back.",
+      kind: "sort",
+      categories: [
+        { id: "save", label: "Saving - safe and within reach" },
+        { id: "invest", label: "Investing - can rise or fall" },
+      ],
+      items: [
+        { id: "i1", label: "An ordinary deposit account at a bank", category: "save" },
+        { id: "i2", label: "A credit union deposit", category: "save" },
+        { id: "i3", label: "A partner plan, paid every period until your turn comes", category: "save" },
+        { id: "i4", label: "A short fixed deposit held to its date", category: "save" },
+        { id: "i5", label: "Credit union shares that can earn a dividend", category: "invest" },
+        { id: "i6", label: "A unit trust or mutual fund managed for a fee", category: "invest" },
+        { id: "i7", label: "A bond that pays interest and returns the principal at the end", category: "invest" },
+        { id: "i8", label: "Land and property that can produce rent and gain in value", category: "invest" },
+      ],
+    },
+    "pob-s8-5": {
+      title: "Own Money Desk",
+      subtitle: "Match each source of the owner's own money to what it can do and what it costs.",
+      kind: "match",
+      pairs: [
+        { id: "p1", label: "The owner's own savings", target: "Money already earned and put in: no interest, no security and no repayment date, and every decision stays with the owner" },
+        { id: "p2", label: "A partner's contribution", target: "Cash from someone joining the business, which buys a share of the profit and a voice in decisions that stays after a lender would have gone" },
+        { id: "p3", label: "Family money given as a gift", target: "Needs no repayment, but can arrive with expectations about how the business is run" },
+        { id: "p4", label: "Family money lent", target: "Must be repaid, often without interest and often without a written agreement, so each side remembers different terms" },
+        { id: "p5", label: "A bank loan", target: "Keeps every decision with the owner, but must be repaid with interest and is usually secured on the assets" },
+        { id: "p6", label: "Personal capital", target: "The owner's own money in the business, entered in the accounts as capital rather than as a liability" },
+      ],
+    },
+},
   // --------------------------------------------------------------------------
   "edpm": {
     "edpm-l1-1": {
