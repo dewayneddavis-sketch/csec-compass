@@ -200,6 +200,27 @@ export const BUILT_AFTER_REHOME = {
   // be idled by an earlier one. No id was renamed, re-keyed or split, and the pre-existing three
   // keep their order.
   "pob-s6-1": 6, "pob-s6-2": 6, "pob-s6-3": 6,
+  // Slice 11, Section 8 Business Finance: FIVE lessons, not six. The six uncovered topics were
+  // judged from pob-l2-1..pob-l2-3's bodies first, and one of them was already taught there and only
+  // unnamed - Functions and Services of Financial Institutions, because pob-l2-3 already listed the
+  // deposit, lending, mortgage, trade-finance, foreign-exchange, payments and safe-custody work a
+  // bank does for a business - so it is named in that lesson's own prose and no lesson was built
+  // over it. The other five had no carrier and got one lesson each, in the owner's order: Financial
+  // Regulatory Bodies, Relationship with Regulatory Bodies, Managing Personal Income, Savings and
+  // Investments and Personal Capital for Business Setup. Managing Personal Income was the second
+  // candidate for a naming and is NOT one: pob-l2-2 budgets for the business, and its only nod to
+  // the household is keeping household spending out of the records, which is not managing personal
+  // income - nothing in the section teaches a personal budget, PAYE or an emergency fund - so it
+  // needed a lesson of its own rather than a sentence.
+  // Appended, not interleaved: no new topic's key set is a subset of another section-8 topic's, so
+  // the first carrier in module order is the lesson built for it. "Financial Regulatory Bodies" is
+  // also carried by pob-s8-2, whose prose says financial, regulatory and bodies - which is why the
+  // two keep the owner's order, so the earlier lesson is the carrier and neither goes idle. No id
+  // was renamed, re-keyed or split, and the pre-existing three keep their order.
+  // Two clauses became pointers in the reader's words, because the new lessons teach the same thing
+  // in full: pob-l2-1's partner-control clause now points at the lesson on the owner's own money,
+  // and pob-l2-3's "supervises banks" clause points at the lesson on the supervisors.
+  "pob-s8-1": 8, "pob-s8-2": 8, "pob-s8-3": 8, "pob-s8-4": 8, "pob-s8-5": 8,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -261,8 +282,10 @@ export const TAUGHT_BY_NAME_PIN = [
   "Factors of Production",
   "Feasibility Study",
   "Financial Records for Sole Traders",
+  "Financial Regulatory Bodies",
   "Forms of Business Organizations",
   "Functional Areas of Business",
+  "Functions and Services of Financial Institutions",
   "Functions of Small Businesses",
   "Human Resource Planning",
   "ICT for Business Efficiency",
@@ -282,6 +305,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Management and Staff Relations",
   "Management Functions",
   "Management Responsibilities",
+  "Managing Personal Income",
   "Market and Marketing Concepts",
   "Marketing Activities",
   "Mitigating Distribution Problems",
@@ -291,6 +315,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Organisational Chart Construction",
   "Organisational Chart Interpretation",
   "Packaging and Presentation Factors",
+  "Personal Capital for Business Setup",
   "Planning and Business Operations",
   "Preparation of Business Documents",
   "Principles for Business Operations",
@@ -303,12 +328,14 @@ export const TAUGHT_BY_NAME_PIN = [
   "Reasons to Establish a Business",
   "Recruitment and Selection",
   "Regulatory Practices",
+  "Relationship with Regulatory Bodies",
   "Role and Impact of Foreign Investment",
   "Role and Types of ICT",
   "Role of Capital in Production",
   "Role of Money",
   "Role of Transport in Marketing",
   "Sales Promotion Methods",
+  "Savings and Investments",
   "Selling Techniques",
   "Short and Long-Term Financing",
   "Simple Contract Characteristics and Communication",
