@@ -3,10 +3,10 @@
     "id": "kc1",
     "question": "Scarcity in economics means that:",
     "options": [
-      "Goods are rare in shops",
-      "Resources are limited relative to unlimited wants",
       "Prices are always high",
-      "Some people are poor"
+      "Some people are poor",
+      "Goods are rare in shops",
+      "Resources are limited relative to unlimited wants"
     ],
     "answer": "Resources are limited relative to unlimited wants",
     "explanation": "Scarcity forces choice, and choice creates opportunity cost.",
@@ -29,10 +29,10 @@
     "id": "kc3",
     "question": "Stakeholders of a business include:",
     "options": [
-      "Only shareholders",
       "Owners, employees, customers, suppliers, lenders, government and community",
       "Only managers",
-      "Only customers"
+      "Only customers",
+      "Only shareholders"
     ],
     "answer": "Owners, employees, customers, suppliers, lenders, government and community",
     "explanation": "Anyone affected by the business is a stakeholder.",
@@ -55,36 +55,23 @@
     "id": "kc5",
     "question": "The statement of financial position shows:",
     "options": [
-      "Profit over a period",
       "Assets, liabilities and capital at a point in time",
       "Only cash received",
-      "Sales for the year"
+      "Sales for the year",
+      "Profit over a period"
     ],
     "answer": "Assets, liabilities and capital at a point in time",
     "explanation": "It is a snapshot, not a period statement.",
     "topic": "pob-l2-2"
   },
   {
-    "id": "kc6",
-    "question": "Insurable interest means the insured:",
-    "options": [
-      "Pays a premium",
-      "Must stand to lose financially if the event occurs",
-      "Must insure everything",
-      "Has no claim rights"
-    ],
-    "answer": "Must stand to lose financially if the event occurs",
-    "explanation": "It prevents people insuring what they do not own.",
-    "topic": "pob-l2-3"
-  },
-  {
     "id": "kc7",
     "question": "The main purpose of market research is to:",
     "options": [
-      "Increase advertising",
-      "Reduce the risk of making decisions without information",
       "Replace the marketing mix",
-      "Set prices by law"
+      "Set prices by law",
+      "Increase advertising",
+      "Reduce the risk of making decisions without information"
     ],
     "answer": "Reduce the risk of making decisions without information",
     "explanation": "Research supports better product, price, place and promotion decisions.",
@@ -102,19 +89,6 @@
     "answer": "Protects, identifies, informs and promotes the product",
     "explanation": "Packaging also affects cost and waste.",
     "topic": "pob-l3-2"
-  },
-  {
-    "id": "kc9",
-    "question": "Publicity differs from advertising because publicity is:",
-    "options": [
-      "Paid for",
-      "Unpaid media coverage not controlled by the business",
-      "Always negative",
-      "Only online"
-    ],
-    "answer": "Unpaid media coverage not controlled by the business",
-    "explanation": "It is often more credible but less controllable.",
-    "topic": "pob-l3-3"
   },
   {
     "id": "kc10",
@@ -146,10 +120,10 @@
     "id": "kc12",
     "question": "Quality assurance is best described as:",
     "options": [
-      "Checking finished goods for faults",
-      "Preventing faults by setting standards and controlling the process",
       "Paying for warranty claims",
-      "Advertising quality"
+      "Advertising quality",
+      "Checking finished goods for faults",
+      "Preventing faults by setting standards and controlling the process"
     ],
     "answer": "Preventing faults by setting standards and controlling the process",
     "explanation": "It builds quality into production rather than inspecting it afterwards.",
@@ -159,10 +133,10 @@
     "id": "kc13",
     "question": "Recruitment is:",
     "options": [
+      "Paying wages",
       "Choosing the best applicant",
       "Attracting applicants for a vacancy",
-      "Training new staff",
-      "Paying wages"
+      "Training new staff"
     ],
     "answer": "Attracting applicants for a vacancy",
     "explanation": "Selection is the process of choosing among them.",
@@ -172,10 +146,10 @@
     "id": "kc14",
     "question": "Which is a motivator in Herzberg's theory?",
     "options": [
+      "Working conditions",
       "Salary",
       "Job security",
-      "Recognition and responsibility",
-      "Working conditions"
+      "Recognition and responsibility"
     ],
     "answer": "Recognition and responsibility",
     "explanation": "Salary and conditions are hygiene factors.",
@@ -185,36 +159,23 @@
     "id": "kc15",
     "question": "Which of these is a duty of the employee?",
     "options": [
-      "Providing protective equipment",
-      "Punctuality, competence and care of the employer's property",
       "Paying national insurance as the employer",
-      "Setting the wage rate"
+      "Setting the wage rate",
+      "Providing protective equipment",
+      "Punctuality, competence and care of the employer's property"
     ],
     "answer": "Punctuality, competence and care of the employer's property",
     "explanation": "Employers owe wages, safety and lawful treatment.",
     "topic": "pob-l5-3"
   },
   {
-    "id": "kc16",
-    "question": "Which is an example of indirect tax?",
-    "options": [
-      "Company tax",
-      "Personal income tax",
-      "Value added tax",
-      "Property tax"
-    ],
-    "answer": "Value added tax",
-    "explanation": "Indirect taxes fall on spending and are collected by businesses.",
-    "topic": "pob-l6-1"
-  },
-  {
     "id": "kc17",
     "question": "CARICOM's single market aims to allow free movement of:",
     "options": [
+      "Raw materials only",
       "Money only",
       "Goods, services, capital and skilled labour",
-      "Tourists only",
-      "Raw materials only"
+      "Tourists only"
     ],
     "answer": "Goods, services, capital and skilled labour",
     "explanation": "The CSME is the single market and economy.",
@@ -224,104 +185,143 @@
     "id": "kc18",
     "question": "Which is the best reason for writing a business plan?",
     "options": [
+      "It guarantees success",
       "It is required by law for all businesses",
       "It tests whether the idea can make money and shows how much cash is needed",
-      "It replaces registration",
-      "It guarantees success"
+      "It replaces registration"
     ],
     "answer": "It tests whether the idea can make money and shows how much cash is needed",
     "explanation": "It is also used to obtain finance and manage the start-up.",
     "topic": "pob-l6-3"
   },
   {
-    "id": "kc19",
-    "question": "Which of these is a good rather than a service?",
-    "options": [
-      "A haircut",
-      "A loaf of bread",
-      "A bus journey",
-      "A dental check-up"
-    ],
-    "answer": "A loaf of bread",
-    "explanation": "Goods are tangible; services are intangible acts.",
-    "topic": "pob-l1-1"
-  },
-  {
-    "id": "kc20",
-    "question": "A microfinance institution is useful to a small Caribbean business because it:",
-    "options": [
-      "Lends large sums only to companies",
-      "Provides small loans and support that banks may refuse",
-      "Offers only insurance",
-      "Collects taxes"
-    ],
-    "answer": "Provides small loans and support that banks may refuse",
-    "explanation": "Microfinance and credit unions serve small borrowers.",
-    "topic": "pob-l2-1"
-  },
-  {
-    "id": "kc21",
-    "question": "Which records would a business use to control what customers owe?",
-    "options": [
-      "The wages book",
-      "The sales and debtors records",
-      "The stock records only",
-      "The payroll"
-    ],
-    "answer": "The sales and debtors records",
-    "explanation": "Debtor control speeds up cash collection.",
-    "topic": "pob-l2-2"
-  },
-  {
-    "id": "kc22",
-    "question": "Product development decisions are guided mainly by:",
-    "options": [
-      "The owner's preference",
-      "The needs of the target market",
-      "Competitors' prices alone",
-      "The cost of packaging only"
-    ],
-    "answer": "The needs of the target market",
-    "explanation": "Products are designed to satisfy identified customer needs.",
-    "topic": "pob-l3-2"
-  },
-  {
-    "id": "kc23",
-    "question": "Stock valuation on a consistent basis matters because:",
-    "options": [
-      "It changes the amount of profit reported and the tax due",
-      "It affects employee wages",
-      "It sets the selling price directly",
-      "It replaces stocktaking"
-    ],
-    "answer": "It changes the amount of profit reported and the tax due",
-    "explanation": "FIFO, LIFO and average cost give different values.",
-    "topic": "pob-l4-2"
-  },
-  {
-    "id": "kc24",
-    "question": "Communication in a business is effective when:",
-    "options": [
-      "The message is sent by email",
-      "The receiver understands the message as intended and can give feedback",
-      "It is written down",
-      "It is sent to everyone"
-    ],
-    "answer": "The receiver understands the message as intended and can give feedback",
-    "explanation": "Feedback confirms understanding.",
-    "topic": "pob-l5-2"
-  },
-  {
     "id": "kc25",
     "question": "Infrastructure such as roads, ports and reliable electricity helps business by:",
     "options": [
+      "Removing the need for insurance",
       "Raising transport and production costs",
       "Lowering business costs and widening markets",
-      "Replacing private investment",
-      "Removing the need for insurance"
+      "Replacing private investment"
     ],
     "answer": "Lowering business costs and widening markets",
     "explanation": "Public infrastructure is a foundation for private activity.",
     "topic": "pob-l6-1"
+  },
+  {
+    "id": "kc26",
+    "question": "A contract differs from a mere promise because a contract:",
+    "options": [
+      "Is an agreement the law will enforce",
+      "Is always written down and signed",
+      "Is made between members of a family",
+      "Needs a witness before it is binding"
+    ],
+    "answer": "Is an agreement the law will enforce",
+    "explanation": "A contract is an agreement between two or more parties that the law will enforce; a promise without offer, acceptance, consideration and the intention to be bound is not a contract.",
+    "topic": "pob-s4-1"
+  },
+  {
+    "id": "kc27",
+    "question": "Which of these should a business put in a specialty contract under seal?",
+    "options": [
+      "The transfer of land or a mortgage",
+      "An ordinary sale of goods across the counter",
+      "A telephone order for a small stock item",
+      "A weekly wage payment to a member of staff"
+    ],
+    "answer": "The transfer of land or a mortgage",
+    "explanation": "A deed exists for the promises that must be certain - the transfer of land, a mortgage, a long lease, the appointment of a trustee, a power of attorney and a deed of gift - and it is never used for an ordinary sale of goods.",
+    "topic": "pob-s4-3"
+  },
+  {
+    "id": "kc28",
+    "question": "Why is tourism classed as a resource-based industry in the Caribbean?",
+    "options": [
+      "It needs no capital investment",
+      "It is unaffected by the weather",
+      "It is built on the same sun, sea and sand the country possesses",
+      "It sells manufactured goods to visitors"
+    ],
+    "answer": "It is built on the same sun, sea and sand the country possesses",
+    "explanation": "A resource-based industry is built on a natural resource the country possesses, and the same sun, sea and sand give tourism, which is a resource-based industry too.",
+    "topic": "pob-s5-1"
+  },
+  {
+    "id": "kc29",
+    "question": "Which of these is an advantage a small business can offer its customers?",
+    "options": [
+      "Unlimited liability for the owner",
+      "Personal service and speed in changing what it offers",
+      "Lower unit costs from economies of scale",
+      "A large head office with specialist staff"
+    ],
+    "answer": "Personal service and speed in changing what it offers",
+    "explanation": "The small firm is close to its customers - it knows them by name, gives credit, delivers and repairs, and can change a product, a price or a service in a week; high unit costs and no economies of scale are disadvantages.",
+    "topic": "pob-s5-6"
+  },
+  {
+    "id": "kc30",
+    "question": "Which measure of logistics compares the stock records with what is really on the shelf?",
+    "options": [
+      "Stock accuracy",
+      "Fill rate",
+      "Order cycle time",
+      "Damage rate"
+    ],
+    "answer": "Stock accuracy",
+    "explanation": "Stock accuracy compares the records with what is really on the shelf, while the fill rate is the share of ordered items actually supplied.",
+    "topic": "pob-s7-1"
+  },
+  {
+    "id": "kc31",
+    "question": "An agent or broker differs from a wholesaler because an agent:",
+    "options": [
+      "Takes the risk that the goods may not sell",
+      "Brings buyer and seller together and earns a commission without taking title to the goods",
+      "Buys in bulk and breaks the bulk into smaller quantities for shops",
+      "Holds a range of goods in one place and displays them to customers"
+    ],
+    "answer": "Brings buyer and seller together and earns a commission without taking title to the goods",
+    "explanation": "An agent or broker negotiates sales and earns a commission but does not take title to the goods, so it carries less risk than a wholesaler; a retailer holds the range and takes the risk that the goods may not sell.",
+    "topic": "pob-s7-2"
+  },
+  {
+    "id": "kc32",
+    "question": "A bill of lading is described as dirty or claused when it:",
+    "options": [
+      "Is not a document of title",
+      "Notes torn cartons or wet cases",
+      "States that the goods were received in apparent good order",
+      "Is issued by an airline instead of a shipping line"
+    ],
+    "answer": "Notes torn cartons or wet cases",
+    "explanation": "A bill of lading marked clean states that the goods were received in apparent good order; one carrying a clause noting torn cartons or wet cases is described as dirty or claused, and a bank may refuse to pay against it.",
+    "topic": "pob-s7-4"
+  },
+  {
+    "id": "kc33",
+    "question": "A firm sells to another firm through a supplier's online portal. Which form of e-commerce is this?",
+    "options": [
+      "Business to consumer",
+      "Consumer to consumer",
+      "Mobile commerce",
+      "Business to business"
+    ],
+    "answer": "Business to business",
+    "explanation": "E-commerce is named by who stands on each side: business to business is one firm selling to or buying from another, which is often the larger share of trade by value.",
+    "topic": "pob-s10-3"
+  },
+  {
+    "id": "kc34",
+    "question": "A firm copies a rival's design and uses software without a licence. Which ethical issue does the lesson name here?",
+    "options": [
+      "Respect for intellectual property",
+      "Employee monitoring",
+      "Electronic waste",
+      "Fair access for customers without a smartphone"
+    ],
+    "answer": "Respect for intellectual property",
+    "explanation": "The lesson names respect for intellectual property rather than copying software or another firm's content, and careful disposal of electronic waste without dumping its hazards on someone else.",
+    "topic": "pob-s10-5"
   }
 ]

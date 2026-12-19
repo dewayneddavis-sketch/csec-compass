@@ -23,7 +23,11 @@ export const KNOWLEDGE_CHECK_DEFAULT = 25;
 // 40 per paper, because its coverage build took the subject to 96 lessons and a
 // 100-question bank would give every lesson a single question. Its knowledge check
 // stays 25. docs/integrated-science-bank-rebalance.md holds the trade.
-export const PRACTICE_BANK_OVERRIDES = { mathematics: 150, "integrated-science": 200 };
+// Principles of Business is the owner's 2026-12-19 call ("finish PoB at 150"): 85
+// lessons at the standard 100 is under 1.6 practice questions a lesson (Physics 61@100
+// = 1.64 is the shipped floor), so it takes 150, 30 per paper. Its knowledge check
+// stays 25. docs/principles-of-business-bank-rebalance.md holds the trade.
+export const PRACTICE_BANK_OVERRIDES = { mathematics: 150, "integrated-science": 200, "principles-of-business": 150 };
 
 export function practiceBankSize(subjectId) {
   return Object.prototype.hasOwnProperty.call(PRACTICE_BANK_OVERRIDES, subjectId)
