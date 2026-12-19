@@ -16,10 +16,10 @@
     "id": "p56",
     "question": "The four factors of production are:",
     "options": [
-      "Land, labour, capital, enterprise",
       "Product, price, place, promotion",
       "Needs, wants, scarcity, choice",
-      "Primary, secondary, tertiary, quaternary"
+      "Primary, secondary, tertiary, quaternary",
+      "Land, labour, capital, enterprise"
     ],
     "answer": "Land, labour, capital, enterprise",
     "explanation": "Enterprise organises the other three and takes the risk.",
@@ -30,9 +30,9 @@
     "question": "Quality control differs from quality assurance because quality control:",
     "options": [
       "Prevents faults before they happen",
-      "Detects faults after production by inspection",
       "Involves all employees",
-      "Uses no standards"
+      "Uses no standards",
+      "Detects faults after production by inspection"
     ],
     "answer": "Detects faults after production by inspection",
     "explanation": "Quality assurance builds quality into the process.",
@@ -43,8 +43,8 @@
     "question": "Human resource planning compares:",
     "options": [
       "Sales with costs",
-      "The number and skills of staff needed with those available",
       "Stock with demand",
+      "The number and skills of staff needed with those available",
       "Prices with competitors"
     ],
     "answer": "The number and skills of staff needed with those available",
@@ -68,9 +68,9 @@
     "id": "p29",
     "question": "An invoice is:",
     "options": [
-      "A request for payment for goods supplied",
       "A receipt for cash paid",
       "A record of staff hours",
+      "A request for payment for goods supplied",
       "A bank statement"
     ],
     "answer": "A request for payment for goods supplied",
@@ -94,10 +94,10 @@
     "id": "p64",
     "question": "The lead time in stock control is:",
     "options": [
-      "The time between ordering and receiving goods",
       "The time goods are stored",
       "The shelf life of the stock",
-      "The time between two stocktakes"
+      "The time between two stocktakes",
+      "The time between ordering and receiving goods"
     ],
     "answer": "The time between ordering and receiving goods",
     "explanation": "It determines when the reorder level must be reached.",
@@ -107,9 +107,9 @@
     "id": "p38",
     "question": "Marketing differs from selling because marketing:",
     "options": [
-      "Starts with identifying customer needs before production",
       "Is the same as advertising",
       "Concerns only the final sale",
+      "Starts with identifying customer needs before production",
       "Ignores research"
     ],
     "answer": "Starts with identifying customer needs before production",
@@ -120,8 +120,8 @@
     "id": "p94",
     "question": "Which is a direct tax?",
     "options": [
-      "Value added tax",
       "Company income tax",
+      "Value added tax",
       "Customs duty on imports",
       "Sales tax"
     ],
@@ -134,9 +134,9 @@
     "question": "Limited liability means that shareholders:",
     "options": [
       "Are liable for all business debts",
-      "Can lose only the amount they invested",
       "Never receive dividends",
-      "Control the business personally"
+      "Control the business personally",
+      "Can lose only the amount they invested"
     ],
     "answer": "Can lose only the amount they invested",
     "explanation": "A company is a separate legal entity.",
@@ -147,9 +147,9 @@
     "question": "Productivity measures:",
     "options": [
       "Total output",
-      "Output per unit of input",
       "Total cost",
-      "Number of employees"
+      "Number of employees",
+      "Output per unit of input"
     ],
     "answer": "Output per unit of input",
     "explanation": "Raising productivity lowers unit cost.",
@@ -160,9 +160,9 @@
     "question": "Which is a benefit of automation in production?",
     "options": [
       "Lower capital cost",
-      "Consistent quality and higher output per worker",
       "No maintenance needed",
-      "Less need for power"
+      "Less need for power",
+      "Consistent quality and higher output per worker"
     ],
     "answer": "Consistent quality and higher output per worker",
     "explanation": "It also raises capital, skills and maintenance demands.",
@@ -173,9 +173,9 @@
     "question": "A person specification states:",
     "options": [
       "The duties of the post",
-      "The qualifications, experience and skills required",
       "The salary only",
-      "The company's history"
+      "The company's history",
+      "The qualifications, experience and skills required"
     ],
     "answer": "The qualifications, experience and skills required",
     "explanation": "It is used to advertise and to shortlist candidates.",
@@ -198,8 +198,8 @@
     "id": "p34",
     "question": "The principle of indemnity means the insured:",
     "options": [
-      "May profit from a loss",
       "Is restored to the same financial position as before the loss",
+      "May profit from a loss",
       "Can insure without disclosing facts",
       "Pays no premium"
     ],
@@ -211,8 +211,8 @@
     "id": "p20",
     "question": "Which is an internal source of finance?",
     "options": [
-      "Bank loan",
       "Retained profit",
+      "Bank loan",
       "Mortgage",
       "Debenture"
     ],
@@ -238,8 +238,8 @@
     "question": "Which document sets out the terms of a partnership?",
     "options": [
       "Memorandum of association",
-      "Partnership deed",
       "Certificate of incorporation",
+      "Partnership deed",
       "Prospectus"
     ],
     "answer": "Partnership deed",
@@ -264,9 +264,9 @@
     "question": "Bulk purchasing discounts are an example of:",
     "options": [
       "External economies",
-      "Internal economies of scale",
       "Diseconomies of scale",
-      "Opportunity cost"
+      "Opportunity cost",
+      "Internal economies of scale"
     ],
     "answer": "Internal economies of scale",
     "explanation": "They arise from the firm's own size.",
@@ -289,8 +289,8 @@
     "id": "p80",
     "question": "Herzberg's hygiene factors:",
     "options": [
-      "Directly motivate employees",
       "Cause dissatisfaction if absent but do not motivate if present",
+      "Directly motivate employees",
       "Replace pay",
       "Are the same as motivators"
     ],
@@ -315,8 +315,8 @@
     "id": "p35",
     "question": "Utmost good faith requires:",
     "options": [
-      "The insurer to pay every claim",
       "Both parties to disclose all material facts honestly",
+      "The insurer to pay every claim",
       "The insured to buy all policies offered",
       "The government to guarantee policies"
     ],
@@ -342,9 +342,9 @@
     "question": "The section of a business plan that summarises the whole proposal is the:",
     "options": [
       "Financial plan",
-      "Executive summary",
       "Market analysis",
-      "Operational plan"
+      "Operational plan",
+      "Executive summary"
     ],
     "answer": "Executive summary",
     "explanation": "It is written last but read first.",
@@ -354,9 +354,9 @@
     "id": "p45",
     "question": "The stage of the product life cycle when sales level off is:",
     "options": [
+      "Maturity",
       "Introduction",
       "Growth",
-      "Maturity",
       "Decline"
     ],
     "answer": "Maturity",
@@ -367,8 +367,8 @@
     "id": "p95",
     "question": "An increase in interest rates is likely to:",
     "options": [
-      "Reduce the cost of borrowing",
       "Raise the cost of borrowing and discourage investment",
+      "Reduce the cost of borrowing",
       "Increase exports immediately",
       "Reduce taxes"
     ],
@@ -380,10 +380,10 @@
     "id": "p13",
     "question": "Which group wants prompt payment and continuing orders?",
     "options": [
-      "Suppliers",
       "Customers",
       "Employees",
-      "Government"
+      "Government",
+      "Suppliers"
     ],
     "answer": "Suppliers",
     "explanation": "Suppliers depend on payment and repeat business.",
@@ -393,8 +393,8 @@
     "id": "p131",
     "question": "Which of these is a characteristic of Caribbean resource-based industries?",
     "options": [
-      "Much of the output has traditionally been sold unprocessed, so most of the value is added abroad",
       "They can move easily to a cheaper location when costs rise",
+      "Much of the output has traditionally been sold unprocessed, so most of the value is added abroad",
       "Their prices are set by the island's own government",
       "They face no competition from larger producers"
     ],
@@ -419,9 +419,9 @@
     "id": "p84",
     "question": "A democratic leadership style:",
     "options": [
-      "Consults staff before deciding",
       "Makes all decisions alone",
       "Leaves staff to decide everything",
+      "Consults staff before deciding",
       "Follows rules only"
     ],
     "answer": "Consults staff before deciding",
@@ -458,9 +458,9 @@
     "id": "p31",
     "question": "A standing order is:",
     "options": [
-      "An instruction to the bank to pay a fixed amount regularly",
       "A loan secured on property",
       "A form of insurance",
+      "An instruction to the bank to pay a fixed amount regularly",
       "A stock record"
     ],
     "answer": "An instruction to the bank to pay a fixed amount regularly",
@@ -472,8 +472,8 @@
     "question": "Price skimming means:",
     "options": [
       "Setting a low price to gain market share",
-      "Setting a high price at launch",
       "Pricing at cost",
+      "Setting a high price at launch",
       "Charging all customers the same"
     ],
     "answer": "Setting a high price at launch",
@@ -484,8 +484,8 @@
     "id": "p14",
     "question": "Business ethics refers to:",
     "options": [
-      "Obeying the law only",
       "Applying moral principles beyond legal requirements",
+      "Obeying the law only",
       "Maximising profit",
       "Advertising well"
     ],
@@ -498,9 +498,9 @@
     "question": "A current account deficit means the country:",
     "options": [
       "Earns more abroad than it spends",
-      "Spends more abroad than it earns",
       "Has no trade at all",
-      "Has a budget surplus"
+      "Has a budget surplus",
+      "Spends more abroad than it earns"
     ],
     "answer": "Spends more abroad than it earns",
     "explanation": "It must be financed by borrowing, investment or reserves.",
@@ -510,8 +510,8 @@
     "id": "p145",
     "question": "What distinguishes multimodal transport from intermodal transport?",
     "options": [
-      "In multimodal transport one operator takes a single contract for the whole journey and answers for the goods throughout",
       "In multimodal transport the goods must be unloaded and repacked at every change of mode",
+      "In multimodal transport one operator takes a single contract for the whole journey and answers for the goods throughout",
       "In intermodal transport one operator answers for the whole journey",
       "There is no difference between them except the name"
     ],
@@ -524,8 +524,8 @@
     "question": "One benefit of importing goods is that consumers:",
     "options": [
       "Have less choice",
-      "Have wider choice, often at lower prices",
       "Pay more tax",
+      "Have wider choice, often at lower prices",
       "Face shortages"
     ],
     "answer": "Have wider choice, often at lower prices",
@@ -537,8 +537,8 @@
     "question": "Collective bargaining is negotiation between:",
     "options": [
       "Two businesses",
-      "Employer and employees' representatives on pay and conditions",
       "Government and consumers",
+      "Employer and employees' representatives on pay and conditions",
       "Banks and borrowers"
     ],
     "answer": "Employer and employees' representatives on pay and conditions",
@@ -549,9 +549,9 @@
     "id": "p146",
     "question": "Which document is issued by the shipping line as a receipt and can be negotiable, so that whoever holds it can claim the goods?",
     "options": [
-      "The bill of lading",
       "The sea waybill",
       "The air waybill",
+      "The bill of lading",
       "The packing list"
     ],
     "answer": "The bill of lading",
@@ -575,8 +575,8 @@
     "id": "p32",
     "question": "The central bank's main functions include:",
     "options": [
-      "Lending to individuals",
       "Issuing currency and supervising banks",
+      "Lending to individuals",
       "Selling insurance",
       "Manufacturing goods"
     ],
@@ -628,8 +628,8 @@
     "question": "A likely cost to a business of unethical behaviour is:",
     "options": [
       "Improved reputation",
-      "Loss of trust, staff turnover and legal action",
       "Higher sales",
+      "Loss of trust, staff turnover and legal action",
       "Lower costs"
     ],
     "answer": "Loss of trust, staff turnover and legal action",
@@ -653,8 +653,8 @@
     "id": "p159",
     "question": "What is cloud computing as the lesson describes it?",
     "options": [
-      "Renting storage and programs over the internet instead of building a server room",
       "Storing files on a single desktop computer in the office",
+      "Renting storage and programs over the internet instead of building a server room",
       "Sending a message from one office phone to another",
       "Using a card machine to take payment at the counter"
     ],
@@ -666,9 +666,9 @@
     "id": "p116",
     "question": "A manager compares actual spending with the budget and corrects the difference. Which function of management is being performed?",
     "options": [
-      "Controlling",
       "Planning",
       "Organising",
+      "Controlling",
       "Directing"
     ],
     "answer": "Controlling",
@@ -685,16 +685,16 @@
       "The number of deliveries the firm makes in a year"
     ],
     "answer": "Delivery reliability - the promised date is kept",
-    "explanation": "A customer can plan around a slow but dependable supplier and cannot plan around an unreliable one, which is why the promised date is kept matters more than raw speed.",
+    "explanation": "A customer can plan around a slow but dependable supplier and cannot plan around an unreliable one, so a kept promise matters more than raw speed.",
     "topic": "pob-s7-5"
   },
   {
     "id": "p127",
     "question": "A specialty contract is proved by:",
     "options": [
-      "Showing that it was executed in the proper form as a deed",
       "Showing offer, acceptance and consideration",
       "Showing that both parties trade for a living",
+      "Showing that it was executed in the proper form as a deed",
       "Showing a written memorandum signed by one party only"
     ],
     "answer": "Showing that it was executed in the proper form as a deed",
@@ -731,9 +731,9 @@
     "id": "p160",
     "question": "According to the lesson, when does an investment in ICT pay?",
     "options": [
-      "When the savings in time, wages, errors, stock losses and lost sales over the life of the equipment exceed the full cost of buying and running it",
       "Whenever a rival firm has bought the same system",
       "As soon as the equipment is installed and switched on",
+      "When the savings in time, wages, errors, stock losses and lost sales over the life of the equipment exceed the full cost of buying and running it",
       "When the software is the newest version on the market"
     ],
     "answer": "When the savings in time, wages, errors, stock losses and lost sales over the life of the equipment exceed the full cost of buying and running it",
@@ -744,9 +744,9 @@
     "id": "p110",
     "question": "Barter requires a double coincidence of wants, which means that:",
     "options": [
-      "Both traders must want what the other has to offer",
       "Both traders must use the same currency",
       "The goods must be of equal weight",
+      "Both traders must want what the other has to offer",
       "A broker must guarantee both sides"
     ],
     "answer": "Both traders must want what the other has to offer",
@@ -770,10 +770,10 @@
     "id": "p161",
     "question": "An employer logs keystrokes and reads staff email. Which question does the lesson say ethics asks about this?",
     "options": [
-      "Whether staff were told, whether the monitoring is proportionate, and whether the records are used for the stated purpose",
       "Whether the equipment was bought at the lowest price",
       "Whether the staff hold a trade union card",
-      "Whether the monitoring is mentioned in the software licence only"
+      "Whether the monitoring is mentioned in the software licence only",
+      "Whether staff were told, whether the monitoring is proportionate, and whether the records are used for the stated purpose"
     ],
     "answer": "Whether staff were told, whether the monitoring is proportionate, and whether the records are used for the stated purpose",
     "explanation": "Some monitoring is justified for security, safety or quality of work, but ethics asks whether staff were told, whether the watching is proportionate to that purpose, and whether the records are used for that purpose rather than to build a case against someone.",
@@ -796,8 +796,8 @@
     "id": "p148",
     "question": "What is the bullwhip effect in a supply chain?",
     "options": [
-      "A small rise in consumer demand is magnified into larger orders and spare capacity further up the chain",
       "A sudden fall in the price of freight on the main shipping routes",
+      "A small rise in consumer demand is magnified into larger orders and spare capacity further up the chain",
       "The tendency of a single supplier to raise prices when demand is strong",
       "The loss of goods through pilferage during transhipment"
     ],
@@ -809,9 +809,9 @@
     "id": "p128",
     "question": "A hurricane destroys the hall that had been booked for a function, making the event impossible. The contract is ended by:",
     "options": [
-      "Frustration",
       "Lapse of time",
       "Agreement",
+      "Frustration",
       "Breach"
     ],
     "answer": "Frustration",
@@ -822,9 +822,9 @@
     "id": "p153",
     "question": "A licensed financial business sends a periodic return to its supervisor late, or with a wrong figure. How is this treated?",
     "options": [
-      "As a breach of the licence rather than an administrative slip",
       "As something ignored, provided the next return is correct",
       "As settled by a small fee with no other effect",
+      "As a breach of the licence rather than an administrative slip",
       "As a transfer of supervision to another regulator"
     ],
     "answer": "As a breach of the licence rather than an administrative slip",
@@ -848,8 +848,8 @@
     "id": "p140",
     "question": "In the sales process, handling objections means the salesperson:",
     "options": [
-      "Listens for the real doubt and answers it with evidence, without arguing",
       "Recites the features of the product in a list",
+      "Listens for the real doubt and answers it with evidence, without arguing",
       "Asks for the decision with a direct question",
       "Confirms delivery and checks that the customer is satisfied"
     ],
@@ -875,8 +875,8 @@
     "question": "Money is acting as a standard for deferred payment when it is used to:",
     "options": [
       "Quote the price of a bag of rice",
-      "Settle a debt months after the goods were supplied",
       "Hold value for next year",
+      "Settle a debt months after the goods were supplied",
       "Buy goods on the spot"
     ],
     "answer": "Settle a debt months after the goods were supplied",
@@ -887,8 +887,8 @@
     "id": "p135",
     "question": "Small firms take on subcontracted work for larger firms, such as garment assembly or catering. Which function of small business does this describe?",
     "options": [
-      "Connecting larger industry to the local economy",
       "Employment and income",
+      "Connecting larger industry to the local economy",
       "Innovation and improvement",
       "Earning foreign exchange"
     ],
@@ -900,10 +900,10 @@
     "id": "p162",
     "question": "Which of these is a non-income indicator used to measure quality of life?",
     "options": [
-      "Life expectancy and literacy",
       "Real income per head",
       "Ownership of a refrigerator",
-      "Spending on clothing"
+      "Spending on clothing",
+      "Life expectancy and literacy"
     ],
     "answer": "Life expectancy and literacy",
     "explanation": "Standard of living is read from income and consumption figures such as real income per head and ownership of durable goods; quality of life is read from non-income indicators such as life expectancy, literacy, clean water and pollution.",
@@ -913,9 +913,9 @@
     "id": "p118",
     "question": "A business removes a level of management and redraws its organisational chart. The change shows as:",
     "options": [
-      "A manager's span of control widening and the levels between top and bottom disappearing",
       "A manager's span of control narrowing and new levels appearing",
       "The chain of command becoming unbroken for the first time",
+      "A manager's span of control widening and the levels between top and bottom disappearing",
       "The informal organisation being added to the chart"
     ],
     "answer": "A manager's span of control widening and the levels between top and bottom disappearing",
@@ -926,10 +926,10 @@
     "id": "p149",
     "question": "What is landed cost?",
     "options": [
-      "What a product really costs once freight, insurance, duty, port charges and handling are added to the purchase price",
       "The price at which the product is sold on the shelf",
       "The cost of the land on which the warehouse stands",
-      "The cost of the last leg of the journey only"
+      "The cost of the last leg of the journey only",
+      "What a product really costs once freight, insurance, duty, port charges and handling are added to the purchase price"
     ],
     "answer": "What a product really costs once freight, insurance, duty, port charges and handling are added to the purchase price",
     "explanation": "Landed cost is the product's true cost to the firm; two firms selling at the same shelf price can make very different profits if one has a cheaper, better-planned route to market.",
@@ -939,10 +939,10 @@
     "id": "p129",
     "question": "Which reason for keeping business documentation is imposed from outside the business itself?",
     "options": [
-      "The law requires accounting records and records that support tax returns",
       "Records prove a debt when the other party denies it",
       "Records support an application for a loan",
-      "Records show which of its activities makes money"
+      "Records show which of its activities makes money",
+      "The law requires accounting records and records that support tax returns"
     ],
     "answer": "The law requires accounting records and records that support tax returns",
     "explanation": "The lesson separates five reasons - the law, evidence, credit, control, and continuity and insurance; only the legal requirement is imposed on the business, and the other three options are its own reasons.",
@@ -952,8 +952,8 @@
     "id": "p154",
     "question": "A personal budget should be planned on which figure?",
     "options": [
-      "Net pay, after statutory deductions have been taken out",
       "Gross pay, before any deductions",
+      "Net pay, after statutory deductions have been taken out",
       "The month's expected overtime only",
       "Gross pay plus expected interest"
     ],
@@ -965,10 +965,10 @@
     "id": "p123",
     "question": "A feasibility study that ends in a conditional go means:",
     "options": [
-      "Proceed only if a stated condition is met, such as a rent held at a stated figure",
       "Abandon the idea because the risk is too high",
       "Proceed at once with no changes to the plan",
-      "Defer the decision until the business has started trading"
+      "Defer the decision until the business has started trading",
+      "Proceed only if a stated condition is met, such as a rent held at a stated figure"
     ],
     "answer": "Proceed only if a stated condition is met, such as a rent held at a stated figure",
     "explanation": "The study answers go, no-go or a conditional go, and a conditional go names what must hold before the idea proceeds - a signed supplier contract or a price that holds.",
@@ -978,8 +978,8 @@
     "id": "p112",
     "question": "A letter of credit is best described as:",
     "options": [
-      "A bank's undertaking to pay an exporter once the shipping documents are presented",
       "A written order from the seller to the buyer to pay a stated sum on a stated date",
+      "A bank's undertaking to pay an exporter once the shipping documents are presented",
       "A cheque the bank draws on itself for a large or distant payment",
       "A card that takes the money from the holder's account at the moment of the sale"
     ],
@@ -991,10 +991,10 @@
     "id": "p136",
     "question": "Which disadvantage follows from a small firm's size?",
     "options": [
-      "It buys in small quantities and cannot afford specialised machinery, so its unit costs are high",
       "It makes decisions slowly because it answers to a board of directors",
       "It is too far from its customers to change a product quickly",
-      "It has more specialist advisers than a large firm can employ"
+      "It has more specialist advisers than a large firm can employ",
+      "It buys in small quantities and cannot afford specialised machinery, so its unit costs are high"
     ],
     "answer": "It buys in small quantities and cannot afford specialised machinery, so its unit costs are high",
     "explanation": "Capital is limited and unit costs are high because the firm gets no economies of scale; the other options describe the opposite of a small firm's position.",
@@ -1004,9 +1004,9 @@
     "id": "p163",
     "question": "Why are transfer payments such as pensions and grants left out of national income?",
     "options": [
-      "They are not production - they move income from one group to another rather than adding to output",
       "They are too small to change the total",
       "They are always paid in foreign currency",
+      "They are not production - they move income from one group to another rather than adding to output",
       "They are counted in a later year instead"
     ],
     "answer": "They are not production - they move income from one group to another rather than adding to output",
@@ -1017,8 +1017,8 @@
     "id": "p119",
     "question": "Which of these is a leadership behaviour rather than a trait?",
     "options": [
-      "Coaching a junior through a task",
       "Integrity",
+      "Coaching a junior through a task",
       "Resilience",
       "Empathy"
     ],
@@ -1030,9 +1030,9 @@
     "id": "p164",
     "question": "What does the International Monetary Fund do, according to the lesson?",
     "options": [
-      "Lends to countries in balance-of-payments difficulty, watches their economies and gives technical advice",
       "Administers the trade agreements between countries and settles disputes between them",
       "Lends for development projects such as roads, education and health",
+      "Lends to countries in balance-of-payments difficulty, watches their economies and gives technical advice",
       "Issues the Eastern Caribbean dollar and sets monetary policy for its currency union"
     ],
     "answer": "Lends to countries in balance-of-payments difficulty, watches their economies and gives technical advice",
@@ -1043,8 +1043,8 @@
     "id": "p150",
     "question": "Which of these is a problem of the distribution network rather than of the product or the records?",
     "options": [
-      "Port congestion and delays in customs clearance",
       "Spoilage of perishable goods in tropical heat",
+      "Port congestion and delays in customs clearance",
       "Stock records that do not match the shelf",
       "Pilferage of goods of value in the warehouse"
     ],
@@ -1056,10 +1056,10 @@
     "id": "p130",
     "question": "Under FOB terms of sale, who arranges insurance and from what point?",
     "options": [
-      "The buyer insures once the goods are on board the vessel",
       "The seller insures to the port of destination",
       "The carrier insures the goods from door to door",
-      "Neither party insures, because FOB includes cover"
+      "Neither party insures, because FOB includes cover",
+      "The buyer insures once the goods are on board the vessel"
     ],
     "answer": "The buyer insures once the goods are on board the vessel",
     "explanation": "Under FOB the seller's responsibility ends when the goods are on board and the buyer insures from that point; under CIF the seller arranges and pays the insurance to the port of destination.",
@@ -1069,10 +1069,10 @@
     "id": "p155",
     "question": "What is the partner plan described in the lesson?",
     "options": [
-      "A rotating arrangement in which a group each pay the same sum every period and each member in turn takes the whole pool",
       "A fixed deposit held at a bank for an agreed term",
       "A bond that pays a stated rate of interest and returns the principal",
-      "A unit trust that pools small investors' money for a fee"
+      "A unit trust that pools small investors' money for a fee",
+      "A rotating arrangement in which a group each pay the same sum every period and each member in turn takes the whole pool"
     ],
     "answer": "A rotating arrangement in which a group each pay the same sum every period and each member in turn takes the whole pool",
     "explanation": "The partner plan is a saving-side arrangement that needs discipline and trust rather than a licence; a fixed deposit, a bond and a unit trust are different instruments.",
@@ -1082,9 +1082,9 @@
     "id": "p124",
     "question": "Why does a lender ask a borrower for collateral?",
     "options": [
-      "So that the lender has an asset it may take and sell if the loan is not repaid",
       "So that the lender can share in the profits of the business",
       "Because collateral makes the business safer to run",
+      "So that the lender has an asset it may take and sell if the loan is not repaid",
       "Because collateral removes the need to charge interest"
     ],
     "answer": "So that the lender has an asset it may take and sell if the loan is not repaid",
@@ -1095,10 +1095,10 @@
     "id": "p141",
     "question": "Which body rules on anti-competitive behaviour such as price fixing and the abuse of a dominant position?",
     "options": [
-      "The Fair Trading Commission",
       "The Consumer Affairs Commission",
       "The Bureau of Standards Jamaica",
-      "A consumer association"
+      "A consumer association",
+      "The Fair Trading Commission"
     ],
     "answer": "The Fair Trading Commission",
     "explanation": "The Fair Trading Commission protects the market rather than the single shopper; the Consumer Affairs Commission takes up an individual complaint and the Bureau of Standards Jamaica sets product standards.",
@@ -1121,10 +1121,10 @@
     "id": "p113",
     "question": "In a planned economy, the answers to what, how and for whom to produce are decided mainly by:",
     "options": [
-      "A central plan set by the state",
       "The price mechanism",
       "Custom and tradition",
-      "A working mixture of markets and government"
+      "A working mixture of markets and government",
+      "A central plan set by the state"
     ],
     "answer": "A central plan set by the state",
     "explanation": "In a planned or command economy the state owns the means of production and a central plan sets targets, prices and wages; prices are not left to signal scarcity.",
@@ -1134,9 +1134,9 @@
     "id": "p137",
     "question": "A bakery buys a flour mill. This is growth by:",
     "options": [
-      "Backward vertical integration",
       "Forward vertical integration",
       "Horizontal integration",
+      "Backward vertical integration",
       "Conglomerate integration"
     ],
     "answer": "Backward vertical integration",
@@ -1147,9 +1147,9 @@
     "id": "p165",
     "question": "Which solution to its economic problems lies within the Caribbean's own control?",
     "options": [
-      "Diversifying exports and investing in education and technical skills",
       "Changing the world price of its main export",
       "Controlling the frequency of hurricanes",
+      "Diversifying exports and investing in education and technical skills",
       "Setting interest rates in the world's major economies"
     ],
     "answer": "Diversifying exports and investing in education and technical skills",
@@ -1160,10 +1160,10 @@
     "id": "p120",
     "question": "Two shifts are working to two different sets of instructions because a change was announced to one of them only. The source of conflict is:",
     "options": [
-      "Poor communication",
       "Scarce resources",
       "Conflicting goals",
-      "A clash of personality"
+      "A clash of personality",
+      "Poor communication"
     ],
     "answer": "Poor communication",
     "explanation": "A change told to one group and not the other is a communication failure and is settled by communicating; a clash of personality would be about the person rather than the instructions.",
@@ -1173,10 +1173,10 @@
     "id": "p151",
     "question": "What does backhauling do to reduce distribution costs?",
     "options": [
-      "Fills the empty return journey with returns, empty containers or supplies collected on the way",
       "Combines many small orders into fewer full loads",
       "Clusters customers by area and day on one route",
-      "Holds buffer stock of critical items in one central place"
+      "Holds buffer stock of critical items in one central place",
+      "Fills the empty return journey with returns, empty containers or supplies collected on the way"
     ],
     "answer": "Fills the empty return journey with returns, empty containers or supplies collected on the way",
     "explanation": "Backhauling fills the return leg that would otherwise run empty; consolidation combines small orders, route planning clusters customers, and safety stock covers an unreliable lead time.",
@@ -1199,8 +1199,8 @@
     "id": "p142",
     "question": "Which form of intellectual property protects the look of a product, such as its shape or pattern, rather than the way it works?",
     "options": [
-      "An industrial design",
       "A patent",
+      "An industrial design",
       "A trade mark",
       "Copyright"
     ],
@@ -1225,8 +1225,8 @@
     "id": "p138",
     "question": "What is the multiplier effect in the context of linkage industries?",
     "options": [
-      "Money spent locally is spent again by the supplier, who buys from someone else",
       "The price of a raw material is multiplied when it is exported unprocessed",
+      "Money spent locally is spent again by the supplier, who buys from someone else",
       "Each extra worker multiplies the firm's output by the same factor",
       "The import leakage doubles when inputs are bought abroad"
     ],
@@ -1238,10 +1238,10 @@
     "id": "p166",
     "question": "Which of these is a negative impact of foreign direct investment on a host country?",
     "options": [
-      "Profit and dividends are repatriated, so part of the value created leaves the country",
       "The country receives equipment, technology and management methods with the investment",
       "Jobs are created in firms that supply the investor",
-      "Output that is exported earns foreign exchange"
+      "Output that is exported earns foreign exchange",
+      "Profit and dividends are repatriated, so part of the value created leaves the country"
     ],
     "answer": "Profit and dividends are repatriated, so part of the value created leaves the country",
     "explanation": "The lesson sets the gains against the costs: repatriated profit, few local linkages where the investor brings its own suppliers, transfer pricing, negotiated incentives and environmental damage - and portfolio investment, unlike direct investment, can leave quickly.",
@@ -1251,9 +1251,9 @@
     "id": "p121",
     "question": "A technician refuses to wear protective equipment and the supervisor insists with no room for negotiation. Which conflict-handling strategy is being used?",
     "options": [
-      "Competing",
       "Avoiding",
       "Accommodating",
+      "Competing",
       "Collaborating"
     ],
     "answer": "Competing",
@@ -1290,10 +1290,10 @@
     "id": "p139",
     "question": "While competition is still present, which effect does business growth normally have on customers?",
     "options": [
-      "Lower prices, more choice and more reliable supply",
       "Fewer products at higher prices",
       "Less innovation and slower supply",
-      "A guaranteed rise in price once the firm is larger"
+      "A guaranteed rise in price once the firm is larger",
+      "Lower prices, more choice and more reliable supply"
     ],
     "answer": "Lower prices, more choice and more reliable supply",
     "explanation": "Growth normally brings lower prices, more choice, better quality and more reliable supply - until the growth removes the competition, when a dominant firm can raise prices and narrow choice.",
