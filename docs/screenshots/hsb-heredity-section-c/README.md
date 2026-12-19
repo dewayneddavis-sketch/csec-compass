@@ -1,5 +1,12 @@
 # Human & Social Biology — syllabus Section C (Heredity & Variation), rendered before/after proof
 
+> **Module name updated 2026-12-19.** The subject's seven modules were re-homed into the owner's five
+> sections (`hsb-slice1-brief.md`); what this page calls `hsb-mod-7` "Heredity & Variation" is now
+> **`hsb-sec-c` "Heredity and Variation"**, and its four lessons (unchanged ids) sit in the middle of
+> the five, not last. The read-backs and screenshots below record the tree as it rendered at the time
+> of the heredity PR; they are not re-shot.
+
+
 Task **03247c7a** — the subject's Paper 2 bank found that syllabus Section C had **no lesson at all**,
 so the bank's heredity question (`hsb-p2-04`) had to be tagged to Cell Division (`hsb-l2-2`). This branch
 adds the missing module (4 lessons, their Play-tab labs, their practice and knowledge-check questions) and
@@ -7,7 +14,7 @@ re-tags that Paper 2 question onto the lesson that now teaches it.
 
 **Docs + screenshots only in this directory — no content is defined here.**
 
-## The 4 new lessons (module 7, `hsb-mod-7` "Heredity & Variation")
+## The 4 new lessons (now `hsb-sec-c` "Heredity and Variation"; then `hsb-mod-7` "Heredity & Variation")
 
 | lesson id | lesson page (h1) | Play tab renders |
 |---|---|---|

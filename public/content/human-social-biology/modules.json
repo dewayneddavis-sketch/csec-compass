@@ -1,7 +1,46 @@
 [
     {
-        "id": "hsb-mod-1",
-        "title": "Body Systems",
+        "id": "hsb-sec-a",
+        "title": "Living Organisms and the Environment",
+        "lessons": [
+            {
+                "id": "hsb-l2-1",
+                "title": "Cell Structure and Function",
+                "content": "The cell is the basic unit of life. All living organisms are made of one or more cells. Eukaryotic cells, such as those in humans, contain specialised structures called 'organelles' that perform specific tasks. Key organelles include the 'Nucleus' (which contains genetic material), 'Mitochondria' (the site of energy production), 'Ribosomes' (where proteins are made), and the 'Cell Membrane' (which controls what enters and leaves the cell).\n\nThe human body contains many 'specialised cells' that are adapted for specific functions. For example, red blood cells are disc-shaped and lack a nucleus to maximise oxygen transport; sperm cells have a tail for swimming; and nerve cells are long and thin to transmit electrical signals over distances. Groups of similar cells working together form 'tissues,' and different tissues work together to form 'organs.'\n\nIn the CSEC HSB exam, you must be able to identify organelles in plant and animal cells and relate their structure to their function. You will also learn about the different levels of organisation in the body, from cells to tissues, organs, and systems. Understanding cell biology is the foundation for all other topics in human and social biology. Plant cells carry the same basic parts, but they also have a cell wall of cellulose outside the cell membrane, green chloroplasts, and a large central vacuole that animal cells do not have.",
+                "objectives": [
+                    "Identify organelles in plant and animal cells",
+                    "Relate cell structure to function"
+                ],
+                "concepts": [
+                    "Nucleus",
+                    "Mitochondria",
+                    "Ribosomes",
+                    "Cell membrane",
+                    "Cytoplasm",
+                    "Specialised cells"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Cell Structure: Match each cell part to its function."
+                },
+                "figures": [
+                    {
+                        "src": "/content/human-social-biology/figures/hsb-plant-and-animal-cell.svg",
+                        "alt": "A labelled plant cell beside a labelled animal cell: both have a nucleus, cytoplasm, a cell membrane, mitochondria and ribosomes, while only the plant cell has a cell wall, chloroplasts and a large central vacuole.",
+                        "caption": "Animal cells have no cell wall, no chloroplasts and no large central vacuole."
+                    },
+                    {
+                        "src": "/content/human-social-biology/figures/hsb-specialised-cells.svg",
+                        "alt": "Diagrams of three specialised cells \u2014 a disc-shaped red blood cell with no nucleus, a sperm cell with a tail for swimming, and a long thin nerve cell \u2014 above the levels of organisation, cells to tissues to organs to systems.",
+                        "caption": "Similar cells working together form a tissue; different tissues form an organ."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "hsb-sec-b",
+        "title": "Life Processes",
         "lessons": [
             {
                 "id": "hsb-l1-1",
@@ -146,71 +185,7 @@
                     "type": "classifier-sim",
                     "description": "Aerobic or Anaerobic? Sort each statement into the correct type of respiration."
                 }
-            }
-        ]
-    },
-    {
-        "id": "hsb-mod-2",
-        "title": "Cell & Tissue Biology",
-        "lessons": [
-            {
-                "id": "hsb-l2-1",
-                "title": "Cell Structure and Function",
-                "content": "The cell is the basic unit of life. All living organisms are made of one or more cells. Eukaryotic cells, such as those in humans, contain specialised structures called 'organelles' that perform specific tasks. Key organelles include the 'Nucleus' (which contains genetic material), 'Mitochondria' (the site of energy production), 'Ribosomes' (where proteins are made), and the 'Cell Membrane' (which controls what enters and leaves the cell).\n\nThe human body contains many 'specialised cells' that are adapted for specific functions. For example, red blood cells are disc-shaped and lack a nucleus to maximise oxygen transport; sperm cells have a tail for swimming; and nerve cells are long and thin to transmit electrical signals over distances. Groups of similar cells working together form 'tissues,' and different tissues work together to form 'organs.'\n\nIn the CSEC HSB exam, you must be able to identify organelles in plant and animal cells and relate their structure to their function. You will also learn about the different levels of organisation in the body, from cells to tissues, organs, and systems. Understanding cell biology is the foundation for all other topics in human and social biology. Plant cells carry the same basic parts, but they also have a cell wall of cellulose outside the cell membrane, green chloroplasts, and a large central vacuole that animal cells do not have.",
-                "objectives": [
-                    "Identify organelles in plant and animal cells",
-                    "Relate cell structure to function"
-                ],
-                "concepts": [
-                    "Nucleus",
-                    "Mitochondria",
-                    "Ribosomes",
-                    "Cell membrane",
-                    "Cytoplasm",
-                    "Specialised cells"
-                ],
-                "experiment": {
-                    "type": "matching-game",
-                    "description": "Cell Structure: Match each cell part to its function."
-                },
-                "figures": [
-                    {
-                        "src": "/content/human-social-biology/figures/hsb-plant-and-animal-cell.svg",
-                        "alt": "A labelled plant cell beside a labelled animal cell: both have a nucleus, cytoplasm, a cell membrane, mitochondria and ribosomes, while only the plant cell has a cell wall, chloroplasts and a large central vacuole.",
-                        "caption": "Animal cells have no cell wall, no chloroplasts and no large central vacuole."
-                    },
-                    {
-                        "src": "/content/human-social-biology/figures/hsb-specialised-cells.svg",
-                        "alt": "Diagrams of three specialised cells \u2014 a disc-shaped red blood cell with no nucleus, a sperm cell with a tail for swimming, and a long thin nerve cell \u2014 above the levels of organisation, cells to tissues to organs to systems.",
-                        "caption": "Similar cells working together form a tissue; different tissues form an organ."
-                    }
-                ]
             },
-            {
-                "id": "hsb-l2-2",
-                "title": "Cell Division",
-                "content": "Cell division is the process by which cells multiply. There are two main types: 'Mitosis' and 'Meiosis.' Mitosis is used for growth, tissue repair, and asexual reproduction. It produces two daughter cells that are genetically identical to the parent cell, each with a full set of 46 chromosomes. This ensures that every cell in your body has the same genetic information.\n\nMeiosis is a specialised form of cell division used only for 'gamete formation' (producing sperm and egg cells). It involves two rounds of division and produces four daughter cells, each with only half the number of chromosomes (23). Crucially, meiosis also involves 'genetic variation' through the shuffling of DNA, ensuring that offspring are genetically different from their parents and each other.\n\nCSEC students must be able to distinguish between mitosis and meiosis and explain their significance. You will learn about the stages of the cell cycle and the importance of precise chromosome replication. Understanding cell division is essential for discussing topics like genetics, reproduction, and even how cancer develops when cell division becomes uncontrolled.",
-                "objectives": [
-                    "Distinguish between mitosis and meiosis",
-                    "Explain the significance of cell division in growth and reproduction"
-                ],
-                "concepts": [
-                    "Chromosomes",
-                    "Stages of mitosis",
-                    "Gamete formation",
-                    "Genetic variation"
-                ],
-                "experiment": {
-                    "type": "interactive-pathway",
-                    "description": "Cell Division: Arrange the stages of mitosis in order."
-                }
-            }
-        ]
-    },
-    {
-        "id": "hsb-mod-3",
-        "title": "Nutrition & Health",
-        "lessons": [
             {
                 "id": "hsb-l3-1",
                 "title": "Nutrients and a Balanced Diet",
@@ -292,123 +267,6 @@
                     "type": "matching-game",
                     "description": "Micronutrients: Match each nutrient to the deficiency disease it prevents."
                 }
-            }
-        ]
-    },
-    {
-        "id": "hsb-mod-4",
-        "title": "Disease & Immunity",
-        "lessons": [
-            {
-                "id": "hsb-l4-1",
-                "title": "Communicable and Non-communicable Diseases",
-                "content": "Diseases are broadly classified into two categories. 'Communicable' (infectious) diseases are caused by 'pathogens' like bacteria, viruses, fungi, and parasites. These can be spread from person to person through air, water, food, or direct contact. Examples include malaria (spread by the Anopheles mosquito), dengue fever (spread by the Aedes aegypti mosquito), cholera (spread by contaminated water and food), influenza, HIV/AIDS, and tuberculosis.\n\n'Non-communicable' diseases are not spread by pathogens and are often related to 'lifestyle factors' and genetics. These include chronic conditions like diabetes, hypertension (high blood pressure), and many types of cancer. These diseases are now a leading cause of illness and death in the Caribbean, often linked to diets high in sugar and salt, lack of exercise, and smoking.\n\nIn the CSEC syllabus, you will learn about the causes, symptoms, and prevention of various diseases. You will also discuss the role of 'vectors' \u2014 organisms like mosquitoes, flies, and rats that carry pathogens from one host to another. Understanding these diseases is essential for promoting public health and making informed decisions about your own wellbeing.",
-                "objectives": [
-                    "Distinguish between types of diseases",
-                    "Understand common disease vectors"
-                ],
-                "concepts": [
-                    "Pathogens",
-                    "Diabetes",
-                    "Hypertension",
-                    "Malaria",
-                    "HIV/AIDS",
-                    "Lifestyle factors"
-                ],
-                "experiment": {
-                    "type": "classifier-sim",
-                    "description": "Communicable or Non-communicable?: Sort each disease into the correct group."
-                }
-            },
-            {
-                "id": "hsb-l4-2",
-                "title": "Immunity and Vaccination",
-                "content": "The human body has several defence mechanisms to protect itself from disease. The first line of defence is the 'Skin barrier,' along with mucous membranes and stomach acid. If pathogens manage to enter the body, the 'Immune System' takes over. 'White blood cells' play a central role: some engulf and destroy pathogens directly, while others produce 'antibodies' \u2014 proteins that specifically target and neutralise different pathogens.\n\n'Immunity' is the body's ability to resist a specific disease. It can be 'Active' (where your body produces its own antibodies, either after an infection or a vaccine) or 'Passive' (where you receive antibodies from another source, like a mother to her baby). 'Vaccinations' involve introducing a harmless form of a pathogen into the body to stimulate the immune system to produce memory cells, providing long-term protection.\n\nCSEC HSB students must be able to explain how these natural and artificial defences work. You will also learn about the different types of vaccines and the importance of 'herd immunity' in protecting the entire community. Understanding immunity is vital for appreciating the success of public health programmes in eliminating or controlling infectious diseases.",
-                "objectives": [
-                    "Explain the body's natural defence mechanisms",
-                    "Understand how vaccines provide protection"
-                ],
-                "concepts": [
-                    "Skin barrier",
-                    "White blood cells",
-                    "Antibodies",
-                    "Active vs Passive immunity",
-                    "Vaccine types"
-                ],
-                "experiment": {
-                    "type": "matching-game",
-                    "description": "Immunity and Vaccination: Match each immune component to its function."
-                }
-            }
-        ]
-    },
-    {
-        "id": "hsb-mod-5",
-        "title": "The Environment & Health",
-        "lessons": [
-            {
-                "id": "hsb-l5-1",
-                "title": "Water Supply and Pollution",
-                "content": "A clean water supply is essential for human health and survival. The 'Water Cycle' describes how water moves through the environment via evaporation, condensation, and precipitation. To make water safe for drinking, it must undergo several 'purification methods,' including sedimentation, filtration, and chlorination to kill harmful bacteria.\n\nEnvironmental pollution occurs when harmful substances are introduced into the air, water, or land. Air pollution is often caused by the burning of fossil fuels, contributing to global warming and the greenhouse effect. Water pollution can result from industrial waste, sewage, or agricultural runoff. For example, 'Eutrophication' occurs when excess fertilisers enter water bodies, leading to algae blooms that deplete oxygen and kill fish.\n\nCSEC students will explore the sources and effects of various types of pollution and discuss ways to protect our natural resources. You will learn about the importance of sustainable water management and the measures taken by governments and organisations to reduce pollution and mitigate its impact on health and the environment.",
-                "objectives": [
-                    "Understand the water cycle and purification methods",
-                    "Identify sources of environmental pollution"
-                ],
-                "concepts": [
-                    "Water purification",
-                    "Air and water pollution",
-                    "Global warming",
-                    "Eutrophication"
-                ],
-                "experiment": {
-                    "type": "interactive-pathway",
-                    "description": "Water Purification: Arrange the steps of water treatment in order."
-                }
-            },
-            {
-                "id": "hsb-l5-2",
-                "title": "Waste Management",
-                "content": "Effective waste management is crucial for preventing disease and protecting the environment. Waste can be classified as 'Biodegradable' (can be broken down by decomposers, like food scraps) or 'Non-biodegradable' (cannot be easily broken down, like plastic or glass). Safe methods of disposal include 'Landfills,' 'Incineration,' and 'Sewage Treatment' for liquid waste.\n\nAs population growth increases, so does the volume of waste produced. This puts a strain on disposal systems and can lead to illegal dumping, which creates breeding grounds for vectors like rats and mosquitoes. To reduce the impact of waste, many communities promote the 'Three Rs': Reduce (use less), Reuse (use items more than once), and Recycle (process waste into new products).\n\nIn the CSEC exam, you will learn about the processes involved in sewage treatment and the importance of proper pit latrine and septic tank maintenance. You will also discuss the social and environmental challenges of waste disposal and the role of individuals and businesses in promoting sustainable waste management practices.",
-                "objectives": [
-                    "Describe safe methods of waste disposal",
-                    "Understand the impact of population growth"
-                ],
-                "concepts": [
-                    "Landfills",
-                    "Sewage treatment",
-                    "Recycling",
-                    "Population control measures"
-                ],
-                "experiment": {
-                    "type": "classifier-sim",
-                    "description": "Waste Disposal: Sort each waste item into the correct disposal group."
-                }
-            }
-        ]
-    },
-    {
-        "id": "hsb-mod-6",
-        "title": "Social Implications",
-        "lessons": [
-            {
-                "id": "hsb-l6-1",
-                "title": "Substance Abuse",
-                "content": "A 'drug' is any substance that, when taken into the body, alters its function. While many drugs are used for medical purposes, 'Substance Abuse' occurs when drugs are used in a way that is harmful to the individual or society. Drugs are categorised based on their effect: 'Stimulants' (like caffeine or cocaine) speed up the nervous system, while 'Depressants' (like alcohol or heroin) slow it down.\n\nSubstance abuse has serious health consequences, including organ damage, addiction, and increased risk of disease. For example, smoking is a major cause of lung cancer and heart disease, while excessive alcohol consumption can lead to liver cirrhosis. Social consequences include broken families, loss of employment, and increased crime.\n\nCSEC HSB students will study the physiological and social effects of various substances, including legal ones like tobacco and alcohol and illegal ones like marijuana and cocaine. You will also discuss the importance of education and support systems in preventing drug abuse and helping those who have become addicted. Understanding this topic is vital for making healthy choices and advocating for a drug-free society.",
-                "objectives": [
-                    "Identify types of drugs and their effects on the body",
-                    "Understand the social consequences of drug abuse"
-                ],
-                "concepts": [
-                    "Stimulants",
-                    "Depressants",
-                    "Alcohol effects",
-                    "Smoking and health",
-                    "Addiction"
-                ],
-                "experiment": {
-                    "type": "matching-game",
-                    "description": "Effects of Substances: Match each substance to its effect on the body."
-                }
             },
             {
                 "id": "hsb-l6-2",
@@ -453,9 +311,28 @@
         ]
     },
     {
-        "id": "hsb-mod-7",
-        "title": "Heredity & Variation",
+        "id": "hsb-sec-c",
+        "title": "Heredity and Variation",
         "lessons": [
+            {
+                "id": "hsb-l2-2",
+                "title": "Cell Division",
+                "content": "Cell division is the process by which cells multiply. There are two main types: 'Mitosis' and 'Meiosis.' Mitosis is used for growth, tissue repair, and asexual reproduction. It produces two daughter cells that are genetically identical to the parent cell, each with a full set of 46 chromosomes. This ensures that every cell in your body has the same genetic information.\n\nMeiosis is a specialised form of cell division used only for 'gamete formation' (producing sperm and egg cells). It involves two rounds of division and produces four daughter cells, each with only half the number of chromosomes (23). Crucially, meiosis also involves 'genetic variation' through the shuffling of DNA, ensuring that offspring are genetically different from their parents and each other.\n\nCSEC students must be able to distinguish between mitosis and meiosis and explain their significance. You will learn about the stages of the cell cycle and the importance of precise chromosome replication. Understanding cell division is essential for discussing topics like genetics, reproduction, and even how cancer develops when cell division becomes uncontrolled.",
+                "objectives": [
+                    "Distinguish between mitosis and meiosis",
+                    "Explain the significance of cell division in growth and reproduction"
+                ],
+                "concepts": [
+                    "Chromosomes",
+                    "Stages of mitosis",
+                    "Gamete formation",
+                    "Genetic variation"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Cell Division: Arrange the stages of mitosis in order."
+                }
+            },
             {
                 "id": "hsb-l7-1",
                 "title": "DNA, Genes and Chromosomes",
@@ -535,6 +412,117 @@
                 "experiment": {
                     "type": "classifier-sim",
                     "description": "Types of variation: Sort each example as continuous or discontinuous."
+                }
+            }
+        ]
+    },
+    {
+        "id": "hsb-sec-d",
+        "title": "Disease and Their Impact on Humans",
+        "lessons": [
+            {
+                "id": "hsb-l4-1",
+                "title": "Communicable and Non-communicable Diseases",
+                "content": "Diseases are broadly classified into two categories. 'Communicable' (infectious) diseases are caused by 'pathogens' like bacteria, viruses, fungi, and parasites. These can be spread from person to person through air, water, food, or direct contact. Examples include malaria (spread by the Anopheles mosquito), dengue fever (spread by the Aedes aegypti mosquito), cholera (spread by contaminated water and food), influenza, HIV/AIDS, and tuberculosis.\n\n'Non-communicable' diseases are not spread by pathogens and are often related to 'lifestyle factors' and genetics. These include chronic conditions like diabetes, hypertension (high blood pressure), and many types of cancer. These diseases are now a leading cause of illness and death in the Caribbean, often linked to diets high in sugar and salt, lack of exercise, and smoking.\n\nIn the CSEC syllabus, you will learn about the causes, symptoms, and prevention of various diseases. You will also discuss the role of 'vectors' \u2014 organisms like mosquitoes, flies, and rats that carry pathogens from one host to another. Understanding these diseases is essential for promoting public health and making informed decisions about your own wellbeing.",
+                "objectives": [
+                    "Distinguish between types of diseases",
+                    "Understand common disease vectors"
+                ],
+                "concepts": [
+                    "Pathogens",
+                    "Diabetes",
+                    "Hypertension",
+                    "Malaria",
+                    "HIV/AIDS",
+                    "Lifestyle factors"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Communicable or Non-communicable?: Sort each disease into the correct group."
+                }
+            },
+            {
+                "id": "hsb-l4-2",
+                "title": "Immunity and Vaccination",
+                "content": "The human body has several defence mechanisms to protect itself from disease. The first line of defence is the 'Skin barrier,' along with mucous membranes and stomach acid. If pathogens manage to enter the body, the 'Immune System' takes over. 'White blood cells' play a central role: some engulf and destroy pathogens directly, while others produce 'antibodies' \u2014 proteins that specifically target and neutralise different pathogens.\n\n'Immunity' is the body's ability to resist a specific disease. It can be 'Active' (where your body produces its own antibodies, either after an infection or a vaccine) or 'Passive' (where you receive antibodies from another source, like a mother to her baby). 'Vaccinations' involve introducing a harmless form of a pathogen into the body to stimulate the immune system to produce memory cells, providing long-term protection.\n\nCSEC HSB students must be able to explain how these natural and artificial defences work. You will also learn about the different types of vaccines and the importance of 'herd immunity' in protecting the entire community. Understanding immunity is vital for appreciating the success of public health programmes in eliminating or controlling infectious diseases.",
+                "objectives": [
+                    "Explain the body's natural defence mechanisms",
+                    "Understand how vaccines provide protection"
+                ],
+                "concepts": [
+                    "Skin barrier",
+                    "White blood cells",
+                    "Antibodies",
+                    "Active vs Passive immunity",
+                    "Vaccine types"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Immunity and Vaccination: Match each immune component to its function."
+                }
+            },
+            {
+                "id": "hsb-l6-1",
+                "title": "Substance Abuse",
+                "content": "A 'drug' is any substance that, when taken into the body, alters its function. While many drugs are used for medical purposes, 'Substance Abuse' occurs when drugs are used in a way that is harmful to the individual or society. Drugs are categorised based on their effect: 'Stimulants' (like caffeine or cocaine) speed up the nervous system, while 'Depressants' (like alcohol or heroin) slow it down.\n\nSubstance abuse has serious health consequences, including organ damage, addiction, and increased risk of disease. For example, smoking is a major cause of lung cancer and heart disease, while excessive alcohol consumption can lead to liver cirrhosis. Social consequences include broken families, loss of employment, and increased crime.\n\nCSEC HSB students will study the physiological and social effects of various substances, including legal ones like tobacco and alcohol and illegal ones like marijuana and cocaine. You will also discuss the importance of education and support systems in preventing drug abuse and helping those who have become addicted. Understanding this topic is vital for making healthy choices and advocating for a drug-free society.",
+                "objectives": [
+                    "Identify types of drugs and their effects on the body",
+                    "Understand the social consequences of drug abuse"
+                ],
+                "concepts": [
+                    "Stimulants",
+                    "Depressants",
+                    "Alcohol effects",
+                    "Smoking and health",
+                    "Addiction"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Effects of Substances: Match each substance to its effect on the body."
+                }
+            }
+        ]
+    },
+    {
+        "id": "hsb-sec-e",
+        "title": "The Impact of Health Practices on the Environment",
+        "lessons": [
+            {
+                "id": "hsb-l5-1",
+                "title": "Water Supply and Pollution",
+                "content": "A clean water supply is essential for human health and survival. The 'Water Cycle' describes how water moves through the environment via evaporation, condensation, and precipitation. To make water safe for drinking, it must undergo several 'purification methods,' including sedimentation, filtration, and chlorination to kill harmful bacteria.\n\nEnvironmental pollution occurs when harmful substances are introduced into the air, water, or land. Air pollution is often caused by the burning of fossil fuels, contributing to global warming and the greenhouse effect. Water pollution can result from industrial waste, sewage, or agricultural runoff. For example, 'Eutrophication' occurs when excess fertilisers enter water bodies, leading to algae blooms that deplete oxygen and kill fish.\n\nCSEC students will explore the sources and effects of various types of pollution and discuss ways to protect our natural resources. You will learn about the importance of sustainable water management and the measures taken by governments and organisations to reduce pollution and mitigate its impact on health and the environment.",
+                "objectives": [
+                    "Understand the water cycle and purification methods",
+                    "Identify sources of environmental pollution"
+                ],
+                "concepts": [
+                    "Water purification",
+                    "Air and water pollution",
+                    "Global warming",
+                    "Eutrophication"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Water Purification: Arrange the steps of water treatment in order."
+                }
+            },
+            {
+                "id": "hsb-l5-2",
+                "title": "Waste Management",
+                "content": "Effective waste management is crucial for preventing disease and protecting the environment. Waste can be classified as 'Biodegradable' (can be broken down by decomposers, like food scraps) or 'Non-biodegradable' (cannot be easily broken down, like plastic or glass). Safe methods of disposal include 'Landfills,' 'Incineration,' and 'Sewage Treatment' for liquid waste.\n\nAs population growth increases, so does the volume of waste produced. This puts a strain on disposal systems and can lead to illegal dumping, which creates breeding grounds for vectors like rats and mosquitoes. To reduce the impact of waste, many communities promote the 'Three Rs': Reduce (use less), Reuse (use items more than once), and Recycle (process waste into new products).\n\nIn the CSEC exam, you will learn about the processes involved in sewage treatment and the importance of proper pit latrine and septic tank maintenance. You will also discuss the social and environmental challenges of waste disposal and the role of individuals and businesses in promoting sustainable waste management practices.",
+                "objectives": [
+                    "Describe safe methods of waste disposal",
+                    "Understand the impact of population growth"
+                ],
+                "concepts": [
+                    "Landfills",
+                    "Sewage treatment",
+                    "Recycling",
+                    "Population control measures"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Waste Disposal: Sort each waste item into the correct disposal group."
                 }
             }
         ]

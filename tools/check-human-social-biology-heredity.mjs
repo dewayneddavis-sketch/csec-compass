@@ -80,17 +80,69 @@ const ADDED_KC = ["q29", "q30", "q31", "q32"];
 const HEREDITY_P2 = { id: "hsb-p2-04", was: "hsb-l2-2", now: "hsb-l7-2" };
 
 // ===========================================================================
-section("1. Section C has its own module and nothing that shipped earlier moved");
+section("1. the subject ships the owner's five sections, and all 23 lesson ids survive");
 {
-  const last = modules[modules.length - 1];
-  check(modules.length === 7, `the module count grew to 7 (${modules.length})`);
-  check(last.id === "hsb-mod-7", `the appended module id is hsb-mod-7 (${last.id})`);
-  check(/heredity/i.test(last.title), `the new module is titled for heredity & variation ("${last.title}")`);
-  check(last.lessons.map((l) => l.id).join(",") === NEW_LESSONS.join(","),
-    `the four Section C lessons are appended in order (${last.lessons.map((l) => l.id).join(",")})`);
-  check(modules.slice(0, 6).flatMap((m) => m.lessons.map((l) => l.id)).join(",") === PRE_EXISTING.join(","),
-    "every pre-existing lesson id survives in its original position (additive only)");
+  // Section 1 was rewritten by the 2026-12-19 re-home (hsb-slice1-brief.md): the owner's five
+  // sections A–E REPLACED the seven modules. Every pin that used to describe the old shape is
+  // replaced by a STRICTER pin, not dropped:
+  //   * `modules.length === 7`             -> the five section ids AND titles verbatim, in the
+  //                                           owner's order (count, id, title and order each red);
+  //   * `last.id === "hsb-mod-7"`          -> hsb-sec-e is the LAST section (covered by the order
+  //                                           pin above), and the old id appears nowhere;
+  //   * `/heredity/i.test(last.title)`     -> the Section C title is exactly "Heredity and
+  //                                           Variation", not merely matching a word;
+  //   * `last.lessons` === hsb-l7-1..4     -> the four hsb-l7-* lessons are ALL inside hsb-sec-c;
+  //   * `first-six order` === PRE_EXISTING -> ALL 23 ids appear EXACTLY ONCE across the five
+  //                                           sections, each in the section the re-home table names
+  //                                           AND in that table's order inside the section, none
+  //                                           added and none lost.
+  const SECTIONS = [
+    ["hsb-sec-a", "Living Organisms and the Environment"],
+    ["hsb-sec-b", "Life Processes"],
+    ["hsb-sec-c", "Heredity and Variation"],
+    ["hsb-sec-d", "Disease and Their Impact on Humans"],
+    ["hsb-sec-e", "The Impact of Health Practices on the Environment"],
+  ];
+  // the lead's re-home table (hsb-slice1-brief.md): every live lesson id -> its section, in the
+  // order the table gives (existing relative order, earlier old module first).
+  const REHOME = {
+    "hsb-sec-a": ["hsb-l2-1"],
+    "hsb-sec-b": ["hsb-l1-1", "hsb-l1-2", "hsb-l1-3", "hsb-l1-4", "hsb-l1-5", "hsb-l1-6",
+      "hsb-l3-1", "hsb-l3-2", "hsb-l3-3", "hsb-l3-4", "hsb-l6-2", "hsb-l6-3"],
+    "hsb-sec-c": ["hsb-l2-2", "hsb-l7-1", "hsb-l7-2", "hsb-l7-3", "hsb-l7-4"],
+    "hsb-sec-d": ["hsb-l4-1", "hsb-l4-2", "hsb-l6-1"],
+    "hsb-sec-e": ["hsb-l5-1", "hsb-l5-2"],
+  };
+  const ALL_23 = SECTIONS.flatMap(([id]) => REHOME[id]);
+  check(modules.length === SECTIONS.length,
+    `the subject ships exactly the owner's five sections (${modules.length} modules: ${modules.map((m) => m.id).join(", ")})`);
+  SECTIONS.forEach(([id, title], i) => {
+    check(modules[i]?.id === id, `section ${i + 1} is ${id} — the owner's order (found ${modules[i]?.id})`);
+    check(modules[i]?.title === title, `section ${i + 1} (${id}) is titled "${title}" verbatim (found "${modules[i]?.title}")`);
+  });
+  check(!modules.some((m) => /^hsb-mod-/.test(m.id)), "no old hsb-mod-* module id survives the re-home");
+  check(ALL_23.length === 23 && new Set(ALL_23).size === 23,
+    `the re-home table names 23 distinct lesson ids (${ALL_23.length} entries, ${new Set(ALL_23).size} distinct)`);
+  check(lessonIds.length === 23, `the tree holds exactly 23 lessons — none added and none lost (found ${lessonIds.length})`);
   check(new Set(lessonIds).size === lessonIds.length, `lesson ids are unique (${lessonIds.length})`);
+  check(lessonIds.filter((id) => !ALL_23.includes(id)).join(",") === "",
+    `no lesson id exists outside the 23 on record (${lessonIds.filter((id) => !ALL_23.includes(id)).join(",") || "none"})`);
+  for (const id of ALL_23) {
+    const holders = modules.filter((m) => (m.lessons || []).some((l) => l.id === id)).map((m) => m.id);
+    check(holders.length === 1, `${id} appears exactly once across the five sections (found ${holders.length}: ${holders.join(", ") || "nowhere"})`);
+    const home = Object.keys(REHOME).find((s) => REHOME[s].includes(id));
+    check(holders[0] === home, `${id} sits in ${home} — the re-home table's home for it (found ${holders[0]})`);
+  }
+  for (const [sid, ids] of Object.entries(REHOME)) {
+    const m = modules.find((x) => x.id === sid) || {};
+    check((m.lessons || []).map((l) => l.id).join(",") === ids.join(","),
+      `${sid} holds its lessons in the re-home table's order (${(m.lessons || []).map((l) => l.id).join(",")})`);
+  }
+  // the four Section C lessons are ALL inside hsb-sec-c
+  const secC = modules.find((m) => m.id === "hsb-sec-c") || {};
+  for (const id of NEW_LESSONS) check((secC.lessons || []).some((l) => l.id === id), `${id} is inside hsb-sec-c`);
+  check((secC.lessons || []).filter((l) => /^hsb-l7-/.test(l.id)).map((l) => l.id).join(",") === NEW_LESSONS.join(","),
+    `the four hsb-l7-* lessons are all inside hsb-sec-c, in order (${(secC.lessons || []).filter((l) => /^hsb-l7-/.test(l.id)).map((l) => l.id).join(",")})`);
   for (const id of NEW_LESSONS) {
     const l = byId.get(id) || {};
     check((l.objectives || []).length >= 2, `${id}: has at least two objectives`);
