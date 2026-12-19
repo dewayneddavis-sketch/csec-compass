@@ -221,6 +221,27 @@ export const BUILT_AFTER_REHOME = {
   // in full: pob-l2-1's partner-control clause now points at the lesson on the owner's own money,
   // and pob-l2-3's "supervises banks" clause points at the lesson on the supervisors.
   "pob-s8-1": 8, "pob-s8-2": 8, "pob-s8-3": 8, "pob-s8-4": 8, "pob-s8-5": 8,
+  // Slice 12, Section 9 Role of Government in an Economy: TWO lessons, and the subject is complete -
+  // 112 of 112 owner topics by name. The two holes were judged from pob-l6-1's body first.
+  // Government Responsibilities is NOT a naming: pob-l6-1 teaches the two parts government plays
+  // towards BUSINESS (regulator and participant) and never says what the state is answerable for to
+  // the people it governs - law and order, security of person and property, protection of the
+  // vulnerable, public goods, management of the economy as a whole, stewardship of the environment -
+  // nor says the word "responsibilities" anywhere, so pob-s9-1 was built for it.
+  // Assistance to Businesses was head-word only: "business" sat in pob-l6-1's title while the word
+  // "assistance" was never said, so pob-s9-2 was built for the forms help takes, why government
+  // gives it, which bodies deliver it, and what it costs the state and the rival who gets none.
+  // Appended, not interleaved: no new topic's key set is a subset of another section-9 topic's, so
+  // the four topics that ride pob-l6-1 still have it as their carrier, and the pre-existing lesson
+  // keeps its id and its position. No id was renamed, re-keyed or split.
+  // Two clauses of pob-l6-1 became pointers in the reader's words, because the new lessons teach the
+  // same ground in full: its opening framing now points at the lesson on the state's duties (written
+  // so it never says "responsib..."), and the incentive list with the agencies that deliver it
+  // points at the lesson on help for firms (written so it never says "assist...", which, with
+  // "business" already in pob-l6-1's title, would have handed the topic back to pob-l6-1 and idled
+  // pob-s9-2). "Environmental Protection Policy", "Purposes of Taxation", "Direct and Indirect
+  // Taxes" and "Social Services" are still carried by pob-l6-1 and lost no word they need.
+  "pob-s9-1": 9, "pob-s9-2": 9,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -245,6 +266,7 @@ export const ZERO_BY_NAME_PIN = [
 // moves a number, never by hand-editing the matcher.
 export const TAUGHT_BY_NAME_PIN = [
   "Advantages and Disadvantages of Small Business",
+  "Assistance to Businesses",
   "Barter",
   "Business Careers",
   "Business Stakeholders",
@@ -287,6 +309,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Functional Areas of Business",
   "Functions and Services of Financial Institutions",
   "Functions of Small Businesses",
+  "Government Responsibilities",
   "Human Resource Planning",
   "ICT for Business Efficiency",
   "Impact on Business Competitiveness",
@@ -756,16 +779,27 @@ export const RED_CONTROLS = {
   },
   // A topic covered for the first time without the pin moving: the set-equality check must name it
   // as GAINED, so the pin cannot be updated by quietly widening the matcher.
+  // RE-DERIVED, not retired. Slice 12 took the subject to 112 of 112 by name, so the target this
+  // control used to find — an owner topic that is not taught by name — no longer exists in the data.
+  // It now MAKES one: a topic name of its own in the first section that holds a lesson, checked not
+  // to be taught there yet, then taught in that section's first lesson. The name, the section and
+  // the absence are all derived from the data, so the control cannot expire into testing nothing.
   "coverage-gained-unpinned": (st) => {
-    const { rows } = analyse(st);
-    const r = rows.find((x) => x.reading !== "taught-by-name");
-    if (!r) throw new Error("every topic is already taught by name — the control has gone stale");
-    const mod = moduleOf(st, r.sectionId);
-    if (!mod || !lessonsOf(mod).length) throw new Error(`section ${r.sectionId} holds no lesson to carry it — the control has gone stale`);
+    const mod = st.modules.find((m) => lessonsOf(m).length > 0);
+    if (!mod) throw new Error("no section holds a lesson — the control has gone stale");
+    const sec = st.sections.find((s) => s.id === mod.id);
+    if (!sec) throw new Error(`section ${mod.id} is not in the owner's list — the control has gone stale`);
+    const taughtInSection = (title) =>
+      lessonsOf(mod).some((x) => keysPresent(materialOf(x), keysOf(title)).length === keysOf(title).length);
+    const title = ["Review", "Digest", "Primer", "Synopsis"]
+      .map((suffix) => `${sec.title} ${suffix}`)
+      .find((t) => !taughtInSection(t));
+    if (!title) throw new Error("every candidate topic is already taught in the section — the control has gone stale");
     const l = lessonsOf(mod)[0];
-    l.content = `${l.content}\n\n${r.title}.`;
-    const after = analyse(st).rows.find((x) => x.section === r.section && x.title === r.title);
-    if (!after || after.reading !== "taught-by-name") throw new Error(`adding "${r.title}" did not teach it — the control has gone stale`);
+    l.content = `${l.content}\n\n${title}.`;
+    if (!taughtInSection(title)) throw new Error(`adding "${title}" did not teach it — the control has gone stale`);
+    sec.topics.push(title);
+    st.total = st.sections.reduce((a, x) => a + x.topics.length, 0);
   },
 };
 

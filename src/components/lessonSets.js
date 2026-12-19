@@ -6038,6 +6038,42 @@ export const lessonSets = {
         { id: "p6", label: "Personal capital", target: "The owner's own money in the business, entered in the accounts as capital rather than as a liability" },
       ],
     },
+    "pob-s9-1": {
+      title: "State Duties Desk",
+      subtitle: "Sort each duty of government into the part of the economy it holds together.",
+      kind: "sort",
+      categories: [
+        { id: "law", label: "Law, order and property" },
+        { id: "prot", label: "Protection and public goods" },
+        { id: "econ", label: "Managing the economy as a whole" },
+      ],
+      items: [
+        { id: "i1", label: "Courts that enforce a contract and settle a commercial dispute", category: "law" },
+        { id: "i2", label: "A police force and a system of prisons", category: "law" },
+        { id: "i3", label: "A registry that records who owns each parcel of land", category: "law" },
+        { id: "i4", label: "Inspectors who test food and weigh goods offered for sale", category: "prot" },
+        { id: "i5", label: "A minimum wage and safety rules at work", category: "prot" },
+        { id: "i6", label: "Street lighting and flood control that no firm could charge for", category: "prot" },
+        { id: "i7", label: "Pensions and disability support for people who cannot work", category: "prot" },
+        { id: "i8", label: "Raising taxes and public spending to keep employment up and prices steady", category: "econ" },
+        { id: "i9", label: "The central bank raising interest rates to hold inflation down", category: "econ" },
+      ],
+    },
+    "pob-s9-2": {
+      title: "Help for Firms Desk",
+      subtitle: "Drag each form of help to the job it does.",
+      kind: "match",
+      pairs: [
+        { id: "p1", label: "Tax holiday", target: "The firm keeps the tax it would otherwise pay over for an agreed period, in return for investing, expanding or taking on staff" },
+        { id: "p2", label: "Duty-free concession", target: "Imported inputs or equipment come in without the customs duty, which lowers the cost of setting up or producing" },
+        { id: "p3", label: "Grant", target: "Part of a cost is paid outright, such as training staff or buying machinery, and nothing is repaid" },
+        { id: "p4", label: "Subsidised credit", target: "A loan below the market rate, or with easier security, usually through a development bank" },
+        { id: "p5", label: "Export support", target: "Trade fairs, buyers' missions and market information that help a firm find buyers overseas" },
+        { id: "p6", label: "Free zone", target: "An area where imported inputs enter free of duty on condition that most of the output is exported" },
+        { id: "p7", label: "Business development services", target: "Free or cheap advice and training on the plan, the accounts, marketing and quality" },
+        { id: "p8", label: "Procurement set-aside", target: "Part of the state's own buying is kept for small local suppliers" },
+      ],
+    },
 },
   // --------------------------------------------------------------------------
   "edpm": {
