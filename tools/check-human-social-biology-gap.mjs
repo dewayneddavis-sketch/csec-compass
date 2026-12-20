@@ -160,7 +160,12 @@ for (const [bank, name] of [[practice, "practice"], [kc, "knowledge-check"]]) {
 }
 const practiceTopics = new Set(practice.map((q) => q.topic));
 const undrilled = lessonIds.filter((id) => !practiceTopics.has(id));
-check(undrilled.length === 0, `every lesson has at least one practice question (${undrilled.join(",") || "none"})`);
+// hsb-slice-a1-brief.md: the banks are FROZEN while Section A is built. The four Section A lessons
+// built by slice A1 are pinned as the undrilled set in BOTH directions: a further undrilled lesson
+// reds, and the bank re-balance that drills these four reds until the pin shrinks.
+const BUILT_NOT_YET_DRILLED = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4"];
+check(undrilled.join(",") === BUILT_NOT_YET_DRILLED.join(","),
+  `the only lessons without a practice question are the four built by slice A1 (${undrilled.join(",") || "none"})`);
 check(kc.filter((q) => NEW_LESSONS.includes(q.topic)).length >= NEW_LESSONS.length,
   "every new lesson is represented in the Knowledge Check");
 // the cell module — the copy's own "foundation" — was the lesson pair with zero drills
@@ -185,9 +190,9 @@ section("8. every lesson is reachable in the sampled mock paper");
   for (const seed of [1, 7, 424242]) {
     const paper = buildMockPaper(practice, { seed });
     const topics = new Set(paper.map((q) => q.topic));
-    for (const id of lessonIds) if (!topics.has(id)) missing.push(`${seed}:${id}`);
+    for (const id of lessonIds.filter((i) => practice.some((q) => q.topic === i))) if (!topics.has(id)) missing.push(`${seed}:${id}`);
   }
-  check(missing.length === 0, `one question per lesson in every sampled paper (${missing.slice(0, 4).join(",") || "none"})`);
+  check(missing.length === 0, `one question per drilled lesson in every sampled paper (${missing.slice(0, 4).join(",") || "none"})`);
   const seen = new Set();
   for (let seed = 1; seed <= 200; seed += 1) for (const q of buildMockPaper(practice, { seed })) seen.add(q.id);
   const stranded = practice.filter((q) => !seen.has(q.id)).map((q) => q.id);
