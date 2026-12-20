@@ -1937,6 +1937,45 @@ export const lessonSets = {
         { id: "dp8", label: "Decay: decomposers return minerals from dead animals to the soil", category: "pl" },
       ],
     },
+    "hsb-s1-8": {
+      title: "Food Chains and Food Webs",
+      subtitle: "Match each feeding term to its meaning.",
+      kind: "match",
+      pairs: [
+        { id: "fc1", target: "An organism that makes its own food by photosynthesis", label: "Producer" },
+        { id: "fc2", target: "A consumer that eats only plants", label: "Herbivore" },
+        { id: "fc3", target: "A consumer that eats other animals", label: "Carnivore" },
+        { id: "fc4", target: "A consumer that eats both plants and animals", label: "Omnivore" },
+        { id: "fc5", target: "A diagram of all the feeding links in a habitat, with shared organisms joined together", label: "Food web" },
+        { id: "fc6", target: "One line of organisms joined by arrows showing where the energy goes", label: "Food chain" },
+      ],
+    },
+    "hsb-s1-9": {
+      title: "Constructing Food Chains and Webs",
+      subtitle: "Arrange the steps for building a food web from a list of what eats what.",
+      kind: "order",
+      items: [
+        { id: "cw1", label: "Start with a named producer from the habitat, such as the red mangrove leaves", order: 1 },
+        { id: "cw2", label: "Draw an arrow from the producer to every organism on the list that eats it", order: 2 },
+        { id: "cw3", label: "Follow each organism to whatever eats it, keeping every arrow pointing the way the energy passes", order: 3 },
+        { id: "cw4", label: "Draw the chains together as one food web wherever they share an organism", order: 4 },
+        { id: "cw5", label: "Check that every chain starts with a producer and count the routes through the web", order: 5 },
+      ],
+    },
+    "hsb-s1-10": {
+      title: "Carbon Cycle and Global Warming",
+      subtitle: "Sort each change as removing carbon dioxide from the air or returning it to the air.",
+      kind: "sort",
+      categories: [ { id: "rem", label: "Removes carbon dioxide from the air" }, { id: "ret", label: "Returns carbon dioxide to the air" } ],
+      items: [
+        { id: "cc1", label: "Photosynthesis in green plants", category: "rem" },
+        { id: "cc2", label: "Carbon dioxide dissolving in the water of the sea", category: "rem" },
+        { id: "cc3", label: "Respiration of plants and animals", category: "ret" },
+        { id: "cc4", label: "Decomposition of dead remains by bacteria and fungi", category: "ret" },
+        { id: "cc5", label: "Burning coal, crude oil and natural gas", category: "ret" },
+        { id: "cc6", label: "Burning wood", category: "ret" },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH

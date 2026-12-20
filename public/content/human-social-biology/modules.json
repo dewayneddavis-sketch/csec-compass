@@ -186,6 +186,79 @@
                     "type": "classifier-sim",
                     "description": "Organism Dependence on Plants: Sort each example as the dependence of animals on plants or of plants on animals."
                 }
+            },
+            {
+                "id": "hsb-s1-8",
+                "title": "Food Chains and Food Webs",
+                "content": "A food chain is a simple way of showing how energy passes from one living thing to another in a habitat. It is written as a line of organisms joined by arrows, and each arrow points in the direction the energy passes: from the organism that is eaten to the one that eats it. A chain always begins with a producer, a green plant that makes its own food by photosynthesis, and it ends with a consumer that nothing in the chain eats, or with the decomposers that break down its remains. In a mangrove swamp a chain may be written: red mangrove leaves -> mangrove snail -> mullet -> heron. The arrow from the leaves to the snail means that the snail gains energy by eating the leaves; it does not mean that the leaves eat the snail. Getting the arrow the right way round is the first thing an examiner checks.\n\nEach step along a chain is a feeding level, also called a trophic level. The producer is at the first feeding level. A consumer that eats the producer is a primary consumer, and if it eats only plants it is a herbivore. A secondary consumer eats a primary consumer and is usually a carnivore, an animal that eats other animals. A tertiary consumer eats a secondary consumer, and an animal that eats both plants and animals, such as a human being or a chicken, is an omnivore. In the mangrove chain above, the mangrove leaves are the producer, the snail is the primary consumer, the mullet is the secondary consumer and the heron is the tertiary consumer. Decomposers such as bacteria and fungi are not normally drawn as a level in the chain: they feed on the dead remains and waste of every level, and they return minerals to the soil or the water.\n\nIn most habitats an organism has more than one food source. A heron may eat fish, crabs and frogs; a mullet may eat snails and tiny pieces of decaying leaf. When several food chains are drawn together and share organisms, they form a food web. A food web is a diagram of the feeding relationships in a habitat in which every arrow shows the direction the energy passes, so an organism that eats two kinds of food has two arrows coming into it. A food web shows more of what really happens than a single chain: it shows that a consumer may feed at more than one feeding level, and it shows that there is more than one route by which energy can reach a top consumer. If one food source fails, an animal that has other sources in the web can still feed, which is one reason a community with a complete food web is more stable than one with a single chain.\n\nEnergy is lost at every step from one feeding level to the next. The organisms at a level use most of the energy they take in for respiration, which releases it as heat, and some is lost in undigested food and waste. Only about 10 per cent of the energy at one level is passed on to the organisms at the next level. This is why each feeding level holds far less energy than the one below it, and why there are fewer organisms and less living material at each level towards the end of a chain. It is also why food chains are usually short, with only four or five levels, because there is too little energy left to support another level. For the same reason, food from plants can feed more people from a given area of land than food from animals can.\n\nIn the CSEC Human and Social Biology exam you should be able to read a food chain or a food web: name the producer, say what each arrow means, give the feeding level and the feeding type of each organism, and explain why fewer organisms can be supported at the higher levels. Understanding food chains and food webs shows how the energy that a plant traps from sunlight is passed through a habitat and lost along the way.",
+                "objectives": [
+                    "Describe what a food chain is and explain what each arrow shows",
+                    "Name the producer, the primary, secondary and tertiary consumers, the herbivore, the carnivore and the omnivore in a chain",
+                    "Explain why a food web is more stable than a single food chain",
+                    "Explain why fewer organisms can be supported at each higher feeding level"
+                ],
+                "concepts": [
+                    "Food chain",
+                    "Food web",
+                    "Producer",
+                    "Herbivore",
+                    "Carnivore",
+                    "Omnivore",
+                    "Feeding level",
+                    "Energy loss between levels"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Food Chains and Food Webs: Match each feeding term to its meaning."
+                }
+            },
+            {
+                "id": "hsb-s1-9",
+                "title": "Constructing Food Chains and Webs",
+                "content": "Constructing food chains and webs means turning information about what eats what into a diagram with arrows, and it is a skill the exam tests directly. The information is usually given in one of two forms: a table or a list of statements such as 'mangrove leaves are eaten by mangrove snails', or a short description of a habitat from which you must pick out the feeding relationships yourself. Whichever form it comes in, the work is the same: find a producer, join each organism to what it eats, and keep the arrows pointing in the direction the energy passes.\n\nTake a worked example from a mangrove swamp. Suppose you are given these four facts: red mangrove leaves are eaten by mangrove snails and by small mangrove crabs; mangrove snails are eaten by mullet; mullet are eaten by herons and by snook; and small mangrove crabs are eaten by herons. Start with the named producer, the red mangrove leaves, and draw an arrow from the leaves to everything that eats them. Follow each organism in turn to whatever eats it, and stop when you reach an organism that nothing on the list eats. Writing each route out as a line gives three chains: red mangrove leaves -> mangrove snail -> mullet -> heron; red mangrove leaves -> mangrove snail -> mullet -> snook; and red mangrove leaves -> mangrove crab -> heron. Because these chains share the red mangrove leaves, and two of them share the heron, draw them together as one food web, with a single arrow for each feeding link. The web has six organisms and three chains.\n\nCheck the drawing before you leave it. Every chain must start with a producer, so a chain that begins with a snail or a heron has gone wrong. Every arrow must point from the food to the feeder: the fact that 'the heron eats the crab' is drawn crab -> heron, not the other way round. An organism should appear only once in a food web, however many arrows enter or leave it, so that the web is a single diagram and not a set of separate chains. To count the chains in a web, follow each different route from a producer until you reach an organism with no arrow leaving it: in this web there are three routes. A web with more routes is more complex, and its members are less likely to lose all their food if one organism is affected.\n\nA food web can also be used to predict what happens when one organism is removed. If the mullet disappeared from the mangrove web above, the two chains that pass through the mullet would end at the snail, and the snook would have no food left on the list; the heron, however, would still be fed by the crab chain. If the mangrove snails died out, the two snail chains would disappear and only the crab chain would remain. If the red mangrove trees were cut down, the producer would be gone and the whole web would collapse, because every route in it begins with their leaves. Read the effect one link at a time, and say which chains are lost and which survive.\n\nIn the CSEC Human and Social Biology exam you may be asked to build a food chain or a food web from a table or a description, to count the chains in the web you have drawn, or to say what would happen to the rest of the web if one organism were removed. Constructing food chains and webs carefully, with the producer first and every arrow pointing the right way, earns the marks that a chain drawn the wrong way round loses.",
+                "objectives": [
+                    "Build a food chain from a table or description of what eats what, with every arrow pointing the right way",
+                    "Build a food web from several chains that share organisms",
+                    "Check that every chain starts with a producer, and count the chains in a web",
+                    "Describe the effect on a food web when one organism is removed"
+                ],
+                "concepts": [
+                    "Constructing a food chain",
+                    "Constructing a food web",
+                    "Arrow direction",
+                    "Worked example: a mangrove habitat",
+                    "Counting chains in a web",
+                    "Removing an organism from a web"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Constructing Food Chains and Webs: Arrange the steps for building a food web from a list of what eats what."
+                }
+            },
+            {
+                "id": "hsb-s1-10",
+                "title": "Carbon Cycle and Global Warming",
+                "content": "Carbon is one of the elements that every living thing is made of, and it is constantly being moved from the air into living things and back again. The carbon cycle is the set of changes by which this happens. The carbon in the air is in the form of carbon dioxide gas. Green plants and other producers take carbon dioxide from the air during photosynthesis and use the carbon to make glucose, and from glucose starch, cellulose and other plant materials. That is how carbon enters the living world. Some carbon dioxide also dissolves directly in the water of seas and lakes, so the water holds a store of carbon as well.\n\nCarbon is returned to the air in three main ways. First, all living things respire. Plants and animals break down glucose in respiration to release energy, and carbon dioxide is given out as a waste product, so every organism is returning carbon to the air all the time, day and night. Second, when plants and animals die, decomposers such as bacteria and fungi break down the dead remains and the waste left behind, and this decomposition releases carbon dioxide too. Third, the remains of plants and animals that were buried and changed over millions of years became fossil fuels: coal, crude oil and natural gas. When these fuels are burned in power stations, factories, cars and aeroplanes, the carbon stored in them is released back into the air as carbon dioxide, and burning wood does the same. The carbon atom in a molecule of carbon dioxide given out by a car may once have been part of a plant, and before that part of the air.\n\nThe same carbon therefore passes from the air into a plant, from the plant into an animal that eats it, and from the animal back to the air through respiration or into the soil through decay. From the soil or the air it can be taken in by another plant and begin again. This is why it is called a cycle: the carbon is not made or destroyed, it only changes where it is and what it is joined to. The balanced cycle keeps the amount of carbon dioxide in the air fairly steady over long periods.\n\nThe carbon cycle is linked to the greenhouse effect. Radiation from the Sun passes through the atmosphere and warms the Earth's surface, and the surface gives out heat that would otherwise escape into space. Certain gases in the air, called greenhouse gases, absorb some of that heat and keep it in, much as the glass of a greenhouse keeps in heat. Carbon dioxide and methane are the two main greenhouse gases. Without this natural greenhouse effect the Earth would be far colder than it is. The trouble comes when people add extra greenhouse gases to the air. Burning fossil fuels and burning forests to clear land (deforestation) release the carbon stored in them far faster than photosynthesis can take carbon dioxide back. The extra gases trap more heat and the average temperature of the Earth's surface rises. This is the enhanced greenhouse effect, and the warming it causes is called global warming.\n\nGlobal warming has measurable consequences. Average temperatures rise; ice caps and glaciers melt; and as the meltwater enters the sea, and the sea water warms and expands, sea levels rise, putting low-lying coastlines and islands in danger. Weather patterns change, with some places getting heavier storms and floods and others getting droughts. Warmer seas also damage coral reefs, and many animals and plants are forced to move towards cooler areas or cannot survive where they are.\n\nThere is a great deal that can be done. Using less fossil fuel, by using public transport, walking, and using energy-efficient appliances, cuts the carbon dioxide released. Energy from renewable sources such as the Sun, the wind and moving water can replace fuel burned in power stations. Planting trees, and protecting the forests that remain, takes carbon dioxide out of the air again, because growing plants hold the carbon in their wood. Recycling materials and reducing waste saves the energy and the fuels used to make new goods. These actions reduce the amount of extra carbon dioxide entering the atmosphere and so slow the extra greenhouse effect.\n\nIn the CSEC Human and Social Biology exam you should be able to name the changes that remove carbon dioxide from the air and those that return it, explain how the same carbon passes round the cycle, and explain what global warming is, what causes it, what its consequences are and what can be done about it. Understanding the carbon cycle and global warming shows how human activity can upset the balance of the whole environment.",
+                "objectives": [
+                    "Describe the carbon cycle, naming the changes that remove carbon dioxide from the air and those that return it",
+                    "Explain how the same carbon passes from the air to plants, to animals, to decomposers and back again",
+                    "Explain the greenhouse effect and how burning fossil fuels and deforestation strengthen it",
+                    "Describe the consequences of global warming and the actions that can reduce it"
+                ],
+                "concepts": [
+                    "Carbon cycle",
+                    "Carbon dioxide",
+                    "Respiration",
+                    "Decomposition",
+                    "Combustion of fossil fuels",
+                    "Greenhouse effect",
+                    "Greenhouse gases",
+                    "Global warming"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Carbon Cycle and Global Warming: Sort each change as removing carbon dioxide from the air or returning it to the air."
+                }
             }
         ]
     },
