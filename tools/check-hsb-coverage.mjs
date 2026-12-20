@@ -140,6 +140,9 @@ export const BUILT_AFTER_REHOME = {
   // built by slice A1 (hsb-slice-a1-brief.md): the first four Section A lessons, in the owner's
   // topic order, one lesson per examinable topic. Never added to HOME, which stays the pre-slice 23.
   "hsb-s1-1": 1, "hsb-s1-2": 1, "hsb-s1-3": 1, "hsb-s1-4": 1,
+  // built by slice A2 (hsb-slice-a2-brief.md): Section A topics 8-10, Photosynthesis Process,
+  // Starch Production Investigation and Organism Dependence on Plants, appended after hsb-s1-4.
+  "hsb-s1-5": 1, "hsb-s1-6": 1, "hsb-s1-7": 1,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -186,14 +189,17 @@ export const TAUGHT_BY_NAME_PIN = [
   "Mitosis",
   "Monohybrid Inheritance",
   "Natural Selection",
+  "Organism Dependence on Plants",
   "Osmosis and Diffusion Investigations",
   "Passive and Active Transport",
+  "Photosynthesis Process",
   "Reproductive Health and Family Planning",
   "Respiratory System and Breathing Mechanism",
   "Sense Organs and Eye Function",
   "Sewage Disposal Practices",
   "Sewage Treatment Methods",
   "Specialised Cells and Function",
+  "Starch Production Investigation",
   "Teeth Structure and Function",
   "The Water Cycle",
   "Transport System and Blood Components",

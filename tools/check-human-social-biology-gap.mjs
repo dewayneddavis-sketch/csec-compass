@@ -160,12 +160,13 @@ for (const [bank, name] of [[practice, "practice"], [kc, "knowledge-check"]]) {
 }
 const practiceTopics = new Set(practice.map((q) => q.topic));
 const undrilled = lessonIds.filter((id) => !practiceTopics.has(id));
-// hsb-slice-a1-brief.md: the banks are FROZEN while Section A is built. The four Section A lessons
-// built by slice A1 are pinned as the undrilled set in BOTH directions: a further undrilled lesson
-// reds, and the bank re-balance that drills these four reds until the pin shrinks.
-const BUILT_NOT_YET_DRILLED = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4"];
+// hsb-slice-a1-brief.md and hsb-slice-a2-brief.md: the banks are FROZEN while Section A is built.
+// The seven Section A lessons built by slices A1 and A2 are pinned as the undrilled set in BOTH
+// directions: a further undrilled lesson reds, and the bank re-balance that drills these seven reds
+// until the pin shrinks.
+const BUILT_NOT_YET_DRILLED = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4", "hsb-s1-5", "hsb-s1-6", "hsb-s1-7"];
 check(undrilled.join(",") === BUILT_NOT_YET_DRILLED.join(","),
-  `the only lessons without a practice question are the four built by slice A1 (${undrilled.join(",") || "none"})`);
+  `the only lessons without a practice question are the seven built by slices A1 and A2 (${undrilled.join(",") || "none"})`);
 check(kc.filter((q) => NEW_LESSONS.includes(q.topic)).length >= NEW_LESSONS.length,
   "every new lesson is represented in the Knowledge Check");
 // the cell module — the copy's own "foundation" — was the lesson pair with zero drills
