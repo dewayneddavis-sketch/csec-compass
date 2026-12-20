@@ -136,7 +136,11 @@ export const HOME = {
 // slice is the re-home and nothing else. A later slice that builds a lesson for a homeless topic
 // adds its new id here (never to HOME, which stays the pre-slice 23), and check 3 asserts over both
 // tables in both directions so an invented id or a lesson in the wrong section still fails.
-export const BUILT_AFTER_REHOME = {};
+export const BUILT_AFTER_REHOME = {
+  // built by slice A1 (hsb-slice-a1-brief.md): the first four Section A lessons, in the owner's
+  // topic order, one lesson per examinable topic. Never added to HOME, which stays the pre-slice 23.
+  "hsb-s1-1": 1, "hsb-s1-2": 1, "hsb-s1-3": 1, "hsb-s1-4": 1,
+};
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
 // Not a waiver list: nothing here is excused from an assertion. The set is asserted in both
@@ -160,6 +164,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Cancers",
   "Causes of Pollution",
   "Cell Specialisation and Organisation",
+  "Characteristics of Living Organisms",
   "Cell Structures and Organelles",
   "Chronic and Lifestyle Diseases",
   "Circulatory Structures and Blood Pressure",
@@ -181,6 +186,8 @@ export const TAUGHT_BY_NAME_PIN = [
   "Mitosis",
   "Monohybrid Inheritance",
   "Natural Selection",
+  "Osmosis and Diffusion Investigations",
+  "Passive and Active Transport",
   "Reproductive Health and Family Planning",
   "Respiratory System and Breathing Mechanism",
   "Sense Organs and Eye Function",
@@ -190,6 +197,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Teeth Structure and Function",
   "The Water Cycle",
   "Transport System and Blood Components",
+  "Unspecialised Cells and Microbes",
   "Vectors and Health",
   "Water and Dietary Fibre",
 ];

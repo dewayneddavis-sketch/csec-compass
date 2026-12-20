@@ -105,15 +105,19 @@ section("1. the subject ships the owner's five sections, and all 23 lesson ids s
   ];
   // the lead's re-home table (hsb-slice1-brief.md): every live lesson id -> its section, in the
   // order the table gives (existing relative order, earlier old module first).
+  // hsb-slice-a1-brief.md (2026-12-19): slice A1 built the first four Section A lessons, in the
+  // owner's topic order, so hsb-sec-a now holds five ids. The 23 pre-slice ids are unchanged.
+  const BUILT_AFTER_REHOME = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4"];
   const REHOME = {
-    "hsb-sec-a": ["hsb-l2-1"],
+    "hsb-sec-a": ["hsb-s1-1", "hsb-s1-2", "hsb-l2-1", "hsb-s1-3", "hsb-s1-4"],
     "hsb-sec-b": ["hsb-l1-1", "hsb-l1-2", "hsb-l1-3", "hsb-l1-4", "hsb-l1-5", "hsb-l1-6",
       "hsb-l3-1", "hsb-l3-2", "hsb-l3-3", "hsb-l3-4", "hsb-l6-2", "hsb-l6-3"],
     "hsb-sec-c": ["hsb-l2-2", "hsb-l7-1", "hsb-l7-2", "hsb-l7-3", "hsb-l7-4"],
     "hsb-sec-d": ["hsb-l4-1", "hsb-l4-2", "hsb-l6-1"],
     "hsb-sec-e": ["hsb-l5-1", "hsb-l5-2"],
   };
-  const ALL_23 = SECTIONS.flatMap(([id]) => REHOME[id]);
+  const ALL_IN_TREE = SECTIONS.flatMap(([id]) => REHOME[id]);
+  const ALL_23 = ALL_IN_TREE.filter((id) => !BUILT_AFTER_REHOME.includes(id));
   check(modules.length === SECTIONS.length,
     `the subject ships exactly the owner's five sections (${modules.length} modules: ${modules.map((m) => m.id).join(", ")})`);
   SECTIONS.forEach(([id, title], i) => {
@@ -122,12 +126,16 @@ section("1. the subject ships the owner's five sections, and all 23 lesson ids s
   });
   check(!modules.some((m) => /^hsb-mod-/.test(m.id)), "no old hsb-mod-* module id survives the re-home");
   check(ALL_23.length === 23 && new Set(ALL_23).size === 23,
-    `the re-home table names 23 distinct lesson ids (${ALL_23.length} entries, ${new Set(ALL_23).size} distinct)`);
-  check(lessonIds.length === 23, `the tree holds exactly 23 lessons — none added and none lost (found ${lessonIds.length})`);
+    `the re-home table names 23 distinct pre-slice lesson ids (${ALL_23.length} entries, ${new Set(ALL_23).size} distinct)`);
+  check(BUILT_AFTER_REHOME.length === 4 && new Set(BUILT_AFTER_REHOME).size === 4,
+    `slice A1 built 4 distinct lesson ids (${BUILT_AFTER_REHOME.length} entries)`);
+  check(ALL_IN_TREE.length === 27 && new Set(ALL_IN_TREE).size === 27,
+    `the table accounts for 27 distinct lesson ids: 23 re-homed + 4 built (${ALL_IN_TREE.length} entries, ${new Set(ALL_IN_TREE).size} distinct)`);
+  check(lessonIds.length === ALL_IN_TREE.length, `the tree holds exactly ${ALL_IN_TREE.length} lessons — none added and none lost (found ${lessonIds.length})`);
   check(new Set(lessonIds).size === lessonIds.length, `lesson ids are unique (${lessonIds.length})`);
-  check(lessonIds.filter((id) => !ALL_23.includes(id)).join(",") === "",
-    `no lesson id exists outside the 23 on record (${lessonIds.filter((id) => !ALL_23.includes(id)).join(",") || "none"})`);
-  for (const id of ALL_23) {
+  check(lessonIds.filter((id) => !ALL_IN_TREE.includes(id)).join(",") === "",
+    `no lesson id exists outside the ${ALL_IN_TREE.length} on record (${lessonIds.filter((id) => !ALL_IN_TREE.includes(id)).join(",") || "none"})`);
+  for (const id of ALL_IN_TREE) {
     const holders = modules.filter((m) => (m.lessons || []).some((l) => l.id === id)).map((m) => m.id);
     check(holders.length === 1, `${id} appears exactly once across the five sections (found ${holders.length}: ${holders.join(", ") || "nowhere"})`);
     const home = Object.keys(REHOME).find((s) => REHOME[s].includes(id));
@@ -240,7 +248,12 @@ const kc = readJson(`content/${SUB}/knowledge-check.json`);
   }
   const practiceTopics = new Set(practice.map((q) => q.topic));
   const undrilled = lessonIds.filter((id) => !practiceTopics.has(id));
-  check(undrilled.length === 0, `every lesson has at least one practice question (${undrilled.join(",") || "none"})`);
+  // hsb-slice-a1-brief.md: the banks are FROZEN while Section A is built, so the four lessons built by
+  // slice A1 carry no practice question yet. The undrilled set is pinned in BOTH directions: a further
+  // undrilled lesson reds, and the bank re-balance that drills these four reds until the pin shrinks.
+  const BUILT_NOT_YET_DRILLED = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4"];
+  check(undrilled.join(",") === BUILT_NOT_YET_DRILLED.join(","),
+    `the only lessons without a practice question are the four built by slice A1 (${undrilled.join(",") || "none"})`);
   const kcTopics = new Set(kc.map((q) => q.topic));
   const kcMissing = NEW_LESSONS.filter((id) => !kcTopics.has(id));
   check(kcMissing.length === 0, `every Section C lesson is represented in the Knowledge Check (${kcMissing.join(",") || "none"})`);
@@ -303,9 +316,9 @@ section("7. every lesson — and every question — is still reachable in the mo
   for (const seed of [1, 7, 424242]) {
     const paper = buildMockPaper(practice, { seed });
     const topics = new Set(paper.map((q) => q.topic));
-    for (const id of lessonIds) if (!topics.has(id)) missing.push(`${seed}:${id}`);
+    for (const id of lessonIds.filter((i) => practice.some((q) => q.topic === i))) if (!topics.has(id)) missing.push(`${seed}:${id}`);
   }
-  check(missing.length === 0, `one question per lesson in every sampled paper (${missing.slice(0, 4).join(",") || "none"})`);
+  check(missing.length === 0, `one question per drilled lesson (${missing.slice(0, 4).join(",") || "none"})`);
   const seen = new Set();
   for (let seed = 1; seed <= 200; seed += 1) for (const q of buildMockPaper(practice, { seed })) seen.add(q.id);
   const stranded = practice.filter((q) => !seen.has(q.id)).map((q) => q.id);

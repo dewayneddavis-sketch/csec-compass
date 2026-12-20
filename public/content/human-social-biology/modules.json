@@ -4,9 +4,52 @@
         "title": "Living Organisms and the Environment",
         "lessons": [
             {
+                "id": "hsb-s1-1",
+                "title": "Characteristics of Living Organisms",
+                "content": "All living things share the same seven characteristics of living organisms. Students often remember them by the phrase MRS GREN: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion and Nutrition. Movement is any change of position or shape, from a whole animal walking to a shoot bending towards the light. Respiration is the chemical reaction in every cell that releases energy from food. Sensitivity is the ability to detect and respond to changes in the surroundings. Growth is a permanent increase in size and mass. Reproduction is the making of new individuals so that the species continues. Excretion is the removal of the waste products of metabolism. Nutrition is taking in the raw materials needed for energy, growth and repair.\n\nEach characteristic must be present for something to be called living. A flame moves, grows and uses oxygen, but it has no cells, it does not reproduce and it cannot respond to its surroundings, so it is not alive. A virus can reproduce only inside a living cell and has no metabolism of its own, so most biologists do not class it as living. When you study a specimen you look for all seven features together: a thing that respires, excretes and grows is alive, while one that only moves or gets bigger may not be.\n\nThe seven characteristics also explain why living things need body parts such as lungs, kidneys and eyes. Nutrition calls for a gut to break food down, respiration needs lungs or gills, excretion needs kidneys, and sensitivity needs sense receptors and a nervous system. In the CSEC Human and Social Biology exam you should name all seven characteristics and give a clear example of each one. Understanding the characteristics of living organisms is the starting point for the rest of the syllabus, because every other topic describes how living things stay alive.",
+                "objectives": [
+                    "Name the seven characteristics of living organisms",
+                    "Give an example of each characteristic in a living thing",
+                    "Explain why an object that only moves or grows may not be alive"
+                ],
+                "concepts": [
+                    "Movement",
+                    "Respiration",
+                    "Sensitivity",
+                    "Growth",
+                    "Reproduction",
+                    "Excretion",
+                    "Nutrition"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Characteristics of Living Organisms: Match each life process to what it does."
+                }
+            },
+            {
+                "id": "hsb-s1-2",
+                "title": "Unspecialised Cells and Microbes",
+                "content": "Not every cell in a living thing has taken on a particular job. Unspecialised cells are cells that have not yet become adapted for one role: they can divide, and the new cells can develop into several different kinds of specialised cells. In animals, unspecialised cells are found in the early embryo and in small numbers in tissues such as the bone marrow, where they supply new blood cells. In plants they sit in the growing tips of roots and shoots, where they divide to make new cells.\n\nMicrobes, or microorganisms, are life forms too small to see without a lens: most are living cells, though a virus is not a cell and most biologists do not count it as living. The main groups are bacteria, viruses, fungi and protozoa. Bacteria are single cells with no nucleus: their genetic material lies loose in the cytoplasm, and they reproduce by splitting in two. Viruses are not cells at all. A virus is a piece of genetic material inside a protein coat, and it can reproduce only inside a living cell, which it damages. Fungi include single-celled yeasts and moulds built from threads, and they reproduce by spores. Protozoa are single-celled animal-like organisms, such as Amoeba, that move themselves and feed on other small particles.\n\nUnspecialised cells and microbes matter for health in different ways. Worn-out tissue can be replaced by unspecialised cells that divide and then become specialised, which is one reason the bone marrow keeps making new blood cells. Many microbes are useful as well: bacteria living in the large intestine produce vitamins and help to keep harmful microbes in check, and yeasts are used in baking and brewing. In the CSEC Human and Social Biology exam you should be able to name the groups of microbes, say which are cells and which are not, and explain why an unspecialised cell can become any one of several specialised kinds. Understanding unspecialised cells and microbes prepares you to study how the body defends itself.",
+                "objectives": [
+                    "Explain what an unspecialised cell is and where it is found",
+                    "Name the main groups of microbes and state which of them are not cells"
+                ],
+                "concepts": [
+                    "Unspecialised cells",
+                    "Bacteria",
+                    "Viruses",
+                    "Fungi",
+                    "Protozoa"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Unspecialised Cells and Microbes: Sort each example as an unspecialised cell or a microbe."
+                }
+            },
+            {
                 "id": "hsb-l2-1",
                 "title": "Cell Structure and Function",
-                "content": "The cell is the basic unit of life. All living organisms are made of one or more cells. Eukaryotic cells, such as those in humans, contain specialised structures called 'organelles' that perform specific tasks. Key organelles include the 'Nucleus' (which contains genetic material), 'Mitochondria' (the site of energy production), 'Ribosomes' (where proteins are made), and the 'Cell Membrane' (which controls what enters and leaves the cell).\n\nThe human body contains many 'specialised cells' that are adapted for specific functions. For example, red blood cells are disc-shaped and lack a nucleus to maximise oxygen transport; sperm cells have a tail for swimming; and nerve cells are long and thin to transmit electrical signals over distances. Groups of similar cells working together form 'tissues,' and different tissues work together to form 'organs.'\n\nIn the CSEC HSB exam, you must be able to identify organelles in plant and animal cells and relate their structure to their function. You will also learn about the different levels of organisation in the body, from cells to tissues, organs, and systems. Understanding cell biology is the foundation for all other topics in human and social biology. Plant cells carry the same basic parts, but they also have a cell wall of cellulose outside the cell membrane, green chloroplasts, and a large central vacuole that animal cells do not have.",
+                "content": "The cell is the basic unit of life. All living organisms are made of one or more cells. Eukaryotic cells, such as those in humans, contain specialised structures called 'organelles' that perform specific tasks. Key organelles include the 'Nucleus' (which contains genetic material), 'Mitochondria' (the site of energy production), 'Ribosomes' (where proteins are made), and the 'Cell Membrane' (which controls what enters and leaves the cell).\n\nThe human body contains many 'specialised cells' that are adapted for specific functions. For example, red blood cells are disc-shaped and lack a nucleus to maximise oxygen transport; sperm cells have a tail for swimming; and nerve cells are long and thin to transmit electrical signals over distances. Groups of similar cells working together form 'tissues,' and different tissues work together to form 'organs.' The way a cell becomes adapted for one particular job is called cell specialisation, and the levels of organisation build from cells to tissues, organs, organ systems and finally the whole organism.\n\nIn the CSEC HSB exam, you must be able to identify organelles in plant and animal cells and relate their structure to their function. You will also learn about the different levels of organisation in the body, from cells to tissues, organs, and systems. Understanding cell biology is the foundation for all other topics in human and social biology. Plant cells carry the same basic parts, but they also have a cell wall of cellulose outside the cell membrane, green chloroplasts, and a large central vacuole that animal cells do not have.",
                 "objectives": [
                     "Identify organelles in plant and animal cells",
                     "Relate cell structure to function"
@@ -35,6 +78,49 @@
                         "caption": "Similar cells working together form a tissue; different tissues form an organ."
                     }
                 ]
+            },
+            {
+                "id": "hsb-s1-3",
+                "title": "Passive and Active Transport",
+                "content": "Substances must move into and out of every cell, and they cross the cell membrane in one of two ways: passive transport or active transport. Passive transport needs no energy from the cell. Diffusion and osmosis are passive: particles move down a concentration gradient, from where they are in higher concentration to where they are in lower concentration, until they are spread evenly. Oxygen diffusing from the air sacs of the lungs into the blood, and carbon dioxide diffusing out of a respiring cell, are both examples of passive transport. Osmosis, the movement of water through a partially permeable membrane, is passive too.\n\nActive transport works the other way. Here the cell uses energy from respiration to carry a substance across the membrane against its concentration gradient, from a lower concentration to a higher one. Carrier proteins in the membrane pick up the substance and pass it through, and the energy released by respiration drives the move. Root hair cells take in mineral ions from the soil by active transport, even though the soil solution is more dilute than the sap inside the cell. Cells lining the small intestine absorb glucose and amino acids by active transport, and kidney tubule cells use it to reabsorb glucose from the filtrate back into the blood.\n\nThe difference between the two is worth remembering as three questions: is energy used, which way does the substance go, and what carries it? Passive transport goes down a concentration gradient and costs nothing; active transport goes up the gradient and costs energy. Both depend on a membrane that is partially permeable and on proteins embedded in it. In the CSEC Human and Social Biology exam you should be able to look at an example, such as oxygen entering the blood or mineral ions entering a root hair cell, and say which kind of transport it is and why. Understanding passive and active transport explains how cells feed themselves and get rid of waste.",
+                "objectives": [
+                    "Distinguish passive transport from active transport",
+                    "Give an example of each kind of transport in the human body"
+                ],
+                "concepts": [
+                    "Passive transport",
+                    "Active transport",
+                    "Diffusion",
+                    "Osmosis",
+                    "Concentration gradient",
+                    "Carrier proteins"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Passive and Active Transport: Sort each example as passive transport or active transport."
+                }
+            },
+            {
+                "id": "hsb-s1-4",
+                "title": "Osmosis and Diffusion Investigations",
+                "content": "Osmosis and diffusion can be studied with simple apparatus. In the potato investigation, a potato is cut into cylinders of equal length and diameter. Each cylinder is blotted dry, weighed, and its starting mass recorded. One cylinder is placed in distilled water, a second in a dilute sugar solution, and a third in a concentrated sugar solution, all at the same temperature and for the same length of time. Afterwards the cylinders are removed, blotted dry and weighed again. The change in mass shows the direction in which water has moved.\n\nThe results are explained by osmosis across the partially permeable membranes of the potato cells. A cylinder in distilled water gains water and becomes firm and heavier, because water enters the cells by osmosis: the solution inside the cells is more concentrated than the water outside. A cylinder in the concentrated sugar solution loses water and becomes limp and lighter, because water leaves the cells by osmosis. The cylinder in the dilute solution changes little, because the two solutions are close in concentration. A length of Visking tubing works in the same way: tied at both ends, filled with concentrated sugar solution, blotted, weighed and placed in water, it swells and gains mass as water moves in by osmosis. Plotting a graph of the percentage change in mass against the concentration of the solution lets you estimate the concentration at which a cylinder would not change mass at all.\n\nDiffusion investigations work in the same spirit. A crystal of coloured solute, such as potassium permanganate, is dropped into a beaker of water. The colour begins as a small patch and spreads through the water by diffusion, from the region of high concentration to the region of low concentration, until it is evenly distributed. If you set up two beakers, one of cold water and one of warm water, and add the same crystal to each at the same moment, the colour spreads faster in the warm water because the particles have more kinetic energy and move faster. In both investigations the independent variable is the one you change (the concentration of the solution, or the temperature), the dependent variable is the one you measure (change in mass, or the time taken for the colour to spread evenly), and every other variable is kept the same as a fair test. The exam may ask you to describe a control, give a reason for each result, or suggest how to make the readings more reliable by repeating them and cutting the cylinders to the same size. Understanding osmosis and diffusion investigations turns the membrane theory into evidence you can collect yourself.",
+                "objectives": [
+                    "Describe an investigation of osmosis using potato cylinders or Visking tubing",
+                    "Explain the results of a diffusion investigation in cold and warm water",
+                    "Identify the independent variable, the dependent variable and the control in each investigation"
+                ],
+                "concepts": [
+                    "Osmosis investigation",
+                    "Diffusion investigation",
+                    "Potato cylinders",
+                    "Visking tubing",
+                    "Fair test",
+                    "Control"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Osmosis and Diffusion Investigations: Arrange the steps of the potato osmosis investigation in order."
+                }
             }
         ]
     },
