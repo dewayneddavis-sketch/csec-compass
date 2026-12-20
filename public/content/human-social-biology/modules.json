@@ -121,6 +121,71 @@
                     "type": "interactive-pathway",
                     "description": "Osmosis and Diffusion Investigations: Arrange the steps of the potato osmosis investigation in order."
                 }
+            },
+            {
+                "id": "hsb-s1-5",
+                "title": "Photosynthesis Process",
+                "content": "Photosynthesis is the process by which a green plant makes its own food. It takes place in the chloroplasts, the small green parts of the cells of the leaf, where the pigment chlorophyll absorbs energy from sunlight. Carbon dioxide reaches the leaf from the air through the stomata, and water reaches it from the soil, carried up the stem in the xylem. Using light energy trapped by chlorophyll, the plant combines carbon dioxide and water into glucose, and oxygen is released into the air. The word equation for the change is: carbon dioxide + water -> glucose + oxygen, in the presence of light and chlorophyll. Carbon dioxide and water are the raw materials, glucose is the food, and oxygen is the gas set free. At this level the word equation is what you should be able to write and read: the arrow stands for the change that light and chlorophyll make possible.\n\nThe glucose made in the leaf is used in three main ways. Some is used at once in respiration, releasing the energy the plant needs for growth and for taking in mineral ions from the soil. Some is built into new materials for growth: cellulose for new cell walls and, together with mineral ions, proteins and other substances for new cells. The rest is changed into starch and stored in the leaves, roots, tubers, grains or seeds, to be turned back into glucose when it is needed. Glucose is also changed into sucrose, the sugar carried in the phloem to growing parts and to storage tissues. Because starch is the form in which food is stored in a leaf, a leaf that has been making glucose can be shown to contain starch.\n\nThe rate of photosynthesis is held back by whichever of its conditions is in shortest supply. Such a factor is called a limiting factor, and the three you need to know are light intensity, carbon dioxide concentration and temperature. As the light intensity increases, the rate increases until the leaf has as much light as it can use. Raising the carbon dioxide concentration around the plant also increases the rate, up to a point. Temperature acts on the enzymes that join the raw materials together: the rate rises as the temperature rises, but if the leaf becomes too hot the enzymes are denatured and the rate falls. A grower can use these ideas in a glasshouse by raising the carbon dioxide level and keeping the plants at a suitable temperature, so that they grow faster and yield more. At night photosynthesis stops for want of light, but respiration in the plant carries on, taking in oxygen and giving out carbon dioxide all the time. In the CSEC Human and Social Biology exam you should be able to write the word equation, say where the process happens and name the factors that limit its rate.",
+                "objectives": [
+                    "State the word equation for photosynthesis and say where in the leaf it takes place",
+                    "Describe what the glucose made in photosynthesis is used for",
+                    "Explain how light intensity, carbon dioxide concentration and temperature limit the rate of photosynthesis"
+                ],
+                "concepts": [
+                    "Photosynthesis",
+                    "Chlorophyll",
+                    "Chloroplasts",
+                    "Word equation",
+                    "Limiting factors",
+                    "Storage as starch"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Photosynthesis Process: Match each part of photosynthesis to its job."
+                }
+            },
+            {
+                "id": "hsb-s1-6",
+                "title": "Starch Production Investigation",
+                "content": "The starch test is the investigation that shows a leaf makes starch when it is exposed to light. Because starch is made from the glucose produced in photosynthesis, the test shows where photosynthesis has taken place. The plant is prepared first: a potted plant is kept in complete darkness for two days so that its leaves use up the starch already stored in them. This step is called destarching, and it matters because any blue-black colour later must come from starch made during the experiment. Part of one leaf is then covered on both sides with foil, or a variegated leaf with green and white areas is used, and the plant is put in bright light for several hours. The covered part, or the white patch, cannot make starch because it receives no light, so it acts as the control.\n\nAfter several hours in the light the leaf is picked and tested. It is dropped into boiling water for about a minute, which kills the tissue and softens it. It is then put into a boiling tube of alcohol standing in a beaker of hot water; the alcohol must never be heated over a naked flame, because the vapour catches fire very easily. The hot alcohol dissolves out the chlorophyll, so the leaf loses its green colour and the result can be seen clearly. The pale leaf is washed in warm water, spread out on a white tile, and iodine solution is dripped over it.\n\nIodine solution is brown-orange; where starch is present it changes to blue-black. In the exposed part of the leaf the iodine turns blue-black, showing that starch has been made there. In the part that was covered with foil, or in the white part of a variegated leaf, the iodine stays brown-orange, showing that no starch was made. A leaf taken from the same plant before it was put in the light also stays brown-orange, which is what a destarched leaf should do. The conclusion of the investigation is that starch production in a leaf requires light: the leaf made and stored starch in the light, and the control part that received no light did not. The iodine stain is the evidence, and the fair test relies on destarching the plant first and on treating the covered and exposed parts of the same leaf in exactly the same way.",
+                "objectives": [
+                    "Describe how to destarch a plant and test a leaf for starch",
+                    "Describe how chlorophyll is removed from a leaf and explain why a water bath is used",
+                    "State the conclusion of the starch production investigation and explain the role of the control"
+                ],
+                "concepts": [
+                    "Starch test",
+                    "Destarching",
+                    "Water bath",
+                    "Iodine solution",
+                    "Blue-black colour",
+                    "Control"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Starch Production Investigation: Arrange the steps of the starch test in order."
+                }
+            },
+            {
+                "id": "hsb-s1-7",
+                "title": "Organism Dependence on Plants",
+                "content": "Animals, including humans, cannot make their own food; they depend on green plants for it. An animal that eats leaves, fruits, seeds, roots or tubers takes in the carbohydrates, fats, proteins, vitamins and minerals that the plant made and stored. An animal that eats another animal is still depending on plants indirectly, because the animal it eats could not exist without them. The dependence of organisms on plants begins here: all the energy in the food of an animal was first gathered from sunlight by a plant.\n\nPlants supply animals with more than food. They release oxygen into the air as they make their food, and animals need that oxygen for respiration. Leaves and twigs are used by birds and other animals to build nests, trees give shelter and shade, and hedges and forests are places where animals find cover. Humans depend on plants for raw materials: timber for building and furniture, cotton and flax for cloth, and rubber, oils, dyes and paper. Many medicines also come from plants. Quinine, used to treat malaria, comes from the bark of the cinchona tree, and morphine, a strong pain-killer, comes from the opium poppy.\n\nPlants depend on animals just as surely. Animals breathe out carbon dioxide, and that carbon dioxide is one of the raw materials a plant needs to make its food. Many flowering plants need animals for pollination: insects, birds and bats visit flowers to feed on nectar and carry pollen from one flower to another, so that the plant can make seeds. Other plants depend on animals for seed dispersal, when a fruit is eaten and its seeds are dropped elsewhere, or when a hooked seed is carried away on an animal's fur. When plants and animals die, decomposers such as bacteria and fungi break down the dead remains, and this decay returns minerals to the soil, where the roots absorb them to make new plant tissue.\n\nThis give-and-take is why the living things in a habitat need one another. A forest cut down removes the animals' food and shelter as well as their source of oxygen, and the soil loses the minerals that decay used to return to it. In the CSEC Human and Social Biology exam you may be asked to give examples of how organisms depend on plants and how plants depend on animals; give a reason with each example. Understanding the dependence of organisms on plants is the first step towards understanding how energy and materials pass between living things.",
+                "objectives": [
+                    "Describe how animals and humans depend on plants for food, oxygen, shelter, raw materials and medicines",
+                    "Describe how plants depend on animals for carbon dioxide, pollination, seed dispersal and minerals returned by decay"
+                ],
+                "concepts": [
+                    "Dependence of organisms on plants",
+                    "Food and oxygen",
+                    "Shelter and raw materials",
+                    "Medicines from plants",
+                    "Pollination and seed dispersal",
+                    "Decay returning minerals"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Organism Dependence on Plants: Sort each example as the dependence of animals on plants or of plants on animals."
+                }
             }
         ]
     },
