@@ -143,6 +143,10 @@ export const BUILT_AFTER_REHOME = {
   // built by slice A2 (hsb-slice-a2-brief.md): Section A topics 8-10, Photosynthesis Process,
   // Starch Production Investigation and Organism Dependence on Plants, appended after hsb-s1-4.
   "hsb-s1-5": 1, "hsb-s1-6": 1, "hsb-s1-7": 1,
+  // built by slice A3 (hsb-slice-a3-brief.md): Section A topics 11-13, Food Chains and Food Webs,
+  // Constructing Food Chains and Webs and Carbon Cycle and Global Warming, appended after hsb-s1-7.
+  // This closes Section A: 13 of 13 taught by name.
+  "hsb-s1-8": 1, "hsb-s1-9": 1, "hsb-s1-10": 1,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -165,12 +169,14 @@ export const ZERO_BY_NAME_PIN = [
 export const TAUGHT_BY_NAME_PIN = [
   "Biodegradable and Non-Biodegradable",
   "Cancers",
+  "Carbon Cycle and Global Warming",
   "Causes of Pollution",
   "Cell Specialisation and Organisation",
   "Characteristics of Living Organisms",
   "Cell Structures and Organelles",
   "Chronic and Lifestyle Diseases",
   "Circulatory Structures and Blood Pressure",
+  "Constructing Food Chains and Webs",
   "DNA, Chromosomes, Genes and Alleles",
   "Digestive Enzymes",
   "Disease Classification",
@@ -179,6 +185,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Endocrine System and Hormones",
   "Environmental Pollutants",
   "Excretion and Excretory Organs",
+  "Food Chains and Food Webs",
   "Gaseous Exchange and Cellular Respiration",
   "Genetic Engineering",
   "Genetic and Environmental Variation",
@@ -654,7 +661,8 @@ function runChecks(st) {
       : r.mentionedElsewhere.length
         ? `mentioned in ${[...new Set(r.mentionedElsewhere.map((m) => `${m.sectionId} by ${m.lessonId} (${m.present.join("+")})`))].join(", ")} — never taught by name there`
         : "no word of it in any other section";
-    note(`  "${r.title}" (section ${r.section} ${r.sectionId}) reads ${r.reading} — ${elsewhere} — NOT covered for its own section`);
+    note(`  "${r.title}" (section ${r.section} ${r.sectionId}) reads ${r.reading} — ${elsewhere} — `
+      + (r.reading === "taught-by-name" ? `covered for its own section by ${r.carrier}` : "NOT covered for its own section"));
   }
   const rep = rows.find((r) => r.title === REPRESENTING_HEREDITY_DATA);
   if (rep) {
