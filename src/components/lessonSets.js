@@ -1895,6 +1895,48 @@ export const lessonSets = {
         { id: "os5", label: "Calculate the percentage change in mass and compare the cylinders", order: 5 },
       ],
     },
+    "hsb-s1-5": {
+      title: "Photosynthesis Process",
+      subtitle: "Match each part of photosynthesis to its job.",
+      kind: "match",
+      pairs: [
+        { id: "ph1", target: "The green pigment that absorbs light energy", label: "Chlorophyll" },
+        { id: "ph2", target: "The green parts of a leaf cell where the change takes place", label: "Chloroplasts" },
+        { id: "ph3", target: "Taken in from the air through the stomata of the leaf", label: "Carbon dioxide" },
+        { id: "ph4", target: "Taken up from the soil by the roots and carried to the leaf", label: "Water" },
+        { id: "ph5", target: "The food the plant builds from the two raw materials", label: "Glucose" },
+        { id: "ph6", target: "The gas set free into the air", label: "Oxygen" },
+      ],
+    },
+    "hsb-s1-6": {
+      title: "Starch Production Investigation",
+      subtitle: "Arrange the steps of the starch test in order.",
+      kind: "order",
+      items: [
+        { id: "st1", label: "Keep the potted plant in the dark for two days to destarch the leaves", order: 1 },
+        { id: "st2", label: "Cover part of one leaf with foil and put the plant in bright light for several hours", order: 2 },
+        { id: "st3", label: "Drop the picked leaf into boiling water to kill the tissue and soften it", order: 3 },
+        { id: "st4", label: "Heat the leaf in alcohol in a hot water bath until the chlorophyll is removed", order: 4 },
+        { id: "st5", label: "Wash the pale leaf in warm water, spread it on a white tile and add iodine solution", order: 5 },
+        { id: "st6", label: "Read the result: blue-black where starch is present, brown-orange where it is absent", order: 6 },
+      ],
+    },
+    "hsb-s1-7": {
+      title: "Organism Dependence on Plants",
+      subtitle: "Sort each example as the dependence of animals on plants or of plants on animals.",
+      kind: "sort",
+      categories: [ { id: "an", label: "Animals depend on plants" }, { id: "pl", label: "Plants depend on animals" } ],
+      items: [
+        { id: "dp1", label: "Food: eating leaves, fruits, seeds, roots and tubers", category: "an" },
+        { id: "dp2", label: "Oxygen released into the air as green plants make their food", category: "an" },
+        { id: "dp3", label: "Shelter, shade and nesting places in trees and hedges", category: "an" },
+        { id: "dp4", label: "Medicines, timber, cotton and rubber obtained from plants", category: "an" },
+        { id: "dp5", label: "Carbon dioxide breathed out by animals and used to make food", category: "pl" },
+        { id: "dp6", label: "Pollination: insects, birds and bats carry pollen from flower to flower", category: "pl" },
+        { id: "dp7", label: "Seed dispersal: animals carry fruits away or seeds cling to fur", category: "pl" },
+        { id: "dp8", label: "Decay: decomposers return minerals from dead animals to the soil", category: "pl" },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH
