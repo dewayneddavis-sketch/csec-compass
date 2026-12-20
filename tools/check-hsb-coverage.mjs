@@ -152,11 +152,11 @@ export const BUILT_AFTER_REHOME = {
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
 // Not a waiver list: nothing here is excused from an assertion. The set is asserted in both
 // directions, so it can only shrink, and shrinking it is the whole point of the slices that follow.
-// Filled from this harness's own first run.
+// Filled from this harness's own first run. Slice B1 deepened hsb-l3-4 to name Deficiency Diseases
+// and Food Tests, so it has left this set (6 -> 5).
 export const ZERO_BY_NAME_PIN = [
   "hsb-l1-1",
   "hsb-l1-6",
-  "hsb-l3-4",
   "hsb-l4-2",
   "hsb-l6-1",
   "hsb-l7-3",
@@ -165,8 +165,10 @@ export const ZERO_BY_NAME_PIN = [
 // The starting line: the owner topics carried by name today (slice 1, the re-home). Pinned as a
 // SET, not a count — a count cannot tell a lost topic from a gained one, and this pin must fail
 // loudly in both directions. Filled from this harness's own first run; updated by the slice that
-// moves a number, never by hand-editing the matcher.
+// moves a number, never by hand-editing the matcher. Slice B1 deepened four Section B carriers
+// (hsb-l3-1, hsb-l3-2, hsb-l3-3, hsb-l3-4) and named six more topics: 46 -> 52.
 export const TAUGHT_BY_NAME_PIN = [
+  "Balanced Diet, Malnutrition, and BMI",
   "Biodegradable and Non-Biodegradable",
   "Cancers",
   "Carbon Cycle and Global Warming",
@@ -178,7 +180,10 @@ export const TAUGHT_BY_NAME_PIN = [
   "Circulatory Structures and Blood Pressure",
   "Constructing Food Chains and Webs",
   "DNA, Chromosomes, Genes and Alleles",
+  "Deficiency Diseases and Food Tests",
+  "Digestion, Absorption, and Assimilation",
   "Digestive Enzymes",
+  "Digestive System Structures and Functions",
   "Disease Classification",
   "Effects of Pollutants",
   "Egestion and Excretion",
@@ -191,6 +196,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Genetic and Environmental Variation",
   "HIV/AIDS",
   "Impact on Water Supplies",
+  "Macronutrients and Micronutrients",
   "Meiosis",
   "Menstrual Cycle and Birth Process",
   "Mitosis",
@@ -209,6 +215,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Starch Production Investigation",
   "Teeth Structure and Function",
   "The Water Cycle",
+  "Tooth Decay and Oral Hygiene",
   "Transport System and Blood Components",
   "Unspecialised Cells and Microbes",
   "Vectors and Health",
