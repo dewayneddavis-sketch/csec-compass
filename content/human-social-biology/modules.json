@@ -602,6 +602,79 @@
                     "type": "interactive-pathway",
                     "description": "Blood Groups and Clotting: Arrange the steps of clotting in order, from a damaged vessel to a sealed wound."
                 }
+            },
+            {
+                "id": "hsb-s2-4",
+                "title": "Heart Diseases and Lymphatic System",
+                "content": "Heart Diseases and Lymphatic System looks at two things: what goes wrong with the heart when its own blood supply is reduced, and the lymphatic system, the network of vessels and nodes that returns fluid to the blood and defends the body against microbes.\n\nThe heart muscle is supplied with blood and oxygen by the coronary arteries, which run over the surface of the heart. In coronary heart disease the coronary arteries become narrowed by fatty deposits, mainly cholesterol, on their inner walls. The narrowed artery carries less blood, so the heart muscle it supplies receives less oxygen. When the heart muscle has to work harder, for example during exercise or under stress, it cannot get enough oxygen and the person feels pain or tightness in the chest; this is called angina. If a coronary artery becomes completely blocked by a blood clot that forms on the fatty deposit, the part of the heart muscle it supplies is left without oxygen and dies. This is a heart attack, also called coronary thrombosis or myocardial infarction. A heart attack is a medical emergency.\n\nHigh blood pressure, also called hypertension, means the pressure of the blood in the arteries is always higher than it should be. It puts a strain on the heart and damages the walls of the arteries, and it raises the risk of a heart attack and of a stroke, in which the blood supply to part of the brain is cut off. Some of the things that raise the risk of heart disease can be changed: a diet high in fat and cholesterol, smoking, high blood pressure, obesity, lack of exercise and stress. Others cannot be changed: getting older, and a family history of heart disease. A person can reduce the risk by eating less fat and more fruit and vegetables, not smoking, keeping to a healthy weight, taking regular exercise and having their blood pressure checked and treated if it is high.\n\nThe lymphatic system is the other part of this topic. Tissue fluid is the fluid that bathes the cells of the body, and most of it returns to the blood through the walls of the capillaries; the rest drains into lymph vessels and is then called lymph. Lymph is a clear, pale fluid that carries white blood cells called lymphocytes and no red blood cells. Lymph vessels have thin walls and valves, and they carry the lymph back to the blood, joining the veins near the neck and shoulder. Lymph vessels pass through lymph nodes (glands), which filter the lymph and contain lymphocytes that make antibodies and destroy microbes, so the lymph is cleaned before it returns to the blood.\n\nThe lymphatic system also has a part in the intake of fat. In the small intestine the fats that have been taken up by the villi pass into lymph vessels called lacteals inside the villi, and are carried in the lymph back to the blood. Two more lymph organs are the spleen, which lies in the upper left part of the abdomen and helps to filter the blood and store lymphocytes, and the thymus, a gland in the chest in which some lymphocytes mature.\n\nIn the CSEC Human and Social Biology exam you should be able to explain how coronary heart disease and a heart attack happen, name the risk factors for heart disease and say how the risk can be reduced, and describe how the lymphatic system returns lymph to the blood, filters it in the lymph nodes, and carries fat from the small intestine to the blood.",
+                "objectives": [
+                    "Explain how narrowed coronary arteries cause angina and how a blocked coronary artery causes a heart attack",
+                    "Describe high blood pressure and stroke as damage to the heart and blood vessels",
+                    "Name the risk factors for heart disease that can and cannot be changed, and how the risk is reduced",
+                    "Describe how the lymphatic system returns lymph to the blood and filters it in the lymph nodes",
+                    "State the part played by the lacteals, spleen and thymus in the lymphatic system"
+                ],
+                "concepts": [
+                    "Coronary heart disease",
+                    "Angina and heart attack",
+                    "High blood pressure and stroke",
+                    "Risk factors for heart disease",
+                    "Lymph, lymph vessels and lymph nodes",
+                    "Lacteals and the villi",
+                    "Spleen and thymus"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Heart Diseases and Lymphatic System: Match each term for heart disease or the lymphatic system to what it means."
+                }
+            },
+            {
+                "id": "hsb-s2-5",
+                "title": "Skeletal System Adverse Factors",
+                "content": "Skeletal System Adverse Factors looks at the things that harm the skeletal system and at how the bones and joints can be kept healthy. The bones of a growing child are built from calcium and protein, and vitamin D is needed for calcium to be taken into the bones, so the diet matters to the skeleton at every age.\n\nA diet short of calcium, vitamin D or protein weakens the bones. In children a shortage of vitamin D causes rickets: the leg bones are soft and bend under the weight of the body, so the legs become bowed. In adults a shortage of vitamin D causes osteomalacia, in which the bones become soft and painful. In osteoporosis the bone loses mass and becomes thin and brittle, so it breaks easily, especially the wrist, the hip and the bones of the spine. Osteoporosis is most common in older women after the menopause, when the level of oestrogen falls and bone is lost faster than it is built. A lack of weight-bearing exercise, such as walking, running or jumping, also weakens the bones, because bone is built up in response to the pull of the muscles on it.\n\nThe skeleton can also be damaged by injury. A fracture is a crack or a break in a bone. A sprain is an injury to a ligament, the strong band that holds a joint together, when the joint is twisted further than it should go. In a dislocation the end of a bone is pulled out of its place in the joint. Cartilage is the smooth material that covers the ends of the bones in a joint, and it can be torn by a sudden twist or a heavy blow. Poor posture, and carrying heavy loads, put uneven strain on the spine and on the joints and can lead to back pain.\n\nJoints wear out with age and with heavy use. In osteoarthritis the cartilage at the ends of the bones becomes thin and rough, so the bones rub against each other and the joint becomes stiff and painful. In rheumatoid arthritis the joints become inflamed and swollen, and the joints of the hands and feet are often affected first; it happens when the body's defences attack its own joints. Being overweight adds to the strain on the hip and knee joints and makes osteoarthritis more likely.\n\nThe adverse factors can be reduced. Eating a diet with enough calcium, vitamin D and protein helps to build and keep strong bones; milk, cheese, yoghurt, green leafy vegetables and small fish eaten with their bones are good sources of calcium, and vitamin D is made in the skin when the skin is exposed to sunlight. Regular weight-bearing exercise, such as walking, running and games, builds bone and strengthens the joints. Good posture, bending the knees when lifting a heavy load, and wearing the right protective equipment in sport all help to prevent injury.\n\nIn the CSEC Human and Social Biology exam you should be able to name the adverse factors that harm the skeletal system, explain how a shortage of calcium or vitamin D causes rickets, osteomalacia and osteoporosis, describe the common injuries of bones, ligaments, cartilage and joints, and state how the skeleton can be kept healthy.",
+                "objectives": [
+                    "Explain how a diet short of calcium, vitamin D or protein causes rickets, osteomalacia and osteoporosis",
+                    "Describe how lack of weight-bearing exercise, poor posture and heavy loads harm the skeleton",
+                    "Describe fractures, sprains, dislocations and torn cartilage, and the wear of osteoarthritis and rheumatoid arthritis",
+                    "State how calcium, vitamin D, exercise, good posture and safety in sport keep the skeleton healthy"
+                ],
+                "concepts": [
+                    "Rickets and osteomalacia",
+                    "Osteoporosis",
+                    "Weight-bearing exercise",
+                    "Fracture, sprain and dislocation",
+                    "Torn cartilage",
+                    "Osteoarthritis and rheumatoid arthritis",
+                    "Prevention and good posture"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Skeletal System Adverse Factors: Sort each item as harming the skeletal system or protecting it."
+                }
+            },
+            {
+                "id": "hsb-s2-6",
+                "title": "Nervous System Fundamentals",
+                "content": "Nervous System Fundamentals introduces the system that lets the body detect changes around it and respond to them quickly. The nervous system has two parts. The central nervous system is the brain and the spinal cord, and it is where impulses are sorted and decisions are made. The peripheral nervous system is the nerves that run from the brain and the spinal cord to the rest of the body: the cranial nerves, which come from the brain, and the spinal nerves, which come from the spinal cord.\n\nThe nervous system has three jobs: to detect stimuli (changes in the surroundings or inside the body), to carry impulses from one place to another, and to coordinate the body's responses. A stimulus is a change that a receptor detects, and the receptor turns it into an impulse, an electrical message that travels along a neurone.\n\nThe nerve cell, or neurone, is the unit of the nervous system. A neurone has a cell body, which contains the nucleus; dendrites, which are short branches that receive impulses and carry them towards the cell body; and an axon, which is one long fibre that carries the impulse away from the cell body towards the next cell. Around most axons there is a myelin sheath, a fatty covering that insulates the axon and speeds up the impulse as it travels along it. There are three kinds of neurone: sensory neurones, which carry impulses from the receptors in the skin and other parts of the body towards the central nervous system; relay neurones (also called intermediate neurones), which are found inside the central nervous system and pass the impulse from one neurone to another; and motor neurones, which carry impulses from the central nervous system to the muscles and glands, so that the body can respond.\n\nA nerve impulse travels along a neurone as a wave of electrical change, and passes from one neurone to the next across a small gap called a synapse. The impulse cannot jump the gap. When the impulse reaches the end of the axon, the axon releases chemicals into the synapse; these chemicals spread across the gap and are picked up by the dendrites of the next neurone, which starts a new impulse.\n\nThe brain is the largest part of the central nervous system. Its main parts are the cerebrum, the cerebellum and the medulla. The cerebrum is the largest part; it receives impulses from the receptors and is the seat of thinking, memory, learning and language. The cerebellum lies below the back of the cerebrum and coordinates the muscles so that movements are smooth and steady, and it helps to keep the body upright. The medulla is at the base of the brain, where it joins the spinal cord; it runs the things the body does without being told, setting the rate of the heartbeat and of breathing, and the widening and narrowing of the blood vessels.\n\nIn the CSEC Human and Social Biology exam you should be able to name the two parts of the nervous system and what each is made of, describe the parts of a neurone and the three kinds of neurone, explain how an impulse crosses a synapse, and state the main parts of the brain and what each does.",
+                "objectives": [
+                    "Name the central and peripheral nervous systems and state what each is made of",
+                    "State the three jobs of the nervous system",
+                    "Describe the cell body, dendrites, axon and myelin sheath of a neurone, and the sensory, relay and motor kinds",
+                    "Explain how an impulse passes from one neurone to the next across a synapse",
+                    "State the cerebrum, cerebellum and medulla and what each does"
+                ],
+                "concepts": [
+                    "Central nervous system",
+                    "Peripheral nervous system",
+                    "Neurone: cell body, dendrites, axon, myelin sheath",
+                    "Sensory, relay and motor neurones",
+                    "Synapse",
+                    "Cerebrum, cerebellum and medulla"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Nervous System Fundamentals: Arrange the path of a nerve impulse in order, from the dendrites of one neurone to the next."
+                }
             }
         ]
     },

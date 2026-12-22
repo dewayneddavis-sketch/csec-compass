@@ -150,6 +150,9 @@ export const BUILT_AFTER_REHOME = {
   // built by slice B3 (hsb-slice-b3-brief.md): Section B topics 1-3, Nutritional Data Representation,
   // Respiratory Health and Data Analysis and Blood Groups and Clotting, appended after hsb-l6-3.
   "hsb-s2-1": 2, "hsb-s2-2": 2, "hsb-s2-3": 2,
+  // built by slice B4 (hsb-slice-b4-brief.md): Section B topics 4-6, Heart Diseases and Lymphatic
+  // System, Skeletal System Adverse Factors and Nervous System Fundamentals, appended after hsb-s2-3.
+  "hsb-s2-4": 2, "hsb-s2-5": 2, "hsb-s2-6": 2,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -160,7 +163,8 @@ export const BUILT_AFTER_REHOME = {
 // System Structure and Function, Connective Tissues and Joints and Muscular System and Locomotion,
 // so it has left this set too (5 -> 4). Slice B3 built three new Section B lessons (hsb-s2-1,
 // hsb-s2-2, hsb-s2-3), each carrying its own topic by name, so none of them joins this set and the
-// pinned set stays the same four.
+// pinned set stays the same four. Slice B4 built hsb-s2-4, hsb-s2-5 and hsb-s2-6, each carrying its
+// own topic by name, so none of them joins this set either and the pinned set is still the same four.
 export const ZERO_BY_NAME_PIN = [
   "hsb-l1-6",
   "hsb-l4-2",
@@ -176,7 +180,9 @@ export const ZERO_BY_NAME_PIN = [
 // three carriers (hsb-l1-1, hsb-l1-2, hsb-l6-2) and named the last five Section B naming gaps:
 // 52 -> 57. Slice B3 built hsb-s2-1, hsb-s2-2 and hsb-s2-3 for three of the eight remaining Section B
 // topics (Nutritional Data Representation, Respiratory Health and Data Analysis, Blood Groups and
-// Clotting): 57 -> 60.
+// Clotting): 57 -> 60. Slice B4 built hsb-s2-4, hsb-s2-5 and hsb-s2-6 for the next three Section B
+// topics (Heart Diseases and Lymphatic System, Skeletal System Adverse Factors, Nervous System
+// Fundamentals): 60 -> 63.
 export const TAUGHT_BY_NAME_PIN = [
   "Balanced Diet, Malnutrition, and BMI",
   "Biodegradable and Non-Biodegradable",
@@ -207,6 +213,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Genetic Engineering",
   "Genetic and Environmental Variation",
   "HIV/AIDS",
+  "Heart Diseases and Lymphatic System",
   "Homeostasis and Regulation",
   "Impact on Water Supplies",
   "Macronutrients and Micronutrients",
@@ -216,6 +223,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Monohybrid Inheritance",
   "Muscular System and Locomotion",
   "Natural Selection",
+  "Nervous System Fundamentals",
   "Nutritional Data Representation",
   "Organism Dependence on Plants",
   "Osmosis and Diffusion Investigations",
@@ -228,6 +236,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Sense Organs and Eye Function",
   "Sewage Disposal Practices",
   "Sewage Treatment Methods",
+  "Skeletal System Adverse Factors",
   "Skeletal System Structure and Function",
   "Specialised Cells and Function",
   "Starch Production Investigation",
