@@ -675,6 +675,54 @@
                     "type": "interactive-pathway",
                     "description": "Nervous System Fundamentals: Arrange the path of a nerve impulse in order, from the dendrites of one neurone to the next."
                 }
+            },
+            {
+                "id": "hsb-s2-7",
+                "title": "Reflex and Voluntary Actions",
+                "content": "Reflex and Voluntary Actions compares the two ways the body answers a stimulus: a reflex action, which happens without you deciding anything, and a voluntary action, which you choose to make. Both are responses carried out by the nervous system, but they differ in how fast they are, who controls them, and whether they are inborn or learnt.\n\nA reflex action is an automatic, rapid, involuntary response to a stimulus. It is not under conscious control: you do not decide to make it, and once it has started you cannot stop it. The pathway the impulse follows is called a reflex arc.\n\nA reflex arc runs in one direction, in five steps. First, a receptor detects the stimulus and turns it into an impulse. Next, a sensory neurone carries the impulse to the spinal cord. Inside the spinal cord, a relay neurone (also called an intermediate neurone) passes the impulse on. A motor neurone then carries the impulse out to the effector. Last, the effector, which is a muscle or a gland, responds.\n\nTwo examples show the reflex arc at work. If you touch a hot object, receptors in the skin of your hand detect the heat; the impulse travels along a sensory neurone to the spinal cord, the relay neurone passes it to a motor neurone, and a muscle in your arm contracts and pulls your hand away. In the knee jerk, a tap just below the knee stretches the tendon, and the impulse runs through the spinal cord to the muscle at the front of the thigh, which contracts and makes the lower leg jerk forward.\n\nThe impulse is routed through the spinal cord so that the response is fast and protects the body from harm. The spinal cord also sends a copy of the impulse up to the brain, so the brain is informed afterwards; that is why, after touching a hot object, you feel the pain a moment later than you pull your hand away.\n\nA voluntary action is a response you choose to make under conscious control. The cerebrum decides what to do, and the impulse then travels down the spinal cord and along a motor neurone to the muscles that carry the movement out. Writing, walking, talking and picking something up are voluntary actions.\n\nThe two kinds can be compared in four ways. Speed: a reflex action is very fast, while a voluntary action is slower. Control: a reflex action is involuntary, while a voluntary action is under conscious control and can be stopped or changed at will. Pathway: a reflex arc passes through the spinal cord and the brain is informed afterwards, while a voluntary action starts in the cerebrum. Inborn or learnt: a reflex action is inborn and the same in everyone, while a voluntary action can be learnt and improved with practice.\n\nThe neurones that carry these impulses, and the small gap the impulse crosses between one neurone and the next, are described in the earlier lesson on how the nervous system is built. This lesson follows only the route each kind of response takes.\n\nIn the CSEC Human and Social Biology exam you should be able to define a reflex action and a voluntary action, list the parts of a reflex arc in order, give an example of each kind of action, and explain why a reflex action is faster than a voluntary action.",
+                "objectives": [
+                    "Define a reflex action and a voluntary action, and state how they differ",
+                    "List the parts of a reflex arc in the order the impulse travels through them",
+                    "Describe the hand-withdrawal reflex and the knee jerk as examples of reflex actions",
+                    "Explain why a reflex action is fast and why the brain is informed afterwards",
+                    "Describe how a voluntary action starts in the cerebrum and can be learnt or changed"
+                ],
+                "concepts": [
+                    "Reflex action",
+                    "Reflex arc: receptor, sensory neurone, relay neurone, motor neurone, effector",
+                    "Spinal cord routing and the brain informed afterwards",
+                    "Hand withdrawal from a hot object; knee jerk",
+                    "Voluntary action: decided in the cerebrum",
+                    "Reflex and voluntary actions compared: speed, control, pathway, inborn or learnt"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Reflex and Voluntary Actions: Arrange the steps of a reflex arc in order, from the stimulus to the response."
+                }
+            },
+            {
+                "id": "hsb-s2-8",
+                "title": "Reproduction Types and Systems",
+                "content": "Reproduction Types and Systems looks at how living things produce offspring and at the parts of the human reproductive systems. There are two types of reproduction: asexual reproduction and sexual reproduction. In asexual reproduction one parent is enough, while in sexual reproduction two parents are needed.\n\nIn asexual reproduction there is one parent, and no gametes (sex cells) are formed or fused. The offspring are identical to the parent: they are clones, carrying the same genetic material as the parent. Asexual reproduction is quick and needs only one organism, but it produces no variety.\n\nThere are several types of asexual reproduction. In binary fission a single-celled organism divides into two identical cells, which is how bacteria and Amoeba reproduce. In budding a small outgrowth grows on the parent and then breaks off to live on its own, as in yeast and Hydra. In spore formation the parent makes spores that are carried away and grow into new organisms, as in moulds and ferns. In plants, vegetative propagation uses runners, tubers, bulbs and cuttings to produce new plants identical to the parent.\n\nIn sexual reproduction there are two parents, a male and a female. The male produces male gametes called sperm, and the female produces female gametes called eggs. At fertilisation a sperm and an egg fuse to form a zygote, which divides and grows into a new individual. The offspring receives half of its genetic material from each parent, so the offspring vary: they are not identical to either parent or to each other.\n\nThe male reproductive system makes sperm and delivers it into the female. The testes make sperm and testosterone. Sperm leave each testis along the sperm duct (also called the vas deferens). The prostate gland and the seminal vesicles add fluid to the sperm to make semen. Semen passes along the urethra, which runs through the penis, and leaves the body through the penis.\n\nThe female reproductive system makes eggs, receives sperm and protects the developing young. The ovaries release eggs and make oestrogen and progesterone. Each oviduct (the Fallopian tube) carries an egg from an ovary towards the uterus, and the oviduct is the site of fertilisation. The uterus (the womb) is a muscular organ whose lining can receive a fertilised egg. The cervix is the narrow opening at the lower end of the uterus, and the vagina is the canal that receives the penis during sexual intercourse and leads to the outside of the body.\n\nAsexual and sexual reproduction differ in three ways. Number of parents: one in asexual reproduction, two in sexual reproduction. Gametes: none are needed in asexual reproduction, while sperm and egg fuse at fertilisation in sexual reproduction. Offspring: asexual reproduction gives offspring identical to the parent (clones), while sexual reproduction gives offspring that vary.\n\nIn the CSEC Human and Social Biology exam you should be able to describe the two types of reproduction and give examples of asexual reproduction in organisms and in plants, and name the parts of the male and female reproductive systems and state what each part does.",
+                "objectives": [
+                    "State the difference between asexual reproduction and sexual reproduction",
+                    "Describe binary fission, budding, spore formation and vegetative propagation with examples",
+                    "Explain how fertilisation in sexual reproduction produces offspring that vary",
+                    "Name the parts of the male reproductive system and state what each does",
+                    "Name the parts of the female reproductive system and state what each does"
+                ],
+                "concepts": [
+                    "Asexual reproduction: one parent, no gametes, clones",
+                    "Binary fission, budding, spore formation, vegetative propagation",
+                    "Sexual reproduction: sperm and egg fuse at fertilisation to form a zygote",
+                    "Male reproductive system: testes, sperm duct (vas deferens), prostate, seminal vesicles, urethra, penis",
+                    "Female reproductive system: ovaries, oviduct (Fallopian tube), uterus, cervix, vagina",
+                    "Asexual and sexual reproduction compared: parents, gametes, offspring"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Reproduction Types and Systems: Sort each example as asexual reproduction or sexual reproduction."
+                }
             }
         ]
     },

@@ -2054,6 +2054,34 @@ export const lessonSets = {
         { id: "nv5", label: "A new impulse starts in the next neurone", order: 5 },
       ],
     },
+    "hsb-s2-7": {
+      title: "Reflex and Voluntary Actions",
+      subtitle: "Arrange the steps of a reflex arc in order, from the stimulus to the response.",
+      kind: "order",
+      items: [
+        { id: "rv1", label: "A receptor detects the stimulus and turns it into an impulse", order: 1 },
+        { id: "rv2", label: "A sensory neurone carries the impulse to the spinal cord", order: 2 },
+        { id: "rv3", label: "A relay neurone passes the impulse on inside the spinal cord", order: 3 },
+        { id: "rv4", label: "A motor neurone carries the impulse out to the effector", order: 4 },
+        { id: "rv5", label: "The effector (a muscle or a gland) responds", order: 5 },
+      ],
+    },
+    "hsb-s2-8": {
+      title: "Reproduction Types and Systems",
+      subtitle: "Sort each example as asexual reproduction or sexual reproduction.",
+      kind: "sort",
+      categories: [ { id: "asex", label: "Asexual reproduction" }, { id: "sex", label: "Sexual reproduction" } ],
+      items: [
+        { id: "rt1", label: "Binary fission in Amoeba", category: "asex" },
+        { id: "rt2", label: "Budding in Hydra", category: "asex" },
+        { id: "rt3", label: "Spore formation in ferns", category: "asex" },
+        { id: "rt4", label: "Cuttings and tubers in plants", category: "asex" },
+        { id: "rt5", label: "Sperm and egg fusing at fertilisation", category: "sex" },
+        { id: "rt6", label: "Two parents producing offspring that vary", category: "sex" },
+        { id: "rt7", label: "A zygote formed from two gametes", category: "sex" },
+        { id: "rt8", label: "Offspring that are clones of the parent", category: "asex" },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH
