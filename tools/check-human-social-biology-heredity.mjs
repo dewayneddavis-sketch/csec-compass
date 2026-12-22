@@ -113,13 +113,17 @@ section("1. the subject ships the owner's five sections, and all 23 lesson ids s
   // hsb-slice-a3-brief.md (2026-12-20): slice A3 built Section A topics 11-13 (Food Chains and
   // Food Webs, Constructing Food Chains and Webs, Carbon Cycle and Global Warming), appended after
   // hsb-s1-7, so hsb-sec-a now holds eleven ids and the tree 33 lessons.
+  // hsb-slice-b3-brief.md: slice B3 built Section B topics 1-3 (Nutritional Data Representation,
+  // Respiratory Health and Data Analysis, Blood Groups and Clotting), appended after hsb-l6-3, so
+  // hsb-sec-b now holds fifteen ids and the tree 36 lessons.
   const BUILT_AFTER_REHOME = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4", "hsb-s1-5", "hsb-s1-6", "hsb-s1-7",
-    "hsb-s1-8", "hsb-s1-9", "hsb-s1-10"];
+    "hsb-s1-8", "hsb-s1-9", "hsb-s1-10", "hsb-s2-1", "hsb-s2-2", "hsb-s2-3"];
   const REHOME = {
     "hsb-sec-a": ["hsb-s1-1", "hsb-s1-2", "hsb-l2-1", "hsb-s1-3", "hsb-s1-4", "hsb-s1-5", "hsb-s1-6", "hsb-s1-7",
       "hsb-s1-8", "hsb-s1-9", "hsb-s1-10"],
     "hsb-sec-b": ["hsb-l1-1", "hsb-l1-2", "hsb-l1-3", "hsb-l1-4", "hsb-l1-5", "hsb-l1-6",
-      "hsb-l3-1", "hsb-l3-2", "hsb-l3-3", "hsb-l3-4", "hsb-l6-2", "hsb-l6-3"],
+      "hsb-l3-1", "hsb-l3-2", "hsb-l3-3", "hsb-l3-4", "hsb-l6-2", "hsb-l6-3",
+      "hsb-s2-1", "hsb-s2-2", "hsb-s2-3"],
     "hsb-sec-c": ["hsb-l2-2", "hsb-l7-1", "hsb-l7-2", "hsb-l7-3", "hsb-l7-4"],
     "hsb-sec-d": ["hsb-l4-1", "hsb-l4-2", "hsb-l6-1"],
     "hsb-sec-e": ["hsb-l5-1", "hsb-l5-2"],
@@ -135,10 +139,10 @@ section("1. the subject ships the owner's five sections, and all 23 lesson ids s
   check(!modules.some((m) => /^hsb-mod-/.test(m.id)), "no old hsb-mod-* module id survives the re-home");
   check(ALL_23.length === 23 && new Set(ALL_23).size === 23,
     `the re-home table names 23 distinct pre-slice lesson ids (${ALL_23.length} entries, ${new Set(ALL_23).size} distinct)`);
-  check(BUILT_AFTER_REHOME.length === 10 && new Set(BUILT_AFTER_REHOME).size === 10,
-    `slices A1, A2 and A3 built 10 distinct lesson ids (${BUILT_AFTER_REHOME.length} entries)`);
-  check(ALL_IN_TREE.length === 33 && new Set(ALL_IN_TREE).size === 33,
-    `the table accounts for 33 distinct lesson ids: 23 re-homed + 10 built (${ALL_IN_TREE.length} entries, ${new Set(ALL_IN_TREE).size} distinct)`);
+  check(BUILT_AFTER_REHOME.length === 13 && new Set(BUILT_AFTER_REHOME).size === 13,
+    `slices A1, A2, A3 and B3 built 13 distinct lesson ids (${BUILT_AFTER_REHOME.length} entries)`);
+  check(ALL_IN_TREE.length === 36 && new Set(ALL_IN_TREE).size === 36,
+    `the table accounts for 36 distinct lesson ids: 23 re-homed + 13 built (${ALL_IN_TREE.length} entries, ${new Set(ALL_IN_TREE).size} distinct)`);
   check(lessonIds.length === ALL_IN_TREE.length, `the tree holds exactly ${ALL_IN_TREE.length} lessons — none added and none lost (found ${lessonIds.length})`);
   check(new Set(lessonIds).size === lessonIds.length, `lesson ids are unique (${lessonIds.length})`);
   check(lessonIds.filter((id) => !ALL_IN_TREE.includes(id)).join(",") === "",
@@ -256,14 +260,15 @@ const kc = readJson(`content/${SUB}/knowledge-check.json`);
   }
   const practiceTopics = new Set(practice.map((q) => q.topic));
   const undrilled = lessonIds.filter((id) => !practiceTopics.has(id));
-  // hsb-slice-a1-brief.md, hsb-slice-a2-brief.md and hsb-slice-a3-brief.md: the banks are FROZEN
-  // while Section A is built, so the ten lessons built by slices A1, A2 and A3 carry no practice
-  // question yet. The undrilled set is pinned in BOTH directions: a further undrilled lesson reds,
-  // and the bank re-balance that drills these ten reds until the pin shrinks.
+  // hsb-slice-a1-brief.md, hsb-slice-a2-brief.md, hsb-slice-a3-brief.md and hsb-slice-b3-brief.md:
+  // the banks are FROZEN while the coverage build runs, so the thirteen lessons built by slices A1,
+  // A2, A3 and B3 carry no practice question yet. The undrilled set is pinned in BOTH directions: a
+  // further undrilled lesson reds, and the bank re-balance that drills these thirteen reds until the
+  // pin shrinks.
   const BUILT_NOT_YET_DRILLED = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4", "hsb-s1-5", "hsb-s1-6", "hsb-s1-7",
-    "hsb-s1-8", "hsb-s1-9", "hsb-s1-10"];
+    "hsb-s1-8", "hsb-s1-9", "hsb-s1-10", "hsb-s2-1", "hsb-s2-2", "hsb-s2-3"];
   check(undrilled.join(",") === BUILT_NOT_YET_DRILLED.join(","),
-    `the only lessons without a practice question are the ten built by slices A1, A2 and A3 (${undrilled.join(",") || "none"})`);
+    `the only lessons without a practice question are the thirteen built by slices A1, A2, A3 and B3 (${undrilled.join(",") || "none"})`);
   const kcTopics = new Set(kc.map((q) => q.topic));
   const kcMissing = NEW_LESSONS.filter((id) => !kcTopics.has(id));
   check(kcMissing.length === 0, `every Section C lesson is represented in the Knowledge Check (${kcMissing.join(",") || "none"})`);

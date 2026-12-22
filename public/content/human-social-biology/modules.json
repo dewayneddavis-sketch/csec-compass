@@ -531,6 +531,77 @@
                     "type": "interactive-pathway",
                     "description": "Human Development: Arrange the stages from fertilisation to birth in order."
                 }
+            },
+            {
+                "id": "hsb-s2-1",
+                "title": "Nutritional Data Representation",
+                "content": "Nutritional Data Representation is the skill of reading the information printed on a food label or given in a table, and of turning those figures into a chart that shows them clearly. A food label usually carries a panel headed 'nutritional information'. For each nutrient it lists the amount in a stated quantity of the food: energy, protein, carbohydrate (with the sugars shown separately underneath), fat, fibre, sodium, and the vitamins and minerals the food is a good source of. Most panels give two columns, one for 100 g of the food and one for a serving, because a serving is the amount a person actually eats while 100 g is the same quantity of every food and so allows one food to be compared fairly with another. A food with 12 g of sugar per 100 g is not a better choice than one with 15 g of sugar per serving if its serving is much smaller. Always read the heading of the column before you compare two foods.\n\nThe figures are given in grams for protein, carbohydrate, fat, fibre and sugars, in milligrams for sodium, and in kilojoules (kJ) or kilocalories (kcal) for energy. The energy figure is the energy the body can obtain from the food. Each gram of protein and each gram of carbohydrate releases about 17 kJ (4 kcal), and each gram of fat releases about 38 kJ (9 kcal). Take a food whose label shows, per 100 g, 20 g of protein, 60 g of carbohydrate and 15 g of fat. Its energy is 20 x 17 + 60 x 17 + 15 x 38 = 340 + 1020 + 570 = 1930 kJ per 100 g. Fat supplies 570 kJ of that, and 570 / 1930 = 0.295, so fat supplies about 30% of the energy (29.5%). Protein supplies 340 / 1930 = 0.176, about 18%, and carbohydrate supplies 1020 / 1930 = 0.528, about 53%.\n\nA table that compares foods puts the foods in the rows and the nutrients in the columns, or the other way round, so that the same figure sits in the same column for every food. Reading a table means finding the row for the food you want, following it to the column for the nutrient, and saying what the figure means together with its unit. A table can be turned into a bar chart or a pie chart. For a bar chart, draw one bar for each food or each nutrient, with the height of the bar equal to the amount, and label the axis with the nutrient and its unit; a bar chart is best when you want to compare the amounts in different foods. For a pie chart, divide the 360 degrees of the circle in the same proportion as the amounts: if the energy from fat is 570 kJ out of 1930 kJ, the fat slice takes 570 / 1930 x 360 = 106 degrees. A pie chart is best when you want to show how one whole is divided, for example how the energy of a food is shared between protein, carbohydrate and fat. Whatever chart you draw, give it a title, label every bar or slice, and state the units.\n\nIn the CSEC Human and Social Biology exam you should be able to read a food label or a table, pick out the figures you need, compare two foods using the per-100 g column, and draw or interpret a bar chart or a pie chart from the data. Being able to represent nutritional data correctly is what lets you use the figures to judge a food instead of guessing from the packet.",
+                "objectives": [
+                    "Read the nutritional information on a food label, including the per 100 g and per serving columns",
+                    "Compare two foods fairly using the per-100 g figures",
+                    "Calculate the energy a food supplies from its protein, carbohydrate and fat",
+                    "Represent data from a table as a bar chart or a pie chart and read a chart back"
+                ],
+                "concepts": [
+                    "Nutritional information panel",
+                    "Per 100 g and per serving",
+                    "Energy in kilojoules and kilocalories",
+                    "Energy from protein, carbohydrate and fat",
+                    "Table, bar chart and pie chart",
+                    "Percentage of energy from fat"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Nutritional Data Representation: Match each term for reading a food label to what it tells you."
+                }
+            },
+            {
+                "id": "hsb-s2-2",
+                "title": "Respiratory Health and Data Analysis",
+                "content": "Respiratory Health and Data Analysis brings together what damages the respiratory system and the skill of drawing conclusions from measurements of how well the lungs work. The respiratory system is healthy when the airways are clear, the alveoli are intact and the blood is carrying all the oxygen the body needs. Several things damage it.\n\nTobacco smoke contains tar, nicotine and carbon monoxide. Tar settles on the lining of the airways and damages the cilia that sweep mucus away, so mucus collects and the airways become inflamed; tar is linked to bronchitis, in which the airways are repeatedly inflamed, and to lung cancer. Nicotine is the drug in tobacco that makes smoking addictive, so a smoker finds it hard to stop even when they want to. Carbon monoxide binds to haemoglobin in the red blood cells far more strongly than oxygen does, so less haemoglobin is free to carry oxygen and the blood delivers less oxygen to the tissues. In emphysema the walls of the alveoli break down and the alveoli merge into a few large spaces, which leaves far less surface area for oxygen to pass into the blood, so the person becomes short of breath even at rest. Air pollution and dust, and smoke from open fires, irritate the airways in the same way, and asthma is a condition in which the airways narrow and swell, so that breathing becomes difficult during an attack. The ways to protect respiratory health are to avoid smoking and second-hand smoke, to keep the air clean, and for a person with asthma to keep away from the things that trigger an attack and to use the inhaler prescribed for them.\n\nData about the respiratory system is often given as a table of readings. A spirometer measures lung capacity in dm3 (litres), and a breathing rate is counted in breaths per minute. To calculate a mean, add the readings and divide by the number of readings. Suppose three spirometer readings taken before a training programme were 2.6, 2.8 and 2.7 dm3: the mean is (2.6 + 2.8 + 2.7) / 3 = 8.1 / 3 = 2.7 dm3. Three readings taken after the programme were 2.9, 3.1 and 3.0 dm3, with a mean of (2.9 + 3.1 + 3.0) / 3 = 9.0 / 3 = 3.0 dm3. A table of breathing rate before and after exercise might give 15, 16, 14 and 15 breaths per minute at rest, mean (15 + 16 + 14 + 15) / 4 = 60 / 4 = 15, and 28, 30, 26 and 28 breaths per minute after exercise, mean (28 + 30 + 26 + 28) / 4 = 112 / 4 = 28. The mean breathing rate rose from 15 to 28 breaths per minute after exercise, a rise of 13 breaths per minute.\n\nTo draw a bar chart from such a table, put the condition (at rest, after exercise, before training, after training) along the horizontal axis and the measurement along the vertical axis, label both axes with the quantity and its unit, and draw a bar for each condition with its height equal to the mean. Read the chart back the other way: the taller bar has the higher value. Describe the trend in words, for example that the mean lung capacity was higher after the training programme and that the mean breathing rate was higher after exercise, and then draw a conclusion from the data. A sensible conclusion for the breathing-rate table is that exercise raises the breathing rate, because the working muscles need more oxygen and produce more carbon dioxide; a sensible conclusion for the spirometer readings is that the training programme was followed by an increase in mean lung capacity. A conclusion must be supported by the figures you have calculated, and it should say what the data shows and no more than that: readings from a few people suggest a trend, they do not prove a rule for everyone.\n\nIn the CSEC Human and Social Biology exam you may be given a table of lung capacity or breathing rate readings and asked to calculate a mean, draw a bar chart, describe the trend and give a conclusion. Respiratory Health and Data Analysis is really two skills used together: knowing what harms the lungs, and being able to show from the figures what the measurements mean.",
+                "objectives": [
+                    "Describe how tar, nicotine and carbon monoxide in tobacco smoke harm the respiratory system",
+                    "Explain how emphysema reduces the surface area for oxygen to pass into the blood",
+                    "Describe how air pollution, dust and asthma affect respiratory health",
+                    "Calculate a mean from a table of lung capacity or breathing rate readings",
+                    "Draw and read a bar chart, describe the trend and draw a conclusion from the data"
+                ],
+                "concepts": [
+                    "Tar, nicotine and carbon monoxide",
+                    "Bronchitis and lung cancer",
+                    "Emphysema",
+                    "Asthma and air pollution",
+                    "Mean of a set of readings",
+                    "Bar chart, trend and conclusion"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Respiratory Health and Data Analysis: Sort each factor as damaging the respiratory system or protecting it."
+                }
+            },
+            {
+                "id": "hsb-s2-3",
+                "title": "Blood Groups and Clotting",
+                "content": "Blood Groups and Clotting covers two things the blood does: how blood is grouped before a transfusion, and how a clot forms when a blood vessel is damaged. Blood is grouped by the antigens on the red blood cells. An antigen is a protein on the surface of the red blood cell that the body's defences can recognise as its own or as foreign. In the ABO blood groups there are two antigens, A and B. A person with group A has antigen A on the red blood cells and anti-B antibodies in the plasma; a person with group B has antigen B and anti-A antibodies; a person with group AB has both antigens and neither antibody; and a person with group O has neither antigen and both anti-A and anti-B antibodies in the plasma.\n\nWhen blood of two incompatible groups is mixed, the antibodies in the plasma of one react with the antigens on the red blood cells of the other and the cells stick together in clumps. This is called agglutination, and it is dangerous because the clumped cells block small blood vessels. A transfusion must therefore be given with blood that matches, or with a group whose red cells carry no antigen that the recipient's antibodies can attack. Group O negative blood has neither the A antigen nor the B antigen and no Rhesus antigen, so its red cells can be given to a person of any ABO group, whether Rh positive or Rh negative; group O negative is called the universal donor. Group AB positive blood has the A antigen, the B antigen and the Rhesus antigen on its red cells and neither anti-A nor anti-B antibody in its plasma, so a person of that group can safely receive red cells of any ABO group; group AB positive is called the universal recipient. Even so, matched blood of the same group is always preferred, because giving a person blood of their own group avoids any reaction and is safest of all.\n\nThe Rhesus factor is another antigen, found on the red blood cells of most people. A person whose red blood cells carry it is Rhesus positive (Rh positive), and a person whose cells do not is Rhesus negative (Rh negative). Rhesus negative blood can be given to a Rhesus positive person, because that person has no anti-Rhesus antibody, but Rhesus positive blood must not be given to a Rhesus negative person, whose body may make anti-Rhesus antibodies against it.\n\nClotting is the process that seals a damaged blood vessel and stops blood being lost. When a vessel is damaged, the platelets gather at the wound and release a substance called thromboplastin (thrombokinase). Thromboplastin, with calcium, converts the inactive plasma protein prothrombin into the active thrombin. Thrombin then converts fibrinogen, a soluble plasma protein, into insoluble fibrin threads. The fibrin threads form a mesh that traps red blood cells and forms a clot. The clot seals the wound, stops blood loss and prevents microbes from entering the body through the wound.\n\nVitamin K is needed for clotting. It comes from the diet and is also made by bacteria in the gut, and it is used in the liver to make prothrombin. A person short of vitamin K therefore makes too little prothrombin, and clotting is slower. Vitamin K is found in green leafy vegetables, and the bacteria that make it live naturally in the intestine.\n\nIn the CSEC Human and Social Biology exam you should be able to name the ABO groups and state the antigens and antibodies of each, explain why group O negative is the universal donor and group AB positive the universal recipient, describe the Rhesus factor, and describe the clotting process in the correct order, including the part played by platelets, calcium, thromboplastin, prothrombin, thrombin, fibrinogen, fibrin and vitamin K.",
+                "objectives": [
+                    "Name the four ABO blood groups and state the antigen on the red cells and the antibody in the plasma of each",
+                    "Explain agglutination and why matched blood is preferred in a transfusion",
+                    "Describe the Rhesus factor and name the universal donor and the universal recipient",
+                    "Describe the clotting process in order, including the part played by vitamin K"
+                ],
+                "concepts": [
+                    "ABO blood groups",
+                    "Antigens and antibodies",
+                    "Agglutination",
+                    "Rhesus positive and Rhesus negative",
+                    "Universal donor and universal recipient",
+                    "Platelets, thromboplastin, thrombin and fibrin",
+                    "Vitamin K and prothrombin"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Blood Groups and Clotting: Arrange the steps of clotting in order, from a damaged vessel to a sealed wound."
+                }
             }
         ]
     },
