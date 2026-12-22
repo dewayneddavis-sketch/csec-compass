@@ -153,9 +153,10 @@ export const BUILT_AFTER_REHOME = {
 // Not a waiver list: nothing here is excused from an assertion. The set is asserted in both
 // directions, so it can only shrink, and shrinking it is the whole point of the slices that follow.
 // Filled from this harness's own first run. Slice B1 deepened hsb-l3-4 to name Deficiency Diseases
-// and Food Tests, so it has left this set (6 -> 5).
+// and Food Tests, so it has left this set (6 -> 5). Slice B2 deepened hsb-l1-1 to name Skeletal
+// System Structure and Function, Connective Tissues and Joints and Muscular System and Locomotion,
+// so it has left this set too (5 -> 4).
 export const ZERO_BY_NAME_PIN = [
-  "hsb-l1-1",
   "hsb-l1-6",
   "hsb-l4-2",
   "hsb-l6-1",
@@ -166,7 +167,9 @@ export const ZERO_BY_NAME_PIN = [
 // SET, not a count — a count cannot tell a lost topic from a gained one, and this pin must fail
 // loudly in both directions. Filled from this harness's own first run; updated by the slice that
 // moves a number, never by hand-editing the matcher. Slice B1 deepened four Section B carriers
-// (hsb-l3-1, hsb-l3-2, hsb-l3-3, hsb-l3-4) and named six more topics: 46 -> 52.
+// (hsb-l3-1, hsb-l3-2, hsb-l3-3, hsb-l3-4) and named six more topics: 46 -> 52. Slice B2 deepened
+// three carriers (hsb-l1-1, hsb-l1-2, hsb-l6-2) and named the last five Section B naming gaps:
+// 52 -> 57.
 export const TAUGHT_BY_NAME_PIN = [
   "Balanced Diet, Malnutrition, and BMI",
   "Biodegradable and Non-Biodegradable",
@@ -178,6 +181,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Cell Structures and Organelles",
   "Chronic and Lifestyle Diseases",
   "Circulatory Structures and Blood Pressure",
+  "Connective Tissues and Joints",
   "Constructing Food Chains and Webs",
   "DNA, Chromosomes, Genes and Alleles",
   "Deficiency Diseases and Food Tests",
@@ -195,15 +199,18 @@ export const TAUGHT_BY_NAME_PIN = [
   "Genetic Engineering",
   "Genetic and Environmental Variation",
   "HIV/AIDS",
+  "Homeostasis and Regulation",
   "Impact on Water Supplies",
   "Macronutrients and Micronutrients",
   "Meiosis",
   "Menstrual Cycle and Birth Process",
   "Mitosis",
   "Monohybrid Inheritance",
+  "Muscular System and Locomotion",
   "Natural Selection",
   "Organism Dependence on Plants",
   "Osmosis and Diffusion Investigations",
+  "Parental Care and Birth Control",
   "Passive and Active Transport",
   "Photosynthesis Process",
   "Reproductive Health and Family Planning",
@@ -211,6 +218,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Sense Organs and Eye Function",
   "Sewage Disposal Practices",
   "Sewage Treatment Methods",
+  "Skeletal System Structure and Function",
   "Specialised Cells and Function",
   "Starch Production Investigation",
   "Teeth Structure and Function",
