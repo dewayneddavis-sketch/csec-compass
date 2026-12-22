@@ -147,6 +147,9 @@ export const BUILT_AFTER_REHOME = {
   // Constructing Food Chains and Webs and Carbon Cycle and Global Warming, appended after hsb-s1-7.
   // This closes Section A: 13 of 13 taught by name.
   "hsb-s1-8": 1, "hsb-s1-9": 1, "hsb-s1-10": 1,
+  // built by slice B3 (hsb-slice-b3-brief.md): Section B topics 1-3, Nutritional Data Representation,
+  // Respiratory Health and Data Analysis and Blood Groups and Clotting, appended after hsb-l6-3.
+  "hsb-s2-1": 2, "hsb-s2-2": 2, "hsb-s2-3": 2,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -155,7 +158,9 @@ export const BUILT_AFTER_REHOME = {
 // Filled from this harness's own first run. Slice B1 deepened hsb-l3-4 to name Deficiency Diseases
 // and Food Tests, so it has left this set (6 -> 5). Slice B2 deepened hsb-l1-1 to name Skeletal
 // System Structure and Function, Connective Tissues and Joints and Muscular System and Locomotion,
-// so it has left this set too (5 -> 4).
+// so it has left this set too (5 -> 4). Slice B3 built three new Section B lessons (hsb-s2-1,
+// hsb-s2-2, hsb-s2-3), each carrying its own topic by name, so none of them joins this set and the
+// pinned set stays the same four.
 export const ZERO_BY_NAME_PIN = [
   "hsb-l1-6",
   "hsb-l4-2",
@@ -169,10 +174,13 @@ export const ZERO_BY_NAME_PIN = [
 // moves a number, never by hand-editing the matcher. Slice B1 deepened four Section B carriers
 // (hsb-l3-1, hsb-l3-2, hsb-l3-3, hsb-l3-4) and named six more topics: 46 -> 52. Slice B2 deepened
 // three carriers (hsb-l1-1, hsb-l1-2, hsb-l6-2) and named the last five Section B naming gaps:
-// 52 -> 57.
+// 52 -> 57. Slice B3 built hsb-s2-1, hsb-s2-2 and hsb-s2-3 for three of the eight remaining Section B
+// topics (Nutritional Data Representation, Respiratory Health and Data Analysis, Blood Groups and
+// Clotting): 57 -> 60.
 export const TAUGHT_BY_NAME_PIN = [
   "Balanced Diet, Malnutrition, and BMI",
   "Biodegradable and Non-Biodegradable",
+  "Blood Groups and Clotting",
   "Cancers",
   "Carbon Cycle and Global Warming",
   "Causes of Pollution",
@@ -208,12 +216,14 @@ export const TAUGHT_BY_NAME_PIN = [
   "Monohybrid Inheritance",
   "Muscular System and Locomotion",
   "Natural Selection",
+  "Nutritional Data Representation",
   "Organism Dependence on Plants",
   "Osmosis and Diffusion Investigations",
   "Parental Care and Birth Control",
   "Passive and Active Transport",
   "Photosynthesis Process",
   "Reproductive Health and Family Planning",
+  "Respiratory Health and Data Analysis",
   "Respiratory System and Breathing Mechanism",
   "Sense Organs and Eye Function",
   "Sewage Disposal Practices",

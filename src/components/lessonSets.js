@@ -1976,6 +1976,45 @@ export const lessonSets = {
         { id: "cc6", label: "Burning wood", category: "ret" },
       ],
     },
+    "hsb-s2-1": {
+      title: "Nutritional Data Representation",
+      subtitle: "Match each term for reading a food label to what it tells you.",
+      kind: "match",
+      pairs: [
+        { id: "nd1", target: "The column that gives the same quantity of every food, so two foods can be compared fairly", label: "Per 100 g" },
+        { id: "nd2", target: "The column that gives the amount a person actually eats", label: "Per serving" },
+        { id: "nd3", target: "The energy unit on the label; one gram of fat releases about 38 of these", label: "Kilojoules" },
+        { id: "nd4", target: "A chart of bars whose heights show the amount of each nutrient", label: "Bar chart" },
+        { id: "nd5", target: "A chart in which 360 degrees is shared out in proportion to the amounts", label: "Pie chart" },
+        { id: "nd6", target: "The panel on the packet listing energy, protein, carbohydrate, fat, fibre and sodium", label: "Nutritional information" },
+      ],
+    },
+    "hsb-s2-2": {
+      title: "Respiratory Health and Data Analysis",
+      subtitle: "Sort each factor as damaging the respiratory system or protecting it.",
+      kind: "sort",
+      categories: [ { id: "dmg", label: "Damages the respiratory system" }, { id: "pro", label: "Protects the respiratory system" } ],
+      items: [
+        { id: "rh1", label: "Tar settling on the lining of the airways", category: "dmg" },
+        { id: "rh2", label: "Carbon monoxide binding to haemoglobin", category: "dmg" },
+        { id: "rh3", label: "Dust and smoke from open fires", category: "dmg" },
+        { id: "rh4", label: "Not smoking and avoiding second-hand smoke", category: "pro" },
+        { id: "rh5", label: "Keeping the air clean", category: "pro" },
+        { id: "rh6", label: "Keeping away from the things that trigger an asthma attack", category: "pro" },
+      ],
+    },
+    "hsb-s2-3": {
+      title: "Blood Groups and Clotting",
+      subtitle: "Arrange the steps of clotting in order, from a damaged vessel to a sealed wound.",
+      kind: "order",
+      items: [
+        { id: "bc1", label: "A blood vessel is damaged and the platelets gather at the wound", order: 1 },
+        { id: "bc2", label: "The platelets release thromboplastin (thrombokinase)", order: 2 },
+        { id: "bc3", label: "With calcium, thromboplastin converts prothrombin into thrombin", order: 3 },
+        { id: "bc4", label: "Thrombin converts soluble fibrinogen into insoluble fibrin threads", order: 4 },
+        { id: "bc5", label: "Fibrin threads trap red blood cells and form a clot that seals the wound", order: 5 },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH
