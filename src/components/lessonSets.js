@@ -2015,6 +2015,45 @@ export const lessonSets = {
         { id: "bc5", label: "Fibrin threads trap red blood cells and form a clot that seals the wound", order: 5 },
       ],
     },
+    "hsb-s2-4": {
+      title: "Heart Diseases and Lymphatic System",
+      subtitle: "Match each term for heart disease or the lymphatic system to what it means.",
+      kind: "match",
+      pairs: [
+        { id: "hd1", target: "The arteries that run over the surface of the heart and supply the heart muscle with blood", label: "Coronary arteries" },
+        { id: "hd2", target: "Chest pain that comes on when the heart muscle cannot get enough oxygen during exertion", label: "Angina" },
+        { id: "hd3", target: "What happens when a coronary artery is completely blocked and part of the heart muscle dies", label: "Heart attack" },
+        { id: "hd4", target: "The fluid that has drained from the tissues into lymph vessels", label: "Lymph" },
+        { id: "hd5", target: "Small swellings along the lymph vessels that filter the lymph and contain lymphocytes", label: "Lymph nodes" },
+        { id: "hd6", target: "The lymph vessels inside the villi that carry fats from the small intestine back to the blood", label: "Lacteals" },
+      ],
+    },
+    "hsb-s2-5": {
+      title: "Skeletal System Adverse Factors",
+      subtitle: "Sort each item as harming the skeletal system or keeping it healthy.",
+      kind: "sort",
+      categories: [ { id: "harm", label: "Harms the skeletal system" }, { id: "keep", label: "Keeps the skeleton healthy" } ],
+      items: [
+        { id: "sf1", label: "A diet short of calcium and vitamin D", category: "harm" },
+        { id: "sf2", label: "A lack of weight-bearing exercise", category: "harm" },
+        { id: "sf3", label: "Poor posture and carrying heavy loads", category: "harm" },
+        { id: "sf4", label: "Eating enough calcium and vitamin D", category: "keep" },
+        { id: "sf5", label: "Regular weight-bearing exercise", category: "keep" },
+        { id: "sf6", label: "Good posture and safety in sport", category: "keep" },
+      ],
+    },
+    "hsb-s2-6": {
+      title: "Nervous System Fundamentals",
+      subtitle: "Arrange the path of a nerve impulse in order, from the dendrites of one neurone to the next.",
+      kind: "order",
+      items: [
+        { id: "nv1", label: "The dendrites receive the impulse and pass it to the cell body", order: 1 },
+        { id: "nv2", label: "The impulse travels along the axon, insulated by the myelin sheath", order: 2 },
+        { id: "nv3", label: "The end of the axon releases chemicals into the synapse", order: 3 },
+        { id: "nv4", label: "The chemicals spread across the gap and are picked up by the dendrites of the next neurone", order: 4 },
+        { id: "nv5", label: "A new impulse starts in the next neurone", order: 5 },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH
