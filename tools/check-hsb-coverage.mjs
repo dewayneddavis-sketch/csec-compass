@@ -34,11 +34,11 @@
 //          (the lead's ruling 1: the section owning the lesson's stated subject wins) →
 //          taught-elsewhere in B, NOT covered for D. D needs a lesson of its own for it later;
 //        * Representing Heredity Data (Section C, a topic in its own right — owner, 2026-12-04) →
-//          `hsb-l7-2` prints a Punnett square and a 3:1 ratio but never the words *represent* or
-//          *data*. It is NOT to get a second lesson: a lesson built for it would re-teach monohybrid
-//          diagrams. Its home is `hsb-l7-2`, deepened in a later slice with a real treatment of
-//          representing the results (tables, ratios and percentages, a written statement of the
-//          cross).
+//          it was NOT given a second lesson: a lesson built for it would re-teach monohybrid
+//          diagrams. Its home is `hsb-l7-2`, which slice C1 (2026-12-22) deepened with a real
+//          treatment of representing the results (tables, ratios and percentages, a written
+//          statement of the cross). It is now taught by name in `hsb-l7-2` and pinned in
+//          TAUGHT_BY_NAME_PIN.
 //   5. no lesson teaches zero topics of its own section. MEASURED: some do, and a re-home may not
 //      edit prose, so they cannot be fixed here. Replaced by a STRICTER pair, not dropped: (a) every
 //      section that holds a lesson must carry at least one of that section's owner topics by name,
@@ -170,12 +170,12 @@ export const BUILT_AFTER_REHOME = {
 // pinned set stays the same four. Slice B4 built hsb-s2-4, hsb-s2-5 and hsb-s2-6, each carrying its
 // own topic by name, so none of them joins this set either and the pinned set is still the same four.
 // Slice B5 built hsb-s2-7 and hsb-s2-8, each carrying its own topic by name, so neither joins this
-// set and the pinned set is still the same four.
+// set and the pinned set is still the same four. Slice C1 deepened hsb-l7-3 to name Sex Inheritance
+// and Sex-Linked Traits by name, so it has left this set too (4 -> 3); no lesson was added.
 export const ZERO_BY_NAME_PIN = [
   "hsb-l1-6",
   "hsb-l4-2",
   "hsb-l6-1",
-  "hsb-l7-3",
 ];
 
 // The starting line: the owner topics carried by name today (slice 1, the re-home). Pinned as a
@@ -190,7 +190,9 @@ export const ZERO_BY_NAME_PIN = [
 // topics (Heart Diseases and Lymphatic System, Skeletal System Adverse Factors, Nervous System
 // Fundamentals): 60 -> 63. Slice B5 built hsb-s2-7 and hsb-s2-8 for the last two Section B topics
 // (Reflex and Voluntary Actions, Reproduction Types and Systems): 63 -> 65, and Section B closes at
-// 32 of 32.
+// 32 of 32. Slice C1 deepened two Section C carriers (hsb-l7-3, hsb-l7-2) and named the last two
+// Section C topics (Sex Inheritance and Sex-Linked Traits, Representing Heredity Data): 65 -> 67, and
+// Section C closes at 9 of 9. No lesson was built.
 export const TAUGHT_BY_NAME_PIN = [
   "Balanced Diet, Malnutrition, and BMI",
   "Biodegradable and Non-Biodegradable",
@@ -239,6 +241,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Passive and Active Transport",
   "Photosynthesis Process",
   "Reflex and Voluntary Actions",
+  "Representing Heredity Data",
   "Reproduction Types and Systems",
   "Reproductive Health and Family Planning",
   "Respiratory Health and Data Analysis",
@@ -246,6 +249,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Sense Organs and Eye Function",
   "Sewage Disposal Practices",
   "Sewage Treatment Methods",
+  "Sex Inheritance and Sex-Linked Traits",
   "Skeletal System Adverse Factors",
   "Skeletal System Structure and Function",
   "Specialised Cells and Function",
@@ -259,8 +263,9 @@ export const TAUGHT_BY_NAME_PIN = [
   "Water and Dietary Fibre",
 ];
 
-// The one Section C topic the lead ruled homeless today, recorded so a later slice cannot quietly
-// drop it or build a second lesson over it (see the header, point 4).
+// The one Section C topic the lead ruled was to get no second lesson, recorded so a later slice
+// cannot quietly drop it or build a second lesson over it (see the header, point 4). Taught by name
+// in hsb-l7-2 since slice C1.
 export const REPRESENTING_HEREDITY_DATA = "Representing Heredity Data";
 
 // The three cross-section cases the brief names. Each is printed by name in the report, in whatever
@@ -711,8 +716,8 @@ function runChecks(st) {
   const rep = rows.find((r) => r.title === REPRESENTING_HEREDITY_DATA);
   if (rep) {
     note(`  RULING RECORDED for "${REPRESENTING_HEREDITY_DATA}": it must NOT get a second lesson (that would re-teach monohybrid`
-      + ` diagrams). Its home is hsb-l7-2, deepened in a later slice with a real treatment of representing the results`
-      + ` (tables, ratios and percentages, a written statement of the cross).`);
+      + ` diagrams). Its home is hsb-l7-2, which slice C1 deepened with a real treatment of representing the results`
+      + ` (tables, ratios and percentages, a written statement of the cross); it reads ${rep.reading} there today.`);
   }
   for (const probe of PROBES) {
     const found = probeSentence(st, probe);
