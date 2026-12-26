@@ -969,6 +969,75 @@
                     "type": "interactive-pathway",
                     "description": "STIs and Pregnancy: Arrange the five steps of antenatal screening and treatment in order, from the first visit to a baby born without the infection."
                 }
+            },
+                        {
+                "id": "hsb-s4-4",
+                "title": "Disease Impact on Population",
+                "content": "A disease does not only make one person ill. It has an impact on the whole population: the people who fall ill, the families who care for them, the schools that lose pupils and the health services that treat them. The impact of a disease on a population is measured in several ways.\n\nThe number of deaths a disease causes is called its mortality. Morbidity is the amount of illness it causes. Life expectancy is the average number of years a person is expected to live, and infant mortality is the number of babies who die before their first birthday for every 1,000 babies born. Together these measures show how heavy the impact of a disease on a population is.\n\nThe impact is also counted in money and in lost opportunity. Health services spend money on medicines, hospital beds and staff. A family loses income when the person who earns cannot work, and children lose schooling when they are ill or when they must stay at home to nurse a sick relative. Lost productivity slows the whole economy.\n\nA disease that spreads to many people in a short time is named by how far it reaches. An epidemic is a sudden rise in cases of a disease in one area. A pandemic is the spread of a disease across many countries or the whole world. Dengue has caused epidemics in the Caribbean, and influenza has caused pandemics that reached the Caribbean.\n\nA worked example shows the arithmetic. In one district, a disease causes 30 deaths in a population of 5,000 people in a year. The death rate is 30 / 5,000 = 0.006, which is 6 deaths per 1,000 people per year. The same arithmetic turns any count of deaths into a rate that can be compared between two places or two years.\n\nThe impact of a disease on a population is not shared equally. The groups hit hardest are the young, the elderly, the malnourished, and people without clean water or health care. Poverty makes each of these worse, because a family that cannot reach a clinic or buy medicine carries the heaviest burden.\n\nIn the Caribbean, diseases such as malaria, dengue and HIV still place a heavy burden on populations. Long-term conditions such as diabetes and high blood pressure now cause a large share of deaths and disability. These long-term conditions are linked to diets high in sugar and salt, to lack of exercise and to smoking.\n\nIn the CSEC Human and Social Biology exam you should be able to state what mortality, morbidity, life expectancy and infant mortality mean, distinguish an epidemic from a pandemic, and explain how a disease can affect a whole population.",
+                "objectives": [
+                    "State what mortality, morbidity, life expectancy and infant mortality mean",
+                    "Distinguish an epidemic from a pandemic",
+                    "Explain how a disease can affect a whole population, and which groups are hit hardest"
+                ],
+                "concepts": [
+                    "Impact of a disease on a population: deaths, illness, lost schooling, lost productivity and the cost to health services",
+                    "Mortality: the number of deaths a disease causes",
+                    "Morbidity: the amount of illness a disease causes",
+                    "Life expectancy: the average number of years a person is expected to live",
+                    "Infant mortality: the number of babies who die before their first birthday for every 1,000 born",
+                    "Epidemic: a sudden rise in cases of a disease in one area",
+                    "Pandemic: the spread of a disease across many countries or the whole world",
+                    "Worked example: 30 deaths in a population of 5,000 in a year is a death rate of 6 per 1,000 per year (30 / 5,000 = 0.006)",
+                    "Hit hardest: the young, the elderly, the malnourished, and people without clean water or health care"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Disease Impact on Population: Match each measure of a disease's impact on a population to what it means."
+                }
+            },
+                        {
+                "id": "hsb-s4-5",
+                "title": "Vector Control Methods",
+                "content": "A vector is an organism that carries a pathogen from one host to another. Mosquitoes, flies and rats are common vectors. When a vector bites, or walks over food, it delivers the pathogen to a new host, so a disease spreads wherever its vector goes.\n\nVector control means stopping the vector from passing the pathogen on. The methods of control fall into four groups: environmental or physical methods, chemical methods, biological methods, and personal protection.\n\nEnvironmental and physical methods remove the places where the vector breeds and keep it out of homes. Drain or fill stagnant water, so that mosquitoes have nowhere to lay their eggs. Cover water containers and water tanks. Clear away refuse and cut back overgrown grass. Screen windows and doors, and sleep under bed nets.\n\nChemical methods use chemicals to kill the vector at different stages of its development. Insecticides sprayed on the walls of a house kill adult mosquitoes that rest there. Larvicides added to water kill the larvae before they become adults. Insect repellent on the skin stops mosquitoes from biting.\n\nBiological methods use living things that eat the vector or its young. Certain fish eat mosquito larvae and are placed in ponds, tanks and drains for that reason. Natural predators such as dragonflies and spiders also eat mosquitoes.\n\nPersonal protection means keeping the vector away from your own body. Wear long sleeves and long trousers, use insect repellent, and sleep under a bed net, especially at night when mosquitoes bite.\n\nControlling the vector stops a disease at its source. If the mosquito cannot breed, cannot bite, or cannot survive long enough to carry the pathogen, the pathogen never reaches a new host, and the spread of the disease is broken.\n\nIn the CSEC Human and Social Biology exam you should be able to state what a vector is, describe the environmental, chemical, biological and personal methods of vector control, and explain why controlling the vector stops a disease from spreading.",
+                "objectives": [
+                    "State what a vector is and name examples",
+                    "Describe the environmental, chemical, biological and personal methods of vector control",
+                    "Explain why controlling the vector stops a disease at its source"
+                ],
+                "concepts": [
+                    "Vector: an organism that carries a pathogen from one host to another, such as a mosquito, a fly or a rat",
+                    "Environmental and physical methods: drain or fill stagnant water, cover water containers, clear away refuse, screen windows and doors, bed nets",
+                    "Chemical methods: insecticides sprayed on walls, larvicides in water, insect repellent",
+                    "Biological methods: fish that eat mosquito larvae, natural predators such as dragonflies and spiders",
+                    "Personal protection: long sleeves, insect repellent, bed nets",
+                    "Controlling the vector stops the disease at its source"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Vector Control Methods: Sort each control measure by the group it belongs to."
+                }
+            },
+                        {
+                "id": "hsb-s4-6",
+                "title": "Antibiotics and Antifungal Agents",
+                "content": "Antibiotics are medicines that kill bacteria or stop them multiplying. Penicillin is an antibiotic. Antibiotics act only on bacteria: they have no effect on viruses such as the common cold, influenza or HIV. An antibiotic taken for a cold does nothing to cure it.\n\nAntifungal agents are medicines that treat fungal infections. Ringworm, athlete's foot and thrush are fungal infections, and each is treated with an antifungal agent such as clotrimazole. The antifungal agent kills the fungus or stops it growing.\n\nEach medicine must be taken properly. Take the full course of an antibiotic even after you feel better, so that every bacterium is killed. Do not take an antibiotic for a viral illness such as a cold or influenza. In the same way, finish the full course of an antifungal agent, and keep the skin clean and dry so that the fungus does not return.\n\nWhen antibiotics are misused, bacteria can become resistant. A bacterium that survives a course of antibiotics may pass on its resistance to others, so the same medicine no longer works against them. The more often an antibiotic is taken when it is not needed, the more resistant bacteria become. This is why an antibiotic must never be taken for a cold, and why the full course must always be finished.\n\nIn the CSEC Human and Social Biology exam you should be able to state what antibiotics and antifungal agents are, give an example of each, say what each one treats, and explain why the full course must be finished.",
+                "objectives": [
+                    "State what antibiotics and antifungal agents are and give an example of each",
+                    "Say what each one treats and what it has no effect on",
+                    "Explain why the full course must be finished and how misuse leads to resistance"
+                ],
+                "concepts": [
+                    "Antibiotics: medicines that kill bacteria or stop them multiplying, such as penicillin",
+                    "Antibiotics have no effect on viruses such as the common cold, influenza or HIV",
+                    "Antifungal agents: medicines that treat fungal infections such as ringworm, athlete's foot and thrush, such as clotrimazole",
+                    "Take the full course of an antibiotic, and never take one for a viral illness",
+                    "Finish the full course of an antifungal agent",
+                    "Misuse: bacteria become resistant and the medicine stops working"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Antibiotics and Antifungal Agents: Match each medicine or situation to what it does."
+                }
             }
         ]
     },

@@ -58,6 +58,8 @@
 //      deepened the three Section D carriers (`hsb-l4-1`, `hsb-l4-2`, `hsb-l6-1`) and named the 11
 //      mention-only Section D topics: the pinned set moved 67 -> 78, Section D 5 -> 16 of 22, and
 //      the zero-topic pin shrank 3 -> 1 (`hsb-l1-6` only). No lesson was built, no lab changed.
+//      Slices D2 and D3 then built the remaining six Section D lessons (`hsb-s4-1` … `hsb-s4-6`):
+//      the pinned set moved 78 -> 81 -> 84 and Section D closes at 22 of 22 taught by name.
 //
 // The four readings, reported per section and never blended
 //   * taught-by-name — THE ASSERTION. Every significant word of the owner's topic name (stop-words
@@ -166,6 +168,11 @@ export const BUILT_AFTER_REHOME = {
   // Sexually Transmitted Infections and STIs and Pregnancy, appended after hsb-l6-1 in the owner's
   // topic order, one lesson per examinable topic.
   "hsb-s4-1": 4, "hsb-s4-2": 4, "hsb-s4-3": 4,
+  // built by slice D3 (hsb-slice-d3-brief.md): Section D topics 11, 14 and 17, Disease Impact on
+  // Population, Vector Control Methods and Antibiotics and Antifungal Agents, appended after
+  // hsb-s4-3 in the owner's topic order, one lesson per examinable topic. This closes Section D:
+  // 22 of 22 taught by name.
+  "hsb-s4-4": 4, "hsb-s4-5": 4, "hsb-s4-6": 4,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -207,8 +214,13 @@ export const ZERO_BY_NAME_PIN = [
 // Section D rises from 5 to 16 of 22 taught by name (0 mention-only). No lesson was built. Slice D2
 // built three Section D lessons — hsb-s4-1 (Respiratory Diseases), hsb-s4-2 (Sexually Transmitted
 // Infections) and hsb-s4-3 (STIs and Pregnancy) — for the three topics that were taught-elsewhere
-// in Section B: 78 -> 81, Section D 16 -> 19 of 22.
+// in Section B: 78 -> 81, Section D 16 -> 19 of 22. Slice D3 built the last three Section D lessons
+// — hsb-s4-4 (Disease Impact on Population), hsb-s4-5 (Vector Control Methods) and hsb-s4-6
+// (Antibiotics and Antifungal Agents) — for the two topics that were taught-elsewhere in Section E
+// and the one that was mention-only: 81 -> 84, and Section D closes at 22 of 22 taught by name
+// (0 mention-only, 0 taught-elsewhere).
 export const TAUGHT_BY_NAME_PIN = [
+  "Antibiotics and Antifungal Agents",
   "Balanced Diet, Malnutrition, and BMI",
   "Biodegradable and Non-Biodegradable",
   "Blood Groups and Clotting",
@@ -229,6 +241,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Digestive System Structures and Functions",
   "Disease Classification",
   "Disease Data Analysis",
+  "Disease Impact on Population",
   "Drug Use and Misuse",
   "Effects of Pollutants",
   "Egestion and Excretion",
@@ -288,6 +301,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Tooth Decay and Oral Hygiene",
   "Transport System and Blood Components",
   "Unspecialised Cells and Microbes",
+  "Vector Control Methods",
   "Vectors and Health",
   "Water and Dietary Fibre",
 ];

@@ -2121,6 +2121,45 @@ export const lessonSets = {
         { id: "ap5", label: "The baby is born without the infection", order: 5 },
       ],
     },
+    "hsb-s4-4": {
+      title: "Disease Impact on Population",
+      subtitle: "Match each measure of a disease's impact on a population to what it means.",
+      kind: "match",
+      pairs: [
+        { id: "dip1", target: "The deaths a disease causes", label: "Mortality" },
+        { id: "dip2", target: "The illness a disease causes", label: "Morbidity" },
+        { id: "dip3", target: "The average number of years a person is expected to live", label: "Life expectancy" },
+        { id: "dip4", target: "A sudden rise in cases of a disease in one area", label: "Epidemic" },
+        { id: "dip5", target: "The spread of a disease across many countries or the whole world", label: "Pandemic" },
+        { id: "dip6", target: "The number of babies who die before their first birthday for every 1,000 born", label: "Infant mortality" },
+      ],
+    },
+    "hsb-s4-5": {
+      title: "Vector Control Methods",
+      subtitle: "Sort each control measure by the group it belongs to.",
+      kind: "sort",
+      categories: [ { id: "env", label: "Remove breeding places" }, { id: "chem", label: "Chemical" }, { id: "bio", label: "Biological" } ],
+      items: [
+        { id: "vc1", label: "Drain or fill stagnant water", category: "env" },
+        { id: "vc2", label: "Cover water containers", category: "env" },
+        { id: "vc3", label: "Clear away refuse and cut back overgrown grass", category: "env" },
+        { id: "vc4", label: "Spray insecticide on the walls of a house", category: "chem" },
+        { id: "vc5", label: "Add larvicide to water", category: "chem" },
+        { id: "vc6", label: "Place fish that eat mosquito larvae in a pond", category: "bio" },
+      ],
+    },
+    "hsb-s4-6": {
+      title: "Antibiotics and Antifungal Agents",
+      subtitle: "Match each medicine or situation to what it does.",
+      kind: "match",
+      pairs: [
+        { id: "afa1", target: "Kills bacteria or stops them multiplying", label: "Penicillin" },
+        { id: "afa2", target: "Treats a fungal skin infection such as athlete's foot", label: "Clotrimazole" },
+        { id: "afa3", target: "No effect, because colds are caused by viruses", label: "An antibiotic given for a cold" },
+        { id: "afa4", target: "Bacteria become resistant and the medicine stops working", label: "Taking an antibiotic too often" },
+        { id: "afa5", target: "Treated with an antifungal agent", label: "Athlete's foot" },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH
