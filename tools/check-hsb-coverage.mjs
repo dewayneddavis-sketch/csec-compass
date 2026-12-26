@@ -52,7 +52,10 @@
 //      topic reds as a GAIN until the pin is updated in the same PR. This is the number slice 2
 //      starts from, so it must not be able to drift quietly. The starting line the brief records
 //      from an earlier, looser read (49 taught · 19 mention-only · 26 homeless) is NOT this rule's
-//      output and is deliberately not reproduced — the rule was not tuned to hit it.
+//      output and is deliberately not reproduced — the rule was not tuned to hit it. Slice D1
+//      deepened the three Section D carriers (`hsb-l4-1`, `hsb-l4-2`, `hsb-l6-1`) and named the 11
+//      mention-only Section D topics: the pinned set moved 67 -> 78, Section D 5 -> 16 of 22, and
+//      the zero-topic pin shrank 3 -> 1 (`hsb-l1-6` only). No lesson was built, no lab changed.
 //
 // The four readings, reported per section and never blended
 //   * taught-by-name — THE ASSERTION. Every significant word of the owner's topic name (stop-words
@@ -172,10 +175,11 @@ export const BUILT_AFTER_REHOME = {
 // Slice B5 built hsb-s2-7 and hsb-s2-8, each carrying its own topic by name, so neither joins this
 // set and the pinned set is still the same four. Slice C1 deepened hsb-l7-3 to name Sex Inheritance
 // and Sex-Linked Traits by name, so it has left this set too (4 -> 3); no lesson was added.
+// Slice D1 deepened hsb-l4-2 (Microorganism Control, Immunity and Immunisation) and hsb-l6-1
+// (Drug Use and Misuse, Societal Effects of Drug Misuse), so both have left this set too (3 -> 1);
+// only hsb-l1-6 stays pinned, and no lesson was added.
 export const ZERO_BY_NAME_PIN = [
   "hsb-l1-6",
-  "hsb-l4-2",
-  "hsb-l6-1",
 ];
 
 // The starting line: the owner topics carried by name today (slice 1, the re-home). Pinned as a
@@ -192,7 +196,9 @@ export const ZERO_BY_NAME_PIN = [
 // (Reflex and Voluntary Actions, Reproduction Types and Systems): 63 -> 65, and Section B closes at
 // 32 of 32. Slice C1 deepened two Section C carriers (hsb-l7-3, hsb-l7-2) and named the last two
 // Section C topics (Sex Inheritance and Sex-Linked Traits, Representing Heredity Data): 65 -> 67, and
-// Section C closes at 9 of 9. No lesson was built.
+// Section C closes at 9 of 9. No lesson was built. Slice D1 deepened three Section D carriers
+// (hsb-l4-1, hsb-l4-2, hsb-l6-1) and named the 11 mention-only Section D topics: 67 -> 78, and
+// Section D rises from 5 to 16 of 22 taught by name (0 mention-only). No lesson was built.
 export const TAUGHT_BY_NAME_PIN = [
   "Balanced Diet, Malnutrition, and BMI",
   "Biodegradable and Non-Biodegradable",
@@ -213,24 +219,32 @@ export const TAUGHT_BY_NAME_PIN = [
   "Digestive Enzymes",
   "Digestive System Structures and Functions",
   "Disease Classification",
+  "Disease Data Analysis",
+  "Drug Use and Misuse",
   "Effects of Pollutants",
   "Egestion and Excretion",
   "Endocrine System and Hormones",
   "Environmental Pollutants",
   "Excretion and Excretory Organs",
   "Food Chains and Food Webs",
+  "Gastrointestinal Diseases",
   "Gaseous Exchange and Cellular Respiration",
   "Genetic Engineering",
   "Genetic and Environmental Variation",
   "HIV/AIDS",
+  "Health and Disease Definitions",
   "Heart Diseases and Lymphatic System",
   "Homeostasis and Regulation",
+  "Immunity and Immunisation",
   "Impact on Water Supplies",
   "Macronutrients and Micronutrients",
   "Meiosis",
   "Menstrual Cycle and Birth Process",
+  "Microorganism Control",
   "Mitosis",
   "Monohybrid Inheritance",
+  "Mosquito and Housefly Life Cycles",
+  "Mosquito-Borne Diseases",
   "Muscular System and Locomotion",
   "Natural Selection",
   "Nervous System Fundamentals",
@@ -239,6 +253,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Osmosis and Diffusion Investigations",
   "Parental Care and Birth Control",
   "Passive and Active Transport",
+  "Personal Hygiene",
   "Photosynthesis Process",
   "Reflex and Voluntary Actions",
   "Representing Heredity Data",
@@ -250,8 +265,10 @@ export const TAUGHT_BY_NAME_PIN = [
   "Sewage Disposal Practices",
   "Sewage Treatment Methods",
   "Sex Inheritance and Sex-Linked Traits",
+  "Signs and Symptoms",
   "Skeletal System Adverse Factors",
   "Skeletal System Structure and Function",
+  "Societal Effects of Drug Misuse",
   "Specialised Cells and Function",
   "Starch Production Investigation",
   "Teeth Structure and Function",
