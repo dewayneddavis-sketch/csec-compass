@@ -844,7 +844,7 @@
             {
                 "id": "hsb-l4-1",
                 "title": "Communicable and Non-communicable Diseases",
-                "content": "Diseases are broadly classified into two categories. 'Communicable' (infectious) diseases are caused by 'pathogens' like bacteria, viruses, fungi, and parasites. These can be spread from person to person through air, food, drink, or direct contact. Examples include malaria (spread by the Anopheles mosquito), dengue fever (spread by the Aedes aegypti mosquito), cholera (spread by contaminated food and drink), influenza, HIV/AIDS, and tuberculosis.\n\n'Non-communicable' diseases are not spread by pathogens and are often related to 'lifestyle factors' and genetics. These include chronic conditions like diabetes, hypertension (high blood pressure), and many types of cancer. These diseases are now a leading cause of illness and death in the Caribbean, often linked to diets high in sugar and salt, lack of exercise, and smoking.\n\nBefore classifying diseases, it helps to be clear about the definitions. 'Health' is a state of complete physical, mental and social well-being, and not merely the absence of disease. A 'disease' is a condition in which the body or mind does not work normally, and it has a cause.\n\nOnce a disease is present, its effects are described as signs and symptoms. A 'sign' is what can be seen or measured by someone else, such as a fever, a rash, swelling or a changed pulse. A 'symptom' is what the patient feels and reports, such as pain, nausea or tiredness.\n\n'Gastrointestinal' diseases are diseases of the stomach and intestines. Cholera, typhoid, dysentery and gastroenteritis are spread by contaminated food and drink. The main signs are diarrhoea and vomiting, and the first treatment is oral rehydration, giving small frequent sips of a rehydration solution.\n\n'Mosquito-borne' diseases are spread by the bite of an infected mosquito. Malaria is caused by the Plasmodium parasite and spread by the female Anopheles mosquito. Dengue fever and yellow fever are spread by the Aedes aegypti mosquito.\n\nMosquitoes and houseflies both pass through a complete life cycle of four stages: egg, larva, pupa and adult. This kind of life cycle is called complete metamorphosis. Mosquito eggs are laid on or near still pools; the larva, called a wriggler, lives in the pool, then becomes a pupa and finally an adult mosquito. Housefly eggs are laid in refuse; the larva, called a maggot, feeds and grows, then forms a pupa and becomes an adult housefly.\n\n'Personal hygiene' is the set of habits that keep the body clean and limit the spread of pathogens: washing the hands with soap, bathing regularly, wearing clean clothing, caring for the teeth, covering the mouth when coughing or sneezing, and safe disposal of refuse.\n\nDisease data analysis means reading the numbers collected about a disease and drawing conclusions from them. 'Incidence' is the number of new cases in a period; 'prevalence' is the total number of existing cases at a given time. For example, 240 new cases in a population of 12,000 people in one year is an incidence of 20 per 1,000 people per year (240 / 12,000 = 0.02, which is 20 per 1,000).\n\nIn the CSEC syllabus, you will learn about the causes, signs, symptoms, and prevention of various diseases. You will also discuss the role of 'vectors' \u2014 organisms like mosquitoes, flies, and rats that carry pathogens from one host to another. Understanding these diseases is essential for promoting public health and making informed decisions about your own wellbeing.",
+                "content": "Diseases are broadly classified into two categories. 'Communicable' (infectious) diseases are caused by 'pathogens' like bacteria, viruses, fungi, and parasites. These can be spread from person to person through air, food, drink, or direct contact. Examples include malaria, dengue fever, cholera, influenza, HIV/AIDS, and tuberculosis.\n\n'Non-communicable' diseases are not spread by pathogens and are often related to 'lifestyle factors' and genetics. These include chronic conditions like diabetes, hypertension (high blood pressure), and many types of cancer. These diseases are now a leading cause of illness and death in the Caribbean, often linked to diets high in sugar and salt, lack of exercise, and smoking.\n\nBefore classifying diseases, it helps to be clear about the definitions. 'Health' is a state of complete physical, mental and social well-being, and not merely the absence of disease. A 'disease' is a condition in which the body or mind does not work normally, and it has a cause.\n\nOnce a disease is present, its effects are described as signs and symptoms. A 'sign' is what can be seen or measured by someone else, such as a fever, a rash, swelling or a changed pulse. A 'symptom' is what the patient feels and reports, such as pain, nausea or tiredness.\n\n'Gastrointestinal' diseases are diseases of the stomach and intestines. Cholera, typhoid, dysentery and gastroenteritis are spread by contaminated food and drink. The main signs are diarrhoea and vomiting, and the first treatment is oral rehydration, giving small frequent sips of a rehydration solution.\n\n'Mosquito-borne' diseases are spread by the bite of an infected mosquito. Malaria is caused by the Plasmodium parasite and spread by the female Anopheles mosquito. Dengue fever and yellow fever are spread by the Aedes aegypti mosquito.\n\nMosquitoes and houseflies both pass through a complete life cycle of four stages: egg, larva, pupa and adult. This kind of life cycle is called complete metamorphosis. Mosquito eggs are laid on or near still pools; the larva, called a wriggler, lives in the pool, then becomes a pupa and finally an adult mosquito. Housefly eggs are laid in refuse; the larva, called a maggot, feeds and grows, then forms a pupa and becomes an adult housefly.\n\n'Personal hygiene' is the set of habits that keep the body clean and limit the spread of pathogens: washing the hands with soap, bathing regularly, wearing clean clothing, caring for the teeth, covering the mouth when coughing or sneezing, and safe disposal of refuse.\n\nDisease data analysis means reading the numbers collected about a disease and drawing conclusions from them. 'Incidence' is the number of new cases in a period; 'prevalence' is the total number of existing cases at a given time. For example, 240 new cases in a population of 12,000 people in one year is an incidence of 20 per 1,000 people per year (240 / 12,000 = 0.02, which is 20 per 1,000).\n\nIn the CSEC syllabus, you will learn about the causes, signs, symptoms, and prevention of various diseases. You will also discuss the role of 'vectors' \u2014 organisms like mosquitoes, flies, and rats that carry pathogens from one host to another. Understanding these diseases is essential for promoting public health and making informed decisions about your own wellbeing.",
                 "objectives": [
                     "Distinguish between types of diseases",
                     "Understand common disease vectors"
@@ -900,6 +900,74 @@
                 "experiment": {
                     "type": "matching-game",
                     "description": "Effects of Substances: Match each substance to its effect on the body."
+                }
+            },
+                        {
+                "id": "hsb-s4-1",
+                "title": "Respiratory Diseases",
+                "content": "The respiratory tract is the path air takes into the body: the nose, the throat, the bronchi and the lungs. Respiratory diseases are the diseases that strike this tract, from a blocked nose to damage deep in the alveoli.\n\nA respiratory disease can be brought on by pathogens, by smoking, by dust and air pollution, or by an allergy. The common cold and influenza are viral diseases of the upper tract, and droplets from coughing and sneezing carry them from one person to another. Bronchitis is inflammation of the bronchi. In pneumonia the alveoli fill with fluid, so less air reaches the blood. Tuberculosis is a bacterial disease: the bacterium Mycobacterium tuberculosis is spread by droplets from the cough of an infected person, and it is treated with a long course of antibiotic medicine.\n\nTwo other conditions of the respiratory tract are not infectious at all. In asthma the airways narrow and tighten, triggered by allergens or by cold air. In emphysema the walls of the alveoli break down, and the damage comes from smoking.\n\nPrevention follows from how each one is passed on: cover the mouth and nose when coughing or sneezing, keep rooms well ventilated, do not smoke, stay away from smoky and dusty air, take the BCG vaccination against tuberculosis, and start treatment early. In the CSEC Human and Social Biology exam you should be able to name the common respiratory diseases, state whether each is bacterial, viral or not infectious, and explain how each is prevented.",
+                "objectives": [
+                    "Name the common diseases of the respiratory tract and state what brings each one on",
+                    "Sort each respiratory disease as bacterial, viral or not infectious",
+                    "Explain how respiratory diseases are prevented and treated"
+                ],
+                "concepts": [
+                    "Respiratory tract: nose, throat, bronchi and lungs",
+                    "Common cold and influenza: viral, spread by droplets from coughing and sneezing",
+                    "Bronchitis: inflammation of the bronchi",
+                    "Pneumonia: the alveoli fill with fluid",
+                    "Tuberculosis: bacterial, spread by droplets, long course of antibiotic medicine",
+                    "Asthma: airways narrow and tighten, not infectious",
+                    "Emphysema: alveoli walls break down, brought on by smoking"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Respiratory Diseases: Sort each disease as bacterial, viral or not infectious."
+                }
+            },
+                        {
+                "id": "hsb-s4-2",
+                "title": "Sexually Transmitted Infections",
+                "content": "Sexually transmitted infections, often shortened to STIs, are infections passed from person to person mainly through sexual contact. They are common in young people, and most of them can be prevented.\n\nThey are brought on by three kinds of pathogen. Bacteria cause gonorrhoea, syphilis and chlamydia. Viruses cause HIV, genital herpes, hepatitis B and HPV. A protozoan causes trichomoniasis.\n\nMany sexually transmitted infections give no obvious warning signs at all, so a person can carry one and pass it on without knowing. When warning signs do appear they can include discharge from the genitals, pain on passing urine, sores or blisters, and a rash.\n\nThe bacterial ones are cured with antibiotic medicine if they are caught early. The viral ones cannot be cured, but they are managed with medicine: antiretroviral medicine keeps HIV under control, for example. Left untreated, the infection can spread to the womb and the fallopian tubes and lead to pelvic inflammatory disease and infertility.\n\nPrevention rests on a few clear steps: not having sex, using a condom correctly every time, having one uninfected partner, going for screening and early treatment, and health education so that people recognise the warning signs and know where to go.\n\nIn the CSEC Human and Social Biology exam you should be able to state how sexually transmitted infections are passed on, name the infections caused by bacteria, viruses and protozoa, describe the warning signs, and explain how they are prevented.",
+                "objectives": [
+                    "State what a sexually transmitted infection is and how it is passed on",
+                    "Name the infections caused by bacteria, viruses and a protozoan",
+                    "Describe the warning signs and the effects of leaving an infection untreated",
+                    "Explain how sexually transmitted infections are prevented"
+                ],
+                "concepts": [
+                    "Sexually transmitted infections (STIs): passed on mainly through sexual contact",
+                    "Bacterial: gonorrhoea, syphilis and chlamydia, cured with antibiotic medicine",
+                    "Viral: HIV, genital herpes, hepatitis B and HPV, managed with medicine and not cured",
+                    "Protozoan: trichomoniasis",
+                    "Warning signs: discharge, pain on passing urine, sores or blisters, a rash",
+                    "Left untreated: pelvic inflammatory disease and infertility",
+                    "Prevention: condom, one uninfected partner, screening and early treatment, health education"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Sexually Transmitted Infections: Match each infection to its main warning sign."
+                }
+            },
+                        {
+                "id": "hsb-s4-3",
+                "title": "STIs and Pregnancy",
+                "content": "STIs are infections passed from one person to another mainly during sex, and they matter most at the start of a pregnancy. An STI in the mother can reach her baby in one of two ways: across the placenta before birth, or during birth as the baby passes through the birth canal.\n\nWhich route it takes depends on the STI. Syphilis and HIV cross the placenta before birth. Gonorrhoea, chlamydia and genital herpes are picked up during birth.\n\nThe results for the baby can be serious. An STI can lead to an ectopic pregnancy, a miscarriage, a stillbirth, a premature birth or a low birth weight. A baby born to a mother with syphilis can have congenital syphilis. Gonorrhoea can give the newborn an eye infection that may blind it, chlamydia can cause pneumonia in the newborn, and a baby can be born with HIV.\n\nPregnancy is also the moment when screening does the most good. A screening at the first antenatal visit finds an infection early; the mother and her partner are then treated with the right medicine, and the STI is cleared before the baby is born. Condoms lower the risk in the first place, and antiretroviral medicine given to a mother with HIV greatly reduces the chance that her baby is born with HIV.\n\nIn the CSEC Human and Social Biology exam you should be able to state how an STI can pass from a mother to her baby, describe the effects on the pregnancy and on the newborn, and explain how screening and treatment during pregnancy protect the baby.",
+                "objectives": [
+                    "State how an STI can pass from a mother to her baby",
+                    "Describe the effects of an STI on the pregnancy and on the newborn",
+                    "Explain how screening and treatment during pregnancy protect the baby"
+                ],
+                "concepts": [
+                    "STIs and pregnancy: across the placenta before birth, or during birth",
+                    "Syphilis and HIV cross the placenta; gonorrhoea, chlamydia and genital herpes pass during birth",
+                    "Effects on the pregnancy: ectopic pregnancy, miscarriage, stillbirth, premature birth, low birth weight",
+                    "Effects on the newborn: congenital syphilis, an eye infection that can blind, pneumonia, a baby born with HIV",
+                    "Prevention: screening at the first antenatal visit, treating the mother and her partner, condoms, antiretroviral medicine"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "STIs and Pregnancy: Arrange the five steps of antenatal screening and treatment in order, from the first visit to a baby born without the infection."
                 }
             }
         ]

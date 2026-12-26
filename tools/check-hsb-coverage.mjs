@@ -30,9 +30,11 @@
 //      Three cases are decided by this rule today and the harness prints each by name:
 //        * Carbon Cycle and Global Warming (Section A) is mentioned in `hsb-l5-1`, an E lesson →
 //          taught-elsewhere in E, NOT covered for A;
-//        * Sexually Transmitted Infections (Section D) is taught in `hsb-l6-2`, a B lesson
+//        * Sexually Transmitted Infections (Section D) was taught only in `hsb-l6-2`, a B lesson
 //          (the lead's ruling 1: the section owning the lesson's stated subject wins) →
-//          taught-elsewhere in B, NOT covered for D. D needs a lesson of its own for it later;
+//          taught-elsewhere in B, NOT covered for D. Slice D2 built the lesson it needed,
+//          `hsb-s4-2`, so the case now reads taught-by-name in D; the case stays named here so a
+//          later edit cannot quietly hand the topic back to Section B;
 //        * Representing Heredity Data (Section C, a topic in its own right — owner, 2026-12-04) →
 //          it was NOT given a second lesson: a lesson built for it would re-teach monohybrid
 //          diagrams. Its home is `hsb-l7-2`, which slice C1 (2026-12-22) deepened with a real
@@ -160,6 +162,10 @@ export const BUILT_AFTER_REHOME = {
   // and Reproduction Types and Systems, appended after hsb-s2-6. This closes Section B:
   // 32 of 32 taught by name.
   "hsb-s2-7": 2, "hsb-s2-8": 2,
+  // built by slice D2 (hsb-slice-d2-brief.md): Section D topics 4, 6 and 8, Respiratory Diseases,
+  // Sexually Transmitted Infections and STIs and Pregnancy, appended after hsb-l6-1 in the owner's
+  // topic order, one lesson per examinable topic.
+  "hsb-s4-1": 4, "hsb-s4-2": 4, "hsb-s4-3": 4,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -198,7 +204,10 @@ export const ZERO_BY_NAME_PIN = [
 // Section C topics (Sex Inheritance and Sex-Linked Traits, Representing Heredity Data): 65 -> 67, and
 // Section C closes at 9 of 9. No lesson was built. Slice D1 deepened three Section D carriers
 // (hsb-l4-1, hsb-l4-2, hsb-l6-1) and named the 11 mention-only Section D topics: 67 -> 78, and
-// Section D rises from 5 to 16 of 22 taught by name (0 mention-only). No lesson was built.
+// Section D rises from 5 to 16 of 22 taught by name (0 mention-only). No lesson was built. Slice D2
+// built three Section D lessons — hsb-s4-1 (Respiratory Diseases), hsb-s4-2 (Sexually Transmitted
+// Infections) and hsb-s4-3 (STIs and Pregnancy) — for the three topics that were taught-elsewhere
+// in Section B: 78 -> 81, Section D 16 -> 19 of 22.
 export const TAUGHT_BY_NAME_PIN = [
   "Balanced Diet, Malnutrition, and BMI",
   "Biodegradable and Non-Biodegradable",
@@ -259,18 +268,21 @@ export const TAUGHT_BY_NAME_PIN = [
   "Representing Heredity Data",
   "Reproduction Types and Systems",
   "Reproductive Health and Family Planning",
+  "Respiratory Diseases",
   "Respiratory Health and Data Analysis",
   "Respiratory System and Breathing Mechanism",
   "Sense Organs and Eye Function",
   "Sewage Disposal Practices",
   "Sewage Treatment Methods",
   "Sex Inheritance and Sex-Linked Traits",
+  "Sexually Transmitted Infections",
   "Signs and Symptoms",
   "Skeletal System Adverse Factors",
   "Skeletal System Structure and Function",
   "Societal Effects of Drug Misuse",
   "Specialised Cells and Function",
   "Starch Production Investigation",
+  "STIs and Pregnancy",
   "Teeth Structure and Function",
   "The Water Cycle",
   "Tooth Decay and Oral Hygiene",
