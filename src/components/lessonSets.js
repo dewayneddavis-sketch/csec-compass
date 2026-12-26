@@ -2082,6 +2082,45 @@ export const lessonSets = {
         { id: "rt8", label: "Offspring that are clones of the parent", category: "asex" },
       ],
     },
+    "hsb-s4-1": {
+      title: "Respiratory Diseases",
+      subtitle: "Sort each disease of the respiratory tract as bacterial, viral or not infectious.",
+      kind: "sort",
+      categories: [ { id: "bac", label: "Bacterial" }, { id: "vir", label: "Viral" }, { id: "non", label: "Not infectious" } ],
+      items: [
+        { id: "rd1", label: "Tuberculosis", category: "bac" },
+        { id: "rd2", label: "Whooping cough", category: "bac" },
+        { id: "rd3", label: "Common cold", category: "vir" },
+        { id: "rd4", label: "Influenza", category: "vir" },
+        { id: "rd5", label: "Asthma", category: "non" },
+        { id: "rd6", label: "Emphysema", category: "non" },
+      ],
+    },
+    "hsb-s4-2": {
+      title: "Sexually Transmitted Infections",
+      subtitle: "Match each infection to its main warning sign.",
+      kind: "match",
+      pairs: [
+        { id: "sti1", target: "Discharge from the genitals and pain on passing urine", label: "Gonorrhoea" },
+        { id: "sti2", target: "A painless sore that later becomes a rash", label: "Syphilis" },
+        { id: "sti3", target: "Painful blisters that keep coming back", label: "Genital herpes" },
+        { id: "sti4", target: "Often gives no warning signs at all", label: "Chlamydia" },
+        { id: "sti5", target: "Weakens the body's defences", label: "HIV" },
+        { id: "sti6", target: "A protozoan infection with a discharge and itching", label: "Trichomoniasis" },
+      ],
+    },
+    "hsb-s4-3": {
+      title: "STIs and Pregnancy",
+      subtitle: "Arrange the steps of antenatal screening and treatment in order, from the first visit to a baby born without the infection.",
+      kind: "order",
+      items: [
+        { id: "ap1", label: "The mother has a screening test at her first antenatal visit", order: 1 },
+        { id: "ap2", label: "An infection is found", order: 2 },
+        { id: "ap3", label: "She is treated with the right medicine", order: 3 },
+        { id: "ap4", label: "The infection is cleared before the baby is born", order: 4 },
+        { id: "ap5", label: "The baby is born without the infection", order: 5 },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH
