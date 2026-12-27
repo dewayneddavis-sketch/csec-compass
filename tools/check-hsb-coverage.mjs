@@ -28,8 +28,11 @@
 //      in its own section's taught number. The assertion: no owner topic is taught by name in two
 //      different sections at once, so the two readings can never both claim a topic.
 //      Three cases are decided by this rule today and the harness prints each by name:
-//        * Carbon Cycle and Global Warming (Section A) is mentioned in `hsb-l5-1`, an E lesson →
-//          taught-elsewhere in E, NOT covered for A;
+//        * Carbon Cycle and Global Warming (Section A) is mentioned in `hsb-l5-1`, an E lesson. Slice
+//          E1 deepened `hsb-l5-1` to name carbon dioxide beside global warming and the water cycle,
+//          so all four of that topic's keys now appear there; its reading is unchanged — it is
+//          taught by name in Section A by `hsb-s1-10`, and no Section E topic moves. A mention in
+//          another section is reported, never credited;
 //        * Sexually Transmitted Infections (Section D) was taught only in `hsb-l6-2`, a B lesson
 //          (the lead's ruling 1: the section owning the lesson's stated subject wins) →
 //          taught-elsewhere in B, NOT covered for D. Slice D2 built the lesson it needed,
@@ -60,6 +63,11 @@
 //      the zero-topic pin shrank 3 -> 1 (`hsb-l1-6` only). No lesson was built, no lab changed.
 //      Slices D2 and D3 then built the remaining six Section D lessons (`hsb-s4-1` … `hsb-s4-6`):
 //      the pinned set moved 78 -> 81 -> 84 and Section D closes at 22 of 22 taught by name.
+//      Slice E1 deepened the two Section E carriers (`hsb-l5-1` Water Supply and Pollution,
+//      `hsb-l5-2` Waste Management) so that the eight Section E topics they carry are really taught
+//      rather than resting on one word. No lesson was built, no id, title or lab changed, and NO PIN
+//      MOVED: the pinned set stays 84, Section E stays 8 of 18 taught by name, and the ten
+//      mention-only Section E topics stay mention-only (0 taught-elsewhere, 0 homeless).
 //
 // The four readings, reported per section and never blended
 //   * taught-by-name — THE ASSERTION. Every significant word of the owner's topic name (stop-words
