@@ -68,6 +68,11 @@
 //      rather than resting on one word. No lesson was built, no id, title or lab changed, and NO PIN
 //      MOVED: the pinned set stays 84, Section E stays 8 of 18 taught by name, and the ten
 //      mention-only Section E topics stay mention-only (0 taught-elsewhere, 0 homeless).
+//      Slice E2 built the next four Section E lessons (`hsb-s5-1` Pollution Control Methods,
+//      `hsb-s5-2` Domestic Water Purification, `hsb-s5-3` Water Testing for Bacteria,
+//      `hsb-s5-4` Large-Scale Water Purification), appended after hsb-l5-2 in the owner's topic
+//      order: the pinned set moved 84 -> 88, Section E rose 8 -> 12 of 18 taught by name, and the
+//      six remaining Section E topics stay mention-only (0 taught-elsewhere, 0 homeless).
 //
 // The four readings, reported per section and never blended
 //   * taught-by-name — THE ASSERTION. Every significant word of the owner's topic name (stop-words
@@ -181,6 +186,11 @@ export const BUILT_AFTER_REHOME = {
   // hsb-s4-3 in the owner's topic order, one lesson per examinable topic. This closes Section D:
   // 22 of 22 taught by name.
   "hsb-s4-4": 4, "hsb-s4-5": 4, "hsb-s4-6": 4,
+  // built by slice E2 (hsb-slice-e2-brief.md): Section E topics 4, 6, 7 and 8, Pollution Control
+  // Methods, Domestic Water Purification, Water Testing for Bacteria and Large-Scale Water
+  // Purification, appended after hsb-l5-2 in the owner's topic order, one lesson per examinable
+  // topic. Section E rises from 8 to 12 of 18 taught by name.
+  "hsb-s5-1": 5, "hsb-s5-2": 5, "hsb-s5-3": 5, "hsb-s5-4": 5,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -226,7 +236,11 @@ export const ZERO_BY_NAME_PIN = [
 // — hsb-s4-4 (Disease Impact on Population), hsb-s4-5 (Vector Control Methods) and hsb-s4-6
 // (Antibiotics and Antifungal Agents) — for the two topics that were taught-elsewhere in Section E
 // and the one that was mention-only: 81 -> 84, and Section D closes at 22 of 22 taught by name
-// (0 mention-only, 0 taught-elsewhere).
+// (0 mention-only, 0 taught-elsewhere). Slice E2 built four Section E lessons — hsb-s5-1
+// (Pollution Control Methods), hsb-s5-2 (Domestic Water Purification), hsb-s5-3 (Water Testing
+// for Bacteria) and hsb-s5-4 (Large-Scale Water Purification) — for four of the ten mention-only
+// Section E topics: 84 -> 88, Section E 8 -> 12 of 18 taught by name, and the six remaining
+// Section E topics stay mention-only.
 export const TAUGHT_BY_NAME_PIN = [
   "Antibiotics and Antifungal Agents",
   "Balanced Diet, Malnutrition, and BMI",
@@ -250,6 +264,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Disease Classification",
   "Disease Data Analysis",
   "Disease Impact on Population",
+  "Domestic Water Purification",
   "Drug Use and Misuse",
   "Effects of Pollutants",
   "Egestion and Excretion",
@@ -267,6 +282,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Homeostasis and Regulation",
   "Immunity and Immunisation",
   "Impact on Water Supplies",
+  "Large-Scale Water Purification",
   "Macronutrients and Micronutrients",
   "Meiosis",
   "Menstrual Cycle and Birth Process",
@@ -285,6 +301,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Passive and Active Transport",
   "Personal Hygiene",
   "Photosynthesis Process",
+  "Pollution Control Methods",
   "Reflex and Voluntary Actions",
   "Representing Heredity Data",
   "Reproduction Types and Systems",
@@ -312,6 +329,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Vector Control Methods",
   "Vectors and Health",
   "Water and Dietary Fibre",
+  "Water Testing for Bacteria",
 ];
 
 // The one Section C topic the lead ruled was to get no second lesson, recorded so a later slice

@@ -1089,6 +1089,96 @@
                     "type": "classifier-sim",
                     "description": "Waste Disposal: Sort each waste item into the correct disposal group."
                 }
+            },
+            {
+                "id": "hsb-s5-1",
+                "title": "Pollution Control Methods",
+                "content": "Pollution is the release of harmful substances into the air, the water or the land. Pollution control is the set of methods used to stop those substances from reaching the air, water and land, or to reduce them to a level that does no harm. The methods of control fall into groups: acting at the source, cleaning the gases and the water before they are released, laws and monitoring, and the choices individuals make.\n\nControl at source stops the pollutant being made at all. A factory that burns less fossil fuel releases less carbon dioxide and sulphur dioxide, and electricity from solar panels, wind turbines and hydro power releases no smoke. Travelling by public transport instead of alone in a private car, and using energy-efficient appliances and lights, lowers the demand for fuel and so lowers what is released into the air.\n\nWhere a pollutant cannot be avoided, the gases and the water are cleaned before they leave. Scrubbers fitted in factory chimneys remove sulphur dioxide from the gas. Filters trap smoke and dust particles before they reach the air. A catalytic converter on a vehicle turns harmful exhaust gases into less harmful ones. Sewage is cleaned at a sewage works before it is released into a river or the sea.\n\nGovernments control pollution by law. A government sets limits on how much may be released from a chimney or a pipe, tests the air and the water to see that the limits are kept, fines a person or a company that breaks a limit, and protects areas such as watersheds and forests where the water and the land must stay clean.\n\nOn the land, control means recycling materials such as paper, glass and metal, and putting what is left where it cannot leak into the soil or into the water below. Planting trees to replace felled forest holds the soil together and takes carbon dioxide out of the air.\n\nIndividuals control pollution by the Three Rs (reduce, reuse and recycle), by putting litter in a bin, and by switching off lights and taps that are not needed.\n\nIn the CSEC Human and Social Biology exam you should be able to describe the methods used to control pollution at source, on the gases and the water before they are released, by law, and by what individuals do, and explain why control at source is the surest method.",
+                "objectives": [
+                    "Describe how pollution is controlled at source and before the gases and the water are released",
+                    "Explain how laws and monitoring control pollution",
+                    "State what individuals can do to control pollution"
+                ],
+                "concepts": [
+                    "Pollution control: the methods used to stop pollutants reaching the air, water and land",
+                    "At source: burn less fossil fuel, switch to solar, wind and hydro power, use public transport, use energy-efficient appliances and lights",
+                    "Before release: scrubbers remove sulphur dioxide from factory chimneys, filters trap smoke and dust, catalytic converters clean vehicle exhaust, sewage is cleaned at a sewage works",
+                    "Laws and monitoring: limits on emissions and discharges, fines for polluters, protected watersheds and forests",
+                    "Land: recycling, putting the rest where it cannot leak into the soil, and planting trees to replace felled forest",
+                    "Individuals: the Three Rs, putting litter in a bin, switching off lights and taps that are not needed"
+                ],
+                "experiment": {
+                    "type": "classifier-sim",
+                    "description": "Pollution Control Methods: Sort each control measure into the group it belongs to."
+                }
+            },
+            {
+                "id": "hsb-s5-2",
+                "title": "Domestic Water Purification",
+                "content": "Water that looks clear can still carry pathogens, the germs that cause disease. Where the piped supply is not treated, or where water is collected from a well, a river or a tank, the water must be made safe at home before it is drunk. Domestic water purification is the set of methods used to make water safe in the home. Water from an unsafe source may carry the bacteria and viruses that cause cholera, typhoid and diarrhoea, and those diseases pass from one person to another through drinking water that has not been purified.\n\nBoiling is the most reliable method. Bring the water to a rolling boil, so that big bubbles rise to the surface, and let it cool before drinking. The heat kills the pathogens that cause disease. Boiling kills almost every germ, but it needs fuel, so it is used for drinking water rather than for washing.\n\nFiltration pours the water through a clean cloth or through a sand or ceramic filter. The cloth or the filter holds back particles of dirt, and a ceramic filter with fine pores holds back many germs as well. Filtration alone does not kill the germs that pass through, so filtered water should still be boiled or chlorinated where the source is badly contaminated.\n\nChlorination adds the correct amount of chlorine to the water. Chlorine tablets made for treating drinking water, or household bleach that is sold for water purification, kill the bacteria in the water. Only the correct amount should be added: too little leaves germs alive, and too much makes the water unsafe to drink. The water is stirred and left to stand for the time the label states before it is drunk.\n\nSolar disinfection uses the sun. A clear plastic bottle is filled with water, shaken to mix air into it, and left in strong sunlight for several hours. The heat and the ultraviolet light from the sun kill the germs in the water.\n\nSafe storage protects water after it has been purified. Treated water is kept in a clean container with a cover, so that dust, flies and fingers cannot reach it, and it is poured out of the container rather than dipped into with a cup, because a cup that has touched the mouth carries germs back into the water. A tap fitted to the container makes pouring easy.\n\nIn the CSEC Human and Social Biology exam you should be able to explain why water must be made safe in the home, describe the methods of domestic water purification (boiling, filtration, chlorination and solar disinfection), and explain how purified water is stored safely.",
+                "objectives": [
+                    "Explain why water must be made safe in the home",
+                    "Describe boiling, filtration, chlorination and solar disinfection",
+                    "Explain how purified water is stored safely"
+                ],
+                "concepts": [
+                    "Domestic water purification: making water safe in the home before it is drunk",
+                    "Boiling: bring the water to a rolling boil and let it cool; the most reliable method",
+                    "Filtration: pour the water through a clean cloth or a sand or ceramic filter",
+                    "Chlorination: add the correct amount of chlorine, as tablets or bleach made for water purification",
+                    "Solar disinfection: a clear plastic bottle of water left in strong sunlight for several hours",
+                    "Safe storage: a clean covered container, and pouring the water out rather than dipping a cup in"
+                ],
+                "experiment": {
+                    "type": "matching-game",
+                    "description": "Domestic Water Purification: Match each purification method to what you do."
+                }
+            },
+            {
+                "id": "hsb-s5-3",
+                "title": "Water Testing for Bacteria",
+                "content": "Water that looks clear and smells clean can still carry the bacteria that cause disease. Water testing for bacteria is done in a laboratory to find out whether a sample of water is safe to drink. The sample is collected in a sterile bottle, which has been cleaned and sterilised so that no germs are in it already, it is kept cool on the way to the laboratory, and it is tested as quickly as possible, because bacteria multiply in a sample that is left standing.\n\nA laboratory cannot test for every germ in a sample of water: growing each kind would take too long and cost too much. Instead the test looks for indicator bacteria. Coliform bacteria are a group that live in the gut of humans and animals and are passed out in faeces. Escherichia coli, usually shortened to E. coli, is the coliform that lives in the gut. Most coliforms are harmless in themselves, but they do not survive long in clean water, so if coliforms and E. coli are found in a water sample the water has been contaminated with sewage, and germs from faeces may be in it too.\n\nThe method usually used is the membrane filter test. A measured volume of water, for example 100 mL, is passed through a sterile filter whose pores are fine enough to hold back the bacteria. The filter is then placed on a plate of nutrient agar, a jelly that feeds the bacteria, and the plate is incubated at 35 to 37 degrees Celsius for 24 hours. Each bacterium on the filter multiplies into a colony that can be seen, and the colonies are counted. A most probable number (MPN) test can be used instead: measured amounts of the water are added to tubes of a liquid nutrient, the tubes are incubated, and the number of tubes that show growth is compared with a table to give the most probable number of bacteria in the sample.\n\nThe result is read against a standard. For drinking water the usual standard is that there must be no E. coli in 100 mL of water. A count above that standard shows that the water is contaminated and unsafe to drink. The water is then made safe by boiling or by adding chlorine before it is used, and the source of the contamination is looked for and stopped.\n\nIn the CSEC Human and Social Biology exam you should be able to explain why a water sample is tested for bacteria, state what an indicator bacterium such as E. coli shows, describe the membrane filter test and the MPN tube test, and say what result is required for drinking water.",
+                "objectives": [
+                    "Explain why a water sample is tested for bacteria and what indicator bacteria show",
+                    "Describe the membrane filter test and the MPN tube test",
+                    "State the standard for E. coli in drinking water and what a count above it means"
+                ],
+                "concepts": [
+                    "Water testing for bacteria: finding out whether a sample of water is safe to drink",
+                    "Sample: collected in a sterile bottle, kept cool and tested quickly",
+                    "Indicator bacteria: coliform bacteria and especially E. coli, which live in the gut and show sewage contamination",
+                    "Membrane filter test: 100 mL through a sterile filter, the filter on nutrient agar, incubated at 35 to 37 degrees Celsius for 24 hours, colonies counted",
+                    "MPN tube test: a most probable number from tubes of liquid nutrient",
+                    "Standard: no E. coli in 100 mL of drinking water"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Water Testing for Bacteria: Arrange the five steps of the membrane filter test in order."
+                }
+            },
+            {
+                "id": "hsb-s5-4",
+                "title": "Large-Scale Water Purification",
+                "content": "Large-scale water purification is how a water treatment works makes water safe for a whole town or city. The water is taken from a river, a lake or a reservoir, and it passes through a fixed series of steps before it reaches the taps of the homes and businesses it serves.\n\nThe first step is screening. The water passes through screens of bars or mesh, which hold back sticks, leaves, plastic and other large debris so that they cannot clog the pipes or damage the machinery further on.\n\nThe next step is coagulation. A chemical such as alum is added to the water and stirred in quickly. The alum makes the tiny particles of clay and dirt that cloud the water clump together into larger masses called flocs, and this part of the step is called flocculation. The clumps are heavy enough to settle.\n\nIn sedimentation the water is left to stand in large settling tanks. The clumps sink to the bottom and are drawn off as sludge, and the clearer water flows on from the top of the tank.\n\nIn filtration the water passes through beds of sand and gravel. The sand grains trap the fine particles that are still in the water, and the gravel below supports the sand and lets the water drain through. A well-run filter removes the last of the cloudiness and many of the germs.\n\nIn disinfection chlorine is added to the filtered water to kill the germs that are still in it, and it stays in the water as it travels through the pipes, so that the water is still safe at the tap. Sometimes ozone or ultraviolet light is used as well as, or instead of, chlorine.\n\nThe treated water is then stored in covered tanks or reservoirs and distributed in pipes to homes, schools, hospitals and businesses. The pressure in the pipes carries the water up the streets and into the buildings, and the tanks hold enough water to keep it flowing through the day.\n\nNot every country has enough fresh water. Several Caribbean islands have little rain and few rivers, so they purify sea water by desalination. Reverse osmosis is the process most used: the sea water is forced under pressure through a membrane whose pores let water molecules pass but hold back the salt. The fresh water that comes through is then disinfected and piped to homes, and the salt that is left behind is discharged.\n\nIn the CSEC Human and Social Biology exam you should be able to describe the steps of large-scale water purification in order (screening, coagulation, sedimentation, filtration, disinfection, and storage and distribution) and explain why islands with little fresh water use desalination.",
+                "objectives": [
+                    "Describe the steps of large-scale water purification in order",
+                    "Explain what each step removes or kills",
+                    "Explain why islands with little fresh water use desalination"
+                ],
+                "concepts": [
+                    "Large-scale water purification: making water safe for a whole town or city at a treatment works",
+                    "Screening: screens hold back sticks, leaves and large debris",
+                    "Coagulation and flocculation: alum makes the tiny particles clump into flocs",
+                    "Sedimentation: the clumps settle in settling tanks as sludge",
+                    "Filtration: the water passes through beds of sand and gravel",
+                    "Disinfection: chlorine kills the germs, and sometimes ozone or ultraviolet light is used",
+                    "Storage and distribution: stored in covered tanks and piped to homes and businesses",
+                    "Desalination: sea water purified by reverse osmosis on islands with little fresh water"
+                ],
+                "experiment": {
+                    "type": "interactive-pathway",
+                    "description": "Large-Scale Water Purification: Arrange the six steps of a water treatment works in order."
+                }
             }
         ]
     }
