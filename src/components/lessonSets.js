@@ -2160,6 +2160,57 @@ export const lessonSets = {
         { id: "afa5", target: "Treated with an antifungal agent", label: "Athlete's foot" },
       ],
     },
+    "hsb-s5-1": {
+      title: "Pollution Control Methods",
+      subtitle: "Sort each control measure by the group it belongs to.",
+      kind: "sort",
+      categories: [ { id: "src", label: "At source" }, { id: "trt", label: "Treat before release" }, { id: "law", label: "Laws and individual action" } ],
+      items: [
+        { id: "pcm1", label: "Use solar and wind power", category: "src" },
+        { id: "pcm2", label: "Travel by public transport", category: "src" },
+        { id: "pcm3", label: "Fit scrubbers in factory chimneys", category: "trt" },
+        { id: "pcm4", label: "Fit catalytic converters on vehicles", category: "trt" },
+        { id: "pcm5", label: "Laws that limit emissions", category: "law" },
+        { id: "pcm6", label: "Plant trees to replace felled forest", category: "law" },
+      ],
+    },
+    "hsb-s5-2": {
+      title: "Domestic Water Purification",
+      subtitle: "Match each purification method to what you do.",
+      kind: "match",
+      pairs: [
+        { id: "dwp1", target: "Bring the water to a rolling boil and let it cool", label: "Boiling" },
+        { id: "dwp2", target: "Add the correct amount of chlorine", label: "Chlorination" },
+        { id: "dwp3", target: "Pour the water through a clean cloth or a ceramic filter", label: "Filtration" },
+        { id: "dwp4", target: "Leave a clear bottle of water in strong sunlight for several hours", label: "Solar disinfection" },
+        { id: "dwp5", target: "Keep the water in a clean covered container and pour it out", label: "Safe storage" },
+      ],
+    },
+    "hsb-s5-3": {
+      title: "Water Testing for Bacteria",
+      subtitle: "Arrange the steps of the membrane filter test in order.",
+      kind: "order",
+      items: [
+        { id: "wtb1", label: "Collect the sample in a sterile bottle", order: 1 },
+        { id: "wtb2", label: "Pass 100 mL of the water through a sterile filter", order: 2 },
+        { id: "wtb3", label: "Place the filter on a plate of nutrient agar", order: 3 },
+        { id: "wtb4", label: "Incubate the plate at 35 to 37 degrees Celsius for 24 hours", order: 4 },
+        { id: "wtb5", label: "Count the colonies", order: 5 },
+      ],
+    },
+    "hsb-s5-4": {
+      title: "Large-Scale Water Purification",
+      subtitle: "Arrange the steps of a water treatment works in order.",
+      kind: "order",
+      items: [
+        { id: "lsw1", label: "Screening removes sticks and debris", order: 1 },
+        { id: "lsw2", label: "Coagulation - alum makes the particles clump together", order: 2 },
+        { id: "lsw3", label: "Sedimentation - the clumps settle in settling tanks", order: 3 },
+        { id: "lsw4", label: "Filtration through beds of sand and gravel", order: 4 },
+        { id: "lsw5", label: "Disinfection - chlorine kills the germs", order: 5 },
+        { id: "lsw6", label: "Storage and distribution in pipes to homes and businesses", order: 6 },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH
