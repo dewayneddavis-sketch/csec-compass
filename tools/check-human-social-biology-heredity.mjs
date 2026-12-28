@@ -285,20 +285,12 @@ const kc = readJson(`content/${SUB}/knowledge-check.json`);
   }
   const practiceTopics = new Set(practice.map((q) => q.topic));
   const undrilled = lessonIds.filter((id) => !practiceTopics.has(id));
-  // hsb-slice-a1-brief.md, hsb-slice-a2-brief.md, hsb-slice-a3-brief.md, hsb-slice-b3-brief.md,
-  // hsb-slice-b4-brief.md, hsb-slice-b5-brief.md, hsb-slice-d2-brief.md, hsb-slice-d3-brief.md,
-  // hsb-slice-e2-brief.md and hsb-slice-e4-brief.md:
-  // the banks are FROZEN while the coverage build runs, so the thirty-four lessons built by slices
-  // A1, A2, A3, B3, B4, B5, D2, D3, E2, E3 and E4 carry no practice question yet. The undrilled set
-  // is pinned in BOTH directions: a further undrilled lesson reds, and the bank re-balance that
-  // drills these thirty-four reds until the pin shrinks.
-  const BUILT_NOT_YET_DRILLED = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4", "hsb-s1-5", "hsb-s1-6", "hsb-s1-7",
-    "hsb-s1-8", "hsb-s1-9", "hsb-s1-10", "hsb-s2-1", "hsb-s2-2", "hsb-s2-3", "hsb-s2-4", "hsb-s2-5", "hsb-s2-6",
-    "hsb-s2-7", "hsb-s2-8", "hsb-s4-1", "hsb-s4-2", "hsb-s4-3", "hsb-s4-4", "hsb-s4-5", "hsb-s4-6",
-    "hsb-s5-1", "hsb-s5-2", "hsb-s5-3", "hsb-s5-4", "hsb-s5-5", "hsb-s5-6", "hsb-s5-7",
-    "hsb-s5-8", "hsb-s5-9", "hsb-s5-10"];
+  // The bank re-balance (docs/human-social-biology-bank-rebalance.md, 2026-12-28) drilled the
+  // thirty-four lessons the coverage build left without a practice question, so the frozen pin
+  // is now EMPTY: every lesson the subject ships carries at least one practice question.
+  const BUILT_NOT_YET_DRILLED = [];
   check(undrilled.join(",") === BUILT_NOT_YET_DRILLED.join(","),
-    `the only lessons without a practice question are the thirty-four built by slices A1, A2, A3, B3, B4, B5, D2, D3, E2, E3 and E4 (${undrilled.join(",") || "none"})`);
+    `every lesson in the subject is drilled by a practice question — none is left without one (${undrilled.join(",") || "none"})`);
   const kcTopics = new Set(kc.map((q) => q.topic));
   const kcMissing = NEW_LESSONS.filter((id) => !kcTopics.has(id));
   check(kcMissing.length === 0, `every Section C lesson is represented in the Knowledge Check (${kcMissing.join(",") || "none"})`);
@@ -357,15 +349,25 @@ section("6. the Paper 2 heredity question now points at the lesson that teaches 
 section("7. every lesson — and every question — is still reachable in the mock paper");
 {
   const { buildMockPaper } = await import("../src/data/mockPaper.js");
-  const missing = [];
+  const { MAX_QUESTIONS } = await import("../src/data/mockExamRules.js");
+  // The bank now drills all 57 lessons, more than a 40-question paper can hold, so "one question
+  // from every lesson in every paper" is arithmetically impossible. The sampler's guarantee is
+  // re-derived, not dropped: each sampled paper holds the MOST distinct topics a paper can hold
+  // (no topic repeated until the paper is full), and every drilled lesson can reach a paper.
+  const drilledLessons = lessonIds.filter((i) => practice.some((q) => q.topic === i));
+  const canHold = Math.min(drilledLessons.length, MAX_QUESTIONS);
+  const short = [];
   for (const seed of [1, 7, 424242]) {
     const paper = buildMockPaper(practice, { seed });
     const topics = new Set(paper.map((q) => q.topic));
-    for (const id of lessonIds.filter((i) => practice.some((q) => q.topic === i))) if (!topics.has(id)) missing.push(`${seed}:${id}`);
+    if (topics.size !== canHold) short.push(`${seed}:${topics.size}/${canHold}`);
   }
-  check(missing.length === 0, `one question per drilled lesson (${missing.slice(0, 4).join(",") || "none"})`);
+  check(short.length === 0, `every sampled paper holds the most distinct topics a paper can hold (${canHold} of ${drilledLessons.length} drilled lessons) (${short.slice(0, 4).join(",") || "none"})`);
+  const seenTopics = new Set();
   const seen = new Set();
-  for (let seed = 1; seed <= 200; seed += 1) for (const q of buildMockPaper(practice, { seed })) seen.add(q.id);
+  for (let seed = 1; seed <= 200; seed += 1) for (const q of buildMockPaper(practice, { seed })) { seen.add(q.id); seenTopics.add(q.topic); }
+  const unreachable = drilledLessons.filter((id) => !seenTopics.has(id));
+  check(unreachable.length === 0, `every drilled lesson can appear in a sampled paper (${unreachable.slice(0, 4).join(",") || "none"})`);
   const stranded = practice.filter((q) => !seen.has(q.id)).map((q) => q.id);
   check(stranded.length === 0, `no practice question is stranded (${stranded.slice(0, 4).join(",") || "none"})`);
 }
