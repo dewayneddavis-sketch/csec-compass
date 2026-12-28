@@ -140,6 +140,12 @@ const DECLARED_EMPTY_MODULES = {
   // all ten sections hold lessons, and any module of any subject that goes empty fails the check
   // again — an empty section is no longer a declared state here, it is a defect.
   "principles-of-business": [],
+  // EDPM shipped the owner's NINE sections on 2026-12-28 (slice 1, the re-home) against eighteen
+  // lessons written under six older modules. Section 6 (Specialised Document Preparation) holds no
+  // lesson: its three owner topics are taught from Section 4 lessons, and a topic may be credited
+  // only from a lesson inside its own section, so the honest re-home leaves it empty. Declared, not
+  // merely allowed — the slice that builds a lesson in Section 6 removes this entry in that PR.
+  "edpm": ["edpm-sec-6"],
 };
 
 // Pure, so the red controls can drive it with synthetic data instead of mutating
