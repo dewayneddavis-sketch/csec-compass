@@ -161,18 +161,19 @@ for (const [bank, name] of [[practice, "practice"], [kc, "knowledge-check"]]) {
 const practiceTopics = new Set(practice.map((q) => q.topic));
 const undrilled = lessonIds.filter((id) => !practiceTopics.has(id));
 // hsb-slice-a1-brief.md, hsb-slice-a2-brief.md, hsb-slice-a3-brief.md, hsb-slice-b3-brief.md,
-// hsb-slice-b4-brief.md, hsb-slice-b5-brief.md, hsb-slice-d2-brief.md, hsb-slice-d3-brief.md and
-// hsb-slice-e2-brief.md:
-// the banks are FROZEN while the coverage build runs. The thirty-one lessons built by slices A1,
-// A2, A3, B3, B4, B5, D2, D3, E2 and E3 are pinned as the undrilled set in BOTH directions: a
-// further undrilled lesson reds, and the bank re-balance that drills these thirty-one reds until
+// hsb-slice-b4-brief.md, hsb-slice-b5-brief.md, hsb-slice-d2-brief.md, hsb-slice-d3-brief.md,
+// hsb-slice-e2-brief.md and hsb-slice-e4-brief.md:
+// the banks are FROZEN while the coverage build runs. The thirty-four lessons built by slices A1,
+// A2, A3, B3, B4, B5, D2, D3, E2, E3 and E4 are pinned as the undrilled set in BOTH directions: a
+// further undrilled lesson reds, and the bank re-balance that drills these thirty-four reds until
 // the pin shrinks.
 const BUILT_NOT_YET_DRILLED = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4", "hsb-s1-5", "hsb-s1-6", "hsb-s1-7",
   "hsb-s1-8", "hsb-s1-9", "hsb-s1-10", "hsb-s2-1", "hsb-s2-2", "hsb-s2-3", "hsb-s2-4", "hsb-s2-5", "hsb-s2-6",
   "hsb-s2-7", "hsb-s2-8", "hsb-s4-1", "hsb-s4-2", "hsb-s4-3", "hsb-s4-4", "hsb-s4-5", "hsb-s4-6",
-  "hsb-s5-1", "hsb-s5-2", "hsb-s5-3", "hsb-s5-4", "hsb-s5-5", "hsb-s5-6", "hsb-s5-7"];
+  "hsb-s5-1", "hsb-s5-2", "hsb-s5-3", "hsb-s5-4", "hsb-s5-5", "hsb-s5-6", "hsb-s5-7",
+  "hsb-s5-8", "hsb-s5-9", "hsb-s5-10"];
 check(undrilled.join(",") === BUILT_NOT_YET_DRILLED.join(","),
-  `the only lessons without a practice question are the thirty-one built by slices A1, A2, A3, B3, B4, B5, D2, D3, E2 and E3 (${undrilled.join(",") || "none"})`);
+  `the only lessons without a practice question are the thirty-four built by slices A1, A2, A3, B3, B4, B5, D2, D3, E2, E3 and E4 (${undrilled.join(",") || "none"})`);
 check(kc.filter((q) => NEW_LESSONS.includes(q.topic)).length >= NEW_LESSONS.length,
   "every new lesson is represented in the Knowledge Check");
 // the cell module — the copy's own "foundation" — was the lesson pair with zero drills
