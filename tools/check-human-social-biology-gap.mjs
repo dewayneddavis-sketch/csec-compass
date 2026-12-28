@@ -21,6 +21,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { lessonSets } from "../src/components/lessonSets.js";
+import { practiceBankSize, knowledgeCheckSize } from "../src/data/bankSizes.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (p) => fs.readFileSync(path.join(root, p), "utf8");
@@ -53,10 +54,24 @@ const OLD_LESSONS = {
 // id -> its real teaching home after the re-tag (audit §6c). Each of these was
 // examinable but taught nothing before this PR.
 const RETAGGED = {
-  p36: "hsb-l1-3", p37: "hsb-l1-3", p38: "hsb-l1-3", p39: "hsb-l1-3", p40: "hsb-l1-3", p41: "hsb-l1-3",
-  p46: "hsb-l1-4", p47: "hsb-l1-4", p48: "hsb-l1-4", p49: "hsb-l1-4", p50: "hsb-l1-4",
-  p42: "hsb-l1-5", p43: "hsb-l1-5", p44: "hsb-l1-5", p45: "hsb-l1-5",
+  p36: "hsb-l1-3", p37: "hsb-l1-3",
+  p47: "hsb-l1-4", p49: "hsb-l1-4",
+  p42: "hsb-l1-5", p43: "hsb-l1-5",
+  p33: "hsb-l1-6", p35: "hsb-l1-6",
+  p74: "hsb-l3-4", p76: "hsb-l3-4",
+  p81: "hsb-l3-2",
+  p88: "hsb-l3-3", p89: "hsb-l3-3",
+  p90: "hsb-l6-3", p91: "hsb-l6-3",
+  q17: "hsb-l1-3", q19: "hsb-l6-3", q20: "hsb-l1-6", q22: "hsb-l1-4", q23: "hsb-l4-1",
+};
+// Every id this harness retagged in the gap PR. The bank re-balance (2026-12-28) retired the
+// surplus of them and moved one on to the lesson that now teaches its point, so each id must be
+// accounted for: still shipped on the topic below, retired, or moved on. Nothing may vanish.
+const GAP_RETAGGED = {
   p31: "hsb-l1-6", p32: "hsb-l1-6", p33: "hsb-l1-6", p34: "hsb-l1-6", p35: "hsb-l1-6",
+  p36: "hsb-l1-3", p37: "hsb-l1-3", p38: "hsb-l1-3", p39: "hsb-l1-3", p40: "hsb-l1-3", p41: "hsb-l1-3",
+  p42: "hsb-l1-5", p43: "hsb-l1-5", p44: "hsb-l1-5", p45: "hsb-l1-5",
+  p46: "hsb-l1-4", p47: "hsb-l1-4", p48: "hsb-l1-4", p49: "hsb-l1-4", p50: "hsb-l1-4",
   p74: "hsb-l3-4", p75: "hsb-l3-4", p76: "hsb-l3-4", p78: "hsb-l3-4", p79: "hsb-l3-4",
   p80: "hsb-l3-2", p81: "hsb-l3-2", p85: "hsb-l3-2",
   p88: "hsb-l3-3", p89: "hsb-l3-3",
@@ -64,8 +79,16 @@ const RETAGGED = {
   p97: "hsb-l4-2", p100: "hsb-l4-1",
   q17: "hsb-l1-3", q19: "hsb-l6-3", q20: "hsb-l1-6", q22: "hsb-l1-4", q23: "hsb-l4-1",
 };
-// Retired duplicates (ids are never renumbered; a retired id simply stops being used).
-const RETIRED = ["p13", "p26", "p51", "p63", "p67", "p84", "p98", "q13", "q16", "q18"];
+// The one gap-PR item the re-balance moved on to a lesson that now teaches its point: the
+// vitamin D / rickets item now sits on hsb-s2-5 (Skeletal System Adverse Factors).
+const MOVED_ON = { p75: "hsb-s2-5" };
+// Retired duplicates (ids are never renumbered; a retired id simply stops being used): the ten
+// from the gap PR, then the surplus the bank re-balance retired to cover all 57 lessons.
+const RETIRED = [
+  "p13", "p26", "p51", "p63", "p67", "p84", "p98", "q13", "q16", "q18",
+  "p31", "p32", "p34", "p38", "p39", "p40", "p41", "p44", "p45", "p46", "p48", "p50",
+  "p78", "p79", "p80", "p85", "p92", "p93", "p94", "p97", "p100",
+];
 const ADDED = ["p101", "p102", "p103", "p104", "p105", "p106", "p107", "q26", "q27", "q28"];
 
 const sets = lessonSets["human-social-biology"] || {};
@@ -150,8 +173,9 @@ check(/DragDropLabel/.test(hsbBranch), "the branch renders DragDropLabel");
 section("6. the banks stay at the floors and the drills sit on real lessons");
 const practice = readJson("content/human-social-biology/practice.json");
 const kc = readJson("content/human-social-biology/knowledge-check.json");
-check(practice.length === 100, `Extra Practice is exactly 100 questions (${practice.length})`);
-check(kc.length === 25, `Knowledge Check is exactly 25 questions (${kc.length})`);
+check(practice.length === practiceBankSize("human-social-biology"),
+  `Extra Practice holds exactly the promised ${practiceBankSize("human-social-biology")} questions (${practice.length})`);
+check(kc.length === knowledgeCheckSize(), `Knowledge Check holds exactly ${knowledgeCheckSize()} questions (${kc.length})`);
 for (const [bank, name] of [[practice, "practice"], [kc, "knowledge-check"]]) {
   check(new Set(bank.map((q) => q.id)).size === bank.length, `${name}: question ids are unique`);
   const orphans = bank.filter((q) => !byId.has(q.topic)).map((q) => q.id);
@@ -160,20 +184,12 @@ for (const [bank, name] of [[practice, "practice"], [kc, "knowledge-check"]]) {
 }
 const practiceTopics = new Set(practice.map((q) => q.topic));
 const undrilled = lessonIds.filter((id) => !practiceTopics.has(id));
-// hsb-slice-a1-brief.md, hsb-slice-a2-brief.md, hsb-slice-a3-brief.md, hsb-slice-b3-brief.md,
-// hsb-slice-b4-brief.md, hsb-slice-b5-brief.md, hsb-slice-d2-brief.md, hsb-slice-d3-brief.md,
-// hsb-slice-e2-brief.md and hsb-slice-e4-brief.md:
-// the banks are FROZEN while the coverage build runs. The thirty-four lessons built by slices A1,
-// A2, A3, B3, B4, B5, D2, D3, E2, E3 and E4 are pinned as the undrilled set in BOTH directions: a
-// further undrilled lesson reds, and the bank re-balance that drills these thirty-four reds until
-// the pin shrinks.
-const BUILT_NOT_YET_DRILLED = ["hsb-s1-1", "hsb-s1-2", "hsb-s1-3", "hsb-s1-4", "hsb-s1-5", "hsb-s1-6", "hsb-s1-7",
-  "hsb-s1-8", "hsb-s1-9", "hsb-s1-10", "hsb-s2-1", "hsb-s2-2", "hsb-s2-3", "hsb-s2-4", "hsb-s2-5", "hsb-s2-6",
-  "hsb-s2-7", "hsb-s2-8", "hsb-s4-1", "hsb-s4-2", "hsb-s4-3", "hsb-s4-4", "hsb-s4-5", "hsb-s4-6",
-  "hsb-s5-1", "hsb-s5-2", "hsb-s5-3", "hsb-s5-4", "hsb-s5-5", "hsb-s5-6", "hsb-s5-7",
-  "hsb-s5-8", "hsb-s5-9", "hsb-s5-10"];
+// The bank re-balance (docs/human-social-biology-bank-rebalance.md) drilled the thirty-four
+// lessons the coverage build left without a practice question, so the frozen pin is now EMPTY:
+// every lesson the subject ships carries at least one practice question.
+const BUILT_NOT_YET_DRILLED = [];
 check(undrilled.join(",") === BUILT_NOT_YET_DRILLED.join(","),
-  `the only lessons without a practice question are the thirty-four built by slices A1, A2, A3, B3, B4, B5, D2, D3, E2, E3 and E4 (${undrilled.join(",") || "none"})`);
+  `every lesson in the subject is drilled by a practice question — none is left without one (${undrilled.join(",") || "none"})`);
 check(kc.filter((q) => NEW_LESSONS.includes(q.topic)).length >= NEW_LESSONS.length,
   "every new lesson is represented in the Knowledge Check");
 // the cell module — the copy's own "foundation" — was the lesson pair with zero drills
@@ -187,23 +203,47 @@ for (const [id, topic] of Object.entries(RETAGGED)) {
   check(bank.has(id), `${id}: still in a bank (re-tagging never renumbers an id)`);
   check(bank.get(id)?.topic === topic, `${id}: topic is ${topic} (was not) — got ${bank.get(id)?.topic}`);
 }
-for (const id of RETIRED) check(!bank.has(id), `${id}: retired duplicate is gone`);
+for (const [id, topic] of Object.entries(MOVED_ON)) {
+  check(bank.has(id), `${id}: still in a bank (re-tagging never renumbers an id)`);
+  check(bank.get(id)?.topic === topic, `${id}: moved on to ${topic} — got ${bank.get(id)?.topic}`);
+}
+// every id the gap PR retagged is accounted for: still on its topic, retired, or moved on
+const unaccounted = Object.entries(GAP_RETAGGED).filter(([id, topic]) => {
+  if (RETIRED.includes(id)) return !bank.has(id) ? false : true;
+  const want = MOVED_ON[id] || topic;
+  return !(bank.has(id) && bank.get(id).topic === want);
+});
+check(unaccounted.length === 0,
+  `every id the gap PR retagged is still shipped on its home, moved on, or retired (${unaccounted.map(([id]) => id).join(",") || "none"})`);
+for (const id of RETIRED) check(!bank.has(id), `${id}: retired item is gone`);
 for (const id of ADDED) check(bank.has(id), `${id}: new question shipped`);
-check(practice.filter((q) => q.id.startsWith("p10")).length >= 7, "the appended practice rows are present");
+const appended = ["p101", "p102", "p103", "p104", "p105", "p106", "p107"];
+check(appended.every((id) => bank.has(id)) && practice.filter((q) => q.id.startsWith("p10")).length >= appended.length,
+  `the seven practice rows this PR appended are all still in the bank (${appended.filter((id) => !bank.has(id)).join(",") || "all 7"})`);
 
 section("8. every lesson is reachable in the sampled mock paper");
 {
   const { buildMockPaper } = await import("../src/data/mockPaper.js");
-  const missing = [];
+  const { MAX_QUESTIONS } = await import("../src/data/mockExamRules.js");
+  // With 57 drilled lessons and a 40-question paper, a paper cannot hold one question from every
+  // lesson; the sampler's guarantee is that it holds the MOST distinct topics a paper can hold
+  // (no topic repeated until the paper is full), and that every drilled lesson can reach a paper.
+  const drilledLessons = lessonIds.filter((i) => practice.some((q) => q.topic === i));
+  const canHold = Math.min(drilledLessons.length, MAX_QUESTIONS);
+  const short = [];
   for (const seed of [1, 7, 424242]) {
     const paper = buildMockPaper(practice, { seed });
     const topics = new Set(paper.map((q) => q.topic));
-    for (const id of lessonIds.filter((i) => practice.some((q) => q.topic === i))) if (!topics.has(id)) missing.push(`${seed}:${id}`);
+    if (topics.size !== canHold) short.push(`${seed}:${topics.size}/${canHold}`);
   }
-  check(missing.length === 0, `one question per drilled lesson in every sampled paper (${missing.slice(0, 4).join(",") || "none"})`);
-  const seen = new Set();
-  for (let seed = 1; seed <= 200; seed += 1) for (const q of buildMockPaper(practice, { seed })) seen.add(q.id);
-  const stranded = practice.filter((q) => !seen.has(q.id)).map((q) => q.id);
+  check(short.length === 0,
+    `every sampled paper holds the most distinct topics a paper can hold (${canHold} of ${drilledLessons.length} drilled lessons) (${short.join(",") || "none"})`);
+  const seenTopics = new Set();
+  const seenIds = new Set();
+  for (let seed = 1; seed <= 200; seed += 1) for (const q of buildMockPaper(practice, { seed })) { seenTopics.add(q.topic); seenIds.add(q.id); }
+  const unreachable = drilledLessons.filter((id) => !seenTopics.has(id));
+  check(unreachable.length === 0, `every drilled lesson can appear in a sampled paper (${unreachable.slice(0, 4).join(",") || "none"})`);
+  const stranded = practice.filter((q) => !seenIds.has(q.id)).map((q) => q.id);
   check(stranded.length === 0, `no practice question is stranded (${stranded.slice(0, 4).join(",") || "none"})`);
 }
 

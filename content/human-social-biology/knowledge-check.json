@@ -3,10 +3,10 @@
   "id": "q1",
   "question": "Which of these is a function of the human skeleton?",
   "options": [
-   "Producing hormones",
    "Protecting vital organs",
    "Digesting proteins",
-   "Pumping blood"
+   "Pumping blood",
+   "Producing hormones"
   ],
   "answer": "Protecting vital organs",
   "explanation": "One of the primary functions of the skeleton is the protection of soft internal organs, like the ribs protecting the heart and lungs.",
@@ -16,10 +16,10 @@
   "id": "q2",
   "question": "Where does the exchange of gases (oxygen and carbon dioxide) occur in the lungs?",
   "options": [
-   "Bronchi",
    "Trachea",
    "Alveoli",
-   "Larynx"
+   "Larynx",
+   "Bronchi"
   ],
   "answer": "Alveoli",
   "explanation": "Alveoli are tiny air sacs at the end of the bronchioles where gas exchange between the air and blood takes place.",
@@ -29,10 +29,10 @@
   "id": "q3",
   "question": "Which organelle is responsible for releasing energy through aerobic respiration?",
   "options": [
+   "Cell Membrane",
    "Nucleus",
    "Mitochondria",
-   "Ribosome",
-   "Cell Membrane"
+   "Ribosome"
   ],
   "answer": "Mitochondria",
   "explanation": "Mitochondria are often called the 'powerhouse' of the cell because they produce energy in the form of ATP.",
@@ -42,10 +42,10 @@
   "id": "q4",
   "question": "Mitosis results in the production of two daughter cells that are:",
   "options": [
-   "Genetically identical to the parent cell",
    "Genetically different from each other",
    "Haploid cells (half the chromosomes)",
-   "Used only for reproduction"
+   "Used only for reproduction",
+   "Genetically identical to the parent cell"
   ],
   "answer": "Genetically identical to the parent cell",
   "explanation": "Mitosis is the process of cell division used for growth and repair, producing two identical daughter cells.",
@@ -55,27 +55,14 @@
   "id": "q5",
   "question": "A lack of Vitamin C in the diet can lead to which deficiency disease?",
   "options": [
-   "Rickets",
    "Night blindness",
    "Scurvy",
-   "Anaemia"
+   "Anaemia",
+   "Rickets"
   ],
   "answer": "Scurvy",
   "explanation": "Scurvy is a disease caused by a deficiency of Vitamin C, leading to swollen, bleeding gums and opening of previously healed wounds.",
   "topic": "hsb-l3-1"
- },
- {
-  "id": "q7",
-  "question": "Which of the following is an example of a communicable disease?",
-  "options": [
-   "Diabetes",
-   "Hypertension",
-   "Influenza",
-   "Asthma"
-  ],
-  "answer": "Influenza",
-  "explanation": "Influenza (the flu) is caused by a virus and can be passed from person to person.",
-  "topic": "hsb-l4-1"
  },
  {
   "id": "q8",
@@ -94,23 +81,23 @@
   "id": "q11",
   "question": "What is the first step in large-scale water purification?",
   "options": [
+   "Aeration",
    "Chlorination",
    "Filtration",
-   "Screening",
-   "Aeration"
+   "Screening"
   ],
   "answer": "Screening",
   "explanation": "Screening involves passing water through bars or mesh to remove large objects like sticks, leaves, and trash.",
-  "topic": "hsb-l5-1"
+  "topic": "hsb-s5-4"
  },
  {
   "id": "q12",
   "question": "Which type of drug slows down the activity of the central nervous system?",
   "options": [
-   "Stimulants",
    "Depressants",
    "Hallucinogens",
-   "Antibiotics"
+   "Antibiotics",
+   "Stimulants"
   ],
   "answer": "Depressants",
   "explanation": "Depressants, such as alcohol, slow down brain function and physical reactions.",
@@ -130,26 +117,13 @@
   "topic": "hsb-l6-2"
  },
  {
-  "id": "q15",
-  "question": "Which STI is caused by a virus and attacks the body's immune system?",
-  "options": [
-   "Syphilis",
-   "Gonorrhea",
-   "HIV/AIDS",
-   "Chlamydia"
-  ],
-  "answer": "HIV/AIDS",
-  "explanation": "Human Immunodeficiency Virus (HIV) targets the immune system, specifically CD4 cells, potentially leading to AIDS.",
-  "topic": "hsb-l6-2"
- },
- {
   "id": "q17",
   "question": "What is the main function of the kidneys?",
   "options": [
-   "Digestion",
-   "Excretion of waste from the blood",
    "Production of bile",
-   "Pumping blood"
+   "Pumping blood",
+   "Digestion",
+   "Excretion of waste from the blood"
   ],
   "answer": "Excretion of waste from the blood",
   "explanation": "Kidneys filter blood to produce urine.",
@@ -159,10 +133,10 @@
   "id": "q19",
   "question": "What is the first stage of the human life cycle?",
   "options": [
-   "Infancy",
-   "Childhood",
    "Prenatal (Conception)",
-   "Adolescence"
+   "Adolescence",
+   "Infancy",
+   "Childhood"
   ],
   "answer": "Prenatal (Conception)",
   "explanation": "The cycle begins with fertilisation and development in the womb.",
@@ -172,10 +146,10 @@
   "id": "q20",
   "question": "Which gas do we breathe out as a waste product of respiration?",
   "options": [
-   "Oxygen",
    "Nitrogen",
    "Carbon Dioxide",
-   "Hydrogen"
+   "Hydrogen",
+   "Oxygen"
   ],
   "answer": "Carbon Dioxide",
   "explanation": "Respiration uses oxygen and produces carbon dioxide.",
@@ -185,10 +159,10 @@
   "id": "q21",
   "question": "What is 'Sewage'?",
   "options": [
-   "Clean drinking water",
-   "Wastewater from homes and industries",
    "Solid garbage in the street",
-   "Smoke from factories"
+   "Smoke from factories",
+   "Clean drinking water",
+   "Wastewater from homes and industries"
   ],
   "answer": "Wastewater from homes and industries",
   "explanation": "Proper sewage treatment is vital for public health.",
@@ -198,10 +172,10 @@
   "id": "q22",
   "question": "Which part of the eye controls the amount of light entering?",
   "options": [
-   "Retina",
    "Iris",
    "Cornea",
-   "Lens"
+   "Lens",
+   "Retina"
   ],
   "answer": "Iris",
   "explanation": "The iris adjusts the size of the pupil.",
@@ -224,10 +198,10 @@
   "id": "q25",
   "question": "What is the 'Greenhouse Effect'?",
   "options": [
+   "The cleaning of the environment",
    "The growing of plants in a greenhouse",
    "The trapping of the sun's warmth in the planet's lower atmosphere",
-   "A type of biological process",
-   "The cleaning of the environment"
+   "A type of biological process"
   ],
   "answer": "The trapping of the sun's warmth in the planet's lower atmosphere",
   "explanation": "It is caused by gases like CO2 trapping heat.",
@@ -250,10 +224,10 @@
   "id": "q27",
   "question": "Which part of a tooth is the hard outer layer that acid produced by bacteria attacks?",
   "options": [
+   "Gum",
    "Enamel",
    "Dentine",
-   "Pulp",
-   "Gum"
+   "Pulp"
   ],
   "answer": "Enamel",
   "explanation": "Enamel is the hardest substance in the body; the acid that plaque bacteria make from sugar dissolves it, and that is the start of tooth decay.",
@@ -263,10 +237,10 @@
   "id": "q28",
   "question": "What is a diet that is missing one or more essential nutrients called?",
   "options": [
-   "Malnutrition",
-   "A balanced diet",
    "Fortification",
-   "Over-nutrition"
+   "Over-nutrition",
+   "Malnutrition",
+   "A balanced diet"
   ],
   "answer": "Malnutrition",
   "explanation": "Malnutrition covers any unbalanced diet, including deficiency diseases such as scurvy, anaemia, kwashiorkor and marasmus.",
@@ -276,10 +250,10 @@
   "id": "q29",
   "question": "Where in a human cell is most of the DNA found?",
   "options": [
-   "In the nucleus",
    "In the cytoplasm",
    "In the cell membrane",
-   "In the ribosomes"
+   "In the ribosomes",
+   "In the nucleus"
   ],
   "answer": "In the nucleus",
   "explanation": "Almost all of the DNA in a human cell is found in the nucleus, where it is coiled around proteins to form chromosomes. The genes carried on those chromosomes control the activities of the cell and the characteristics of the body.",
@@ -289,10 +263,10 @@
   "id": "q30",
   "question": "What does the genotype Rr mean?",
   "options": [
+   "The person shows the recessive form of the characteristic",
    "The person has one dominant allele and one recessive allele for the characteristic",
    "The person has two dominant alleles for the characteristic",
-   "The person has two recessive alleles for the characteristic",
-   "The person shows the recessive form of the characteristic"
+   "The person has two recessive alleles for the characteristic"
   ],
   "answer": "The person has one dominant allele and one recessive allele for the characteristic",
   "explanation": "Rr is heterozygous: one allele is dominant (R) and the other is recessive (r). The dominant allele is expressed, so the person shows the dominant form of the characteristic, but they can still pass the recessive allele on to their children.",
@@ -302,10 +276,10 @@
   "id": "q31",
   "question": "A colour-blind man (Xb Y) and a woman who is a carrier (XB Xb) have a son. What is the chance that the son is colour blind?",
   "options": [
-   "50%",
-   "0%",
    "25%",
-   "100%"
+   "100%",
+   "50%",
+   "0%"
   ],
   "answer": "50%",
   "explanation": "A son receives the Y chromosome from his father, so his only X chromosome comes from his mother. Half of the mother's X chromosomes carry the recessive allele (Xb), so half of her sons are expected to be colour blind (Xb Y) and half are expected to have normal colour vision (XB Y).",
@@ -315,13 +289,39 @@
   "id": "q32",
   "question": "Which of the following increases the rate at which mutations occur?",
   "options": [
-   "Exposure to ionising radiation such as X-rays",
    "Eating a balanced diet",
    "Taking regular exercise",
-   "Drinking plenty of water"
+   "Drinking plenty of water",
+   "Exposure to ionising radiation such as X-rays"
   ],
   "answer": "Exposure to ionising radiation such as X-rays",
   "explanation": "A mutation is a change in the base sequence of DNA. Mutations happen spontaneously when DNA is copied before a cell divides, and their rate increases with exposure to mutagens such as ionising radiation (X-rays and ultraviolet light), some chemicals including the tar in cigarette smoke, and some viruses.",
   "topic": "hsb-l7-4"
+ },
+ {
+  "id": "q33",
+  "question": "In which part of a plant cell does photosynthesis take place?",
+  "options": [
+   "The chloroplast",
+   "The nucleus",
+   "The mitochondrion",
+   "The cell wall"
+  ],
+  "answer": "The chloroplast",
+  "explanation": "Photosynthesis takes place in the chloroplasts, the small green parts of the cell where the pigment chlorophyll absorbs energy from sunlight.",
+  "topic": "hsb-s1-5"
+ },
+ {
+  "id": "q34",
+  "question": "Which of the following is a consequence of global warming?",
+  "options": [
+   "Ice caps and glaciers melt and sea levels rise",
+   "The Earth's average temperature falls",
+   "Carbon dioxide stops being released into the air",
+   "Plants stop taking in water"
+  ],
+  "answer": "Ice caps and glaciers melt and sea levels rise",
+  "explanation": "Global warming raises average temperatures and melts ice caps and glaciers, and as the meltwater enters the sea and the sea water warms and expands, sea levels rise.",
+  "topic": "hsb-s1-10"
  }
 ]
