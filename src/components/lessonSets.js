@@ -2249,6 +2249,44 @@ export const lessonSets = {
         { id: "isw5", target: "Contaminated wells", label: "Leachate seeping into groundwater" },
       ],
     },
+    "hsb-s5-8": {
+      title: "Controlling Solid Waste Volume",
+      subtitle: "Sort each action into Reduce, Reuse or Recycle.",
+      kind: "sort",
+      categories: [ { id: "red", label: "Reduce" }, { id: "reu", label: "Reuse" }, { id: "rec", label: "Recycle" } ],
+      items: [
+        { id: "csw1", label: "Buy only what is needed", category: "red" },
+        { id: "csw2", label: "Refuse single-use plastic bags and straws", category: "red" },
+        { id: "csw3", label: "Choose products with less packaging", category: "red" },
+        { id: "csw4", label: "Refill a water bottle", category: "reu" },
+        { id: "csw5", label: "Donate old clothes", category: "reu" },
+        { id: "csw6", label: "Send glass jars to be made into new jars", category: "rec" },
+      ],
+    },
+    "hsb-s5-9": {
+      title: "Impact of Environmental Issues on Humans",
+      subtitle: "Match each environmental problem to the harm it does to people.",
+      kind: "match",
+      pairs: [
+        { id: "eih1", target: "Asthma and other lung disease", label: "Air pollution" },
+        { id: "eih2", target: "Cholera and typhoid", label: "Sewage in drinking water" },
+        { id: "eih3", target: "Drowning and loss of homes", label: "Flooding after heavy rain" },
+        { id: "eih4", target: "Crop failure and food shortage", label: "A long drought" },
+        { id: "eih5", target: "Dead fish and lost fishing income", label: "An oil spill off the coast" },
+      ],
+    },
+    "hsb-s5-10": {
+      title: "Environmental Data Representation",
+      subtitle: "Match each way of showing data to what it is used for.",
+      kind: "match",
+      pairs: [
+        { id: "edr1", target: "Compare amounts in different categories", label: "Bar chart" },
+        { id: "edr2", target: "Show a trend over time", label: "Line graph" },
+        { id: "edr3", target: "Show the share of each part of a whole", label: "Pie chart" },
+        { id: "edr4", target: "Show counts with repeated symbols", label: "Pictogram" },
+        { id: "edr5", target: "Show whether two measurements are related", label: "Scatter graph" },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH

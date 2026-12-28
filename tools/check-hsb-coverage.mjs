@@ -78,6 +78,11 @@
 //      after hsb-s5-4 in the owner's topic order: the pinned set moved 88 -> 91, Section E rose
 //      12 -> 15 of 18 taught by name, and the three remaining Section E topics stay mention-only
 //      (0 taught-elsewhere, 0 homeless).
+//      Slice E4 built the last three Section E lessons (`hsb-s5-8` Controlling Solid Waste
+//      Volume, `hsb-s5-9` Impact of Environmental Issues on Humans, `hsb-s5-10` Environmental Data
+//      Representation), appended after hsb-s5-7 in the owner's topic order: the pinned set moved
+//      91 -> 94, Section E rose 15 -> 18 of 18 taught by name, and HSB closes at 94 of 94 with
+//      0 mention-only, 0 taught-elsewhere and 0 homeless (0 lessons added elsewhere).
 //
 // The four readings, reported per section and never blended
 //   * taught-by-name — THE ASSERTION. Every significant word of the owner's topic name (stop-words
@@ -201,6 +206,11 @@ export const BUILT_AFTER_REHOME = {
   // in the owner's topic order, one lesson per examinable topic. Section E rises from 12 to 15 of
   // 18 taught by name.
   "hsb-s5-5": 5, "hsb-s5-6": 5, "hsb-s5-7": 5,
+  // built by slice E4 (hsb-slice-e4-brief.md): Section E topics 15, 17 and 18, Controlling Solid
+  // Waste Volume, Impact of Environmental Issues on Humans and Environmental Data Representation,
+  // appended after hsb-s5-7 in the owner's topic order, one lesson per examinable topic. This
+  // closes Section E: 18 of 18 taught by name, and HSB at 94 of 94.
+  "hsb-s5-8": 5, "hsb-s5-9": 5, "hsb-s5-10": 5,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -253,7 +263,11 @@ export const ZERO_BY_NAME_PIN = [
 // Section E topics stay mention-only. Slice E3 built three more Section E lessons — hsb-s5-5
 // (Domestic Refuse Disposal), hsb-s5-6 (Landfills: Types and Operations) and hsb-s5-7 (Impact of
 // Solid Waste) — for three of those mention-only topics: 88 -> 91, Section E 12 -> 15 of 18 taught
-// by name, and the three remaining Section E topics stay mention-only.
+// by name, and the three remaining Section E topics stay mention-only. Slice E4 built the last three
+// Section E lessons — hsb-s5-8 (Controlling Solid Waste Volume), hsb-s5-9 (Impact of Environmental
+// Issues on Humans) and hsb-s5-10 (Environmental Data Representation) — for the last three
+// mention-only topics: 91 -> 94, and Section E closes at 18 of 18 taught by name (0 mention-only,
+// 0 taught-elsewhere, 0 homeless).
 export const TAUGHT_BY_NAME_PIN = [
   "Antibiotics and Antifungal Agents",
   "Balanced Diet, Malnutrition, and BMI",
@@ -269,6 +283,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Circulatory Structures and Blood Pressure",
   "Connective Tissues and Joints",
   "Constructing Food Chains and Webs",
+  "Controlling Solid Waste Volume",
   "DNA, Chromosomes, Genes and Alleles",
   "Deficiency Diseases and Food Tests",
   "Digestion, Absorption, and Assimilation",
@@ -283,6 +298,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Effects of Pollutants",
   "Egestion and Excretion",
   "Endocrine System and Hormones",
+  "Environmental Data Representation",
   "Environmental Pollutants",
   "Excretion and Excretory Organs",
   "Food Chains and Food Webs",
@@ -295,6 +311,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Heart Diseases and Lymphatic System",
   "Homeostasis and Regulation",
   "Immunity and Immunisation",
+  "Impact of Environmental Issues on Humans",
   "Impact of Solid Waste",
   "Impact on Water Supplies",
   "Landfills: Types and Operations",
