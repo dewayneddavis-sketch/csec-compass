@@ -2211,6 +2211,44 @@ export const lessonSets = {
         { id: "lsw6", label: "Storage and distribution in pipes to homes and businesses", order: 6 },
       ],
     },
+    "hsb-s5-5": {
+      title: "Domestic Refuse Disposal",
+      subtitle: "Sort each item of household refuse into the right disposal group.",
+      kind: "sort",
+      categories: [ { id: "rec", label: "Recycle" }, { id: "comp", label: "Compost" }, { id: "disp", label: "Dispose of safely" } ],
+      items: [
+        { id: "drd1", label: "Glass jars and bottles", category: "rec" },
+        { id: "drd2", label: "Aluminium cans", category: "rec" },
+        { id: "drd3", label: "Banana skins and vegetable peelings", category: "comp" },
+        { id: "drd4", label: "Grass cuttings and leaves", category: "comp" },
+        { id: "drd5", label: "Disposable nappies", category: "disp" },
+        { id: "drd6", label: "Broken ceramic plates", category: "disp" },
+      ],
+    },
+    "hsb-s5-6": {
+      title: "Landfills: Types and Operations",
+      subtitle: "Match each landfill type and term to what it means.",
+      kind: "match",
+      pairs: [
+        { id: "lto1", target: "Lined base, with waste spread and covered with soil each day", label: "Sanitary landfill" },
+        { id: "lto2", target: "Uncovered heap with no liner and no control", label: "Open dump" },
+        { id: "lto3", target: "Takes only rubble and construction waste", label: "Inert landfill" },
+        { id: "lto4", target: "Liquid that drains from waste and must be collected", label: "Leachate" },
+        { id: "lto5", target: "Gas produced as waste decomposes", label: "Methane" },
+      ],
+    },
+    "hsb-s5-7": {
+      title: "Impact of Solid Waste",
+      subtitle: "Match each waste problem to what it leads to.",
+      kind: "match",
+      pairs: [
+        { id: "isw1", target: "Streets flood after heavy rain", label: "Refuse dumped in drains" },
+        { id: "isw2", target: "Breeding places for mosquitoes", label: "Rainwater in discarded tyres" },
+        { id: "isw3", target: "Leptospirosis", label: "Rats around uncovered refuse" },
+        { id: "isw4", target: "Harmful smoke and breathing problems", label: "Burning plastic" },
+        { id: "isw5", target: "Contaminated wells", label: "Leachate seeping into groundwater" },
+      ],
+    },
   },
 
   // ---------------------------------------------------------------- SPANISH

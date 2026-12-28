@@ -73,6 +73,11 @@
 //      `hsb-s5-4` Large-Scale Water Purification), appended after hsb-l5-2 in the owner's topic
 //      order: the pinned set moved 84 -> 88, Section E rose 8 -> 12 of 18 taught by name, and the
 //      six remaining Section E topics stay mention-only (0 taught-elsewhere, 0 homeless).
+//      Slice E3 built the next three Section E lessons (`hsb-s5-5` Domestic Refuse Disposal,
+//      `hsb-s5-6` Landfills: Types and Operations, `hsb-s5-7` Impact of Solid Waste), appended
+//      after hsb-s5-4 in the owner's topic order: the pinned set moved 88 -> 91, Section E rose
+//      12 -> 15 of 18 taught by name, and the three remaining Section E topics stay mention-only
+//      (0 taught-elsewhere, 0 homeless).
 //
 // The four readings, reported per section and never blended
 //   * taught-by-name — THE ASSERTION. Every significant word of the owner's topic name (stop-words
@@ -191,6 +196,11 @@ export const BUILT_AFTER_REHOME = {
   // Purification, appended after hsb-l5-2 in the owner's topic order, one lesson per examinable
   // topic. Section E rises from 8 to 12 of 18 taught by name.
   "hsb-s5-1": 5, "hsb-s5-2": 5, "hsb-s5-3": 5, "hsb-s5-4": 5,
+  // built by slice E3 (hsb-slice-e3-brief.md): Section E topics 12, 13 and 14, Domestic Refuse
+  // Disposal, Landfills: Types and Operations and Impact of Solid Waste, appended after hsb-s5-4
+  // in the owner's topic order, one lesson per examinable topic. Section E rises from 12 to 15 of
+  // 18 taught by name.
+  "hsb-s5-5": 5, "hsb-s5-6": 5, "hsb-s5-7": 5,
 };
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 5 above).
@@ -240,7 +250,10 @@ export const ZERO_BY_NAME_PIN = [
 // (Pollution Control Methods), hsb-s5-2 (Domestic Water Purification), hsb-s5-3 (Water Testing
 // for Bacteria) and hsb-s5-4 (Large-Scale Water Purification) — for four of the ten mention-only
 // Section E topics: 84 -> 88, Section E 8 -> 12 of 18 taught by name, and the six remaining
-// Section E topics stay mention-only.
+// Section E topics stay mention-only. Slice E3 built three more Section E lessons — hsb-s5-5
+// (Domestic Refuse Disposal), hsb-s5-6 (Landfills: Types and Operations) and hsb-s5-7 (Impact of
+// Solid Waste) — for three of those mention-only topics: 88 -> 91, Section E 12 -> 15 of 18 taught
+// by name, and the three remaining Section E topics stay mention-only.
 export const TAUGHT_BY_NAME_PIN = [
   "Antibiotics and Antifungal Agents",
   "Balanced Diet, Malnutrition, and BMI",
@@ -264,6 +277,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Disease Classification",
   "Disease Data Analysis",
   "Disease Impact on Population",
+  "Domestic Refuse Disposal",
   "Domestic Water Purification",
   "Drug Use and Misuse",
   "Effects of Pollutants",
@@ -281,7 +295,9 @@ export const TAUGHT_BY_NAME_PIN = [
   "Heart Diseases and Lymphatic System",
   "Homeostasis and Regulation",
   "Immunity and Immunisation",
+  "Impact of Solid Waste",
   "Impact on Water Supplies",
+  "Landfills: Types and Operations",
   "Large-Scale Water Purification",
   "Macronutrients and Micronutrients",
   "Meiosis",
