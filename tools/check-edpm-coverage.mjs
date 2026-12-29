@@ -48,6 +48,12 @@
 //      are asserted: a lesson edit that drops a word reds as a LOSS, and a slice that covers a new
 //      topic reds as a GAIN until the pin is updated in the same PR. This is the number slice 2
 //      starts from, so it must not be able to drift quietly.
+//   9. slice 2's own record: every lesson built after the re-home (BUILT_FOR_TOPIC) must be the
+//      carrier of the ONE owner topic it was built for, and no built lesson may be the carrier of a
+//      topic the table does not declare; every head-word-only topic slice 2 DEEPENED (DEEPENED_BY)
+//      must still be credited to the pre-slice lesson named as its carrier. The taught-by-name pin
+//      moving is not enough on its own — a topic could be gained by some other lesson while the one
+//      built for it taught nothing.
 //
 // The readings, reported per section and never blended
 //   * taught-by-name — THE ASSERTION. Every significant word of the owner's topic name appears in
@@ -119,7 +125,40 @@ export const HOME = {
 // pre-slice eighteen. Check 3 asserts over HOME and this table together, in both directions, so an
 // invented id or a lesson sitting in the wrong section still fails; the report reads this table to
 // say which topics have a lesson built for them rather than riding on a pre-slice multi-topic one.
-export const BUILT_AFTER_REHOME = {};
+// Slice 2 (2026-12-28) built eight: three in Section 1 (edpm-s1-1 … edpm-s1-3) and five in
+// Section 2 (edpm-s2-1 … edpm-s2-5). Each was appended at the END of its section's lessons array;
+// none of the eighteen pre-slice ids was renamed, re-keyed or split.
+export const BUILT_AFTER_REHOME = {
+  "edpm-s1-1": 1, "edpm-s1-2": 1, "edpm-s1-3": 1,
+  "edpm-s2-1": 2, "edpm-s2-2": 2, "edpm-s2-3": 2, "edpm-s2-4": 2, "edpm-s2-5": 2,
+};
+
+// The ONE owner topic each built lesson was built for (owner ruling 2026-12-04: one lesson per
+// examinable topic). Checked below in BOTH directions: the lesson must be the carrier of its topic,
+// and no built lesson may be the carrier of a different owner topic instead. Without this a lesson
+// could exist, sit in the right section, and teach something else while the taught-by-name pin was
+// moved to cover a topic that rides on a pre-existing lesson.
+export const BUILT_FOR_TOPIC = {
+  "edpm-s1-1": "Computer Usage Advantages and Disadvantages",
+  "edpm-s1-2": "Storage Media and Applications",
+  "edpm-s1-3": "Computer Software",
+  "edpm-s2-1": "Posture at the Computer",
+  "edpm-s2-2": "Special Keys Mastery",
+  "edpm-s2-3": "Manuscript Signs",
+  "edpm-s2-4": "Typescript Preparation Rules",
+  "edpm-s2-5": "Typing Proficiency",
+};
+
+// The head-word-only topics of slice 1 that slice 2 DEEPENED rather than gave a second lesson to
+// (the HSB ruling): the topic's missing substance was added to the body of the pre-slice lesson
+// that already held its head word, so no new lesson id was created for it. Each entry is
+// [topic, carrier lesson id]; the check asserts the named carrier is still the lesson the harness
+// credits, so a deepening that drifts onto another lesson — or loses its words — reds.
+export const DEEPENED_BY = {
+  "Caring for Computers and Peripherals": "edpm-l2-1",
+  "Health and Safety Factors": "edpm-l2-1",
+  "Professional Language Skills": "edpm-l2-3",
+};
 
 // The sections that hold NO lesson, pinned as a SET and asserted in both directions (see point 5).
 // Section 6 Specialised Document Preparation ships empty on purpose: its three owner topics are
@@ -152,29 +191,50 @@ export const ZERO_BY_NAME_PIN = [
 // teaches them removes the entry in that PR.
 export const ZERO_SECTION_PIN = ["edpm-sec-7", "edpm-sec-9"];
 
-// The starting line: the owner topics carried by name today (slice 1, the re-home). Pinned as a
-// SET, not a count — a count cannot tell a lost topic from a gained one, and this pin must fail
-// loudly in both directions. Filled from this harness's own first run; updated by the slice that
-// moves a number, never by hand-editing the matcher. 19 occurrences across the nine sections, 18
-// distinct titles: "Presentation Software" is listed in Sections III and IV and carried in both.
+// The taught-by-name pin: the owner topics carried by name today. Pinned as a SET, not a count — a
+// count cannot tell a lost topic from a gained one, and this pin must fail loudly in both
+// directions. Filled from this harness's own first run; updated by the slice that moves a number,
+// never by hand-editing the matcher.
+//
+// SLICE 1 (the re-home): 19 occurrences across the nine sections, 18 distinct titles —
+// "Presentation Software" is listed in Sections III and IV and carried in both.
+//
+// SLICE 2 (2026-12-28): 30 occurrences, 29 distinct titles. Section 1 closed at 8/8 and Section 2
+// at 9/9. Eleven titles were gained and none lost. Section 1: three from built lessons (Computer
+// Usage Advantages and Disadvantages; Storage Media and Applications; Computer Software) and two
+// from the deepened carrier edpm-l2-1 (Caring for Computers and Peripherals; Health and Safety
+// Factors). Section 2: five from built lessons (Posture at the Computer; Special Keys Mastery;
+// Manuscript Signs; Typescript Preparation Rules; Typing Proficiency) and one from the deepened
+// carrier edpm-l2-3 (Professional Language Skills).
 export const TAUGHT_BY_NAME_PIN = [
   "Application Software Types",
+  "Caring for Computers and Peripherals",
+  "Computer Software",
+  "Computer Usage Advantages and Disadvantages",
   "Database Creation and Queries",
   "Database Management Systems",
   "Document Formatting Features",
   "Envelopes and Labels",
   "File Security",
   "Filing Systems",
+  "Health and Safety Factors",
   "Input Devices",
   "Keyboarding Techniques",
+  "Manuscript Signs",
   "Meeting Document Preparation",
   "Output Devices",
+  "Posture at the Computer",
   "Presentation Software",
+  "Professional Language Skills",
   "Software Selection",
   "Spacing and Punctuation",
+  "Special Keys Mastery",
   "Spreadsheets",
+  "Storage Media and Applications",
   "The Computer",
   "Types of Headings",
+  "Typescript Preparation Rules",
+  "Typing Proficiency",
   "Word Processors",
 ];
 
@@ -388,7 +448,7 @@ function runChecks(st) {
     const where = seenIds.get(id) || [];
     ok(where.length === 1, `${id} appears exactly once across the nine sections (found ${where.length}: ${where.join(", ") || "nowhere"})`);
     if (where.length !== 1) continue;
-    ok(where[0] === `edpm-sec-${section}`, `${id} sits in edpm-sec-${section} — the re-home table's home for it (found ${where[0]})`);
+    ok(where[0] === `edpm-sec-${section}`, `${id} sits in edpm-sec-${section} — ${id in HOME ? "the re-home table's home for it" : "the section it was built for"} (found ${where[0]})`);
   }
   ok(seenIds.size === Object.keys(RECORD).length,
     `the tree holds exactly the ${Object.keys(RECORD).length} lesson ids on record`
@@ -413,6 +473,34 @@ function runChecks(st) {
     ok(outside.length === 0,
       `"${title}" is credited only in the section(s) the owner's list puts it in — credited in section(s) ${distinct.join(", ")};`
       + ` the owner's list puts it in ${owned.join(", ") || "none"}`);
+  }
+
+  // 4b — each lesson built after the re-home is the carrier of the ONE owner topic it was built
+  // for, and each deepened carrier still carries the topic slice 2 added to its body. Asserted in
+  // both directions: a built lesson must carry its declared topic, no built lesson may be the
+  // carrier of an undeclared topic instead, and a deepened topic must still be credited to the
+  // lesson named in DEEPENED_BY.
+  ok(Object.keys(BUILT_FOR_TOPIC).length === Object.keys(BUILT_AFTER_REHOME).length
+    && Object.keys(BUILT_FOR_TOPIC).every((id) => id in BUILT_AFTER_REHOME),
+    `every built lesson is declared against the one owner topic it was built for`
+    + ` (${Object.keys(BUILT_FOR_TOPIC).length} topics declared for ${Object.keys(BUILT_AFTER_REHOME).length} built lessons)`);
+  for (const [id, topic] of Object.entries(BUILT_FOR_TOPIC)) {
+    const r = rows.find((x) => x.title === topic);
+    ok(!!r, `built lesson ${id} was built for owner topic "${topic}", which is in the owner's list`);
+    if (!r) continue;
+    ok(r.carrier === id, `built lesson ${id} is the carrier of "${topic}" (found ${r.carrier || "no carrier"})`);
+    ok(r.sectionId === `edpm-sec-${BUILT_AFTER_REHOME[id]}`,
+      `built lesson ${id} was built for section ${BUILT_AFTER_REHOME[id]} and "${topic}" is a topic of ${r.sectionId}`);
+  }
+  const undeclaredBuiltCarrier = rows.filter((r) => r.carrier && r.builtFor && !(r.carrier in BUILT_FOR_TOPIC));
+  ok(undeclaredBuiltCarrier.length === 0,
+    `no built lesson carries an owner topic BUILT_FOR_TOPIC does not declare`
+    + ` (found: ${undeclaredBuiltCarrier.map((r) => `${r.carrier} → ${r.title}`).join("; ") || "none"})`);
+  for (const [topic, carrierId] of Object.entries(DEEPENED_BY)) {
+    const r = rows.find((x) => x.title === topic);
+    ok(!!r, `deepened topic "${topic}" is in the owner's list`);
+    if (!r) continue;
+    ok(r.carrier === carrierId, `deepened topic "${topic}" is still carried by ${carrierId} (found ${r.carrier || "no carrier"})`);
   }
 
   // 5 — the sections holding no lesson are exactly the declared-empty set, both directions.
@@ -531,6 +619,21 @@ const mostHomedSection = () => {
 };
 /** The declared-empty section, derived from the pin. */
 const emptySectionId = () => EMPTY_SECTIONS_PIN[0];
+/** The first lesson built after the re-home — derived from the record, never typed. */
+const firstBuiltLesson = () => Object.keys(BUILT_AFTER_REHOME)[0];
+/** Strip every token matching `key` from a lesson's own teaching material. True if anything went. */
+const stripKey = (l, key) => {
+  const before = materialOf(l);
+  const strip = (text) => String(text == null ? "" : text)
+    .split(/(\s+)/)
+    .map((tok) => (words(tok).some((w) => sameWord(key, stem(w))) ? "" : tok))
+    .join("");
+  l.title = strip(l.title);
+  l.objectives = (l.objectives || []).map(strip);
+  l.concepts = (l.concepts || []).map(strip);
+  l.content = strip(l.content);
+  return materialOf(l) !== before;
+};
 /** The section holding the fewest lessons (>0) and the one holding the most — derived. */
 const thinnestSection = (st) => st.modules.filter((m) => lessonsOf(m).length > 0).sort((a, b) => lessonsOf(a).length - lessonsOf(b).length)[0];
 const fullestSection = (st) => st.modules.filter((m) => lessonsOf(m).length > 0).sort((a, b) => lessonsOf(b).length - lessonsOf(a).length)[0];
@@ -656,17 +759,44 @@ export const RED_CONTROLS = {
     if (!r) throw new Error("no multi-word topic is taught by name — the control has gone stale");
     const key = r.keys[r.keys.length - 1];
     const l = lessonIn(st, r.carrier);
-    const before = materialOf(l);
-    const strip = (text) => String(text == null ? "" : text)
-      .split(/(\s+)/)
-      .map((tok) => (words(tok).some((w) => sameWord(key, stem(w))) ? "" : tok))
-      .join("");
-    l.title = strip(l.title);
-    l.objectives = (l.objectives || []).map(strip);
-    l.concepts = (l.concepts || []).map(strip);
-    l.content = strip(l.content);
-    if (materialOf(l) === before) throw new Error(`"${key}" does not appear in ${r.carrier} — the control has gone stale`);
+    if (!stripKey(l, key)) throw new Error(`"${key}" does not appear in ${r.carrier} — the control has gone stale`);
     if (keysPresent(materialOf(l), [key]).length) throw new Error(`"${key}" still matches ${r.carrier} after the strip`);
+  },
+  // A lesson BUILT after the re-home deleted: the "exactly once" assertion must bite, so a built
+  // lesson cannot vanish while the record and the taught-by-name pin still name its topic.
+  "built-lesson-deleted": (st) => {
+    const id = firstBuiltLesson();
+    let removed = false;
+    for (const m of st.modules) {
+      const before = lessonsOf(m).length;
+      m.lessons = lessonsOf(m).filter((l) => l.id !== id);
+      if (m.lessons.length !== before) removed = true;
+    }
+    if (!removed) throw new Error(`no built lesson ${id} to delete — the control has gone stale`);
+  },
+  // A built lesson moved to a section it was not built for: the per-section assertion must bite
+  // while "exactly once" still passes, so a built lesson cannot silently change section.
+  "built-lesson-wrong-section": (st) => {
+    const id = firstBuiltLesson();
+    const lesson = lessonIn(st, id);
+    if (!lesson) throw new Error(`no built lesson ${id} — the control has gone stale`);
+    const target = otherSectionId(st, `edpm-sec-${BUILT_AFTER_REHOME[id]}`);
+    if (!target) throw new Error(`no other section to move ${id} into — the control has gone stale`);
+    for (const m of st.modules) m.lessons = lessonsOf(m).filter((l) => l.id !== id);
+    moduleOf(st, target).lessons.push(lesson);
+  },
+  // A DEEPENED carrier losing the words slice 2 added to its body: the topic must fall out of the
+  // taught-by-name set and the set-equality pin must name it as LOST, so a deepening cannot be
+  // quietly undone while the pin stays where the slice put it.
+  "deepened-carrier-loses-topic": (st) => {
+    const [topic, carrierId] = Object.entries(DEEPENED_BY)[0];
+    const r = analyse(st).rows.find((x) => x.title === topic);
+    if (!r || r.carrier !== carrierId) throw new Error(`"${topic}" is not carried by ${carrierId} — the control has gone stale`);
+    const l = lessonIn(st, carrierId);
+    if (!l) throw new Error(`no lesson ${carrierId} — the control has gone stale`);
+    const key = r.keys[r.keys.length - 1];
+    if (!stripKey(l, key)) throw new Error(`"${key}" does not appear in ${carrierId} — the control has gone stale`);
+    if (keysPresent(materialOf(l), [key]).length) throw new Error(`"${key}" still matches ${carrierId} after the strip`);
   },
   // A topic covered for the first time without the pin moving: the set-equality check must name it
   // as GAINED, so the pin cannot be updated by quietly widening the matcher.
@@ -704,6 +834,9 @@ export const RED_EXPECT = {
   "empty-section-filled": [`no longer empty: ${emptySectionId()}`],
   "section-goes-empty-unpinned": ["newly empty: "],
   "word-dropped": ["the taught-by-name set is exactly the pinned starting line"],
+  "built-lesson-deleted": [`${firstBuiltLesson()} appears exactly once across the nine sections`],
+  "built-lesson-wrong-section": [`${firstBuiltLesson()} sits in edpm-sec-${BUILT_AFTER_REHOME[firstBuiltLesson()]} — the section it was built for`],
+  "deepened-carrier-loses-topic": ["the taught-by-name set is exactly the pinned starting line"],
   "coverage-gained-unpinned": ["the taught-by-name set is exactly the pinned starting line"],
 };
 
@@ -744,7 +877,8 @@ const { rows } = analyse(st);
 const reading = (kind) => rows.filter((r) => r.reading === kind).length;
 console.log(`\ncheck-edpm-coverage: ${pass} checks passed, ${realFailures} failed · ${rows.length} owner topics`
   + ` · ${reading("taught-by-name")} taught by name, ${reading("head-word-only")} head-word-only, ${reading("homeless")} homeless`
-  + ` · ${Object.keys(HOME).length} lesson ids home, ${st.zeroPin.length} pinned idle, ${st.zeroSectionPin.length} pinned silent, ${st.emptyPin.length} declared empty`);
+  + ` · ${Object.keys(HOME).length} pre-slice lesson ids home + ${Object.keys(BUILT_AFTER_REHOME).length} built since`
+  + ` · ${st.zeroPin.length} pinned idle, ${st.zeroSectionPin.length} pinned silent, ${st.emptyPin.length} declared empty`);
 
 if (argv.includes("--no-red-control")) process.exit(realFailures ? 1 : 0);
 
