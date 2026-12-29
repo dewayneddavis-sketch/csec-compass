@@ -128,10 +128,22 @@ export const HOME = {
 // Slice 2 (2026-12-28) built eight: three in Section 1 (edpm-s1-1 … edpm-s1-3) and five in
 // Section 2 (edpm-s2-1 … edpm-s2-5). Each was appended at the END of its section's lessons array;
 // none of the eighteen pre-slice ids was renamed, re-keyed or split.
+// Slice 3 (2026-12-29) built nine more: three in Section 4 (edpm-s4-1 … edpm-s4-3) closing it at
+// 6/6, and six in Section 5 (edpm-s5-1 … edpm-s5-6) closing it at 8/8. Same rule: each appended at
+// the END of its section's lessons array, no existing id renamed, re-keyed or split.
 export const BUILT_AFTER_REHOME = {
   "edpm-s1-1": 1, "edpm-s1-2": 1, "edpm-s1-3": 1,
   "edpm-s2-1": 2, "edpm-s2-2": 2, "edpm-s2-3": 2, "edpm-s2-4": 2, "edpm-s2-5": 2,
+  "edpm-s4-1": 4, "edpm-s4-2": 4, "edpm-s4-3": 4,
+  "edpm-s5-1": 5, "edpm-s5-2": 5, "edpm-s5-3": 5, "edpm-s5-4": 5, "edpm-s5-5": 5, "edpm-s5-6": 5,
 };
+
+// Slice 3's built lessons, pinned as their own list so the red controls that aim at THIS slice's
+// work can derive their target and cannot drift onto slice 2's ids when slice 4 adds more.
+export const SLICE3_BUILT = [
+  "edpm-s4-1", "edpm-s4-2", "edpm-s4-3",
+  "edpm-s5-1", "edpm-s5-2", "edpm-s5-3", "edpm-s5-4", "edpm-s5-5", "edpm-s5-6",
+];
 
 // The ONE owner topic each built lesson was built for (owner ruling 2026-12-04: one lesson per
 // examinable topic). Checked below in BOTH directions: the lesson must be the carrier of its topic,
@@ -147,6 +159,25 @@ export const BUILT_FOR_TOPIC = {
   "edpm-s2-3": "Manuscript Signs",
   "edpm-s2-4": "Typescript Preparation Rules",
   "edpm-s2-5": "Typing Proficiency",
+  "edpm-s4-1": "Document Editing Techniques",
+  "edpm-s4-2": "Document Tabulation and Data Functions",
+  "edpm-s4-3": "Document Integration and Mail Merge",
+  "edpm-s5-1": "Paper Sizes and Orientation",
+  "edpm-s5-2": "Types and Selection of Stationery",
+  "edpm-s5-3": "Letter Styles and Production",
+  "edpm-s5-4": "Correspondence from Skeleton Notes",
+  "edpm-s5-5": "Memoranda Styles and Production",
+  "edpm-s5-6": "Graphic Integration",
+};
+
+// Slice 3's two Section 2 deepenings: topics whose thin credit the gate found on slice 2, now
+// taught in full in a passage added to the named lesson. This is NOT the DEEPENED_BY table, which
+// pins the CARRIER of a topic; the carrier of both titles is still edpm-l2-3 by the harness's
+// first-match rule, and this pins that the lesson the passage was added to really does carry the
+// topic by name — so the passage cannot be deleted while the title stays taught from elsewhere.
+export const SLICE3_DEEPENED = {
+  "Types of Headings": "edpm-s2-4",
+  "Spacing and Punctuation": "edpm-s2-4",
 };
 
 // The head-word-only topics of slice 1 that slice 2 DEEPENED rather than gave a second lesson to
@@ -174,6 +205,11 @@ export const EMPTY_SECTIONS_PIN = ["edpm-sec-6"];
 // expected edpm-l6-1 and edpm-l6-2 to be idle; measured, edpm-l6-2 is idle and edpm-l6-1 is NOT —
 // it says "Labels, envelopes and address lists are prepared and printed for despatch", which is
 // the owner's "Envelopes and Labels" taught by name, so the pin is exactly what the harness reports.
+//
+// SLICE 3 (2026-12-29): measured UNCHANGED at eight. Each of the nine new lessons is the carrier
+// of its own topic, so none is idle; edpm-l3-3, edpm-l4-2 and edpm-l4-3 (Section 4) and edpm-l6-2
+// (Section 5) still carry none of their section's owner topics by name — the brief allowed them to
+// stay idle and the measurement agrees. The pin did not move, so no entry was removed.
 export const ZERO_BY_NAME_PIN = [
   "edpm-l1-1", // The Office, its Functions and Organisation — section 9 Ethics, no owner topic named
   "edpm-l3-3", // Tables, Graphics and Presenting Information — section 4
@@ -189,6 +225,9 @@ export const ZERO_BY_NAME_PIN = [
 // and asserted in both directions (see point 6). Sections 7 and 9 at the base: each holds one
 // lesson (edpm-l5-3, edpm-l1-1) and neither carries a topic of its section by name. The slice that
 // teaches them removes the entry in that PR.
+// SLICE 3 (2026-12-29): measured UNCHANGED. Sections 4 and 5 were not silent before this slice
+// (each already carried two topics by name) and both now carry every topic of their section; 7 and
+// 9 are still the only silent sections, so the pin did not move.
 export const ZERO_SECTION_PIN = ["edpm-sec-7", "edpm-sec-9"];
 
 // The taught-by-name pin: the owner topics carried by name today. Pinned as a SET, not a count — a
@@ -206,23 +245,39 @@ export const ZERO_SECTION_PIN = ["edpm-sec-7", "edpm-sec-9"];
 // Factors). Section 2: five from built lessons (Posture at the Computer; Special Keys Mastery;
 // Manuscript Signs; Typescript Preparation Rules; Typing Proficiency) and one from the deepened
 // carrier edpm-l2-3 (Professional Language Skills).
+//
+// SLICE 3 (2026-12-29): 39 occurrences, 38 distinct titles — nine titles gained, none lost.
+// Section 4 closed at 6/6 (Document Editing Techniques; Document Tabulation and Data Functions;
+// Document Integration and Mail Merge) and Section 5 at 8/8 (Paper Sizes and Orientation; Types and
+// Selection of Stationery; Letter Styles and Production; Correspondence from Skeleton Notes;
+// Memoranda Styles and Production; Graphic Integration), each from the lesson built for it. The
+// occurrence count is one more than the distinct count because the owner's list puts "Presentation
+// Software" in both Section III and Section IV and each section carries it from its own lesson.
 export const TAUGHT_BY_NAME_PIN = [
   "Application Software Types",
   "Caring for Computers and Peripherals",
   "Computer Software",
   "Computer Usage Advantages and Disadvantages",
+  "Correspondence from Skeleton Notes",
   "Database Creation and Queries",
   "Database Management Systems",
+  "Document Editing Techniques",
   "Document Formatting Features",
+  "Document Integration and Mail Merge",
+  "Document Tabulation and Data Functions",
   "Envelopes and Labels",
   "File Security",
   "Filing Systems",
+  "Graphic Integration",
   "Health and Safety Factors",
   "Input Devices",
   "Keyboarding Techniques",
+  "Letter Styles and Production",
   "Manuscript Signs",
   "Meeting Document Preparation",
+  "Memoranda Styles and Production",
   "Output Devices",
+  "Paper Sizes and Orientation",
   "Posture at the Computer",
   "Presentation Software",
   "Professional Language Skills",
@@ -232,6 +287,7 @@ export const TAUGHT_BY_NAME_PIN = [
   "Spreadsheets",
   "Storage Media and Applications",
   "The Computer",
+  "Types and Selection of Stationery",
   "Types of Headings",
   "Typescript Preparation Rules",
   "Typing Proficiency",
@@ -501,6 +557,18 @@ function runChecks(st) {
     ok(!!r, `deepened topic "${topic}" is in the owner's list`);
     if (!r) continue;
     ok(r.carrier === carrierId, `deepened topic "${topic}" is still carried by ${carrierId} (found ${r.carrier || "no carrier"})`);
+  }
+
+  // 4c — slice 3's two Section 2 deepenings: the lesson the passage was added to must carry the
+  // topic by name (as carrier or as an additional carrier). A title can stay in the taught-by-name
+  // set from another lesson while the new passage is deleted; this assertion is what stops that.
+  for (const [topic, lessonId] of Object.entries(SLICE3_DEEPENED)) {
+    const r = rows.find((x) => x.title === topic);
+    ok(!!r, `deepened topic "${topic}" is in the owner's list`);
+    if (!r) continue;
+    const carriers = r.carrier ? [r.carrier, ...r.alsoCarried] : [];
+    ok(carriers.includes(lessonId),
+      `slice 3 deepened "${topic}" in ${lessonId}, which must carry it by name (found ${carriers.join(", ") || "no carrier"})`);
   }
 
   // 5 — the sections holding no lesson are exactly the declared-empty set, both directions.
@@ -798,6 +866,44 @@ export const RED_CONTROLS = {
     if (!stripKey(l, key)) throw new Error(`"${key}" does not appear in ${carrierId} — the control has gone stale`);
     if (keysPresent(materialOf(l), [key]).length) throw new Error(`"${key}" still matches ${carrierId} after the strip`);
   },
+  // A slice-3 built lesson losing the words of the ONE topic it was built for: the taught-by-name
+  // set-equality pin must name the topic as LOST, so a slice-3 lesson cannot quietly stop teaching
+  // what it exists for while the pin stays where the slice put it.
+  "slice3-lesson-loses-topic": (st) => {
+    const id = SLICE3_BUILT[0];
+    const topic = BUILT_FOR_TOPIC[id];
+    if (!topic) throw new Error(`no declared topic for ${id} — the control has gone stale`);
+    const r = analyse(st).rows.find((x) => x.title === topic);
+    if (!r || r.carrier !== id) throw new Error(`"${topic}" is not carried by ${id} — the control has gone stale`);
+    const l = lessonIn(st, id);
+    if (!l) throw new Error(`no lesson ${id} — the control has gone stale`);
+    const key = r.keys[r.keys.length - 1];
+    if (!stripKey(l, key)) throw new Error(`"${key}" does not appear in ${id} — the control has gone stale`);
+    if (keysPresent(materialOf(l), [key]).length) throw new Error(`"${key}" still matches ${id} after the strip`);
+  },
+  // A slice-3 built lesson moved to a section it was not built for: the per-section assertion must
+  // bite while "exactly once" still passes, so the two defects stay distinguishable.
+  "slice3-lesson-wrong-section": (st) => {
+    const id = SLICE3_BUILT[0];
+    const lesson = lessonIn(st, id);
+    if (!lesson) throw new Error(`no lesson ${id} — the control has gone stale`);
+    const target = otherSectionId(st, `edpm-sec-${BUILT_AFTER_REHOME[id]}`);
+    if (!target) throw new Error(`no other section to move ${id} into — the control has gone stale`);
+    for (const m of st.modules) m.lessons = lessonsOf(m).filter((l) => l.id !== id);
+    moduleOf(st, target).lessons.push(lesson);
+  },
+  // Slice 3's Section 2 passage deleted while the title stays taught by name from another lesson:
+  // the taught-by-name set does NOT change, so only the new deepening assertion can catch it.
+  "section2-deepening-loses-topic": (st) => {
+    const [topic, lessonId] = Object.entries(SLICE3_DEEPENED)[0];
+    const r = analyse(st).rows.find((x) => x.title === topic);
+    if (!r) throw new Error(`"${topic}" is not in the owner's list — the control has gone stale`);
+    const l = lessonIn(st, lessonId);
+    if (!l) throw new Error(`no lesson ${lessonId} — the control has gone stale`);
+    const key = r.keys[r.keys.length - 1];
+    if (!stripKey(l, key)) throw new Error(`"${key}" does not appear in ${lessonId} — the control has gone stale`);
+    if (keysPresent(materialOf(l), [key]).length) throw new Error(`"${key}" still matches ${lessonId} after the strip`);
+  },
   // A topic covered for the first time without the pin moving: the set-equality check must name it
   // as GAINED, so the pin cannot be updated by quietly widening the matcher.
   "coverage-gained-unpinned": (st) => {
@@ -837,6 +943,9 @@ export const RED_EXPECT = {
   "built-lesson-deleted": [`${firstBuiltLesson()} appears exactly once across the nine sections`],
   "built-lesson-wrong-section": [`${firstBuiltLesson()} sits in edpm-sec-${BUILT_AFTER_REHOME[firstBuiltLesson()]} — the section it was built for`],
   "deepened-carrier-loses-topic": ["the taught-by-name set is exactly the pinned starting line"],
+  "slice3-lesson-loses-topic": ["the taught-by-name set is exactly the pinned starting line"],
+  "slice3-lesson-wrong-section": [`${SLICE3_BUILT[0]} sits in edpm-sec-${BUILT_AFTER_REHOME[SLICE3_BUILT[0]]} — the section it was built for`],
+  "section2-deepening-loses-topic": [`slice 3 deepened "${Object.keys(SLICE3_DEEPENED)[0]}" in ${Object.values(SLICE3_DEEPENED)[0]}`],
   "coverage-gained-unpinned": ["the taught-by-name set is exactly the pinned starting line"],
 };
 
