@@ -6,11 +6,12 @@
       {
         "id": "edpm-l2-1",
         "title": "Computer Hardware and Office Equipment",
-        "content": "Document preparation is done with hardware, so an office worker must know what each device does and how to use it safely. The system unit contains the processor (CPU) that carries out instructions, main memory (RAM) that holds the work in progress, and storage: an internal solid-state or hard disk for programs and files, and removable or external storage such as flash drives, memory cards, CD or DVD discs and external hard disks for transfer and backup. Input devices include the keyboard, mouse or trackpad, scanner, digital camera, microphone, touch screen, barcode reader and webcam; output devices include the monitor, printer, plotter and speakers. Printers may be inkjet, laser or dot matrix, and each has different costs, speeds and print quality - laser printers suit fast, high-volume text, inkjet printers suit cheaper colour work, and dot matrix printers still serve multi-part carbonised forms. Multifunction devices combine printing, scanning, copying and faxing in one unit.\n\nOther office equipment supports the same cycle. Photocopiers reproduce documents, scanners convert paper to electronic images and use optical character recognition to produce editable text, shredders destroy confidential paper, binders, laminators, guillotines, staplers, hole punches, letter openers, date stamps and franking machines finish and despatch documents, and telephone systems, headsets and conferencing equipment handle communication. Equipment should be chosen on suitability for the work, initial cost, running costs (consumables such as toner, paper and staples), speed, quality, reliability, service and warranty, and the capacity to grow with the business - buying the cheapest machine that cannot keep up is more expensive than buying the right one.\n\nUsing equipment safely and looking after it prevents breakdown, injury and wasted money. Workstations should be arranged ergonomically: the monitor at eye level and about an arm's length away, the keyboard and mouse at elbow height so the wrists stay straight, the chair adjustable with good lower-back support and the feet supported, and the screen free of glare from windows and lights. Staff should take short breaks from the screen every hour, vary tasks and stretch. Equipment must be cleaned according to the manual, kept free of dust and liquids, switched off and unplugged before cleaning or maintenance, and connected through proper sockets and surge protection; printers and copiers should never be opened while hot, and cables must be kept out of walkways. Consumables are monitored so that the office does not run out of paper, toner or staples in the middle of an urgent job.",
+        "content": "Document preparation is done with hardware, so an office worker must know what each device does and how to use it safely. The system unit contains the processor (CPU) that carries out instructions, main memory (RAM) that holds the work in progress, and storage: an internal solid-state or hard disk for programs and files, and removable or external storage such as flash drives, memory cards, CD or DVD discs and external hard disks for transfer and backup. Input devices include the keyboard, mouse or trackpad, scanner, digital camera, microphone, touch screen, barcode reader and webcam; output devices include the monitor, printer, plotter and speakers. Printers may be inkjet, laser or dot matrix, and each has different costs, speeds and print quality - laser printers suit fast, high-volume text, inkjet printers suit cheaper colour work, and dot matrix printers still serve multi-part carbonised forms. Multifunction devices combine printing, scanning, copying and faxing in one unit.\n\nOther office equipment supports the same cycle. Photocopiers reproduce documents, scanners convert paper to electronic images and use optical character recognition to produce editable text, shredders destroy confidential paper, binders, laminators, guillotines, staplers, hole punches, letter openers, date stamps and franking machines finish and despatch documents, and telephone systems, headsets and conferencing equipment handle communication. Equipment should be chosen on suitability for the work, initial cost, running costs (consumables such as toner, paper and staples), speed, quality, reliability, service and warranty, and the capacity to grow with the business - buying the cheapest machine that cannot keep up is more expensive than buying the right one.\n\nUsing equipment safely and looking after it prevents breakdown, injury and wasted money. Workstations should be arranged ergonomically: the monitor at eye level and about an arm's length away, the keyboard and mouse at elbow height so the wrists stay straight, the chair adjustable with good lower-back support and the feet supported, and the screen free of glare from windows and lights. Staff should take short breaks from the screen every hour, vary tasks and stretch. Equipment must be cleaned according to the manual, kept free of dust and liquids, switched off and unplugged before cleaning or maintenance, and connected through proper sockets and surge protection; printers and copiers should never be opened while hot, and cables must be kept out of walkways. Consumables are monitored so that the office does not run out of paper, toner or staples in the middle of an urgent job.\n\nCaring for computers and peripherals is part of the same duty. The work area is kept clean and dust-free, because dust blocks air vents, clogs keyboards and settles on screens and drives; machines are covered when the office is closed and are never used as a shelf for food or drink, since a single spill can destroy a keyboard or short a circuit. A computer is shut down through the correct command, never by switching off the power at the wall while it is working, because a sudden loss of power can corrupt a file that is being written. Equipment is plugged into proper sockets through a surge protector, and critical workstations are backed by an uninterruptible power supply so that a power cut gives the operator time to save and shut down. Servicing and cleaning are carried out on schedule by someone who knows the equipment, printer and photocopier consumables are replaced according to the manual, and discs, flash drives and other media are handled by their edges, kept away from heat, magnets and liquids, and stored in their cases. Neglect is expensive: a dust-choked machine overheats and fails, a blocked printer is a repair bill, and data lost through careless handling may be lost for ever, so a few minutes of routine care saves far more than it costs.\n\nThe health and safety factors of using computers are the conditions the operator works in, and each has a practical control. The visual display unit is the first: a screen held too close, too bright or too dull makes the eyes work harder, so the screen is set at a comfortable height and distance, the brightness and contrast are adjusted to the room, and the operator looks away from the screen at a distant object every so often to rest the focusing muscles and prevent eye strain and headache. Posture and seating matter for the same reason: an adjustable chair with a backrest and a footrest, a desk at the right height and the screen square in front keep the spine, neck and wrists in a natural line, while a badly set workstation produces neck and shoulder pain and repetitive strain injury. Lighting is a factor in its own right - enough light to read the copy without glare or reflection on the screen, with blinds at the window and the monitor turned at right angles to it. Air quality is another: rooms with computers are ventilated and kept at an even temperature, because monitors, printers and people together make a small office stuffy and warm. Electrical safety covers leads and sockets - no trailing cables across walkways, no overloaded adaptors, no equipment used near water, damaged plugs reported at once - and fire safety means not blocking exits or stacking paper near hot equipment, knowing where the extinguishers are and switching off at the end of the day. Regular breaks from the screen, a limit on continuous keyboarding and control of noise from printers and air-conditioning complete the list, and the equipment itself must be safe: stable desks, guarded fans, machines that are serviced and cables that are sound.",
         "objectives": [
           "Identify the components of a computer system and the purpose of each",
           "Describe office equipment, its uses and the factors considered when buying it",
-          "Apply good ergonomic practice and routine care for equipment"
+          "Apply good ergonomic practice and routine care for equipment",
+          "Explain how computers and peripherals are cared for, and the health and safety factors in their use"
         ],
         "concepts": [
           "CPU",
@@ -20,7 +21,10 @@
           "Multifunction device",
           "Optical character recognition",
           "Ergonomics",
-          "Consumable"
+          "Consumable",
+          "Surge protector",
+          "Visual display unit",
+          "Ventilation"
         ],
         "experiment": {
           "type": "hardware-tour",
@@ -50,6 +54,78 @@
           "type": "office-audit",
           "description": "Office Audit: Walk the office, list the hazards and security gaps and set a control measure for each."
         }
+      },
+      {
+        "id": "edpm-s1-1",
+        "title": "Computer Usage: Advantages and Disadvantages",
+        "content": "Computers are used in every office because they do some work far better than a person can. A computer carries out a calculation or a search in a fraction of the time it would take by hand, and it does so with accuracy, because it repeats the same operation on every record without losing concentration. Once information has been entered it can be stored in large quantities, sorted, searched, retrieved and copied in seconds, and the same data can be used again and again for a different report. Computers type and print neat, standard documents, they send and receive messages instantly, they calculate wages, invoices and statements without arithmetic slips, and they repeat a routine task such as printing a hundred statements without becoming tired, bored or careless. A business that uses computers can keep records that are up to date, serve customers faster and allow staff to work on different sites or at home.\n\nThe advantages have a price. Computers and their programs cost money to buy, licence, install, upgrade and maintain, and staff must be trained and re-trained when the system changes; the office also depends on electricity and on a connection that can fail. Work that used to be done by clerks may now be done by a machine, so computer usage changes jobs, reduces some routine posts and demands new skills from the people who remain. Health suffers too: long hours at a screen cause eye strain, headache and fatigue, and continuous keyboarding can lead to repetitive strain injury in the wrists and hands. Data is the greatest risk - a power cut, a failed disk, a stolen laptop, a computer virus or a ransomware attack can destroy in a moment records that took years to build - and confidential information can be copied and carried away on a flash drive. Errors travel faster than they did on paper, because one wrong figure entered once is printed on every copy. And the office can become over-dependent: when the network is down, no invoice, statement or letter can be produced, and staff who have never worked without a screen may not know how to continue.\n\nA balanced answer weighs both sides. The case for computer usage in an office is speed, accuracy, capacity, consistency and communication; the case against is cost, disruption of jobs, health risks, the vulnerability of data and over-dependence. Most employers decide that the advantages outweigh the disadvantages, but only because they spend on what the disadvantages demand: backup copies kept separately, antivirus and passwords, an uninterruptible power supply, good furniture and short breaks from the screen, and training for the staff. A student answering an examination question should state each advantage and disadvantage plainly, give an office example for each, and then give a judgement - a computer is a tool that multiplies whatever the office puts into it, and a well-run office manages the risks instead of pretending they do not exist.",
+        "objectives": [
+          "Explain the advantages that computers bring to an office",
+          "Describe the disadvantages and costs of relying on computers",
+          "Argue both sides of a question on computer usage in the workplace"
+        ],
+        "concepts": [
+          "Speed and accuracy",
+          "Repetition without tiredness",
+          "Storage capacity",
+          "Data loss",
+          "Computer virus",
+          "Over-dependence",
+          "Repetitive strain injury",
+          "Cost of ownership"
+        ],
+        "experiment": {
+          "type": "usage-sort",
+          "description": "Usage Sort: Sort each statement about computer usage into Advantage or Disadvantage."
+        }
+      },
+      {
+        "id": "edpm-s1-2",
+        "title": "Storage Media and Applications",
+        "content": "A computer needs somewhere to keep work, and it uses two kinds of storage for two different purposes. Primary storage is the main memory, or RAM: it holds the program and the data that are being worked on at that moment, it is fast, and it is volatile - whatever is in it is lost when the power is switched off, which is why work must be saved before the machine is shut down. Secondary storage is permanent storage: the hard disk or solid-state drive inside the machine, and the removable media and online services that keep files when the power is off. The rule for the office worker is simple: primary storage is the desk you work at, secondary storage is the filing cabinet - anything that matters must reach the cabinet.\n\nStorage media are grouped by the way they hold data. Magnetic media store data as magnetised patterns: the hard disk inside the system unit, an external hard disk and magnetic tape, which is still used for large backups and archives because it is cheap per gigabyte and holds a great deal. Optical media - CD, DVD and Blu-ray discs - are written and read by a laser; they are cheap, light and good for sending a finished copy, but a single disc holds comparatively little and can be scratched. Flash and solid-state media store data in electronic chips with no moving parts: the USB flash drive, the memory card used in a camera or phone, and the solid-state drive that is replacing the hard disk in new computers because it is faster, quieter and more shock-resistant. Cloud storage keeps the files on a provider's servers and reaches them over the internet, so they can be reached from any device, shared with colleagues and backed up off-site, but it depends on a connection, on the service being available and on the monthly fee and data allowance.\n\nChoosing a storage medium is a question of applications - of what the job needs. The office compares capacity (how much it holds), speed (how quickly it can be read and written), cost (per unit and over its life), portability, durability and whether it can be rewritten. A working file is kept on the internal drive or a network folder where it can be reached quickly and edited; a presentation or a large report being carried to a meeting goes on a flash drive or in cloud storage; a customer's finished document is sent as an email attachment or a disc; a photograph for a leaflet comes off a memory card; and the nightly backup is written to an external hard disk or to the cloud and taken off the premises. Magnetic tape is used where a long history must be kept cheaply, and optical discs where a permanent read-only copy is wanted. Whatever medium is chosen, the office follows two rules: a second copy is kept on a different medium, and the media themselves are stored away from heat, magnets, dust and liquids.",
+        "objectives": [
+          "Distinguish primary storage from secondary storage",
+          "Describe magnetic, optical, flash and cloud storage and compare capacity, speed, cost and portability",
+          "Choose a suitable storage medium for a stated office job and say why"
+        ],
+        "concepts": [
+          "Primary storage",
+          "Secondary storage",
+          "Magnetic tape",
+          "Optical disc",
+          "Flash drive",
+          "Solid-state drive",
+          "Cloud storage",
+          "Backup"
+        ],
+        "experiment": {
+          "type": "storage-match",
+          "description": "Storage Match: Match each storage medium to the office job it suits best."
+        }
+      },
+      {
+        "id": "edpm-s1-3",
+        "title": "Computer Software",
+        "content": "Software is the set of instructions that tells the hardware what to do, and every program in an office falls into one of two classes. System software runs the machine itself: it starts the computer, manages its memory and files, drives its devices and keeps it working, and the user rarely gives it much thought. Application software is written to do the work the user actually wants done - the letter, the wage sheet, the slide show, the search on the internet. The two are not rivals; the office depends on both, because application software cannot run unless the system software underneath it is working properly.\n\nThe operating system is the most important piece of system software. When the computer is switched on it loads the operating system, which takes charge of the machine: it manages main memory so that several programs can be open at once, organises files and folders on the disk, controls the input and output devices, provides the interface the user works with - a desktop of windows and icons or a typed command - and enforces the security of user accounts, passwords and access rights. Utility programs are the small tools that maintain the system: antivirus and anti-malware scanning, backup and restore, disk checking, cleaning and defragmenting, file compression, formatting a new disk and recovering lost files. Device drivers are the translators that let the operating system use a particular printer, scanner or graphics card. Updates and patches are applied regularly, because they close the security holes that attackers use.\n\nApplication software can be bought off the shelf for a known job, written or customised for one organisation, or supplied as an integrated package in which word processing, spreadsheets, databases and presentations work together and share data. It is also licensed rather than owned: proprietary software is sold under a licence that restricts copying and sharing and usually charges for each user or machine, while open-source software publishes its source code so that anyone may inspect, use and modify it, often free of charge, and is supported by a community or a paid support contract. Freeware, shareware and subscription cloud services are other ways the same programs reach the office. Whatever the arrangement, the office must keep the licence for every program it installs, install only software the organisation is entitled to use, and keep the copies up to date - because unlicensed or out-of-date software is both a legal risk and a security risk.",
+        "objectives": [
+          "Distinguish system software from application software and give examples of each",
+          "Describe what an operating system does and the job of utilities and drivers",
+          "Compare open-source and proprietary software and explain why licences matter in an office"
+        ],
+        "concepts": [
+          "System software",
+          "Application software",
+          "Operating system",
+          "Utility program",
+          "Device driver",
+          "Open-source software",
+          "Proprietary software",
+          "Licence"
+        ],
+        "experiment": {
+          "type": "software-sort",
+          "description": "Software Sort: Sort each program into System software or Application software, then say what it does."
+        }
       }
     ]
   },
@@ -60,11 +136,12 @@
       {
         "id": "edpm-l2-3",
         "title": "Keyboarding, Accuracy and Proofreading",
-        "content": "Keyboard skills are the foundation of document preparation, and speed without accuracy is worthless: a typist producing 60 words a minute with 10 per cent errors is slower, in real terms, than one producing 40 words a minute accurately, because time must be spent finding and correcting mistakes. Accuracy is built on technique. Touch typing means keeping the fingers on the home keys - the left hand on A S D F and the right on J K L semicolon, with the thumbs on the space bar and the index fingers locating the raised markers on F and J - and learning to reach each key without looking at the hands. The full keyboard, including the number row, shift keys, punctuation, the tab, enter, backspace and function keys, and the numeric keypad, should be learned deliberately rather than discovered.\n\nCorrect posture and habits prevent fatigue and injury. Sit with the back straight and supported, the feet flat on the floor, the elbows close to the body and at about right angles, the wrists straight and floating rather than resting on the desk edge, the shoulders relaxed, the head upright and the screen at eye level. Typing should be rhythmic and even, using a light, quick keystroke rather than a heavy one; the eyes should be on the copy or the screen, not on the keys; and the typist should avoid gripping the mouse, hunching the shoulders or crossing the legs. Regular short pauses, stretching the fingers and hands, walking about and looking into the distance reduce eye strain and the risk of repetitive strain injury, headache and back pain.\n\nProofreading is the deliberate search for error, and it must be done in a systematic way because the brain corrects what it expects to see. Reading aloud, reading backwards, reading line by line with a ruler, checking figures and dates separately from prose, verifying names and addresses against the source document, using spelling and grammar checkers as aids rather than as authorities (they miss wrongly used words such as their and there, and cannot check sense), and checking the final printed copy as well as the screen all help. Common errors to hunt are spelling of names, transposed figures, missing words, repeated words, inconsistent spacing, wrong dates, incorrect figures and missing enclosures. In an office, the rule is that a document is checked by the person who produced it before it leaves the desk, because a document with an error damages the organisation's reputation and, if it is financial or legal, can cost money. Accuracy is a professional habit, not a talent.",
+        "content": "Keyboard skills are the foundation of document preparation, and speed without accuracy is worthless: a typist producing 60 words a minute with 10 per cent errors is slower, in real terms, than one producing 40 words a minute accurately, because time must be spent finding and correcting mistakes. Accuracy is built on technique. Touch typing means keeping the fingers on the home keys - the left hand on A S D F and the right on J K L semicolon, with the thumbs on the space bar and the index fingers locating the raised markers on F and J - and learning to reach each key without looking at the hands. The full keyboard, including the number row, shift keys, punctuation, the tab, enter, backspace and function keys, and the numeric keypad, should be learned deliberately rather than discovered.\n\nCorrect posture and habits prevent fatigue and injury. Sit with the back straight and supported, the feet flat on the floor, the elbows close to the body and at about right angles, the wrists straight and floating rather than resting on the desk edge, the shoulders relaxed, the head upright and the screen at eye level. Typing should be rhythmic and even, using a light, quick keystroke rather than a heavy one; the eyes should be on the copy or the screen, not on the keys; and the typist should avoid gripping the mouse, hunching the shoulders or crossing the legs. Regular short pauses, stretching the fingers and hands, walking about and looking into the distance reduce eye strain and the risk of repetitive strain injury, headache and back pain.\n\nProofreading is the deliberate search for error, and it must be done in a systematic way because the brain corrects what it expects to see. Reading aloud, reading backwards, reading line by line with a ruler, checking figures and dates separately from prose, verifying names and addresses against the source document, using spelling and grammar checkers as aids rather than as authorities (they miss wrongly used words such as their and there, and cannot check sense), and checking the final printed copy as well as the screen all help. Common errors to hunt are spelling of names, transposed figures, missing words, repeated words, inconsistent spacing, wrong dates, incorrect figures and missing enclosures. In an office, the rule is that a document is checked by the person who produced it before it leaves the desk, because a document with an error damages the organisation's reputation and, if it is financial or legal, can cost money. Accuracy is a professional habit, not a talent.\n\nProfessional language skills complete the keyboarder's technique, because a document that is typed without error can still be wrong. Business copy must be grammatically correct - subject and verb agreeing, sentences complete, tenses consistent - and spelled correctly, using the house style for names, places and technical terms; punctuation must be used as the sense requires, since a misplaced comma or a missing full stop can change the meaning of an instruction or a figure. The register must suit the reader: a letter to a customer is courteous and formal, a memorandum to a colleague may be direct, an email is brief but never sloppy, and slang, jargon, texting abbreviations and exclamation marks have no place in business correspondence. Abbreviations and contractions are expanded correctly and used consistently - a draft that writes 'approx.' or '&' is typed as 'approximately' or 'and' unless the house style says otherwise - and numbers, dates, units and capital letters follow the same convention throughout. Above all, proofreading is done for sense and not only for typing errors: the keyboarder reads the finished page as the reader will, checking that the sentences mean what the manuscript intended, that nothing has been dropped or repeated, that names and figures match the draft, and that the tone is right. Good language skills are what turn a fast typist into a professional.",
         "objectives": [
           "Demonstrate correct keyboarding technique and home key position",
           "Describe correct posture and practices that avoid strain and fatigue",
-          "Apply systematic proofreading and correction procedures"
+          "Apply systematic proofreading and correction procedures",
+          "Apply professional language skills - grammar, spelling, punctuation, register and consistent abbreviation - and proofread for sense as well as for typing errors"
         ],
         "concepts": [
           "Touch typing",
@@ -74,11 +151,134 @@
           "Repetitive strain injury",
           "Proofreading",
           "Spell checker",
-          "Enclosure"
+          "Enclosure",
+          "Register",
+          "Abbreviation"
         ],
         "experiment": {
           "type": "speed-drill",
           "description": "Speed Drill: Type a passage, see speed and accuracy, then proofread two documents and count the errors."
+        }
+      },
+      {
+        "id": "edpm-s2-1",
+        "title": "Posture at the Computer",
+        "content": "Posture at the computer decides how much strain the body carries through a working day. The keyboarder sits with the feet flat on the floor - or on a footrest if the chair cannot go low enough - the thighs level and the lower back supported by the backrest of an adjustable chair. The back is straight rather than slumped, the shoulders are relaxed and down, and the elbows stay close to the body at about a right angle, so that the forearms are roughly parallel to the floor. The wrists are straight and level and float above the keys rather than resting on the desk edge or bending up or down to reach them, the head is upright and not thrust forward, and the eyes look slightly down at a screen placed directly in front at eye level and about an arm's length away. The keyboard and mouse are at the same height as the elbows, and the copy being typed is held in a document holder beside the screen so that the head does not turn to read it.\n\nThe set-up around the desk matters as much as the chair. Light should fall on the copy, not on the screen: a window behind or in front of the monitor puts glare and reflection across the display, so the screen is set at right angles to the window, blinds are adjusted and the brightness and contrast are matched to the room. A desk lamp or an anti-glare filter helps where the office lighting cannot be changed. The screen should be dust-free and the characters sharp, the font size large enough to read without leaning forward, and the room should be ventilated, at an even temperature and free of noise that forces the operator to strain to hear.\n\nA bad set-up shows itself in the body. Slouching in a low chair, reaching forward for the keyboard or resting the wrists on the desk edge produces neck and shoulder pain, lower back ache, headaches and, over time, repetitive strain injury such as carpal tunnel syndrome and tenosynovitis in the wrists and hands. Holding the eyes too close to a bright screen causes eye strain - tired, dry or watering eyes, blurred vision and headache - and the fatigue that follows makes errors more likely. The prevention is routine: adjust the chair and the screen before starting, take a short break from the screen every so often, look away at a distant object to rest the eyes, stretch the fingers, wrists and shoulders, and vary the task so that no one movement is repeated for hours. Good posture at the computer is not a rule for its own sake; it is what allows a keyboarder to work accurately for a full day without paying for it afterwards.",
+        "objectives": [
+          "Set up a chair, desk and screen so that the seated posture is correct",
+          "Identify the strain that follows a badly arranged workstation",
+          "Apply lighting, glare and break routines that protect the eyes and the body"
+        ],
+        "concepts": [
+          "Posture",
+          "Eye level",
+          "Arm's length",
+          "Glare",
+          "Repetitive strain injury",
+          "Eye strain",
+          "Footrest",
+          "Adjustable chair"
+        ],
+        "experiment": {
+          "type": "posture-sort",
+          "description": "Posture Sort: Sort each seated habit at the computer into Correct posture or Poor posture."
+        }
+      },
+      {
+        "id": "edpm-s2-2",
+        "title": "Special Keys Mastery",
+        "content": "A keyboarder who knows only the letter keys works at half speed, because most corrections and movements are made with the special keys. The shift keys, one on each side of the keyboard, produce a capital letter or the upper symbol on a number key when held down with the other hand, and they are used for a single capital or a symbol rather than for a whole word. Caps Lock locks the letters into capitals until it is pressed again, which is why the keyboard has an indicator light and why a keyboarder checks it before typing a paragraph. The tab key moves the cursor to the next tab stop - used to indent the first line of a paragraph or to line up columns in a table - and in a form or a web page it jumps to the next field. Enter ends a paragraph or confirms a command; Backspace deletes the character to the left of the cursor and Delete deletes the character to the right, or the block of text that has been selected. Insert switches between inserting text and overtyping it, which is the key that explains why a typist who suddenly finds letters disappearing has pressed it by accident.\n\nThe cursor keys and the movement keys save the hand from the mouse. The arrow keys move the cursor one character or one line at a time; Home moves to the beginning of the line and End to the end of it, and with Ctrl held they jump to the beginning or end of the whole document; Page Up and Page Down move a screenful at a time; and Ctrl with an arrow key moves a whole word at a time. Esc cancels a command or closes a menu, and the numeric keypad at the right of the keyboard - which needs Num Lock switched on - is used for fast entry of figures in accounting and stock work.\n\nThe control keys and function keys carry the shortcuts that make a keyboarder fast, and mastery means using them without looking. Ctrl is held down with a letter: Ctrl+C copies the selected text, Ctrl+X cuts it, Ctrl+V pastes it, Ctrl+S saves the document, Ctrl+P prints it, Ctrl+Z undoes the last action, Ctrl+Y repeats it, Ctrl+A selects everything, Ctrl+F finds a word and Ctrl+H replaces it. Alt is used with a letter to open a menu or, with Tab, to switch between open windows, and the function keys along the top carry their own jobs - F1 opens help, F2 renames a selected file, F5 refreshes a window or starts a slide show, F7 runs the spelling check and Alt+F4 closes the program. A keyboarder learns the few shortcuts the office uses every day, uses the same ones consistently, and checks what a key does before relying on it, because one wrong key press can delete a paragraph that undo then has to rescue.",
+        "objectives": [
+          "Describe the function of the shift, caps lock, tab, enter, backspace, delete and insert keys",
+          "Use the cursor keys and the Home, End, Page Up and Page Down keys to move through a document",
+          "Use the common Ctrl and function-key shortcuts and say when each is used"
+        ],
+        "concepts": [
+          "Shift key",
+          "Caps Lock",
+          "Tab key",
+          "Backspace",
+          "Delete key",
+          "Insert key",
+          "Cursor keys",
+          "Ctrl shortcuts",
+          "Function keys"
+        ],
+        "experiment": {
+          "type": "keys-match",
+          "description": "Special Keys Match: Match each special key to what it does and when a keyboarder uses it."
+        }
+      },
+      {
+        "id": "edpm-s2-3",
+        "title": "Manuscript Signs",
+        "content": "A manuscript that has been read by a supervisor or an author comes back covered in manuscript signs - the proof correction marks that tell the keyboarder exactly what to change. The signs are written in the margin beside the line they affect, in ink, with a matching mark in the text itself, so that the correction can be seen without reading the whole page. A loop through a letter or a word means delete it; a caret or the words insert here, with the missing text written in the margin, means add it; a line looping around two words with tr means transpose them, that is swap their order; an oval round an abbreviation with the letters written out in the margin means spell it out in full; a mark between two words means insert a space, and a line joining two words means close up the space between them.\n\nOther signs change the look of the copy. Three short lines under a letter or word means set it in capitals, and a stroke through a capital means set it in lower case. A paragraph mark or the letters np means start a new paragraph at that point; a line drawn round a block of text with an arrow means move it to the place the arrow points to, and a circled stet means let the marked text stand - the change is cancelled and the original stays. Signs are also used for underlining, for a new page and for a change of typeface. Because the same sign must mean the same thing to every keyboarder, the office uses one standard set of signs, and a keyboarder who is unsure of a mark asks rather than guessing, since a guess can change the meaning of a legal or financial document.\n\nReading the signs is only half the skill; the keyboarder must turn a marked manuscript into a corrected typescript without introducing a new error. The manuscript is read through first so that the subject is understood, then the marked draft is typed or the existing typescript is corrected in order from the top of the page downwards, applying every sign as it is met and ticking each one off as it is done. The corrected copy is then compared with the marked manuscript, mark by mark, to prove that nothing was missed, and the finished typescript is proofread once more as the reader will see it. The marked manuscript is not thrown away: it is returned with the typescript, and the keyboarder initials the work, so that the person who marked it can check that every instruction was carried out.",
+        "objectives": [
+          "Recognise the manuscript signs used to mark corrections on typed copy",
+          "Explain what each sign instructs the keyboarder to do",
+          "Turn a marked manuscript into a corrected typescript and check it against the marks"
+        ],
+        "concepts": [
+          "Manuscript sign",
+          "Delete",
+          "Insert",
+          "Transpose",
+          "Close up",
+          "Stet",
+          "Proof correction",
+          "Typescript"
+        ],
+        "experiment": {
+          "type": "signs-order",
+          "description": "Signs Order: Put the steps a keyboarder follows in turning a marked manuscript into a corrected typescript in the right order."
+        }
+      },
+      {
+        "id": "edpm-s2-4",
+        "title": "Typescript Preparation Rules",
+        "content": "A typescript is the typed copy prepared from a manuscript, and offices lay down rules for it so that every document that leaves the office looks as though it came from the same organisation. The first rules concern the paper and the page: the correct size and quality of paper is used, the typescript is typed on one side of the sheet only, and the margins are set before typing begins - the left margin is made wider when the pages will be bound, and the top, bottom and right margins are kept even throughout. The typeface and size are the ones the house style names, the line spacing is set once for the whole document and not changed part-way through, and each page carries a heading or reference and a page number in the position the house style requires.\n\nThe remaining rules concern the words on the page. Paragraphs are indented or spaced in one consistent way, never a mixture of both; headings are placed and emphasised as the house style says, and a heading is never left alone at the foot of a page with its text overleaf. The manuscript is followed exactly: the keyboarder does not correct the author's wording, does not add or leave out sentences, and applies the manuscript signs precisely as they are marked. Corrections are made cleanly - retype the line or the page rather than patching over it - and figures, names, dates and addresses are checked against the draft character by character, because those are the details that cost money when they are wrong. The document is proofread on the screen and again on the printed page before it is released, since the eye sees what it expects on a screen and misses errors that are obvious on paper.\n\nTwo further rules are part of the same discipline. Nothing is printed, photocopied or sent until the proofreading is finished and the person responsible has signed or initialled the typescript, and the manuscript is kept with the finished copy so that the two can be compared if a query is raised. Confidential drafts are typed by authorised staff only and the spoiled copies are shredded rather than binned. A keyboarder who follows the rules produces a document that is accurate, consistent and ready to sign; one who ignores them produces work that has to be done again, and a typescript that has to be redone costs the office twice.",
+        "objectives": [
+          "State the house rules a keyboarder follows when preparing a typescript from a draft",
+          "Apply the rules for paper, margins, spacing, headings, paragraphing and page numbering",
+          "Proofread a finished typescript against the manuscript before it is released"
+        ],
+        "concepts": [
+          "Typescript",
+          "House style",
+          "Margin",
+          "Line spacing",
+          "Page numbering",
+          "Heading",
+          "Proofreading",
+          "Manuscript"
+        ],
+        "experiment": {
+          "type": "typescript-sort",
+          "description": "Typescript Rules: Sort each habit into Rule to follow or Not a rule."
+        }
+      },
+      {
+        "id": "edpm-s2-5",
+        "title": "Typing Proficiency",
+        "content": "Typing proficiency is measured in two numbers, and a keyboarder must understand both. Gross words per minute is the raw speed: a word is counted as five characters, including the spaces, so a typist who strikes 300 characters in one minute is working at 60 gross words per minute. Net speed is the speed that counts, because it deducts a penalty for every uncorrected error: a fast typist with many mistakes has a low net speed, while a steady typist with few mistakes has a high one. Accuracy is therefore part of the measurement and not a separate virtue - errors have to be found and corrected, and correction takes time, so the typist who appears slower often finishes first.\n\nProficiency is built on touch typing. The fingers rest on the home row - A S D F for the left hand and J K L and the semicolon for the right, with the thumbs on the space bar and the raised markers on F and J showing where the index fingers belong - and each finger is trained to reach its own keys and return to home without the eyes leaving the copy. Speed comes from rhythm and consistency rather than from force: a light, even keystroke at a steady pace, with the same finger taking the same key every time, produces fewer errors than a burst of fast strokes followed by a flurry of corrections. Speed is built by short, regular practice with the eyes on the copy, by drilling the keys and combinations that cause trouble, and by refusing to look down at the hands; it is not built by typing faster than accuracy allows.\n\nIn an office, accuracy matters more than raw speed. A letter with a wrong figure, a misspelt name or a missing word damages the organisation's reputation and may have to be retyped, and a document that has been typed very fast but has to be checked and corrected twice has cost more than one typed carefully at a moderate speed. The keyboarder therefore measures accuracy as well as speed - by counting the errors in a timed passage and working out the percentage of characters typed correctly - and aims to increase speed only as fast as accuracy holds. Regular timed practice, the same disciplined technique, and a final proofreading of the finished document are what turn a beginner into a proficient keyboarder whose work can be trusted to leave the desk.",
+        "objectives": [
+          "Explain how gross words per minute and net speed are worked out",
+          "Describe how touch typing, rhythm and regular practice build speed",
+          "Explain why accuracy matters more than raw speed in an office"
+        ],
+        "concepts": [
+          "Gross words per minute",
+          "Net words per minute",
+          "Touch typing",
+          "Home row",
+          "Rhythm",
+          "Error rate",
+          "Speed test",
+          "Accuracy"
+        ],
+        "experiment": {
+          "type": "speed-match",
+          "description": "Speed Terms Match: Match each term about typing proficiency to its meaning."
         }
       }
     ]
