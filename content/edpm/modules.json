@@ -347,7 +347,7 @@
       {
         "id": "edpm-l3-1",
         "title": "Creating, Formatting and Editing Documents",
-        "content": "Word processing software lets a document be created, changed, formatted, saved, printed and reused, which is why it replaced the typewriter in every office. A document is planned before it is typed: the purpose, the reader, the information required and the most suitable layout are decided first, then a draft is produced, checked, corrected and approved. Starting a document properly means setting the page up - paper size, orientation (portrait or landscape), margins, the appropriate line spacing and any columns - because changing these later disturbs pagination and layout.\n\nFormatting is the appearance of the text, and it is used to make the document readable and professional. Character formatting covers font (typeface) and font size, bold, italic and underline, colour, superscript and subscript, and text effects such as small capitals; paragraph formatting covers alignment (left, centre, right or fully justified), indents, line and paragraph spacing, bullets and numbering, borders and shading, tabs and leader dots; and page or document formatting covers margins, orientation, headers and footers with page numbers and document titles, footnotes, columns, page breaks and section breaks. Styles and templates save time and keep a house consistent: a template holds the standard layout and typing style, and a style applies a set of formats in one action, so that a whole report can be restyled by changing one definition. The editing tools are equally important: cut, copy and paste, find and replace, undo and redo, spelling and grammar checking, thesaurus, word count, comments and tracked changes for review, and auto-correct for frequently mistyped words.\n\nAdvanced features turn a word processor into a document production system. Mail merge combines a main document with a data source of names and addresses to produce personalised letters, labels or certificates without typing each one; it is used for circulars, invitations, examination results and payslips. Tables, columns, text boxes, borders and shading, watermarks, images, charts and drawing tools allow layout and illustration; automatic tables of contents and indexes, cross-references, footnotes and captions serve long reports and theses; and document protection, password saving and print options (number of copies, pages, paper size, scale, collating) control output. The final check before printing is always the same: does the document say what it is meant to say, is it accurate, complete and correctly addressed, and does it look neat enough to represent the organisation?",
+        "content": "Word processing software lets a document be created, changed, formatted, saved, printed and reused, which is why it replaced the typewriter in every office. A document is planned before it is typed: the purpose, the reader, the information required and the most suitable layout are decided first, then a draft is produced, checked, corrected and approved. Starting a document properly means setting the page up - paper size, orientation (portrait or landscape), margins, the appropriate line spacing and any columns - because changing these later disturbs pagination and layout.\n\nFormatting is the appearance of the text, and it is used to make the document readable and professional. Character formatting covers font (typeface) and font size, bold, italic and underline, colour, superscript and subscript, and text effects such as small capitals; paragraph formatting covers alignment (left, centre, right or fully justified), indents, line and paragraph spacing, bullets and numbering, borders and shading, tabs and leader dots; and page or document formatting covers margins, orientation, headers and footers with page numbers and document titles, footnotes, columns, page breaks and section breaks. Styles save time and keep a house consistent: a style applies a set of formats in one action, so that a whole report can be restyled by changing one definition, and the ready-made patterns the office keeps for its standard documents are dealt with in a later lesson. The editing tools are equally important: cut, copy and paste, find and replace, undo and redo, spelling and grammar checking, thesaurus, word count, comments and tracked changes for review, and auto-correct for frequently mistyped words.\n\nAdvanced features turn a word processor into a document production system. Mail merge combines a main document with a data source of names and addresses to produce personalised letters, labels or certificates without typing each one; it is used for circulars, invitations, examination results and payslips. Tables, columns, text boxes, borders and shading, watermarks, images, charts and drawing tools allow layout and illustration; automatic tables of contents and indexes, cross-references, footnotes and captions serve long reports and theses; and document protection, password saving and print options (number of copies, pages, paper size, scale, collating) control output. The final check before printing is always the same: does the document say what it is meant to say, is it accurate, complete and correctly addressed, and does it look neat enough to represent the organisation?",
         "objectives": [
           "Plan and set up a document and apply character, paragraph and page formatting",
           "Use editing tools, styles, templates and mail merge efficiently",
@@ -787,7 +787,83 @@
   {
     "id": "edpm-sec-6",
     "title": "Specialised Document Preparation",
-    "lessons": []
+    "lessons": [
+      {
+        "id": "edpm-s6-1",
+        "title": "Document Displays",
+        "content": "Not every document is written to be filed or read at a desk. A document display is a document prepared to be shown - seen at a glance by people who are standing, passing or sitting some distance away - and everything on it is designed for that one purpose. Displays are used wherever information must reach people who will not sit down to read a report: a poster announces an event, a notice tells staff of a new procedure, a sign directs a visitor to a room or warns of a hazard, a chart shows the month's sales at a glance, a transparency or a projected slide carries a point in a talk, a flip chart or whiteboard holds the notes of a meeting, and an electronic screen in a reception area or on a shop floor shows prices, queues or safety messages. Each of these document displays is planned for the viewer rather than the reader, so what goes on it is decided before how it will look.\n\nDesigning a display begins with its purpose and its audience: who will look at it, from how far away, and what they must understand or do as a result. Legibility comes first, because a display that cannot be read has said nothing. The type is set large enough to be read at the viewing distance - the further away the viewer, the larger the lettering - in a plain, bold face with a strong contrast between the letters and the background, and long passages of small print are never used. Colour is chosen to make the words stand out, with dark text on a light ground or light on dark, one or two accent colours to draw the eye to the most important item, and never so many colours that the message is lost. Layout arranges the material in the order the eye will follow it, with a clear hierarchy - a heading that is seen first, then the main points, then the detail - and white space between the blocks so that they do not run together. Brevity is part of the design: a display carries a few words and one idea, never a paragraph.\n\nEvery display is also prepared to be shown. The wording is checked against the facts and the figures, the spelling and the layout are proofread by a second person, the material is produced at the right size on the right paper or screen, and the display is put where the viewer will actually see it, at a height and in a light that allow it to be read. A display that is accurate but unreadable, or readable but out of the way, has failed at the same point as one that is wrong.",
+        "objectives": [
+          "Explain what a document display is and where each kind of display is used",
+          "Design a display for its viewer: legibility, contrast, colour, layout, white space and brevity",
+          "Prepare, check and place a display so that it can be read at the viewing distance"
+        ],
+        "concepts": [
+          "Document display",
+          "Poster",
+          "Notice",
+          "Sign",
+          "Chart",
+          "Slide",
+          "Flip chart",
+          "Whiteboard",
+          "Legibility",
+          "White space"
+        ],
+        "experiment": {
+          "type": "display-match",
+          "description": "Display Match: Match each kind of display document to where it is used and choose the design that can be read from the stated distance."
+        }
+      },
+      {
+        "id": "edpm-s6-2",
+        "title": "Specialised Document Formatting",
+        "content": "Some documents are longer and more formal than a letter or a memorandum, and they call for specialised document formatting - the features of a word processor that organise a long piece of work and connect one part of it to another. The kinds of specialised document that need them are the long report with chapters, appendices and a list of references; the thesis or dissertation, which runs to many pages and must follow an academic style exactly; the legal document, whose clauses are numbered and cross-referred and whose pages must not be altered after signature; and the manuscript or book-length typescript prepared for a publisher. What these have in common is length, structure, and the need for the reader to find a passage quickly and to check where a statement came from.\n\nFootnotes and endnotes carry the explanation or the source of a statement without breaking the sentence: a footnote is printed at the foot of the page it belongs to and an endnote is gathered at the end of the document or the chapter, and the word processor numbers them automatically and renumbers them when text is added. The same apparatus of scholarship is built from references and a bibliography: each source is cited in the text - by a number, a footnote or the author's name and date - and the full list of works consulted is set out in a bibliography or reference list at the end, in a consistent order and style. A table of contents is generated from the headings the writer has applied, so that its entries and page numbers update when the document changes, and an index lists the subjects discussed with the pages on which they occur, so that a reader can go straight to a topic in a long work. Captions number the figures, tables and photographs, and cross-references point the reader from one place in the document to another - 'see page 12', 'as Table 3 shows' - because a cross-reference field updates itself when the numbering changes, where a typed page number would go stale.\n\nLayout has its own features for long documents. Text is set in columns where that helps the reader, as in a newsletter or a scientific paper; section breaks divide the document into parts whose page setup can differ, so that one section can be landscape and the next portrait; and because each section can carry its own header and footer, the front matter can be numbered in Roman numerals while the body is numbered in Arabic figures, and a chapter can show its title in the header while the title page carries none. All of this is why a long document is planned before it is typed: the styles and headings are defined first, the sections and the page-numbering scheme decided, and only then is the text written, so that the contents page, the references and the captions are generated correctly rather than patched by hand.",
+        "objectives": [
+          "Explain what specialised document formatting is and which long documents need it",
+          "Add footnotes, endnotes, references, a bibliography, a table of contents, an index and captions",
+          "Use cross-references, columns, section breaks and differing headers, footers and page-numbering schemes"
+        ],
+        "concepts": [
+          "Footnote",
+          "Endnote",
+          "Bibliography",
+          "Table of contents",
+          "Index",
+          "Caption",
+          "Cross-reference",
+          "Section break",
+          "Column"
+        ],
+        "experiment": {
+          "type": "long-document-match",
+          "description": "Long Document Match: Match each specialised formatting feature to the job it does in a report or a thesis."
+        }
+      },
+      {
+        "id": "edpm-s6-3",
+        "title": "Document Templates",
+        "content": "A template is a ready-made pattern for a document: it holds the page setup, the styles, the headings, the headers and footers and the standard wording that a kind of document always uses, with placeholders where the details of each new document will be typed. The difference between a template and a document is what each is for. A document is one finished piece of work - a particular letter to a particular customer, with its own date, address and figures - while a template is the empty mould from which any number of such documents are made; opening a template and saving the result under a new name gives a new document, and the template itself is left unchanged for the next one.\n\nCreating a template begins with a document that is already right. The office takes its best example of the letter, report or invoice, sets the page size, orientation, margins, line spacing and columns; defines the styles it uses for headings and body text so that one definition controls every heading of that level; builds the headers and footers with the office's name, reference and page numbers; types the standard paragraphs that never change, such as the opening and closing of a letter or the terms on an invoice; and inserts placeholders - bracketed fields or prompts such as [Customer name] - where the variable details belong. The file is then saved as a template rather than as a document, so that opening it creates a copy and the original cannot be overwritten by accident, and it can be protected so that users fill in the placeholders but cannot alter the layout, the styles or the standard wording.\n\nTemplates are used through the office's own collection - the house templates kept on the shared drive or in the document management system - and through the wizards that a program supplies, which ask a few questions and then build the letter, the agenda or the report from a template behind the scenes. A template is modified only by the person responsible for the house style: the change is made once, in the template, and every document made from it afterwards carries it. The benefits are consistency (every document the office sends has the same look and the same required clauses), speed (the typing is reduced to the variable details) and fewer errors (the parts that are always the same are never retyped and so never mistyped). Its limits are just as real: a template is only as good as its design, it must be reviewed when the law, the prices or the office's details change, it can be too rigid for an unusual document, and documents already created do not change when the template is updated.",
+        "objectives": [
+          "Explain what a template is and how it differs from a document",
+          "Create, save, protect, modify and use a template with its styles, headings, headers, footers and placeholders",
+          "Weigh the benefits and the limits of house templates and wizards"
+        ],
+        "concepts": [
+          "Template",
+          "Placeholder",
+          "Style",
+          "Header and footer",
+          "Wizard",
+          "House style",
+          "Document",
+          "Protected template"
+        ],
+        "experiment": {
+          "type": "template-order",
+          "description": "Template Order: Arrange the steps for building a house template and making a document from it."
+        }
+      }
+    ]
   },
   {
     "id": "edpm-sec-7",
@@ -796,7 +872,7 @@
       {
         "id": "edpm-l5-3",
         "title": "Electronic Communication, the Internet and Security",
-        "content": "Electronic communication has replaced much of the paper that used to move through offices, and it brings its own rules. Email is the standard business message: it needs a clear subject line, a proper greeting and closing, brief well-organised text, correct spelling and grammar, an appropriate tone - never all capitals, which reads as shouting - care with humour and sarcasm, correct use of To, Cc and Bcc, attachments that are named clearly, mentioned in the message and not too large for the recipient's system, and a signature block with the sender's name, position and contact details. Replies should be timely, and a message sent in anger should be drafted and left rather than sent. The same standards of courtesy, brevity and confidentiality - netiquette - apply to instant messaging, discussion groups and video meetings, where cameras, microphones, backgrounds and dress all form part of the professional impression.\n\nThe internet and its services underpin modern office work. The world wide web and search engines give access to information; cloud storage and collaboration platforms allow files to be saved, shared, co-edited and version-controlled from several locations, which suits work that involves staff on different islands or clients abroad; video conferencing replaces some travel; e-commerce and digital payment systems let small businesses sell and be paid online; government portals allow tax, customs and registration business to be done electronically; and intranets hold an organisation's internal policies and forms. Using these services effectively requires an understanding of browsers, bookmarks, search technique, downloading and uploading, file transfer, streaming, and the practical limit of bandwidth and data cost, which is a real constraint in many Caribbean offices.\n\nSecurity and legal responsibility go with electronic working. The threats include malware such as viruses, worms, trojans and ransomware; phishing and other social-engineering attacks, which are the commonest way organisations are breached; spam; spyware and keyloggers; hacking and data theft; identity theft and fraud; and the simple human errors of losing a device or sending a file to the wrong person. The countermeasures are strong, unique passwords changed regularly and never shared, two-factor authentication, updated software, antivirus and firewall protection, encryption of sensitive files and devices, careful checking of links and attachments, no use of unknown storage media, secure disposal of documents and old equipment, and regular, tested backups kept separately from the original - the only reliable defence against ransomware. Organisations must also comply with data protection legislation: collecting only the personal data they need, keeping it accurate and secure, using it only for the stated purpose, allowing individuals access to their own data, and reporting breaches. Under copyright and licensing law, software, images, music and text must be used only as the licence or fair dealing permits. Security is not the job of one person: every member of staff who opens an attachment or chooses a password is part of it.",
+        "content": "Electronic communication has replaced much of the paper that used to move through offices, and it brings its own rules. The email message is the standard business message, and the lessons that follow in this section take its parts, its handling and the folders it is kept in one at a time; here it is enough to say that a message is written with the same courtesy, brevity and confidentiality as a letter, that replies should be timely, and that a message sent in anger should be drafted and left rather than sent. The same standards of courtesy, brevity and confidentiality - netiquette - apply to instant messaging, discussion groups and video meetings, where cameras, microphones, backgrounds and dress all form part of the professional impression.\n\nThe internet and its services underpin modern office work. The world wide web and search engines give access to information; cloud storage and collaboration platforms allow files to be saved, shared, co-edited and version-controlled from several locations, which suits work that involves staff on different islands or clients abroad; video conferencing replaces some travel; e-commerce and digital payment systems let small businesses sell and be paid online; government portals allow tax, customs and registration business to be done electronically; and intranets hold an organisation's internal policies and forms. Using these services effectively requires an understanding of browsers, bookmarks, search technique, downloading and uploading, file transfer, streaming, and the practical limit of bandwidth and data cost, which is a real constraint in many Caribbean offices.\n\nSecurity and legal responsibility go with electronic working. The threats include malware such as viruses, worms, trojans and ransomware; phishing and other social-engineering attacks, which are the commonest way organisations are breached; spam; spyware and keyloggers; hacking and data theft; identity theft and fraud; and the simple human errors of losing a device or sending a file to the wrong person. The countermeasures are strong, unique passwords changed regularly and never shared, two-factor authentication, updated software, antivirus and firewall protection, encryption of sensitive files and devices, careful checking of links and attachments, no use of unknown storage media, secure disposal of documents and old equipment, and regular, tested backups kept separately from the original - the only reliable defence against ransomware. Organisations must also comply with data protection legislation: collecting only the personal data they need, keeping it accurate and secure, using it only for the stated purpose, allowing individuals access to their own data, and reporting breaches. Under copyright and licensing law, software, images, music and text must be used only as the licence or fair dealing permits. Security is not the job of one person: every member of staff who opens an attachment or chooses a password is part of it.",
         "objectives": [
           "Apply good practice and netiquette in email and other electronic communication",
           "Describe internet services and cloud collaboration tools used in the office",
@@ -815,6 +891,159 @@
         "experiment": {
           "type": "security-drill",
           "description": "Security Drill: Read a set of emails and decide which are safe, which are phishing and what the correct response is."
+        }
+      },
+      {
+        "id": "edpm-s7-1",
+        "title": "Types of Electronic Communication",
+        "content": "The modern office sends its messages electronically, and it chooses among several types of electronic communication. Email is the standard written message: typed in an email program or a web browser, sent to one or more addresses, and kept in the recipient's mailbox until it is read. Instant messaging and SMS or text messages are the short, quick forms - a chat window on the screen or a message to a mobile phone - used for a question that needs an answer now and for reaching a member of staff who is away from a desk. Video conferencing carries a meeting in sound and picture between people in different places, and a VoIP call carries the voice alone over the internet, which is far cheaper than a long-distance telephone call. Discussion groups or forums hold a conversation in threads that anyone in the group can read and answer, while a blog is a running commentary published on a web page and a wiki is a set of pages that a group edits together, each change kept with the name of the person who made it.\n\nInside the office, an intranet is a private web of pages and forms that only staff can reach; shared documents - a document on the network drive or in a cloud collaboration space - let several people read and edit the same working paper; and social media pages carry the office's public announcements and its answers to customers. A fax machine still sends a page across a telephone line and is found where a signed document must arrive quickly in a place with no email, though it is now rare. These types of electronic communication differ in the way they carry a message - written or spoken, sent to one person or to a group, stored for the record or gone once the moment has passed - and that difference is what suits each one to a particular job. Email and shared documents suit a message that has to be kept and passed on; instant messaging and a telephone call suit a quick question; video conferencing suits a meeting that would otherwise cost a journey; a forum or a wiki suits a discussion that many people must follow.",
+        "objectives": [
+          "Identify the types of electronic communication used in an office",
+          "Say what each type is and what it is suited to",
+          "Distinguish an intranet, a discussion forum, a blog and a wiki"
+        ],
+        "concepts": [
+          "Email",
+          "Instant messaging",
+          "Video conferencing",
+          "VoIP",
+          "Discussion forum",
+          "Blog",
+          "Wiki",
+          "Intranet",
+          "Shared document",
+          "Social media",
+          "Fax"
+        ],
+        "experiment": {
+          "type": "channel-match",
+          "description": "Channel Match: Match each type of electronic communication to the job it suits and choose the channel for a set of office messages."
+        }
+      },
+      {
+        "id": "edpm-s7-2",
+        "title": "E-mail Features",
+        "content": "An email (also written e-mail) message is made up of parts that every sender should know and use deliberately. The To line carries the address of the person the message is for; Cc (carbon copy) carries the addresses of people who need to know but who are not being asked to act; and Bcc (blind carbon copy) hides the address from the other recipients, which is used for a mailing to many people who should not see one another's addresses. The Subject line states in a few words what the message is about, so that the reader can find it again and can sort the mailbox before opening anything, and the body carries the message itself - a greeting, the point in short paragraphs, and the action asked for. A signature block at the foot of the message gives the sender's name, position, telephone number and email address, so that the reader knows who is writing and how to reply.\n\nThe remaining features of an email message are about handling it. A message can carry attachments - documents, pictures or spreadsheets sent with it - and good practice is to name an attachment so that it says what it is, to mention it in the body so that the reader knows it is there, and to keep it within the size the recipient's mailbox will accept. Reply sends the answer to the sender alone, Reply All sends it to everyone who received the message, and Forward passes the message on to someone else, usually with a note saying why; using Reply All for a remark meant for one person is the commonest of email errors. A message can be marked with a priority (high or low), can ask for a read receipt that tells the sender it has been opened, can be saved as a draft and finished later, and can be addressed from the address book or from a group set up for a committee, a class or a department. A junk or spam filter moves suspected unwanted mail out of the inbox, and the sender checks that the message is addressed to the right person before it leaves.",
+        "objectives": [
+          "Use the To, Cc and Bcc lines, the subject line and the body correctly",
+          "Attach and name documents, write a signature block and use reply, reply all and forward",
+          "Manage priority, read receipts, drafts, the address book, groups and the junk filter"
+        ],
+        "concepts": [
+          "To line",
+          "Cc",
+          "Bcc",
+          "Subject line",
+          "Attachment",
+          "Signature block",
+          "Reply all",
+          "Read receipt",
+          "Address book",
+          "Junk filter"
+        ],
+        "experiment": {
+          "type": "email-anatomy",
+          "description": "Email Anatomy: label each part of an email message and decide whether reply, reply all or forward is the right answer."
+        }
+      },
+      {
+        "id": "edpm-s7-3",
+        "title": "Electronic Communication: Advantages and Disadvantages",
+        "content": "Electronic communication has changed the way offices work, and a member of staff weighing a choice should be able to state its advantages and disadvantages. The advantages are real. Messages travel in seconds, whether across the street or across the world, so distance costs nothing and a question asked at four o'clock can be answered before the office closes. The cost is low - an email or a video call costs far less than a letter, a courier or a journey - and one message can reach one person or a hundred. A written message leaves a record of what was said, when, and to whom, and it can be stored, searched and passed on; documents and pictures can be attached to it; and because it is electronic it is not tied to office hours, so a message sent at night is waiting at the start of the next day.\n\nThe disadvantages are just as real and must be stated with them. Electronic messages carry no tone of voice, no face and no body language, so a remark meant as a joke can read as a rebuke, and a misunderstanding that a telephone call would settle in a minute takes a day of replies. Confidential information sent by email can be forwarded, intercepted or sent to the wrong person, so security and confidentiality are always at risk, and the same channel brings spam, viruses and phishing messages that try to trick the reader into giving away a password or money. Electronic communication depends on electricity and on a working connection, and data and equipment cost money; where the power or the internet fails, the office's messages stop. Staff are also flooded with more messages than they can read, which costs working time and buries the important ones; the constant alert of a new message breaks concentration; and a message can be sent in anger, or by someone pretending to be someone else, because a sender's name proves nothing about who is at the keyboard.",
+        "objectives": [
+          "State the advantages of electronic communication and explain each one",
+          "State the disadvantages of electronic communication and explain each one",
+          "Weigh both sides and say when electronic communication is and is not the right choice"
+        ],
+        "concepts": [
+          "Speed",
+          "Cost",
+          "Distance",
+          "Written record",
+          "Attachment",
+          "Security risk",
+          "Spam",
+          "Phishing",
+          "Connectivity",
+          "Information overload"
+        ],
+        "experiment": {
+          "type": "pros-cons-sort",
+          "description": "Pros and Cons: sort each point into Advantage or Disadvantage of electronic communication and justify the choice for a stated office."
+        }
+      },
+      {
+        "id": "edpm-s7-4",
+        "title": "Emerging Communication Technologies",
+        "content": "New tools reach the office every year, and the ones that matter are those that change how work is shared. Cloud storage and collaboration platforms keep an office's documents in a space that staff can reach from any device, so that several people can work on one document at the same time and see each other's changes as they are made. Video conferencing has turned a meeting room into a camera on a screen, and unified communications puts the telephone, the video call, the chat and the mailbox into one application on the computer, so that a colleague can be reached by whichever means is quickest. Instant messaging and mobile messaging have moved from the desktop to the phone, which means staff can be reached when they are away from their desks, and file sharing services move a large document that a mailbox would refuse.\n\nOther emerging communication technologies are changing the paperwork itself. An electronic signature lets a document be signed on a screen and verified afterwards, so that a contract can be agreed without a courier; mobile payment lets a customer pay by phone, and a business take payment on a tablet in the field; and artificial-intelligence assistants and chatbots answer routine questions on a website or draft a first reply to a message, working from the information the office has given them. Remote and hybrid working tools - shared calendars, task boards, video rooms and cloud documents - exist because part of the staff is often out of the building, and they make the work visible to people who are not in the room. A new tool is adopted for a reason and not because it is new: the office asks whether it does a job better or cheaper, whether it is secure and lawful, whether the staff can learn it, and whether the people it is meant to reach have the connection and the devices to use it.",
+        "objectives": [
+          "Describe the emerging communication technologies used in offices today",
+          "Explain what each is used for and what it replaces",
+          "Judge a new tool on its suitability, security, cost and the access of the people it serves"
+        ],
+        "concepts": [
+          "Cloud storage",
+          "Collaboration platform",
+          "Unified communications",
+          "File sharing",
+          "Electronic signature",
+          "Mobile payment",
+          "Chatbot",
+          "Remote working"
+        ],
+        "experiment": {
+          "type": "tech-match",
+          "description": "Emerging Tech Match: Match each emerging communication technology to the office task it serves."
+        }
+      },
+      {
+        "id": "edpm-s7-5",
+        "title": "E-mail File Organisation",
+        "content": "A mailbox that is not organised becomes useless: the message that matters is buried under a thousand that do not. E-mail file organisation starts with folders - a folder for each customer, project or year, with subfolders inside it - so that a message is moved out of the inbox as soon as it has been dealt with and can be found again by where it belongs. Rules or filters do the sorting automatically: the office sets a rule that a message from a given address, or with given words in its subject line, is filed in a named folder, marked as important or moved straight to the junk folder, and the rule then works on every message that arrives.\n\nThe inbox itself is kept under control by dealing with each message once - answering it, filing it, forwarding it or deleting it - rather than reading it and leaving it. Searching finds a message by its sender, its subject, a word in its body or a date when the folder is unknown; archiving moves the old messages out of the mailbox into an archive file that can still be opened when they are needed; and a retention policy says how long each kind of message is kept and when it is deleted, which is both good housekeeping and the office's legal duty where records must be kept for a set time. Messages and attachments are named so that the subject says what the message is about and the attachment says what it contains, and an attachment that must be kept is saved in the folder for that customer or project rather than left to be found again in the mailbox. The address book holds the contacts and the groups used for sending, and the mailbox itself is backed up with the rest of the office's data, so that a lost or damaged mailbox can be restored.\n\nThe office also has a policy on what may be kept. Personal messages, private documents and anything defamatory, confidential without authority or unlawful are not kept in the office mailbox; staff are told what may be stored, where it is stored and who may read it; and messages that might be needed as evidence are kept and not deleted. E-mail file organisation is therefore a habit as much as a set of commands: a message filed when it is read, a rule set for the mail that always arrives, a search made before a new folder is invented, and a clear-out at fixed intervals, keep the mailbox a working tool rather than a store that nobody can find anything in.",
+        "objectives": [
+          "Set up folders and subfolders and use rules or filters to file incoming mail",
+          "Keep the inbox under control, search, archive, delete and apply a retention policy",
+          "Name messages and attachments, store attachments, use the address book and back up the mailbox"
+        ],
+        "concepts": [
+          "Folder",
+          "Rule or filter",
+          "Inbox",
+          "Search",
+          "Archive",
+          "Retention policy",
+          "Attachment",
+          "Address book",
+          "Backup"
+        ],
+        "experiment": {
+          "type": "mailbox-sort",
+          "description": "Mailbox Sort: sort each message into the right folder and say which rule or filter would file it."
+        }
+      },
+      {
+        "id": "edpm-s7-6",
+        "title": "Communication Media Selection Factors",
+        "content": "An office chooses how to send a message, and the choice is not a matter of habit. Communication media selection factors are the questions asked before the message goes: how urgent it is, how far it must travel, what it costs, whether a written record is needed, how formal the message must be, how confidential it is, who is to receive it and what they can reach, how long and how complex the message is, whether an immediate answer is needed, whether documents must go with it, how reliable the medium is, and whether the law requires a particular form. A message that must arrive within the hour goes by telephone, instant message or email; a contract or a quotation goes in a letter or a signed attachment because a written record is needed; a confidential matter is discussed face to face or by telephone rather than by an email that can be forwarded; and a disciplinary notice is put in writing in the form the law and the office's procedures require.\n\nThe factors are weighed together rather than one at a time, and the weight of each depends on the message. Cost counts heavily for a small office: a long-distance video call over the internet costs a fraction of a journey, and an email to twenty customers costs less than twenty letters - but a courier is worth its price when a signed original must arrive the same day. Distance decides the medium where there is no choice: the recipient abroad is reached by email or video call, and the member of staff in the next room by a call or a visit. The recipient's access and habits matter as much as the sender's preference: a message sent by a channel the reader never opens has not been communicated, so the office uses the medium the receiver actually uses. Length and complexity point one way or the other - a short answer suits a call or a message, a long explanation suits an email or a letter that can be read carefully - and the need for an immediate answer points to the telephone or the chat window, where a written message may wait hours for its reply.\n\nReliability and confidentiality complete the list. A medium that fails - a connection that drops, a mailbox that is full, a fax machine out of paper - cannot be trusted with a message that must arrive, so the urgent message is confirmed by another means. Confidential material is not sent over a medium that cannot keep it, and legal requirements override preference: a notice that must be in writing, a document that must carry a signature, or a record that must be kept for a fixed period is sent in the form the law and the office's procedures demand. Working through these factors for each situation, and writing down the reason for the choice, is what turns 'we always send an email' into a decision that suits the message.",
+        "objectives": [
+          "List the communication media selection factors and explain what each one asks",
+          "Work through the factors for a given situation and choose the medium",
+          "Justify the choice by weighing urgency, cost, record, confidentiality, access and the law"
+        ],
+        "concepts": [
+          "Urgency",
+          "Cost",
+          "Distance",
+          "Written record",
+          "Confidentiality",
+          "Recipient's access",
+          "Immediate answer",
+          "Reliability",
+          "Legal requirement"
+        ],
+        "experiment": {
+          "type": "medium-chooser",
+          "description": "Medium Chooser: choose the medium for each office situation and name the factor that decided it."
         }
       }
     ]
