@@ -32,16 +32,19 @@
 //      credited in a section only where the owner's list puts it, and where it is listed in two
 //      sections each section credits it from a lesson of its own.
 //   5. the sections holding NO lesson are exactly the declared-empty set, asserted in both
-//      directions. EDPM's Section 6 (Specialised Document Preparation) ships empty on purpose: its
-//      three topics are taught from Section 4 lessons, and a topic may be credited only from a
-//      lesson inside its own section. The slice that fills it removes the pin in that PR.
+//      directions. Section 6 (Specialised Document Preparation) shipped empty from the re-home
+//      until slice 4 (2026-12-29) built its three lessons, and the pin is now EMPTY: all nine
+//      sections hold lessons. The assertion still bites both ways — a section that goes empty
+//      without being declared reds, and a declared-empty section that holds a lesson reds.
 //   6. the set of lessons carrying ZERO of their section's owner topics is PINNED, asserted in both
 //      directions, and cannot grow — a slice that lets one more lesson go idle reds, and one that
 //      fixes a lesson reds until the pin shrinks in that PR. There is no waiver list: nothing is
 //      excused from an assertion, the number is simply locked. For the same reason the set of
 //      SECTIONS that hold lessons yet carry none of their own owner topics by name is pinned too
 //      (sections 7 and 9 at the base: edpm-l5-3 and edpm-l1-1 are each their section's only lesson
-//      and carry none by name). It is asserted in both directions and can only shrink.
+//      and carry none by name). It is asserted in both directions and can only shrink. SLICE 4
+//      (2026-12-29) taught Section 7's six topics from six new lessons, so the pin is edpm-sec-9
+//      alone.
 //   7. `metadata.json`'s `estimatedModules` equals the number of modules actually shipped. Nothing
 //      reads that field, which is exactly why it drifted to 6 while six modules became nine.
 //   8. the set of topics taught by name today is EXACTLY the pinned starting line. Both directions
@@ -131,11 +134,17 @@ export const HOME = {
 // Slice 3 (2026-12-29) built nine more: three in Section 4 (edpm-s4-1 … edpm-s4-3) closing it at
 // 6/6, and six in Section 5 (edpm-s5-1 … edpm-s5-6) closing it at 8/8. Same rule: each appended at
 // the END of its section's lessons array, no existing id renamed, re-keyed or split.
+// Slice 4 (2026-12-29) built nine more: three in Section 6 (edpm-s6-1 … edpm-s6-3), which held no
+// lesson before and closes at 3/3, and six in Section 7 (edpm-s7-1 … edpm-s7-6), closing it at 6/6.
+// Same rule: each appended at the END of its section's lessons array, no existing id renamed,
+// re-keyed or split.
 export const BUILT_AFTER_REHOME = {
   "edpm-s1-1": 1, "edpm-s1-2": 1, "edpm-s1-3": 1,
   "edpm-s2-1": 2, "edpm-s2-2": 2, "edpm-s2-3": 2, "edpm-s2-4": 2, "edpm-s2-5": 2,
   "edpm-s4-1": 4, "edpm-s4-2": 4, "edpm-s4-3": 4,
   "edpm-s5-1": 5, "edpm-s5-2": 5, "edpm-s5-3": 5, "edpm-s5-4": 5, "edpm-s5-5": 5, "edpm-s5-6": 5,
+  "edpm-s6-1": 6, "edpm-s6-2": 6, "edpm-s6-3": 6,
+  "edpm-s7-1": 7, "edpm-s7-2": 7, "edpm-s7-3": 7, "edpm-s7-4": 7, "edpm-s7-5": 7, "edpm-s7-6": 7,
 };
 
 // Slice 3's built lessons, pinned as their own list so the red controls that aim at THIS slice's
@@ -143,6 +152,13 @@ export const BUILT_AFTER_REHOME = {
 export const SLICE3_BUILT = [
   "edpm-s4-1", "edpm-s4-2", "edpm-s4-3",
   "edpm-s5-1", "edpm-s5-2", "edpm-s5-3", "edpm-s5-4", "edpm-s5-5", "edpm-s5-6",
+];
+
+// Slice 4's built lessons, pinned as their own list so the red controls that aim at THIS slice's
+// work derive their target from it and cannot drift onto an earlier slice's ids.
+export const SLICE4_BUILT = [
+  "edpm-s6-1", "edpm-s6-2", "edpm-s6-3",
+  "edpm-s7-1", "edpm-s7-2", "edpm-s7-3", "edpm-s7-4", "edpm-s7-5", "edpm-s7-6",
 ];
 
 // The ONE owner topic each built lesson was built for (owner ruling 2026-12-04: one lesson per
@@ -168,6 +184,15 @@ export const BUILT_FOR_TOPIC = {
   "edpm-s5-4": "Correspondence from Skeleton Notes",
   "edpm-s5-5": "Memoranda Styles and Production",
   "edpm-s5-6": "Graphic Integration",
+  "edpm-s6-1": "Document Displays",
+  "edpm-s6-2": "Specialized Document Formatting",
+  "edpm-s6-3": "Document Templates",
+  "edpm-s7-1": "Types of Electronic Communication",
+  "edpm-s7-2": "E-mail Features",
+  "edpm-s7-3": "Advantages and Disadvantages",
+  "edpm-s7-4": "Emerging Communication Technologies",
+  "edpm-s7-5": "E-mail File Organization",
+  "edpm-s7-6": "Communication Media Selection Factors",
 };
 
 // Slice 3's two Section 2 deepenings: topics whose thin credit the gate found on slice 2, now
@@ -192,11 +217,11 @@ export const DEEPENED_BY = {
 };
 
 // The sections that hold NO lesson, pinned as a SET and asserted in both directions (see point 5).
-// Section 6 Specialised Document Preparation ships empty on purpose: its three owner topics are
-// taught from Section 4 lessons, and a topic may be credited only from a lesson inside its own
-// section — so the honest re-home leaves it empty and the slice that builds a lesson in it removes
-// this entry in that PR.
-export const EMPTY_SECTIONS_PIN = ["edpm-sec-6"];
+// Section 6 Specialised Document Preparation shipped empty from the re-home — its three owner
+// topics were taught from Section 4 lessons, and a topic may be credited only from a lesson inside
+// its own section — until SLICE 4 (2026-12-29) built its three lessons and closed it at 3/3. The
+// pin is now EMPTY: all nine sections hold lessons, and the assertion still bites both ways.
+export const EMPTY_SECTIONS_PIN = [];
 
 // The lessons that carry ZERO of their section's owner topics, pinned as a SET (see point 6).
 // This is not a waiver list: nothing here is excused from an assertion. The set is asserted in both
@@ -210,6 +235,11 @@ export const EMPTY_SECTIONS_PIN = ["edpm-sec-6"];
 // of its own topic, so none is idle; edpm-l3-3, edpm-l4-2 and edpm-l4-3 (Section 4) and edpm-l6-2
 // (Section 5) still carry none of their section's owner topics by name — the brief allowed them to
 // stay idle and the measurement agrees. The pin did not move, so no entry was removed.
+//
+// SLICE 4 (2026-12-29): measured UNCHANGED at eight. Each of the nine new lessons is the carrier of
+// its own topic, so none is idle, and edpm-l5-3 stays idle: the head-word credits it held for three
+// Section 7 topics are now carried by name from the lessons built for them, and the two trims (its
+// email paragraph, edpm-l3-1's templates sentence) only took words away. No entry was removed.
 export const ZERO_BY_NAME_PIN = [
   "edpm-l1-1", // The Office, its Functions and Organisation — section 9 Ethics, no owner topic named
   "edpm-l3-3", // Tables, Graphics and Presenting Information — section 4
@@ -228,7 +258,11 @@ export const ZERO_BY_NAME_PIN = [
 // SLICE 3 (2026-12-29): measured UNCHANGED. Sections 4 and 5 were not silent before this slice
 // (each already carried two topics by name) and both now carry every topic of their section; 7 and
 // 9 are still the only silent sections, so the pin did not move.
-export const ZERO_SECTION_PIN = ["edpm-sec-7", "edpm-sec-9"];
+//
+// SLICE 4 (2026-12-29): Section 7 closed at 6/6 from six built lessons and is no longer silent, so
+// the pin is edpm-sec-9 alone — its one lesson, edpm-l1-1, carries none of Section 9's owner topics
+// by name. Section 6 holds lessons for the first time and carries all three of its topics.
+export const ZERO_SECTION_PIN = ["edpm-sec-9"];
 
 // The taught-by-name pin: the owner topics carried by name today. Pinned as a SET, not a count — a
 // count cannot tell a lost topic from a gained one, and this pin must fail loudly in both
@@ -253,18 +287,32 @@ export const ZERO_SECTION_PIN = ["edpm-sec-7", "edpm-sec-9"];
 // Memoranda Styles and Production; Graphic Integration), each from the lesson built for it. The
 // occurrence count is one more than the distinct count because the owner's list puts "Presentation
 // Software" in both Section III and Section IV and each section carries it from its own lesson.
+//
+// SLICE 4 (2026-12-29): 48 occurrences, 47 distinct titles — nine titles gained, none lost.
+// Section 6 closed at 3/3 (Document Displays; Specialized Document Formatting; Document Templates)
+// and Section 7 at 6/6 (Types of Electronic Communication; E-mail Features; Advantages and
+// Disadvantages; Emerging Communication Technologies; E-mail File Organization; Communication Media
+// Selection Factors), each from the lesson built for it. The occurrence count is one more than the
+// distinct count for the same reason as before: "Presentation Software" is carried in two sections.
 export const TAUGHT_BY_NAME_PIN = [
+  "Advantages and Disadvantages",
   "Application Software Types",
   "Caring for Computers and Peripherals",
+  "Communication Media Selection Factors",
   "Computer Software",
   "Computer Usage Advantages and Disadvantages",
   "Correspondence from Skeleton Notes",
   "Database Creation and Queries",
   "Database Management Systems",
+  "Document Displays",
   "Document Editing Techniques",
   "Document Formatting Features",
   "Document Integration and Mail Merge",
   "Document Tabulation and Data Functions",
+  "Document Templates",
+  "E-mail Features",
+  "E-mail File Organization",
+  "Emerging Communication Technologies",
   "Envelopes and Labels",
   "File Security",
   "Filing Systems",
@@ -284,10 +332,12 @@ export const TAUGHT_BY_NAME_PIN = [
   "Software Selection",
   "Spacing and Punctuation",
   "Special Keys Mastery",
+  "Specialized Document Formatting",
   "Spreadsheets",
   "Storage Media and Applications",
   "The Computer",
   "Types and Selection of Stationery",
+  "Types of Electronic Communication",
   "Types of Headings",
   "Typescript Preparation Rules",
   "Typing Proficiency",
@@ -645,7 +695,7 @@ function runChecks(st) {
     if (s.lessons.length) {
       note(`  per lesson: ${s.lessons.map((l) => `${l.id} (${rowsHere.filter((r) => r.carrier === l.id).length} by name)`).join(" · ")}`);
     } else {
-      note(`  no lesson: declared empty — its ${n} owner topics are the slice-2 worklist`);
+      note(`  no lesson: declared empty — its ${n} owner topics are the worklist for the next slice`);
     }
     for (const r of rowsHere) {
       const where = r.carrier
@@ -685,8 +735,6 @@ const mostHomedSection = () => {
   for (const n of Object.values(HOME)) count.set(n, (count.get(n) || 0) + 1);
   return [...count.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0])[0][0];
 };
-/** The declared-empty section, derived from the pin. */
-const emptySectionId = () => EMPTY_SECTIONS_PIN[0];
 /** The first lesson built after the re-home — derived from the record, never typed. */
 const firstBuiltLesson = () => Object.keys(BUILT_AFTER_REHOME)[0];
 /** Strip every token matching `key` from a lesson's own teaching material. True if anything went. */
@@ -799,16 +847,26 @@ export const RED_CONTROLS = {
     if (!st.zeroSectionPin.length) throw new Error("the zero-topic section pin is empty — the control has gone stale");
     st.zeroSectionPin = [];
   },
-  // A lesson moved INTO the declared-empty section: the empty-section pin must bite as NO LONGER
+  // A declared-empty section that holds a lesson: the empty-section pin must bite as NO LONGER
   // EMPTY, so the declaration cannot be left stale by a slice that fills the section.
+  // SLICE 4 (2026-12-29) RE-DERIVED THIS CONTROL, it did not retire it: EMPTY_SECTIONS_PIN is now
+  // empty (Section 6 holds its three lessons), so the control SYNTHESISES the state it needs. It
+  // empties the thinnest section that holds lessons, declares THAT section empty in the pin, then
+  // moves one lesson back into it — the declaration is stale and the assertion must say NO LONGER
+  // EMPTY.
   "empty-section-filled": (st) => {
-    const id = emptySectionId();
-    const target = moduleOf(st, id);
-    if (!target) throw new Error(`declared-empty section ${id} does not exist — the control has gone stale`);
-    if (lessonsOf(target).length) throw new Error(`${id} already holds a lesson — the control has gone stale`);
-    const donor = st.modules.find((m) => m.id !== id && lessonsOf(m).length > 1) || st.modules.find((m) => m.id !== id && lessonsOf(m).length > 0);
-    if (!donor) throw new Error("no other section holds a lesson to move — the control has gone stale");
-    target.lessons.push(lessonsOf(donor).pop());
+    const thin = thinnestSection(st);
+    const full = fullestSection(st);
+    if (!thin || !full || thin.id === full.id) throw new Error("no two sections to move a lesson between — the control has gone stale");
+    const id = thin.id;
+    if (st.emptyPin.includes(id)) throw new Error(`${id} is already declared empty — the control would prove nothing`);
+    full.lessons.push(...lessonsOf(thin));
+    thin.lessons = [];
+    if (lessonsOf(thin).length !== 0) throw new Error(`could not empty ${id} — the control has gone stale`);
+    st.emptyPin = [id];
+    if (lessonsOf(full).length < 1) throw new Error(`no lesson to move back into ${id} — the control has gone stale`);
+    thin.lessons.push(lessonsOf(full).pop());
+    if (lessonsOf(thin).length !== 1) throw new Error(`could not fill ${id} — the control has gone stale`);
   },
   // A section that held a lesson goes empty without the pin saying so: the same assertion must bite
   // in the other direction, as NEWLY EMPTY.
@@ -904,6 +962,32 @@ export const RED_CONTROLS = {
     if (!stripKey(l, key)) throw new Error(`"${key}" does not appear in ${lessonId} — the control has gone stale`);
     if (keysPresent(materialOf(l), [key]).length) throw new Error(`"${key}" still matches ${lessonId} after the strip`);
   },
+  // A slice-4 built lesson losing the words of the ONE topic it was built for: the taught-by-name
+  // set-equality pin must name the topic as LOST, so a lesson built in this slice cannot quietly
+  // stop teaching what it exists for while the pin stays where the slice put it.
+  "slice4-lesson-loses-topic": (st) => {
+    const id = SLICE4_BUILT[0];
+    const topic = BUILT_FOR_TOPIC[id];
+    if (!topic) throw new Error(`no declared topic for ${id} — the control has gone stale`);
+    const r = analyse(st).rows.find((x) => x.title === topic);
+    if (!r || r.carrier !== id) throw new Error(`"${topic}" is not carried by ${id} — the control has gone stale`);
+    const l = lessonIn(st, id);
+    if (!l) throw new Error(`no lesson ${id} — the control has gone stale`);
+    const key = r.keys[r.keys.length - 1];
+    if (!stripKey(l, key)) throw new Error(`"${key}" does not appear in ${id} — the control has gone stale`);
+    if (keysPresent(materialOf(l), [key]).length) throw new Error(`"${key}" still matches ${id} after the strip`);
+  },
+  // A slice-4 built lesson moved to a section it was not built for: the per-section assertion must
+  // bite while "exactly once" still passes, so the two defects stay distinguishable.
+  "slice4-lesson-wrong-section": (st) => {
+    const id = SLICE4_BUILT[0];
+    const lesson = lessonIn(st, id);
+    if (!lesson) throw new Error(`no lesson ${id} — the control has gone stale`);
+    const target = otherSectionId(st, `edpm-sec-${BUILT_AFTER_REHOME[id]}`);
+    if (!target) throw new Error(`no other section to move ${id} into — the control has gone stale`);
+    for (const m of st.modules) m.lessons = lessonsOf(m).filter((l) => l.id !== id);
+    moduleOf(st, target).lessons.push(lesson);
+  },
   // A topic covered for the first time without the pin moving: the set-equality check must name it
   // as GAINED, so the pin cannot be updated by quietly widening the matcher.
   "coverage-gained-unpinned": (st) => {
@@ -937,7 +1021,7 @@ export const RED_EXPECT = {
   "zero-pin-cleared": ["the lessons carrying zero of their section's owner topics are exactly the pinned set"],
   "section-teaches-nothing": [`newly silent: edpm-sec-${mostHomedSection()}`],
   "zero-section-pin-cleared": ["newly silent: edpm-sec-"],
-  "empty-section-filled": [`no longer empty: ${emptySectionId()}`],
+  "empty-section-filled": ["no longer empty: edpm-sec-"],
   "section-goes-empty-unpinned": ["newly empty: "],
   "word-dropped": ["the taught-by-name set is exactly the pinned starting line"],
   "built-lesson-deleted": [`${firstBuiltLesson()} appears exactly once across the nine sections`],
@@ -946,6 +1030,8 @@ export const RED_EXPECT = {
   "slice3-lesson-loses-topic": ["the taught-by-name set is exactly the pinned starting line"],
   "slice3-lesson-wrong-section": [`${SLICE3_BUILT[0]} sits in edpm-sec-${BUILT_AFTER_REHOME[SLICE3_BUILT[0]]} — the section it was built for`],
   "section2-deepening-loses-topic": [`slice 3 deepened "${Object.keys(SLICE3_DEEPENED)[0]}" in ${Object.values(SLICE3_DEEPENED)[0]}`],
+  "slice4-lesson-loses-topic": ["the taught-by-name set is exactly the pinned starting line"],
+  "slice4-lesson-wrong-section": [`${SLICE4_BUILT[0]} sits in edpm-sec-${BUILT_AFTER_REHOME[SLICE4_BUILT[0]]} — the section it was built for`],
   "coverage-gained-unpinned": ["the taught-by-name set is exactly the pinned starting line"],
 };
 
